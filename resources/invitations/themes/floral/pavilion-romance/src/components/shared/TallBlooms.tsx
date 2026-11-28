@@ -1,0 +1,2 @@
+import {FlowerStem} from "./BotanicalSpray";
+export default function TallBlooms({sides=["left","right"],width="clamp(76px,21vw,112px)",opacity=.8,zIndex=1}:{sides?:("left"|"right")[];width?:string;opacity?:number;zIndex?:number}) {return <>{sides.map((s,i)=><div key={s} aria-hidden="true" data-enter="bottom" style={{position:"absolute",bottom:12,[s]:-20,width,aspectRatio:"2/3",opacity,zIndex,pointerEvents:"none"}}><FlowerStem flower={i?"delphinium":"sweet-pea"} index={i+2} style={{width:"100%",height:"100%",left:0,bottom:0}}/></div>)}</>;}

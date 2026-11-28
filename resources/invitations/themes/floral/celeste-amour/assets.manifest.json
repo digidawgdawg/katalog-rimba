@@ -1,0 +1,288 @@
+{
+  "templateId": "celeste-amour",
+  "version": "1.0.0",
+  "category": "Floral",
+  "referenceImage": "floral 1.jpg",
+  "assets": [
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "source": "Existing original Rimba monogram"
+    },
+    {
+      "path": "public/opening.css",
+      "format": "css",
+      "bytes": 5290,
+      "sha256": "d12ebac2ceb90007977771ee8aa0bc64ce0af36b65e8928036d32c3f78cfddf9",
+      "source": "Authored Celeste Amour opening stylesheet"
+    },
+    {
+      "path": "public/audio/celeste-piano.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba illustrative piano composition"
+    },
+    {
+      "path": "public/images/celeste-cherub.webp",
+      "format": "webp",
+      "bytes": 88308,
+      "sha256": "c95c94c5065d865643661d6a674acf76dab0837155b839ef4ac89180a1271005",
+      "dimensions": {
+        "width": 800,
+        "height": 533
+      },
+      "transparent": true,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "Original fine art Renaissance-style painted cherub illustration, fully isolated on a completely transparent background. One small sweet childlike cherub with soft curly golden brown hair and ivory feather wings, fully clothed in flowing ivory tunic with dusty lavender draped sash, reclining gently on a small fluffy ivory cloud holding a tiny lilac flower sprig. Entire body modestly covered, no nudity. Delicate watercolor and oil painting, old storybook charm, warm porcelain skin, soft graceful expression, classical wedding invitation ornament, no text, no background sky, generous transparent margins."
+    },
+    {
+      "path": "public/images/celeste-florals.webp",
+      "format": "webp",
+      "bytes": 193796,
+      "sha256": "80fc041c3fa665025b7822f64e18491ca85f26c23a869d90cd3cc0bc2a666635",
+      "dimensions": {
+        "width": 1200,
+        "height": 400
+      },
+      "transparent": true,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "One horizontal wide trailing floral garland cutout for a premium Renaissance wedding invitation, completely transparent background. Hand painted watercolor and delicate oil brushwork, dusty lavender clematis with tiny yellow centers, ivory roses, pale mauve sweet peas, tiny pearl white blossoms, slender muted sage vines and fine stems. Richer blooms at both ends and an airy shallow curve with a very open center. Fine tapered trailing tendrils below the corners. Lilac and warm ivory, elegant not oversaturated, no vase, no text, no opaque sky, no frame. Flat painted botanical illustration."
+    },
+    {
+      "path": "public/images/celeste-garden.webp",
+      "format": "webp",
+      "bytes": 228604,
+      "sha256": "d8c5a59d59be76fbddbb1bdc1d949ee5aecf390e3767ee754ed42e92265fc519",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "Original vertical 2:3 fine art oil and watercolor illustration for a luxury digital wedding invitation, Celeste Amour. A pale ivory carved Renaissance stone arch frames a serene distant Italian hillside garden and balustrade under pale blue lavender sky and luminous soft clouds. Cascading delicate lavender clematis, tiny ivory roses, airy olive leaves around outer corners and bottom edge, soft antique gold details. Center upper 60 percent mostly open very pale sky so dark wedding names remain legible. Tactile matte fine art paper, soft painterly luminous brushwork, sophisticated dusty lavender and warm ivory palette, exquisite illustration craftsmanship, no text, no letters, no monogram, no logo, no people, no dense flowers in center. Calm elegant romantic, not photorealistic, no modern buildings."
+    },
+    {
+      "path": "public/images/celeste-hands.webp",
+      "format": "webp",
+      "bytes": 84066,
+      "sha256": "6f2466387d49fe3040bbc3d1779dd19b48083e8854132874a0079d6b5dbb22c6",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "Create a new original wide 3:2 wedding photograph using the reference only for the exact couple's wardrobe, skin tones and setting. Close up of their hands gently intertwined at waist level; ivory satin bridal fabric on the right and pale gray-blue suit sleeve on the left. Tiny sprig of lilac flowers held loosely in her other hand, antique stone balustrade and a blurred dreamy conservatory garden in background. Beautiful natural skin, authentic anatomy and fingers, fine film grain, soft diffused daylight, restrained elegant photography. No text, no borders.",
+      "inputAsset": "public/images/celeste-portrait.webp"
+    },
+    {
+      "path": "public/images/celeste-lace.webp",
+      "format": "webp",
+      "bytes": 97732,
+      "sha256": "66cfadd9d2b5c4bdafc379d0c6440f1fa28c8b57da7367f5bb73eee89c98334a",
+      "dimensions": {
+        "width": 1000,
+        "height": 500
+      },
+      "transparent": true,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "Original exquisite antique ivory lace V-shaped envelope edge ornament isolated on a completely transparent background. Two delicate long diagonally sloping ivory embroidered lace bands meet in a shallow wide V at lower center, ornate scalloped edges, tiny French floral crochet details and soft dimensional thread texture. Front-on photograph of lace trim arranged as an envelope flap outline, upper ends near upper left and upper right. Warm white thread #F1E7D8, very fine craftsmanship, no actual envelope or paper, no text, no wax seal, no letters, no background."
+    },
+    {
+      "path": "public/images/celeste-paper.webp",
+      "format": "webp",
+      "bytes": 106492,
+      "sha256": "ed16e72ae1136185411a514c7b8d4b184a3e3008fc96c577aafbad0cc8f9a6ea",
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "Original vertical 2:3 luxury wedding stationery background illustration. A warm ivory rag paper sheet, restrained delicate antique gold etched double hairline border 5 percent inset, small corners ornamented by hand painted lavender clematis, pale lilac sweet peas, ivory garden roses, subtle airy muted olive leaves. Keep flowers exclusively in the outer 14 percent of canvas so central 72 percent is perfectly empty pale ivory paper for readable text. Bottom corners richer than top, gentle asymmetry, refined French antique book plate, Renaissance wedding aesthetic, elegant rich texture but uncluttered. No text, no letters, no human figures, no watermark. Warm ivory #F5F0E8 and muted lavender #92809F."
+    },
+    {
+      "path": "public/images/celeste-portrait.webp",
+      "format": "webp",
+      "bytes": 157048,
+      "sha256": "e5ec5a34b2464b5810f3830120bc287b29b40cb2af02e72c6be13f6ed527dd21",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "Original sophisticated editorial wedding photograph for Celeste Amour. Portrait 2:3 image. Fictional Indonesian couple age 28 and 30, bride with long dark wavy hair wearing an elegant ivory satin dress with a long flowing train, groom short black hair clean shaven wearing a pale gray-blue tailored suit and white shirt. They stand close facing one another smiling softly inside an ivory classical stone conservatory with arched windows, tiny pale lilac flowers and greenery in background. Lavender and cream editorial color palette, soft diffused morning light, subtle fine film grain, authentic candid romantic emotion, real natural skin. Full to three-quarter body framed center, beautifully composed photography. No text, no borders, no watermark."
+    },
+    {
+      "path": "public/images/celeste-seal.webp",
+      "format": "webp",
+      "bytes": 17724,
+      "sha256": "2d32873a0c08256fc753ad4e5ef93c621898bfc8f140b127ab19618e5fda57eb",
+      "dimensions": {
+        "width": 480,
+        "height": 320
+      },
+      "transparent": true,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "One antique lavender purple wax seal, isolated on a completely transparent background. Round organic irregular wax edge with a refined embossed tiny olive sprig motif in center. Dusty lavender #94809E wax, subtle soft highlights, fine tactile wax grain and delicate pressed engraving, sophisticated French wedding stationery. Front on flatlay photograph, single seal centered with generous transparent margins. No letters or words, no background surface, no ribbon, no paper, no text, no cast shadow outside the seal."
+    },
+    {
+      "path": "public/images/celeste-venue.webp",
+      "format": "webp",
+      "bytes": 362860,
+      "sha256": "d9ce6fc08f5987922cf8a89f93526517f19101e0839ac586869bc4ef8974b8f3",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "An original wide 3:2 painterly fine art watercolor and oil illustration of a graceful small cream classical villa in a romantic highland garden wedding setting. A delicate central stone path, flowering lavender clematis, ivory roses, clipped greenery and gentle cypress trees, villa with tall arches and a small fountain, muted lavender and warm ivory under pale morning sky. Fine textured art paper, delicate antique garden engraving blended with luminous painted flowers, beautifully detailed architecture, no people, no text, no signs, no frames, not an existing identifiable building. Designed as an illustrative venue picture for a premium wedding invitation."
+    },
+    {
+      "path": "public/images/celeste-walk.webp",
+      "format": "webp",
+      "bytes": 213204,
+      "sha256": "9ca190f836298509a0d72981612f1d04dccafbbcedc6b49caaf9ad8a66716e8f",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original asset created with the built-in image generation tool",
+      "prompt": "Create a new original portrait 2:3 wedding editorial photograph of the exact fictional Indonesian couple and wardrobe from the reference image. Same bride in ivory satin dress and same groom in pale gray-blue suit. Full body candid walking hand in hand along an elegant ivory stone garden colonnade with balustrade, lavender clematis and ivory rose climbing vines, a distant hillside beyond. Soft airy morning daylight, pale lilac ivory and muted sage palette, natural affectionate smiles, authentic body proportions, analog fine grain, high-end editorial photography. No text, no borders.",
+      "inputAsset": "public/images/celeste-portrait.webp"
+    },
+    {
+      "path": "public/video/celeste-memories.webm",
+      "format": "webm",
+      "bytes": 738000,
+      "sha256": "53970c53bf518e428be4c1edc752559167f17779d38bdad8957a676b10fb1845",
+      "source": "Finite photo film made from the original Celeste Amour wedding photographs",
+      "durationSeconds": 6
+    },
+    {
+      "path": "public/images/refresh-v2/garden.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 164216,
+      "sha256": "49ed83e09c455054c1437f5867cb086ffa4e1ac11c8fbbdd002d472937aed7e1",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original luxury Celeste Amour wedding invitation background, vertical 2:3 portrait. Hand painted fine art watercolor and gouache illustration of an elegant ivory Italian garden arch and shallow carved stone columns at far left and far right, subtle antique champagne gold beading, distant lavender hills and cypress gardens only at lower quarter, faint lavender evening sky in large central open area. Whole central 65 percent of image quiet pale ivory mist with very little detail, to leave clear empty space for dark plum wedding names and a photograph that will be overlaid by website. Refined romantic printed stationery, delicate paper grain, soft natural light, very restrained faded purple and warm ivory, no bright colors. No flowers or vines in foreground because separate botanical layers will be composited by website. No people, no cherubs, no lettering, no text, no monogram, no watermark. Edge to edge artwork, elegant delicate architectural detail mostly on outer 12 percent edges. Original composition."
+    },
+    {
+      "path": "public/images/refresh-v2/clematis.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 52196,
+      "sha256": "d1d3810c367e6eddc473b007f23dac9cef0f214953ef9fb1219d33bd048b0eb8",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE graceful lilac clematis flowering vine stem with one large pale lavender five petal clematis blossom in upper middle, one small bud, and three muted sage olive leaves, entire slender curving stem visible. Individual standalone transparent cutout asset for luxury Celeste Amour wedding invitation, not bouquet. Fine art hand painted watercolor and gouache botanical illustration, delicate veined purple petals, pale champagne stamens, sophisticated vintage stationery, soft natural light. Tall 2:3 portrait, full stem uncropped, ample space around plant silhouette. True transparent background, absolutely no paper rectangle, no vase, no floor, no cast shadow, no text or watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/rose.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 79688,
+      "sha256": "6a1eed59147b718c3d01d91ff04f6da9a6f9f6f104e1c888469385cea92e3860",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE ivory garden rose in open bloom on a long delicate gracefully curved muted sage green stem with two small olive leaves and one tiny unopened bud. Individual standalone transparent cutout, not a bouquet, for luxury Celeste Amour lavender and ivory wedding invitation. Fine art hand painted watercolor and gouache botanical illustration, creamy layered petals with soft pale blush shadows, elegant vintage printed stationery, very delicate realistic detail. Tall 2:3 portrait, entire plant stem uncropped. True transparent background, no rectangle, no paper, no vase, no floor, no cast shadow, no text, no watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/olive.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 44450,
+      "sha256": "e4f91e6239e61592309740e06c294384405b15e6101349764d6e11f5aacbda8f",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE airy olive branch with slender curved stem and sparse narrow muted sage and warm grey green leaves, three tiny olive fruits in pale antique gold green. Individual standalone transparent cutout for Celeste Amour luxury wedding stationery, no flowers, no bouquet. Fine art hand painted watercolor and gouache botanical illustration, delicate natural veins, soft romantic refined detail, quiet vintage European garden feeling. Tall 2:3 portrait, whole branch visible with ample transparent margins. True transparent background, no rectangle, no paper, no floor, no cast shadow, no text, no watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/butterfly.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "transparent": true,
+      "bytes": 18894,
+      "sha256": "e10bdb74bf39fc65d92b7d8314615fe16f02cdc02f140397fcc413465b053be0",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE delicate small butterfly with two open symmetrical wings viewed from above, elegant pale lavender and warm ivory wings with the finest muted plum botanical vein patterns and very subtle champagne gold flecks at wing tips. Standalone individual transparent cutout asset for Celeste Amour luxury romantic wedding invitation. Fine art hand painted watercolor and gouache with delicate refined realistic detail, airy romantic vintage stationery, no cartoon, no bright blue, no neon. Square composition, entire butterfly including antennae fully visible with generous transparent margins. True transparent background, no flowers, no floor, no cast shadow, no rectangle, no paper, no text or watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/cherub.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 660,
+        "height": 440
+      },
+      "transparent": true,
+      "bytes": 90634,
+      "sha256": "39ab3dde9b3ae119019fd6805908d43c2ac92579e4a6328fb2a91cfc11383837",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original fine art watercolor and gouache illustration of one small classical cherub angel seated on a delicate ivory cloud, holding the end of a loosely curled pale lavender silk ribbon. Tasteful classical fully draped ivory gown covering body, small softly feathered ivory wings, warm chestnut curly hair, kind peaceful face, antique book illustration feeling, delicate muted lavender and champagne gold palette. Standalone transparent cutout for Celeste Amour luxury wedding invitation, no other characters, no flowers, no printed symbols. Landscape 3:2 composition, full wings cloud and ribbon completely visible, generous transparent breathing room. True transparent background, no colored rectangle, no paper, no setting, no floor, no cast shadow, no text, no watermark. Soft painted detail matching refined European botanical stationery."
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpg",
+      "bytes": 276107,
+      "sha256": "d4f292c780e47e19606d7d000379317a54c46dba71b5ff028b289e011a861d50",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of the implemented Celeste Amour layered hero"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpg",
+      "bytes": 150331,
+      "sha256": "c33de7d72daa8bc83d17fe7fc3443ffe2910fd5fbec919dc46bd9c53a2d2fc9a",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of the implemented Celeste Amour layered hero"
+    }
+  ],
+  "refresh": {
+    "version": 2,
+    "direction": "A lavender love letter in an ivory garden; layered botanical illustrations and ink-drawn itinerary",
+    "generatedAt": "2026-11-13",
+    "package": "Warisan; existing entitlements preserved"
+  }
+}

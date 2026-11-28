@@ -1,0 +1,182 @@
+/* Each Adat cover uses the ornaments owned by its renderer. */
+.rimba-opening[data-adat-cover] {
+    --adat-paper:var(--opening-bg);--adat-ink:var(--opening-ink);--adat-gold:#b49355;
+    --adat-line:color-mix(in srgb,var(--adat-gold) 52%,transparent);
+    --adat-enter:cubic-bezier(.23,1,.32,1);
+    background:var(--adat-paper);color:var(--adat-ink);
+    transition:opacity 420ms var(--adat-enter);
+}
+.rimba-opening[data-adat-cover] .rimba-opening-layout {
+    position:relative;z-index:2;display:flex;align-items:center;justify-content:center;
+    min-height:100%;padding:90px 28px 92px;
+}
+.rimba-opening[data-adat-cover] .rimba-opening-copy {
+    position:relative;display:flex;flex-direction:column;align-items:center;
+    width:100%;max-width:400px;padding:44px 30px 32px;color:inherit;
+    border:1px solid var(--adat-line);background:var(--adat-paper);
+}
+.rimba-opening[data-adat-cover] .rimba-opening-copy::before {
+    content:"";position:absolute;inset:8px;border:1px solid var(--adat-line);
+    border-radius:inherit;pointer-events:none;
+}
+.rimba-opening[data-adat-cover] .rimba-opening-copy>p:first-of-type {
+    max-width:27ch;margin:0;font-size:11px;line-height:1.8;letter-spacing:.14em;text-transform:uppercase;
+}
+.rimba-opening[data-adat-cover] h1 {
+    margin:22px 0 20px;font:400 clamp(36px,8cqw,52px)/1.15 var(--opening-heading,Georgia,serif);
+    letter-spacing:-.025em;max-width:100%;
+}
+.rimba-opening[data-adat-cover] h1 em { margin:8px 0;font-size:22px;line-height:1;color:var(--adat-gold);font-style:italic; }
+.rimba-opening[data-adat-cover] .rimba-opening-date { margin:0;font-size:13px;line-height:1.7; }
+.rimba-opening[data-adat-cover] .rimba-opening-guest { width:100%;margin:24px 0 20px;gap:7px; }
+.rimba-opening[data-adat-cover] .rimba-opening-guest>span { font-size:12px;line-height:1.7; }
+.rimba-opening[data-adat-cover] .rimba-opening-guest>strong { font:400 20px/1.5 var(--opening-heading,Georgia,serif); }
+.rimba-opening[data-adat-cover] .rimba-opening-button {
+    min-width:180px;min-height:48px;max-width:100%;padding:12px 22px;
+    background:var(--adat-ink);color:var(--adat-paper);border:1px solid var(--adat-ink);
+    font-size:13px;letter-spacing:.035em;transition:transform 140ms var(--adat-enter);
+}
+.rimba-opening[data-adat-cover] .rimba-opening-note { margin:16px 0 0;font-size:11px!important;line-height:1.7; }
+.rimba-opening[data-adat-cover] .rimba-opening-effects {
+    position:fixed;inset:auto auto 14px 14px;display:inline-flex;align-items:center;gap:8px;
+    min-width:90px;min-height:44px;border:1px solid var(--adat-line);border-radius:24px;
+    background:var(--adat-paper);color:var(--adat-ink);font-size:12px;text-decoration:none;
+}
+.rimba-opening[data-adat-cover] .rimba-opening-effects::before { content:"";width:7px;height:7px;background:currentColor;border-radius:50%; }
+.rimba-opening[data-adat-cover] .rimba-opening-effects[aria-pressed=false]::before { background:transparent;outline:1px solid currentColor; }
+.rimba-opening[data-adat-cover] .rimba-opening-effects:disabled { opacity:.65;cursor:default; }
+.adat-opening-seal {
+    display:flex;align-items:center;justify-content:center;gap:3px;width:58px;height:58px;margin:0 0 25px;
+    border:1px solid var(--adat-gold);border-radius:50%;color:var(--adat-gold);
+    font:400 22px/1 Georgia,serif;
+}
+.adat-opening-seal i { font-size:13px; }
+.adat-opening-scene { position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none; }
+.adat-cover-layer { position:absolute;pointer-events:none; }
+.adat-cover-layer img { width:100%;height:100%;object-fit:contain;display:block; }
+.adat-cover-layer.texture { inset:0;opacity:.045; }
+.adat-cover-layer.texture img { object-fit:cover; }
+.adat-cover-layer.canopy { width:min(620px,114%);height:190px;top:-30px;left:50%;transform:translateX(-50%);z-index:3; }
+.adat-cover-layer.hem { width:min(900px,160%);height:100px;bottom:-22px;left:50%;transform:translateX(-50%); }
+.adat-opening-architecture { position:absolute;inset:20px;max-width:720px;margin:auto;border:1px solid var(--adat-line); }
+.adat-opening-glint { position:absolute;left:18%;top:32%;width:4px;height:4px;border-radius:50%;background:var(--adat-gold);opacity:.6; }
+.adat-opening-glint.two { left:84%;top:64%;width:3px;height:3px; }
+.adat-opening-glint.three { left:12%;top:76%;width:3px;height:3px; }
+
+/* Dayak: a carved pavilion above the warm river, with layered forest leaves. */
+.rimba-opening[data-adat-cover=dayak] { --adat-paper:#211a16;--adat-ink:#fffaf0;--adat-gold:#debd7e; }
+.rimba-opening[data-adat-cover=dayak] .rimba-opening-copy { background:#211a16ed;border-radius:210px 210px 4px 4px;padding-top:42px; }
+.rimba-opening[data-adat-cover=dayak] .dayak-opening-scenery { z-index:-1; }
+.dayak-opening-landscape { position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none; }
+.rimba-opening[data-adat-cover=dayak] .adat-opening-architecture { border-color:#debd7e55;inset:20px; }
+.rimba-opening[data-adat-cover=dayak] .foliage { width:clamp(130px,27cqw,350px);height:270px;bottom:-85px;left:-65px;transform:rotate(14deg); }
+.rimba-opening[data-adat-cover=dayak] .foliage.right { left:auto;right:-75px;transform:scaleX(-1) rotate(10deg); }
+.rimba-opening[data-adat-cover=dayak] .rimba-opening-button { color:#fffaf0;background:#74372c;border-color:#a96546; }
+.rimba-opening[data-adat-cover=dayak] .dayak-opening-emblem { width:170px;margin:0 0 20px; }
+
+/* Melayu: jasmine canopy, emerald invitation and a fine songket hem. */
+.rimba-opening[data-adat-cover=melayu] { --adat-paper:#f7f1e3;--adat-ink:#183e33;--adat-gold:#84651f; }
+.rimba-opening[data-adat-cover=melayu]::after { content:none; }
+.rimba-opening[data-adat-cover=melayu] .rimba-opening-layout { padding-top:142px; }
+.rimba-opening[data-adat-cover=melayu] .rimba-opening-copy { border-radius:180px 180px 3px 3px;background:#fbf7edee;padding-top:40px; }
+.rimba-opening[data-adat-cover=melayu] .canopy { top:-16px;height:175px;width:min(680px,130%); }
+.rimba-opening[data-adat-cover=melayu] .hem { opacity:.7;height:72px;bottom:-32px; }
+.rimba-opening[data-adat-cover=melayu] .petal { top:14%;left:12%;width:22px;height:32px; }
+.rimba-opening[data-adat-cover=melayu] .petal.two { left:84%;top:46%;width:18px; }
+.rimba-opening[data-adat-cover=melayu] .adat-opening-architecture { border-color:#84651f77; }
+
+/* Lentera Xi: lacquer red, suspended lanterns and flowering plum branches. */
+.rimba-opening[data-adat-cover=lentera-xi-scroll] { --adat-paper:#fff5e9;--adat-ink:#74191e;--adat-gold:#926721;background:radial-gradient(ellipse at 50% 20%,#fff8eb,#f1dfc5); }
+.rimba-opening[data-adat-cover=lentera-xi-scroll] .rimba-opening-copy { border-radius:150px 150px 3px 3px;padding-top:40px;background:#fff5e9f5; }
+.rimba-opening[data-adat-cover=lentera-xi-scroll] .canopy { top:-30px;width:min(540px,110%);height:155px; }
+.rimba-opening[data-adat-cover=lentera-xi-scroll] .lantern { width:clamp(65px,13cqw,116px);height:220px;top:15px;left:max(2%,calc(50% - 340px));z-index:3; }
+.rimba-opening[data-adat-cover=lentera-xi-scroll] .lantern.right { left:auto;right:max(2%,calc(50% - 340px));top:-20px; }
+.rimba-opening[data-adat-cover=lentera-xi-scroll] .branch { width:clamp(120px,24cqw,260px);height:360px;bottom:-60px;left:max(-45px,calc(50% - 470px));transform:rotate(25deg); }
+.rimba-opening[data-adat-cover=lentera-xi-scroll] .branch.right { left:auto;right:max(-45px,calc(50% - 470px));transform:scaleX(-1) rotate(25deg); }
+.rimba-opening[data-adat-cover=lentera-xi-scroll] .adat-opening-architecture { inset:16px;border:3px double var(--adat-line); }
+
+/* Warm Narrative: a parchment letter framed by its original peach sakura. */
+.rimba-opening[data-adat-cover=warm-narrative] { --adat-paper:#faf3e8;--adat-ink:#57402f;--adat-gold:#99633c;background:radial-gradient(ellipse at 50% 10%,#fffaf0,#e9d8c0); }
+.rimba-opening[data-adat-cover=warm-narrative] .rimba-opening-copy { border-radius:200px 200px 3px 3px;background:#faf3e8f2;padding-top:48px; }
+.rimba-opening[data-adat-cover=warm-narrative] .adat-opening-seal { border-radius:45% 52% 47% 50%;background:#b77757;color:#fff7eb;border:3px double #d7ad86; }
+.rimba-opening[data-adat-cover=warm-narrative] .adat-opening-architecture { inset:24px;border-radius:340px 340px 3px 3px; }
+.rimba-opening[data-adat-cover=warm-narrative] .bouquet { width:clamp(190px,35cqw,430px);height:340px;left:max(-75px,calc(50% - 535px));bottom:-48px; }
+.rimba-opening[data-adat-cover=warm-narrative] .bouquet.right { left:auto;right:max(-75px,calc(50% - 535px));transform:scaleX(-1); }
+.rimba-opening[data-adat-cover=warm-narrative] .branch { width:clamp(130px,23cqw,210px);height:330px;left:max(-45px,calc(50% - 430px));top:-38px;transform:rotate(142deg); }
+.rimba-opening[data-adat-cover=warm-narrative] .branch.right { left:auto;right:max(-45px,calc(50% - 430px));transform:scaleX(-1) rotate(142deg); }
+
+/* Prada Melati: gunungan, prada gold, kawung and jasmine strands. */
+.rimba-opening[data-adat-cover=prada-melati] { --adat-paper:#2a1d12;--adat-ink:#f3e9d2;--adat-gold:#d8bd70;background:radial-gradient(ellipse at 50% 25%,#493521,#21170f); }
+.rimba-opening[data-adat-cover=prada-melati] .rimba-opening-layout { padding-top:145px; }
+.rimba-opening[data-adat-cover=prada-melati] .rimba-opening-copy { border-radius:180px 180px 3px 3px;background:#2a1d12f0;padding-top:34px; }
+.rimba-opening[data-adat-cover=prada-melati] .adat-opening-seal { width:50px;height:50px;margin-bottom:20px; }
+.rimba-opening[data-adat-cover=prada-melati] .crest { width:105px;height:130px;top:12px;left:50%;transform:translateX(-50%); }
+.rimba-opening[data-adat-cover=prada-melati] .jasmine { width:80px;height:min(620px,85%);top:16px;left:max(-14px,calc(50% - 310px)); }
+.rimba-opening[data-adat-cover=prada-melati] .jasmine.right { left:auto;right:max(-14px,calc(50% - 310px)); }
+.rimba-opening[data-adat-cover=prada-melati] .hem { height:56px;bottom:-10px;width:100%; }
+.rimba-opening[data-adat-cover=prada-melati] .hem img { object-fit:cover; }
+.rimba-opening[data-adat-cover=prada-melati] .corner { width:150px;height:150px;left:0;top:0; }
+.rimba-opening[data-adat-cover=prada-melati] .corner.right { left:auto;right:0;transform:scaleX(-1); }
+.rimba-opening[data-adat-cover=prada-melati] .rimba-opening-button { background:#d8bd70;color:#2a1d12;border-color:#d8bd70; }
+
+/* Insang Kencana: a forest garden with gold filigree and two flying ornaments. */
+.rimba-opening[data-adat-cover=insang-kencana] { --adat-paper:#16261b;--adat-ink:#f3ead3;--adat-gold:#d3b568; }
+.rimba-opening[data-adat-cover=insang-kencana] .scenery { inset:0;opacity:.48; }
+.rimba-opening[data-adat-cover=insang-kencana] .scenery img { object-fit:cover; }
+.rimba-opening[data-adat-cover=insang-kencana] .rimba-opening-copy { border-radius:180px 180px 4px 4px;background:#16261bf2;padding-top:42px; }
+.rimba-opening[data-adat-cover=insang-kencana] .canopy { width:min(650px,150%);height:140px;top:-35px; }
+.rimba-opening[data-adat-cover=insang-kencana] .crest { width:70px;height:105px;left:50%;top:0;transform:translateX(-50%); }
+.rimba-opening[data-adat-cover=insang-kencana] .branch { width:clamp(130px,24cqw,260px);height:450px;bottom:-75px;left:max(-60px,calc(50% - 430px));opacity:.85; }
+.rimba-opening[data-adat-cover=insang-kencana] .branch.right { left:auto;right:max(-60px,calc(50% - 430px));transform:scaleX(-1); }
+.rimba-opening[data-adat-cover=insang-kencana] .hem { width:min(900px,180%);height:90px;bottom:-10px; }
+.rimba-opening[data-adat-cover=insang-kencana] .bird { width:70px;height:70px;left:max(9%,calc(50% - 250px));top:15%; }
+.rimba-opening[data-adat-cover=insang-kencana] .bird.two { left:auto;right:max(7%,calc(50% - 290px));top:68%;width:58px;height:58px;transform:scaleX(-1); }
+.rimba-opening[data-adat-cover=insang-kencana] .rimba-opening-button { background:#d3b568;color:#16261b;border-color:#d3b568; }
+
+/* Text enters once; only decorative layers keep moving, with a pause control. */
+.rimba-opening[data-adat-cover] .rimba-opening-copy { animation:adat-cover-arrive 850ms var(--adat-enter) both; }
+.rimba-opening[data-adat-cover] h1>span { animation:adat-cover-name 950ms var(--adat-enter) both; }
+.rimba-opening[data-adat-cover] h1>span:last-child { animation-delay:140ms; }
+.rimba-opening[data-adat-cover] .adat-cover-layer :is(img) { transform-origin:50% 15%; }
+.rimba-opening[data-adat-cover] :is(.branch,.foliage,.bouquet,.jasmine) img { animation:adat-cover-sway 8s ease-in-out infinite alternate; }
+.rimba-opening[data-adat-cover] .right img { animation-delay:-3s; }
+.rimba-opening[data-adat-cover] .lantern img { animation:adat-lantern-sway 5s ease-in-out infinite alternate;transform-origin:50% 0; }
+.rimba-opening[data-adat-cover] .petal img { animation:adat-jasmine-drift 9s ease-in-out infinite; }
+.rimba-opening[data-adat-cover] .petal.two img { animation-delay:-5s; }
+.rimba-opening[data-adat-cover] .bird img { animation:adat-gold-flight 7s ease-in-out infinite alternate; }
+.rimba-opening[data-adat-cover] .bird.two img { animation-delay:-4s; }
+.rimba-opening[data-adat-cover] .adat-opening-glint { animation:adat-gold-glint 4s ease-in-out infinite alternate; }
+.rimba-opening[data-adat-cover] .adat-opening-glint.two { animation-delay:-1.5s; }
+.rimba-opening[data-adat-cover] .adat-opening-glint.three { animation-delay:-3s; }
+.rimba-opening[data-adat-cover][data-arrival=pending] * { animation-play-state:paused!important; }
+.rimba-opening[data-adat-cover][data-ambient-hidden=true] * { animation-play-state:paused!important; }
+.rimba-opening[data-adat-cover]:is([data-ambient=off],[data-ambient-hidden=true],[data-state=leaving]) .adat-opening-scene * { animation-play-state:paused!important; }
+.rimba-opening[data-adat-cover][data-ambient=off] :is(.rimba-opening-copy,.rimba-opening-copy *,.dayak-opening-scenery) { animation:none!important; }
+.rimba-opening[data-adat-cover][data-state=leaving] { transform:none;opacity:0;pointer-events:none; }
+.rimba-opening[data-adat-cover][data-state=leaving] .rimba-opening-copy { animation:none;opacity:0;transform:translateY(-16px);transition:opacity 220ms var(--adat-enter),transform 280ms var(--adat-enter); }
+.rimba-opening[data-adat-cover][data-state=leaving] .adat-cover-layer { transition:translate 420ms var(--adat-enter); }
+.rimba-opening[data-adat-cover][data-state=leaving] :is(.foliage,.branch,.bouquet,.jasmine).left { translate:-32px 0; }
+.rimba-opening[data-adat-cover][data-state=leaving] :is(.foliage,.branch,.bouquet,.jasmine).right { translate:32px 0; }
+.rimba-opening[data-adat-cover][data-state=leaving] .lantern { translate:0 -60px; }
+@keyframes adat-cover-arrive { from { opacity:.2;transform:translateY(18px); } to { opacity:1;transform:none; } }
+@keyframes adat-cover-name { from { opacity:.2;transform:translateY(10px); } to { opacity:1;transform:none; } }
+@keyframes adat-cover-sway { from { transform:rotate(-1.4deg); } to { transform:rotate(1.4deg); } }
+@keyframes adat-lantern-sway { from { transform:rotate(-3deg); } to { transform:rotate(3deg); } }
+@keyframes adat-jasmine-drift { 0% { transform:translate3d(0,-20px,0) rotate(-10deg);opacity:0; } 15%,75% { opacity:.75; } 100% { transform:translate3d(25px,100px,0) rotate(45deg);opacity:0; } }
+@keyframes adat-gold-flight { from { transform:translate3d(-5px,5px,0) rotate(-4deg); } to { transform:translate3d(9px,-12px,0) rotate(5deg); } }
+@keyframes adat-gold-glint { from { opacity:.15;transform:translateY(0); } to { opacity:.8;transform:translateY(-8px); } }
+@container rimba-preview (max-width:359px) {
+    .rimba-opening[data-adat-cover] .rimba-opening-layout { padding-inline:22px; }
+    .rimba-opening[data-adat-cover] .rimba-opening-copy { padding-inline:24px; }
+    .rimba-opening[data-adat-cover] h1 { font-size:34px; }
+    .rimba-opening[data-adat-cover] .rimba-opening-button { min-width:160px; }
+}
+@container rimba-preview (min-width:900px) {
+    .rimba-opening[data-adat-cover] .rimba-opening-layout { padding-block:95px; }
+    .rimba-opening[data-adat-cover] .rimba-opening-copy { max-width:430px; }
+    .rimba-opening[data-adat-cover=prada-melati] .rimba-opening-layout { padding-top:145px; }
+}
+@media(prefers-reduced-motion:reduce) {
+    .rimba-opening[data-adat-cover],.rimba-opening[data-adat-cover] * { animation:none!important;transition:none!important; }
+}
+.rimba-opening[data-adat-cover][data-opening-motion=reduced],.rimba-opening[data-adat-cover][data-opening-motion=reduced] * { animation:none!important;transition:none!important; }

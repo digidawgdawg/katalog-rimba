@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "templateId": "ivory-bloom-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Selamat datang",
+    "text": "Kami akan menikah.\nDan akan sangat berarti jika Anda ada di sana."
+  },
+  "closing": {
+    "heading": "Dengan cinta,",
+    "text": "Terima kasih telah menjadi bagian dari hari yang akan kami kenang selamanya.",
+    "source": "#NaraDanAksa"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nara",
+      "fullName": "Nara Kirana",
+      "parents": "Putri dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Aksa",
+      "fullName": "Aksa Mahendra",
+      "parents": "Putra dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#NaraDanAksa",
+    "quote": "Tempat pulang, dalam satu sama lain."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "16:30 WIB",
+      "venue": "Taman Laras",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T16:30:00+07:00",
+      "endISO": "2027-06-20T17:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Taman Laras",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T18:00:00+07:00",
+      "endISO": "2027-06-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/ivory-bloom-scroll/images/demo-couple.webp",
+      "alt": "Foto pasangan ilustratif untuk demo desain"
+    },
+    {
+      "src": "/assets/renderers/ivory-bloom-scroll/images/demo-rings.webp",
+      "alt": "Detail cincin ilustratif untuk demo desain"
+    },
+    {
+      "src": "/assets/renderers/ivory-bloom-scroll/images/ivory-stationery.webp",
+      "alt": "Detail kertas dan linen ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/ivory-bloom-scroll/audio/ivory-waltz.wav",
+    "file": "",
+    "title": "Ivory Waltz",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama berjumpa",
+      "year": "2022",
+      "description": "Percakapan kecil yang tumbuh menjadi tempat paling nyaman untuk pulang.",
+      "image": "/assets/renderers/ivory-bloom-scroll/images/demo-rings.webp"
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kami memilih melanjutkan setiap cerita berikutnya bersama.",
+      "image": "/assets/renderers/ivory-bloom-scroll/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Warna yang lembut",
+    "description": "Kenakan warna netral yang paling nyaman untuk Anda. Kami menantikan kehadiran Anda.",
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#E9E3D8"
+      },
+      {
+        "name": "Taupe",
+        "hex": "#C7BDAE"
+      },
+      {
+        "name": "Stone",
+        "hex": "#8E887F"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "16:30",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:15",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Jamuan & resepsi"
+      },
+      {
+        "time": "20:00",
+        "title": "Bersulang untuk cerita baru"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "akad",
+      "resepsi",
+      "extras",
+      "location",
+      "lovestory",
+      "gallery",
+      "dresscode",
+      "gift",
+      "video",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "location": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F8F5F0",
+      "surface": "#FFFDFA",
+      "surface2": "#DDD7CD",
+      "text": "#403A34",
+      "textMuted": "#6D655D",
+      "textDim": "#71675A",
+      "accent": "#756550",
+      "gold": "#756550",
+      "goldLight": "#B9AE9F",
+      "goldDim": "#C7BDAE"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Palatino Linotype"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/ivory-bloom-scroll/video/paper-memories.webm"
+}

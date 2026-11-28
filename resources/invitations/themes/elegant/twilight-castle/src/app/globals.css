@@ -1,0 +1,715 @@
+@import "tailwindcss" source(none);
+@import "../../../../../_shared/styles/elegant-gallery.css";
+@source "../";
+@source "../../../../../_shared/components";
+
+/* ─── Tipografi "mahal" ────────────────────────────────────────────────────────
+   Font dimuat & di-selfhost oleh next/font (layout.tsx) → var(--font-*). Tanpa
+   @import remote (yang bisa di-strip Tailwind/Turbopack → jatuh ke Comic Sans). */
+
+/* ─── Design Tokens — Soft Bloom (Wildflower Pastel) ─────────────────────────── */
+:root {
+  --bg:          #FDFCFA;
+  --surface:     #F7F5F1;
+  --surface-2:   #EFEBE4;
+  --accent:      #7E6996;   /* deep lilac — ≥4.5:1 di atas kertas putih */
+  --accent-soft: #C9B8DA;   /* lilac lavender */
+  --leaf:        #7E956E;   /* meadow green readable */
+  --text:        #3A3A36;
+  --text-muted:  #6F6F67;   /* ±5:1 — aman untuk teks kecil */
+  --text-dim:    #8C8C83;   /* hanya placeholder/caption non-esensial */
+  --border:      rgba(212, 175, 55, 0.22);
+
+  /* Warna wash dekoratif (statis) */
+  --lilac:   #C9B8DA;
+  --butter:  #F0E2A8;
+  --sky:     #BCD0DB;
+  --peach:   #E9C4B4;
+
+  --shadow-soft: 0 6px 28px rgba(142, 121, 168, 0.10);
+  --shadow-card: 0 6px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* ─── Twilight Royal — token & utility tambahan ─────────────────────────────
+   --bg/--surface/--accent dst. datang dari invitation.config.json (buildCssVars).
+   Di sini token ekstra khas twilight + utility latar. */
+:root {
+  --gold-light: #e8c874; /* candlelight — highlight emas */
+  --glow: #c97b84;       /* rose horizon */
+  --star: #f0ead6;       /* starlight */
+}
+
+/* Gradien langit senja — dasar/fallback sebelum foto latar ada */
+.twilight-sky {
+  background:
+    radial-gradient(70% 40% at 50% 100%, rgba(201, 123, 132, 0.28), transparent 72%),
+    linear-gradient(to bottom, #141024 0%, #1f1838 60%, #241c42 100%);
+}
+
+/* Scrim keterbacaan di atas foto latar */
+.readability-scrim {
+  background: linear-gradient(to bottom, rgba(20, 16, 36, 0.15), rgba(20, 16, 36, 0.55));
+}
+
+/* ─── Base ───────────────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body), 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ─── Typography helpers ─────────────────────────────────────────────────────── */
+.font-display { font-family: var(--font-display), 'Cinzel', Georgia, serif; }
+.font-body    { font-family: var(--font-body), 'Plus Jakarta Sans', system-ui, sans-serif; }
+.font-label   { font-family: var(--font-body), 'Plus Jakarta Sans', system-ui, sans-serif; }
+.font-script  { font-family: var(--font-script), 'Cormorant Garamond', Georgia, serif; }
+
+/* ─── Peran tipografi — SATU sumber ukuran & kapitalisasi ─────────────────────
+   Semua section memakai kelas ini (bukan nilai inline masing-masing) supaya
+   besar-kecil huruf konsisten di seluruh undangan:
+   - eyebrow : penanda section  — kapital, tracking lebar, warna aksen
+   - label   : label form/data  — kapital, tracking sedang, abu tua
+   - title   : judul section    — serif italic, ukuran seragam
+   - caption : keterangan kecil — tanpa kapital paksa                           */
+.type-eyebrow {
+  /* Sub-judul/penanda section → Cormorant Garamond (peran sub-judul). Semibold
+     supaya kapital ber-tracking lebar tetap tegas di ukuran kecil. */
+  font-family: var(--font-script), 'Cormorant Garamond', Georgia, serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.type-label {
+  font-family: var(--font-body), 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.type-title {
+  font-family: var(--font-display), 'Cinzel', Georgia, serif;
+  font-size: clamp(34px, 9.5vw, 48px);
+  font-weight: 500;
+  font-style: italic;
+  color: var(--text);
+}
+.type-caption {
+  font-family: var(--font-body), 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+
+/* Panel kertas untuk blok teks/form di atas dekorasi ramai (dipakai RSVP) */
+.bloom-panel {
+  width: 100%;
+  background: rgba(31, 24, 56, 0.82);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+
+/* ─── Scroll Container ──────────────────────────────────────────────────────── */
+.snap-container {
+  width: 100%;
+  position: relative;
+  overflow-anchor: none;
+}
+
+/* Latar kertas menerus di belakang semua section → transisi tak terputus */
+.paper-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+/* Kabut pucat menyatukan tekstur kertas supaya tetap lembut & terang */
+.paper-backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(20,16,36,0.55), rgba(20,16,36,0.35) 40%, rgba(20,16,36,0.55));
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent-soft); border-radius: 2px; }
+
+.snap-section {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Section isi mengalir mengikuti konten. Cover/closing tetap memakai full viewport,
+   sementara bagian tengah tidak lagi terasa "menempel" ke satu layar penuh. */
+.flow-section {
+  min-height: auto;
+  justify-content: flex-start;
+  padding-top: clamp(64px, 11vh, 104px);
+  padding-bottom: calc(clamp(64px, 11vh, 104px) + env(safe-area-inset-bottom));
+}
+
+/* ─── Mood latar per-section — tint transparan di atas kertas menerus ─────────── */
+/* Tiap section punya suasana warna berbeda (tak ada dua berdampingan yang sama),
+   tapi tetap transparan supaya latar kertas mengalir menembus → tetap menyatu.
+   Tepi atas/bawah sengaja lebih bening agar berbaur ke section tetangga. */
+.mood-paper,
+.mood-mist,
+.mood-sky,
+.mood-meadow,
+.mood-blush,
+.mood-butter {
+  background-color: transparent;
+}
+.mood-paper  { background-image: radial-gradient(120% 78% at 50% 42%, rgba(247,245,241,0.72), rgba(247,245,241,0) 76%); }
+.mood-mist   { background-image: radial-gradient(120% 78% at 50% 42%, rgba(201,184,218,0.20), rgba(201,184,218,0) 74%); }
+.mood-sky    { background-image: radial-gradient(120% 78% at 50% 42%, rgba(188,208,219,0.22), rgba(188,208,219,0) 74%); }
+.mood-meadow { background-image: radial-gradient(120% 80% at 50% 60%, rgba(155,176,138,0.20), rgba(155,176,138,0) 74%); }
+.mood-blush  { background-image: radial-gradient(120% 78% at 50% 44%, rgba(233,196,180,0.20), rgba(233,196,180,0) 74%); }
+.mood-butter { background-image: radial-gradient(120% 78% at 50% 42%, rgba(240,226,168,0.22), rgba(240,226,168,0) 74%); }
+
+/* ─── Soft pastel background wash — pure CSS, tanpa gambar ───────────────────── */
+.soft-wash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(45% 40% at 50% 0%, rgba(36, 28, 66, 0.55), transparent 70%),   /* dusk    */
+    radial-gradient(60% 45% at 50% 100%, rgba(201, 123, 132, 0.18), transparent 72%); /* horizon */
+}
+
+/* ─── Botanical specimen card — crisp, bukan glassy-rounded ──────────────────── */
+/* Latar cukup pekat + blur: kartu (countdown) bisa duduk di atas padang bunga
+   yang rapat tanpa angkanya tertelan flora di belakangnya. */
+.specimen-card {
+  position: relative;
+  background: rgba(31, 24, 56, 0.86);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+/* Kartu botani (dipakai BotanicalCard) — panel bunga `KartuBunga` mengisi kartu.
+   Warna & box-shadow di sini jadi fallback bila gambar panel belum termuat. */
+.botanical-card {
+  background: linear-gradient(180deg, rgba(36,28,66,0.92), rgba(20,16,36,0.88));
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.45);
+}
+
+/* ─── Dividers ───────────────────────────────────────────────────────────────── */
+.leaf-divider {
+  width: 56px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--leaf), transparent);
+  opacity: 0.7;
+}
+
+.leaf-divider-full {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-soft), transparent);
+  opacity: 0.4;
+}
+
+/* ─── Ambient motion ─────────────────────────────────────────────────────────── */
+/* Gerak halus terus-menerus supaya halaman terasa "hidup", bukan diam.
+   Teknik "tertiup angin": rotasi murni dengan transform-origin di PANGKAL
+   (batang/akar diam, ujung/kelopak bergoyang). Tiap elemen beda durasi → organik. */
+@keyframes sway {
+  from { transform: rotate(-3deg); }
+  to   { transform: rotate(3deg); }
+}
+@keyframes swayAlt {
+  from { transform: rotate(2.4deg); }
+  to   { transform: rotate(-2.4deg); }
+}
+@keyframes swaySoft {
+  from { transform: rotate(-4.5deg); }
+  to   { transform: rotate(4.5deg); }
+}
+@keyframes swayFrame {
+  from { transform: rotate(-1deg); }
+  to   { transform: rotate(1deg); }
+}
+@keyframes birdBob {
+  0%, 100% { transform: translateY(0) rotate(-1.5deg); }
+  50%      { transform: translateY(-3px) rotate(1.5deg); }
+}
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-7px); }
+}
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.035); }
+}
+@keyframes wingflap {
+  0%, 100% { transform: scaleX(1); }
+  50%      { transform: scaleX(0.6); }
+}
+@keyframes disc-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+/* Api obor berkedip — sedikit denyut opacity + skala */
+@keyframes flicker {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  45%      { opacity: 0.84; transform: scale(0.975); }
+  70%      { opacity: 0.94; transform: scale(1.01); }
+}
+/* Panji/bendera berkibar — miring bergantian dari pangkal atas */
+@keyframes flutter {
+  from { transform: rotate(-2.2deg) skewX(2deg); }
+  to   { transform: rotate(2.2deg) skewX(-2deg); }
+}
+
+.music-toggle-vinyl:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 50%;
+}
+
+/* keyframes petalFall & butterfly-fly di-generate inline per-elemen */
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ─── Entrance reveals — arah muncul mengikuti POSISI elemen ─────────────────── */
+/* Elemen di TENGAH mekar dari kecil → besar di tempatnya (grow/soft). Pembatas
+   TEPI muncul dari sisinya: atas turun, bawah naik, samping masuk dari samping,
+   sudut menyerong dari sudutnya — semuanya tetap diberi sedikit scale supaya
+   terasa "mekar", bukan meluncur kaku. Sengaja pakai properti `translate`/`scale`
+   yang INDEPENDEN dari `transform` → tak bentrok dengan goyangan ambient (pakai
+   `transform`) maupun mirror wrapper (scaleX/scaleY — translate dihitung di
+   ruang luar, jadi arahnya tidak ikut terbalik oleh mirror). Animasi ditahan
+   (paused) sampai section/jahitan-nya masuk viewport → ditandai [data-inview]
+   oleh RevealController. Fallback aman: reduced-motion tampil utuh. */
+[data-enter] {
+  animation-duration: 1.7s;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  animation-fill-mode: both;
+  animation-play-state: paused;
+}
+[data-enter="top"]    { animation-name: enterTop; }
+[data-enter="bottom"] { animation-name: enterBottom; animation-delay: 0.18s; }
+[data-enter="left"]   { animation-name: enterLeft;  animation-delay: 0.12s; }
+[data-enter="right"]  { animation-name: enterRight; animation-delay: 0.12s; }
+[data-enter="tl"]     { animation-name: enterTL; animation-delay: 0.16s; }
+[data-enter="tr"]     { animation-name: enterTR; animation-delay: 0.16s; }
+[data-enter="bl"]     { animation-name: enterBL; animation-delay: 0.24s; }
+[data-enter="br"]     { animation-name: enterBR; animation-delay: 0.24s; }
+[data-enter="drop"]   { animation-name: enterDrop; animation-delay: 0.32s; }
+[data-enter="frame"]  { animation-name: enterFrame; }
+[data-enter="soft"]   { animation-name: enterSoft; }
+[data-enter="grow"]   { animation-name: enterGrow; }
+
+/* Lepas tahanan begitu scope-nya tampil → semua anak [data-enter] muncul */
+.reveal-scope[data-inview="true"] [data-enter] { animation-play-state: running; }
+
+/* Pembatas tepi: offset dari sisinya + scale ringan */
+@keyframes enterTop    { from { opacity: 0; translate: 0 -44px;    scale: 0.85; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes enterBottom { from { opacity: 0; translate: 0 48px;     scale: 0.85; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes enterLeft   { from { opacity: 0; translate: -52px 0;    scale: 0.85; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes enterRight  { from { opacity: 0; translate: 52px 0;     scale: 0.85; } to { opacity: 1; translate: 0 0; scale: 1; } }
+/* Ornamen sudut: menyerong halus dari sudutnya sambil mekar */
+@keyframes enterTL     { from { opacity: 0; translate: -26px -28px; scale: 0.7; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes enterTR     { from { opacity: 0; translate: 26px -28px;  scale: 0.7; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes enterBL     { from { opacity: 0; translate: -26px 30px;  scale: 0.7; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes enterBR     { from { opacity: 0; translate: 26px 30px;   scale: 0.7; } to { opacity: 1; translate: 0 0; scale: 1; } }
+/* Menjuntai dari atas kartu */
+@keyframes enterDrop   { from { opacity: 0; translate: 0 -26px;     scale: 0.8; } to { opacity: 1; translate: 0 0; scale: 1; } }
+/* Bingkai penuh: merapat dari luar tepi viewport */
+@keyframes enterFrame  { from { opacity: 0; scale: 1.06; } to { opacity: 1; scale: 1; } }
+/* Elemen tengah: murni mekar dari kecil di tempatnya */
+@keyframes enterSoft   { from { opacity: 0; scale: 0.75; } to { opacity: 1; scale: 1; } }
+@keyframes enterGrow   { from { opacity: 0; scale: 0.6; }  to { opacity: 1; scale: 1; } }
+
+/* ─── Form elements ──────────────────────────────────────────────────────────── */
+.input-bloom {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(126, 105, 150, 0.38);
+  color: var(--text);
+  padding: 12px 0;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-bloom::placeholder { color: var(--text-dim); }
+.input-bloom:focus { border-bottom-color: var(--accent); }
+
+textarea.input-bloom { resize: none; line-height: 1.7; }
+
+/* ─── Button ─────────────────────────────────────────────────────────────────── */
+.btn-bloom {
+  position: relative;
+  padding: 15px 44px;
+  background: transparent;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  color: var(--accent);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.btn-bloom::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+.btn-bloom:hover::before { transform: scaleX(1); }
+.btn-bloom:hover { color: var(--bg); }
+
+.opening-cta-button {
+  position: relative;
+  min-width: 196px;
+  min-height: 46px;
+  padding: 13px 28px 12px;
+  border: 1px solid rgba(126, 105, 150, 0.46);
+  border-radius: 5px;
+  background: rgba(253, 252, 250, 0.82);
+  color: var(--accent);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(58, 58, 54, 0.06);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease, transform 220ms ease;
+}
+
+.opening-cta-button:hover,
+.opening-cta-button:focus-visible {
+  background: rgba(126, 105, 150, 0.92);
+  border-color: rgba(126, 105, 150, 0.92);
+  color: var(--bg);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.opening-cta-button:active {
+  transform: translateY(0);
+}
+
+.closing-brand-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 12;
+  min-height: calc(54px + env(safe-area-inset-bottom));
+  padding: 8px 18px calc(8px + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.closing-brand-footer span {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(20px, 5.6vw, 28px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.closing-brand-footer img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* ─── RSVP scrollable area ───────────────────────────────────────────────────── */
+.overflow-y-auto::-webkit-scrollbar { display: none; }
+.overflow-y-auto { -ms-overflow-style: none; scrollbar-width: none; }
+
+.event-action-link:hover { color: var(--accent) !important; }
+
+/* ─── Layout desktop (split) ─────────────────────────────────────────────────── */
+/* Desain tetap fokus HP. Di layar lebar, undangan tampil sebagai kolom sempit di
+   kanan (seperti di HP) dan sisi kiri diisi panel cover dekoratif. */
+.app-shell { width: 100%; }
+.desktop-cover { display: none; }
+
+@media (min-width: 1024px) {
+  /* Window yang menggulir (bukan kolom ber-overflow) + panel kiri sticky.
+     Dulu html/body dikunci overflow:hidden dan hanya .content-scroll yang bisa
+     digulir → roda mouse mati bila kursor di atas panel kiri, terasa "nyangkut".
+     Dengan window scroll, gulir bekerja di mana pun kursor berada. */
+  .app-shell {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .desktop-cover {
+    display: block;
+    position: sticky;
+    top: 0;
+    flex: 1 1 auto;
+    height: 100vh;
+    overflow: hidden;
+    border-right: 1px solid var(--border);
+  }
+
+  .content-scroll {
+    flex: 0 0 clamp(420px, 33vw, 500px);
+    background: var(--bg);
+    box-shadow: -10px 0 44px rgba(58, 58, 54, 0.07);
+  }
+}
+
+/* ─── Reduced motion ─────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .app-shell:not([data-animation="full"]) .ambient-anim,
+  .app-shell:not([data-animation="full"]) .ambient-anim * {
+    animation: none !important;
+  }
+  /* Entrance dimatikan → elemen langsung di posisi rest, tetap terlihat utuh */
+  [data-enter] {
+    animation: none !important;
+    opacity: 1 !important;
+    translate: 0 0 !important;
+    scale: 1 !important;
+  }
+  html { scroll-behavior: auto; }
+}
+
+/* Integrated slideshow layout; original art and ornament URLs are retained. */
+.master-shell { height:100svh; height:100dvh; overflow:hidden; }
+.rimba-slideshow { position:relative; display:grid; grid-template-rows:minmax(0,1fr) auto; width:100%; height:100%; min-width:0; outline:none; background:var(--bg); container-type:inline-size; }
+.master-stage { position:relative; min-height:0; overflow:hidden; touch-action:pan-y; }
+.master-slide { position:absolute; inset:0; overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:var(--accent-soft) transparent; -webkit-overflow-scrolling:touch; animation:master-enter var(--slide-duration,600ms) ease both; }
+.master-slide[hidden] { display:none; }
+.rimba-slideshow .snap-section { min-height:100%; height:auto; width:100%; }
+.master-navigation { position:relative; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 20px calc(10px + env(safe-area-inset-bottom)); background:var(--bg); border-top:1px solid var(--border); z-index:20; }
+.master-navigation button { min-width:44px; min-height:44px; border:1px solid var(--border); background:transparent; color:var(--text); font:inherit; font-size:20px; cursor:pointer; }
+.master-navigation button:disabled { opacity:.3; cursor:default; }
+.master-navigation button:focus-visible, .master-slide :is(a,button,input,textarea,select):focus-visible { outline:2px solid var(--gold-light); outline-offset:4px; }
+.master-position { display:grid; gap:2px; text-align:center; font-family:var(--font-body); font-size:11px; letter-spacing:.06em; }
+.master-position small { color:var(--text-muted); font-variant-numeric:tabular-nums; }
+.master-navigation progress { position:absolute; width:100%; height:2px; inset:0 0 auto; border:0; appearance:none; background:transparent; color:var(--accent); }
+.master-navigation progress::-webkit-progress-bar { background:transparent; }
+.master-navigation progress::-webkit-progress-value { background:var(--accent); }
+.master-navigation progress::-moz-progress-bar { background:var(--accent); }
+.master-navigation .master-open { width:100%; display:flex; justify-content:center; align-items:center; gap:28px; border:0; font-family:var(--font-body); text-transform:uppercase; letter-spacing:.2em; font-size:11px; }
+.master-empty { min-height:100svh; display:grid; place-content:center; text-align:center; gap:12px; padding:24px; color:var(--text); }
+.master-empty small { color:var(--text-muted); }
+.master-video { display:block; width:100%; max-height:60svh; margin-top:24px; border:1px solid var(--border); }
+.master-slide :is(input,textarea,select) { font-size:16px; }
+.master-slide :is(p,h1,h2,h3,a) { overflow-wrap:anywhere; }
+.master-slide img { max-width:100%; }
+.master-shell[data-animation="off"] * { animation:none !important; }
+@keyframes master-enter { from { opacity:0; transform:translate3d(0,14px,0); } to { opacity:1; transform:none; } }
+@media (min-width:1024px) { .master-shell { display:flex; } .master-shell > .rimba-slideshow { flex:0 0 clamp(390px,38vw,480px); max-width:480px; border-left:1px solid var(--border); } .master-shell .desktop-cover { min-width:0; flex:1; } }
+@media (prefers-reduced-motion:reduce) { .master-shell:not([data-animation="full"]) .master-slide { animation:none; } }
+
+
+:root { --font-display:Cinzel,Georgia,serif; --font-body:"Plus Jakarta Sans",Arial,sans-serif; --font-script:"Cormorant Garamond",Georgia,serif; }
+@font-face { font-family:"Playfair Display SC"; src:url("/fonts/PlayfairDisplaySC-Regular.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:Mazzard; src:url("/fonts/MazzardM-Regular.otf") format("opentype"); font-display:swap; }
+html,body { height:100%; overflow:hidden; }
+.master-shell { align-items:stretch; }
+.master-shell .desktop-cover { position:relative; height:100%; }
+.master-stage { container-type:size; }
+.master-shell [data-enter] { animation:none; opacity:1; translate:0 0; scale:1; }
+.master-slide :is(p,h1,h2,h3) { white-space:pre-line; }
+.master-position select { width:100%; max-width:220px; min-height:32px; border:0; background:var(--bg); color:var(--text); padding:0 8px; font:inherit; }
+.master-position small { font-size:10px; }
+.master-video-content { position:relative; z-index:10; width:100%; max-width:420px; margin:auto; padding:64px 24px; }
+.master-shell[data-animation="off"] * { animation:none !important; transition:none !important; }
+@media (prefers-reduced-motion:reduce) { .master-shell:not([data-animation="full"]) * { animation:none !important; transition:none !important; } }
+
+/* Royal narrative folios: original purple/gold world, architectural portraits and readable chapters. */
+.twilight-royal-scene{justify-content:flex-start;padding-top:clamp(108px,16svh,152px);padding-bottom:clamp(56px,9svh,88px);isolation:isolate}
+.twilight-royal-content{position:relative;z-index:10;width:100%;max-width:440px;min-width:0;margin:0 auto;padding-inline:clamp(20px,6vw,32px);overflow-wrap:anywhere}
+.twilight-royal-heading{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-bottom:48px}
+.twilight-royal-crest{display:block;width:100px;max-width:35%;height:auto;color:var(--gold-light,var(--accent));flex:none}
+.twilight-royal-pair{display:flex;flex-direction:column;align-items:center;gap:22px}
+.twilight-royal-person{display:flex;flex-direction:column;align-items:center;gap:24px;width:calc(100% - 16px);max-width:360px;min-width:0;text-align:center}
+.twilight-royal-person[data-side=groom]{align-self:flex-start}.twilight-royal-person[data-side=bride]{align-self:flex-end}
+.twilight-royal-portrait{position:relative;width:100%;max-width:296px;aspect-ratio:4/5;padding:12px;isolation:isolate}
+.twilight-royal-portrait::before,.twilight-royal-portrait::after{content:"";position:absolute;inset:0;border:1px solid var(--gold-light,var(--accent));border-radius:50% 50% 3px 3px / 36% 36% 3px 3px;pointer-events:none}
+.twilight-royal-portrait::after{inset:6px;border-color:color-mix(in srgb,var(--accent) 44%,transparent);border-radius:50% 50% 1px 1px / 36% 36% 1px 1px}
+.twilight-royal-portrait-inner{position:relative;width:100%;height:100%;overflow:hidden;border-radius:50% 50% 1px 1px / 36% 36% 1px 1px;background:var(--surface-2,var(--surface))}
+.twilight-royal-portrait-inner>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.twilight-royal-initials{display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:24px;font-family:var(--font-display),Georgia,serif;font-size:clamp(44px,14vw,68px);color:var(--gold-light,var(--accent));line-height:1.2;overflow-wrap:anywhere}
+.twilight-royal-frame-pin{position:absolute;bottom:-4px;left:calc(50% - 4px);width:8px;height:8px;background:var(--gold-light,var(--accent));transform:rotate(45deg)}
+.twilight-royal-identity{width:100%;min-width:0;text-align:center}
+.twilight-royal-identity h3{margin:0;font-family:var(--font-display),Georgia,serif;font-size:clamp(28px,7.5vw,39px);font-weight:500;line-height:1.25;color:var(--text);text-wrap:balance;overflow-wrap:anywhere}
+.twilight-royal-identity>p{margin:14px 0 0;font-family:var(--font-body),Arial,sans-serif;font-size:16px;line-height:1.85;white-space:pre-line;color:var(--text-muted)}
+.twilight-royal-instagram{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;margin-top:8px;font-family:var(--font-body),Arial,sans-serif;font-size:14px;line-height:1.5;color:var(--gold-light,var(--accent));text-decoration:underline;text-underline-offset:5px;overflow-wrap:anywhere;transition:opacity 160ms cubic-bezier(.23,1,.32,1)}
+.twilight-royal-instagram:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.twilight-royal-ampersand{display:block;margin:0;font-family:var(--font-script),Georgia,serif;font-size:clamp(54px,15vw,76px);font-weight:400;line-height:1;color:var(--gold-light,var(--accent))}
+.twilight-royal-quote{position:relative;margin:46px auto 0;padding:24px 4px 0;border-top:1px solid color-mix(in srgb,var(--accent) 46%,transparent);font-family:var(--font-display),Georgia,serif;font-size:clamp(17px,4.5vw,21px);font-style:italic;line-height:1.85;text-align:center;white-space:pre-line;color:var(--text-muted)}
+.twilight-story-folio{position:relative;list-style:none;padding:0;margin:0;min-width:0}
+.twilight-story-folio::before{content:"";position:absolute;top:12px;bottom:18px;left:6px;width:1px;background:linear-gradient(180deg,var(--gold-light,var(--accent)),color-mix(in srgb,var(--accent) 24%,transparent))}
+.twilight-story-chapter{position:relative;list-style:none;padding:0 0 0 28px;margin:0 0 54px;min-width:0}
+.twilight-story-chapter:last-child{margin-bottom:0}
+.twilight-story-chapter::before{content:"";position:absolute;top:8px;left:2px;width:9px;height:9px;border:1px solid var(--gold-light,var(--accent));background:var(--bg);transform:rotate(45deg)}
+.twilight-story-chapter>article{min-width:0;max-width:100%;margin-right:12px}.twilight-story-chapter[data-side=right]>article{margin-right:0;margin-left:12px}
+.twilight-story-photo{position:relative;aspect-ratio:4/3;width:100%;margin:0 0 24px;padding:5px;border:1px solid color-mix(in srgb,var(--accent) 65%,transparent);background:var(--surface-2,var(--surface))}
+.twilight-story-photo>img{display:block;width:100%;height:100%;object-fit:cover}
+.twilight-story-copy{min-width:0;text-align:left}
+.twilight-story-year{margin:0 0 10px;font-family:var(--font-body),Arial,sans-serif;font-size:14px;line-height:1.7;color:var(--gold-light,var(--accent));font-variant-numeric:tabular-nums}
+.twilight-story-copy h3{margin:0 0 14px;font-family:var(--font-display),Georgia,serif;font-size:clamp(26px,7vw,34px);font-weight:500;line-height:1.3;color:var(--text);text-wrap:balance;overflow-wrap:anywhere}
+.twilight-story-description{margin:0;font-family:var(--font-body),Arial,sans-serif;font-size:16px;line-height:1.9;color:var(--text-muted);white-space:pre-line;overflow-wrap:anywhere}
+
+/* These two scenes have one reveal owner: real leaves, never their scroll-engine parents. */
+.twilight-master [data-continuous-sections] .master-slide:is([data-slide-id=couple],[data-slide-id=lovestory],[data-slide-id=gallery]){opacity:1!important;transform:none!important;animation:none!important}
+.twilight-master [data-twilight-reveal]{--royal-duration:450ms;--royal-delay:0ms;opacity:1;transform:none;transition:opacity var(--royal-duration) cubic-bezier(.23,1,.32,1) var(--royal-delay),transform var(--royal-duration) cubic-bezier(.23,1,.32,1) var(--royal-delay)}
+.twilight-master [data-twilight-reveal=portrait]{--royal-duration:600ms}.twilight-master [data-twilight-reveal=chapter-photo]{--royal-duration:560ms}
+.twilight-master [data-twilight-step="1"]{--royal-delay:60ms}.twilight-master [data-twilight-step="2"]{--royal-delay:120ms}
+.twilight-master [data-twilight-reveal][data-twilight-pending]{opacity:0;transform:translateY(8px)}
+.twilight-master [data-twilight-reveal=portrait][data-twilight-pending]{transform:translateY(16px) scale(.985)}
+.twilight-master [data-twilight-reveal=chapter-photo][data-twilight-pending]{transform:translateY(12px) scale(.985)}
+.twilight-master [data-twilight-reveal][data-twilight-instant=true],.twilight-master [data-twilight-reveal]:focus-within{opacity:1;transform:none;transition:none}
+@media(hover:hover) and (pointer:fine){.twilight-royal-instagram:hover{opacity:.8}}
+@media(prefers-reduced-motion:reduce){.twilight-master [data-twilight-reveal],.twilight-master [data-twilight-reveal][data-twilight-pending]{opacity:1;transform:none;transition:none}.twilight-royal-instagram{transition:none}}
+
+/* Royal album: shared wireframe and native gestures, with castle-specific framing. */
+.twilight-album-content{position:relative;z-index:10;width:100%;max-width:520px;min-width:0;margin:0 auto}.twilight-album-heading{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:0 24px;margin-bottom:30px}.twilight-album-heading .twilight-royal-crest{width:82px}.twilight-album-scene{overflow:hidden;padding-top:clamp(108px,16svh,152px);padding-bottom:clamp(48px,8svh,72px)}
+.elegant-gallery[data-elegant-theme=tc]{--elegant-photo-height:clamp(160px,42vw,190px);--elegant-frame-line:var(--gold-light,var(--accent));--elegant-frame-ink:var(--gold-light,var(--accent));--elegant-frame-paper:var(--surface);--surface2:var(--surface-2,var(--surface))}.elegant-gallery[data-elegant-theme=tc] [data-elegant-photo]{padding:8px}.elegant-gallery[data-elegant-theme=tc] [data-elegant-photo]::after{content:"";position:absolute;inset:3px;border:1px solid color-mix(in srgb,var(--accent) 48%,transparent);pointer-events:none}.elegant-gallery[data-elegant-theme=tc] .elegant-photo-window{border-radius:44% 44% 0 0 / 26% 26% 0 0}.elegant-gallery[data-elegant-theme=tc] .elegant-frame-corner{width:30px;height:30px}.twilight-master [data-twilight-reveal=gallery-row]{--royal-duration:640ms}.twilight-master [data-twilight-reveal=gallery-row][data-twilight-pending]{transform:translateX(16px)}.twilight-master [data-elegant-row="2"][data-twilight-pending]{transform:translateX(-16px)}
+@media(prefers-reduced-motion:reduce){.twilight-master [data-twilight-reveal=gallery-row][data-twilight-pending]{transform:none}}
+
+.elegant-gallery[data-elegant-theme=tc] [data-elegant-photo] img{object-position:center 30%}
+
+/* Twilight folios share one night sky; only reading leaves enter. */
+html:root{--font-script:"Cormorant Garamond",Georgia,serif}
+.twilight-master [data-continuous-sections] .master-slide{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
+.twilight-master [data-twilight-reveal]{--royal-duration:1600ms;transition-timing-function:cubic-bezier(.22,1,.36,1)}
+.twilight-master [data-twilight-reveal=portrait],.twilight-master [data-twilight-reveal=chapter-photo],.twilight-master [data-twilight-reveal=gallery-row],.twilight-master [data-twilight-reveal=film],.twilight-master [data-twilight-reveal=swatch]{--royal-duration:2000ms}
+.twilight-master [data-twilight-step="1"]{--royal-delay:90ms}.twilight-master [data-twilight-step="2"]{--royal-delay:180ms}
+.twilight-master [data-twilight-reveal][data-twilight-pending]{transform:translateY(16px)}
+.twilight-master [data-twilight-reveal=chapter-photo][data-twilight-pending],.twilight-master [data-twilight-reveal=film][data-twilight-pending]{transform:translateY(22px) scale(.99)}
+.twilight-master [data-twilight-reveal=gallery-row][data-twilight-pending]{transform:translateX(18px)}.twilight-master [data-elegant-row="2"][data-twilight-pending]{transform:translateX(-18px)}
+.twilight-master [data-twilight-reveal][data-twilight-instant=true],.twilight-master [data-twilight-reveal]:focus-within{opacity:1;transform:none;transition:none}
+.twilight-royal-gate{background:var(--bg);isolation:isolate}
+.twilight-world-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.twilight-gate-bridge{position:absolute;left:0;right:0;bottom:-1px;height:50%;z-index:4;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg) 98%)}
+.twilight-gate-stage{background:var(--bg)}
+.twilight-royal-heading{gap:18px;margin-bottom:38px}.twilight-royal-heading .twilight-royal-crest{width:78px}
+.twilight-royal-scene{padding-top:clamp(84px,13svh,114px);padding-bottom:clamp(64px,10svh,88px)}
+.twilight-royal-content{max-width:460px}
+.twilight-story-folio::before,.twilight-story-chapter::before{display:none}
+.twilight-story-chapter{padding:0;margin:0 0 60px}
+.twilight-story-chapter>article,.twilight-story-chapter[data-side=right]>article{position:relative;display:flex;flex-direction:column;gap:25px;margin:0;max-width:100%;padding-bottom:14px}
+.twilight-story-photo{align-self:flex-start;width:86%;max-width:310px;aspect-ratio:4/5;margin:0;padding:7px;border-color:color-mix(in srgb,var(--gold-light) 56%,transparent);background:var(--surface);border-radius:42% 42% 2px 2px / 24% 24% 2px 2px}
+.twilight-story-photo>img{border-radius:inherit;object-position:center 35%}
+.twilight-story-chapter[data-side=right] .twilight-story-photo{align-self:flex-end}
+.twilight-story-chapter[data-layout=landscape] .twilight-story-photo{width:100%;max-width:none;aspect-ratio:4/3;border-radius:3px}
+.twilight-story-chapter[data-layout=window] .twilight-story-photo{width:82%;aspect-ratio:1/1.15;border-radius:48% 48% 2px 2px / 34% 34% 2px 2px}
+.twilight-story-copy{position:relative;width:94%;padding:26px 22px;border-left:1px solid color-mix(in srgb,var(--gold-light) 58%,transparent);background:linear-gradient(100deg,color-mix(in srgb,var(--surface) 84%,transparent),transparent)}
+.twilight-story-chapter[data-side=right] .twilight-story-copy{align-self:flex-end;text-align:right;border-left:0;border-right:1px solid color-mix(in srgb,var(--gold-light) 58%,transparent);background:linear-gradient(260deg,color-mix(in srgb,var(--surface) 84%,transparent),transparent)}
+.twilight-story-year{font:italic 35px/1.2 var(--font-script),Georgia,serif;margin-bottom:14px;color:var(--gold-light)}
+.twilight-story-copy h3{font-size:clamp(25px,7cqw,32px);line-height:1.3;margin-bottom:17px}
+.twilight-story-description{font-size:15px;line-height:1.9}
+.twilight-dress-invitation{position:relative;padding:40px 24px 30px;border:1px solid color-mix(in srgb,var(--gold-light) 40%,transparent);border-radius:45% 45% 4px 4px / 52px 52px 4px 4px;background:color-mix(in srgb,var(--surface) 80%,transparent);text-align:center}
+.twilight-dress-invitation::before{content:"";position:absolute;inset:7px;border:1px solid color-mix(in srgb,var(--gold-light) 14%,transparent);border-radius:inherit;pointer-events:none}
+.twilight-dress-theme{font:italic 34px/1.2 var(--font-script),Georgia,serif;color:var(--gold-light);margin-bottom:22px}
+.twilight-dress-description{font:15px/1.9 var(--font-body),Arial,sans-serif;color:var(--text-muted)}
+.twilight-fabric-palette{display:flex;flex-wrap:wrap;justify-content:center;gap:26px 12px;list-style:none;margin:32px 0;padding:0}
+.twilight-fabric-palette>li{display:flex;flex-direction:column;align-items:center;gap:13px;width:calc((100% - 24px)/3);min-width:63px;max-width:92px;font:12px/1.55 var(--font-body),Arial,sans-serif;color:var(--text);text-align:center}
+.twilight-fabric-swatch{position:relative;display:block;width:56px;height:80px;border:1px solid color-mix(in srgb,var(--gold-light) 36%,transparent);border-radius:24px 24px 3px 3px;overflow:hidden}
+.twilight-fabric-swatch::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 8%,#FFFFFF30 34%,transparent 47%,#00000020 70%,transparent);pointer-events:none}
+.twilight-dress-etiquette{padding-top:22px;border-top:1px solid color-mix(in srgb,var(--gold-light) 24%,transparent)}
+.twilight-dress-etiquette h3{font:italic 22px/1.3 var(--font-script),Georgia,serif;color:var(--gold-light);margin:0 0 10px}
+.twilight-dress-etiquette p{font:14px/1.8 var(--font-body),Arial,sans-serif;color:var(--text-muted);overflow-wrap:anywhere}
+.twilight-itinerary{width:100%}.twilight-itinerary-session+.twilight-itinerary-session{margin-top:42px}
+.twilight-itinerary-session>h3{font:italic 29px/1.2 var(--font-script),Georgia,serif;color:var(--gold-light);text-align:center;margin:0 0 26px}
+.twilight-itinerary-session>ol{list-style:none;padding:0;margin:0}
+.twilight-itinerary-session li{position:relative;display:grid;grid-template-columns:72px minmax(0,1fr);gap:23px;align-items:start;min-height:84px;padding-bottom:26px}
+.twilight-itinerary-session li::before{content:"";position:absolute;top:15px;bottom:-15px;left:83px;width:1px;background:color-mix(in srgb,var(--gold-light) 28%,transparent)}
+.twilight-itinerary-session li:last-child::before{display:none}
+.twilight-itinerary-session li::after{content:"";position:absolute;left:80px;top:11px;width:7px;height:7px;border:1px solid var(--gold-light);background:var(--bg);transform:rotate(45deg)}
+.twilight-itinerary-time{text-align:right;font:25px/1.3 var(--font-script),Georgia,serif;color:var(--gold-light);font-variant-numeric:tabular-nums}
+.twilight-itinerary-session li>p{font:15px/1.8 var(--font-body),Arial,sans-serif;color:var(--text);padding-top:2px;overflow-wrap:anywhere;white-space:pre-line}
+.twilight-royal-film .twilight-royal-content{max-width:470px}
+.twilight-film-frame{position:relative;width:100%;padding:9px;border:1px solid color-mix(in srgb,var(--gold-light) 65%,transparent);border-radius:52px 52px 4px 4px;background:var(--surface)}
+.twilight-film-frame::before{content:"";position:absolute;inset:3px;border:1px solid color-mix(in srgb,var(--gold-light) 20%,transparent);border-radius:inherit;pointer-events:none}
+.twilight-film-player{display:block;width:100%;max-height:64svh;aspect-ratio:3/4;border:0;border-radius:44px 44px 0 0;object-fit:contain;background:var(--bg);overflow:hidden}
+.twilight-film-frame [data-youtube-video]{aspect-ratio:auto;max-height:none}
+.twilight-film-frame [data-youtube-video]>div{border-radius:42px 42px 0 0}
+.twilight-film-caption{font:italic 20px/1.6 var(--font-script),Georgia,serif;color:var(--text-muted);text-align:center;max-width:28ch;margin:26px auto 0}
+.twilight-film-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;min-height:330px;padding:30px;text-align:center;color:var(--text-muted);font:15px/1.8 var(--font-body),Arial,sans-serif}
+.twilight-film-error{text-align:center;padding:20px 8px;font:14px/1.8 var(--font-body),Arial,sans-serif;color:var(--text-muted)}
+.twilight-film-error button{min-height:44px;margin-top:10px;padding:9px 22px;background:transparent;border:1px solid var(--accent);color:var(--gold-light);font:inherit;cursor:pointer}
+.twilight-royal-closing{padding-bottom:0;min-height:100cqh;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start}
+.twilight-closing-world{position:absolute;inset:auto 0 0;height:340px;opacity:.5;pointer-events:none}
+.twilight-closing-letter{display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center;padding-bottom:56px}
+.twilight-closing-crest{display:flex;justify-content:center;width:100%}.twilight-closing-crest .twilight-royal-crest{width:80px}
+.twilight-closing-salutation{font:italic 27px/1.3 var(--font-script),Georgia,serif;color:var(--gold-light)}
+.twilight-closing-names{display:flex;flex-direction:column;align-items:center;gap:10px;font:clamp(42px,13cqw,62px)/1.08 var(--font-display),Georgia,serif;color:var(--text);max-width:100%;overflow-wrap:anywhere}
+.twilight-closing-names em{font:italic 34px/1 var(--font-script),Georgia,serif;color:var(--gold-light)}
+.twilight-closing-message{font:16px/1.9 var(--font-body),Arial,sans-serif;color:var(--text-muted);max-width:32ch;white-space:pre-line}
+.twilight-closing-signature{font:italic 19px/1.5 var(--font-script),Georgia,serif;color:var(--gold-light);max-width:100%;overflow-wrap:anywhere}
+.twilight-royal-closing .closing-brand-footer{position:relative;inset:auto;z-index:10;display:flex;justify-content:center;align-items:center;width:100%;min-height:74px;margin-top:auto;padding:20px 24px calc(20px + env(safe-area-inset-bottom));border:0;background:transparent;color:var(--gold-light)}
+.twilight-royal-closing .closing-brand-footer img{display:block;width:34px;height:34px;object-fit:contain;opacity:.8}
+@media(max-width:359px){.twilight-royal-content{padding-inline:23px}.twilight-dress-invitation{padding-inline:19px}.twilight-fabric-palette{gap:22px 9px}.twilight-itinerary-session li{grid-template-columns:58px minmax(0,1fr);gap:22px}.twilight-itinerary-session li::before{left:68px}.twilight-itinerary-session li::after{left:65px}.twilight-itinerary-time{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.twilight-master [data-twilight-reveal],.twilight-master [data-twilight-reveal][data-twilight-pending]{opacity:1;transform:none;transition:none}}
+.twilight-story-photo[data-photo-state=loading]{height:1px;min-height:1px;aspect-ratio:auto;padding:0;border:0;margin:0;overflow:hidden;opacity:0!important}

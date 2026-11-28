@@ -1,0 +1,9 @@
+import { asset } from "../lib/presentation.mjs";
+import DrawnLine from './DrawnLine';
+
+export function Seal(){return <span className="jl-seal" aria-hidden="true"><DrawnLine viewBox="0 0 44 44" strokeWidth={.9} path="M20 10c-8-8-15 3-7 8-11 1-8 14 2 11-3 10 10 13 11 2 8 7 16-3 7-9 10-4 2-16-5-8 1-10-10-11-8-4ZM22 19a3 3 0 1 0-6 0 3 3 0 1 0 6 0"/></span>;}
+export function Flourish(){return <span className="jl-flourish" aria-hidden="true"><DrawnLine viewBox="0 0 160 32" strokeWidth={.8} path="M6 13c-9 13 14 16 11 2-2-9-12-6-9 0 10 9 28-10 48-1 11 5 13 11 24 11s13-6 24-11c20-9 38 10 48 1 3-6-7-9-9 0-3 14 20 11 11-2M64 17c-2-13 14-13 16 1 2-14 18-14 16-1M80 18v12"/></span>;}
+export function Garland(){return <img className="jl-posy" src={asset("images/garden-v2/garden-posy.webp")} width={720} height={360} alt="" aria-hidden="true" loading="lazy" decoding="async"/>;}
+export function Spray(){return <img className="jl-spray" src={asset("images/garden-v2/garden-posy.webp")} width={720} height={360} alt="" aria-hidden="true" loading="lazy" decoding="async"/>;}
+export function CoverBotanicals(){return <div className="jl-cover-botanicals" aria-hidden="true"><span className="jl-cover-garland-top" data-jardin-ambient="flowers"><img src={asset("images/garden-v2/garden-canopy.webp")} width={1200} height={600} alt="" fetchPriority="high" decoding="async"/></span><span className="jl-cover-garland-bottom" data-jardin-ambient="flowers"><img src={asset("images/garden-v2/garden-canopy.webp")} width={1200} height={600} alt="" loading="lazy" decoding="async"/></span></div>;}
+export function Ribbon(){return <span className="jl-ribbon" aria-hidden="true"><DrawnLine viewBox="0 0 390 85" strokeWidth={1.1} path="M0 40c70 21 143-25 112-35-39-13-43 39 13 51 37 8 65 0 99-14s65-20 73-13c7 7-20 38 2 31 30-9 58-17 91-6"/><Garland/></span>;}

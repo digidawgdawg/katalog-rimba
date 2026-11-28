@@ -1,0 +1,56 @@
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-style=elegant] {
+  container: bleuet-opening / size;
+  background-image: linear-gradient(color-mix(in srgb,var(--opening-bg) 76%,transparent),color-mix(in srgb,var(--opening-bg) 76%,transparent)),url('images/bleuet-paper-v1.webp');
+  background-size: auto,500px auto;
+}
+.rimba-opening[data-cover=bleuet-jardin-scroll]::after { content:none; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-garden { position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-garden span { position:absolute;display:block; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-garden img { display:block;width:100%;height:auto; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-arch { inset:5% 5% 4%;border:1px solid color-mix(in srgb,var(--opening-accent) 36%,transparent);border-radius:50% 50% 3px 3px / 25% 25% 3px 3px;background:color-mix(in srgb,var(--opening-bg) 58%,transparent); }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-arch::after { content:'';position:absolute;inset:7px;border:1px solid color-mix(in srgb,var(--opening-accent) 16%,transparent);border-radius:inherit; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-garland { width:112%;left:-6%;top:-2%;transform-origin:50% 0; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-bouquet { width:34%;bottom:1%; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-bouquet-left { left:-16%;transform:rotate(-14deg); }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-bouquet-right { right:-16%;transform:scaleX(-1) rotate(-14deg); }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-swag { width:46%;left:27%;bottom:1%; }
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-style=elegant] .rimba-opening-layout { position:relative;z-index:1;min-height:100cqh;max-width:540px;padding:clamp(145px,23cqh,200px) 42px clamp(105px,15cqh,130px); }
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-style=elegant] .rimba-opening-copy { display:flex;flex-direction:column;align-items:center;gap:0;padding:0;max-width:340px; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .elegant-cover-identity { gap:0; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .elegant-cover-identity>p:first-child { font-size:12px;line-height:1.8;letter-spacing:.14em;margin:0 0 18px; }
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-style=elegant] h1 { display:flex;flex-direction:column;gap:0;margin:0;font-size:clamp(38px,11.5cqw,54px);line-height:1.2;letter-spacing:.015em; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] h1 span { overflow-wrap:anywhere; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] h1 em { font-size:.7em;line-height:1.35; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-date { margin:20px 0 0;font-size:13px;line-height:1.7; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .elegant-cover-divider { width:42px;height:1px;margin:24px auto;background:color-mix(in srgb,var(--opening-accent) 40%,transparent); }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .elegant-cover-welcome { width:100%;gap:0; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-guest { margin:0 0 18px; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-guest>span { font-size:12px;line-height:1.7; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-guest>strong { margin-top:6px;font-size:17px;line-height:1.6;overflow-wrap:anywhere; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-button { width:min(100%,230px);min-height:46px;border-radius:24px;font-size:13px; }
+.rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-note { font-size:12px!important;line-height:1.7;margin-top:14px; }
+@keyframes bj-opening-breeze { from{rotate:-.55deg}to{rotate:.55deg} }
+@media(prefers-reduced-motion:no-preference) {
+  .rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-motion=user] .bj-opening-garland { animation:bj-opening-breeze 13s ease-in-out infinite alternate; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-motion=user] .bj-opening-bouquet img { transform-origin:50% 90%;animation:bj-opening-breeze 9s ease-in-out infinite alternate; }
+}
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-state=leaving] .bj-opening-garden * { animation-play-state:paused; }
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-ambient-hidden=true] .bj-opening-garden * { animation-play-state:paused; }
+@container bleuet-opening (max-height:620px) {
+  .rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-style=elegant] .rimba-opening-layout { padding:85px 40px 70px; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-style=elegant] h1 { font-size:32px;line-height:1.08; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .elegant-cover-identity>p:first-child { margin-bottom:12px; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-date { margin-top:12px; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .elegant-cover-divider { margin:14px auto; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-guest { margin-bottom:12px; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .rimba-opening-note { margin-top:10px; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-garland { top:-9%; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-bouquet { width:32%; }
+  .rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-swag { width:44%;left:28%;bottom:-2%; }
+}
+@media(prefers-reduced-motion:reduce) { .rimba-opening[data-cover=bleuet-jardin-scroll] * { animation:none!important;transition:none!important; } }
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-state=leaving]{transform:none;opacity:0;transition:opacity 620ms cubic-bezier(.76,0,.24,1)}
+.rimba-opening[data-cover=bleuet-jardin-scroll] .bj-opening-garden>span{transition:translate 620ms cubic-bezier(.22,1,.36,1)}
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-state=leaving] .bj-opening-garland{translate:0 -26px}
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-state=leaving] :is(.bj-opening-bouquet,.bj-opening-swag){translate:0 24px}
+.rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-motion=reduced],.rimba-opening[data-cover=bleuet-jardin-scroll][data-opening-motion=reduced] .bj-opening-garden>span{transition:none;translate:none}

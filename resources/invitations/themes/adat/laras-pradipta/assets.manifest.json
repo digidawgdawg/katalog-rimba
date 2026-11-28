@@ -1,0 +1,253 @@
+{
+  "templateId": "laras-pradipta",
+  "version": "1.0.0",
+  "reference": "https://anselvaro.katsudoto.id/554904",
+  "generator": "Built-in imagegen; original artwork",
+  "designDirection": {
+    "composition": "Layered joglo garden opening with gunungan silhouette; ivory narrative pages, merlot ceremonial panels and framed portraits.",
+    "palette": "Merlot, antique ivory, warm gold, sage",
+    "culturalDirection": "Central Javanese joglo, batik and gunungan inspired original ornament",
+    "motion": "1800ms copy, 2000ms heading, 2400ms photo, 2600ms ornament; 120ms capped stagger, native scroll, keyboard bypass and reduced motion. Individual botanical layers sway for 12-21 seconds, with paused motion offscreen, behind the opening, in dialogs, in a hidden tab, and on manual pause."
+  },
+  "assets": [
+    {
+      "path": "public/images/joglo-garden.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 476658,
+      "sha256": "4cefc0d74526aed99b643d1f3110baa7cbec6cb2d6d2c4f7384d3a56032d4d6e",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original Javanese joglo in a misty mountain garden, merlot flowering trees and ivory mist clearing, tall gouache landscape, no text."
+    },
+    {
+      "path": "public/images/floral-border.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 500
+      },
+      "transparent": true,
+      "bytes": 168878,
+      "sha256": "c55698663e0a0deebe200f4cb5005a0d25dd94d69368b1add3ad18559c70e46b",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original transparent ivory magnolia, jasmine and merlot dahlia foreground ornament, antique botanical gouache, no text."
+    },
+    {
+      "path": "public/images/gunungan.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 900
+      },
+      "transparent": true,
+      "bytes": 173296,
+      "sha256": "6b99d17d0b7dc6efcd5890acfc8a09c6345fd43e6a9d61e25d29669037acbd90",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original ivory, antique gold and merlot gunungan inspired tree of life ornament; transparent exterior requested, CSS silhouette used to isolate the edge."
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 357742,
+      "sha256": "d130d9559c026385b8272e7256df21fe49d7825b0a6834a480d8d71f54df0ac7",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Entirely fictional adult Javanese bride and groom, burgundy kebaya, dark beskap, batik and blangkon on teak joglo veranda."
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 194392,
+      "sha256": "a286ca25cde9d1a9feb49ebac6db6e1b8469ae65d68ce07469c16bd4d4d6ed98",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Individual portrait edit of original fictional adult bride, preserving face, burgundy kebaya and jasmine bun, waist up."
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 135168,
+      "sha256": "c7c0c0666e1891e040c6ea9a75e619071c8bd631b2c31c190c1f3f53786a97c2",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Individual portrait edit of original fictional adult groom, preserving face, dark beskap, batik and blangkon, waist up."
+    },
+    {
+      "path": "public/audio/ivory-waltz.wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "bytes": 429516,
+      "sha256": "58fd941f641f882c4684b4cc0447738100a40fb6dee0371abc10a6f42a4abbb2",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpeg",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "bytes": 355616,
+      "sha256": "f06d536d8a1c771a7e446c65dc57c4d98d2d759157a88f4c9c23a1059be04bf9",
+      "source": "Refreshed Laras Pradipta master rendered with local Chrome",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/images/refresh-v2/garden.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 186214,
+      "sha256": "ec979d24557b7a98bfedee6b62c4d7df6f5093bf887b42f77256d13fd474bf72",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original luxury Laras Pradipta Javanese inspired wedding invitation background. Vertical 2:3 portrait fine art watercolor and gouache landscape, misty tropical garden at warm dawn, pale antique ivory sky filling central upper two thirds, distant soft grey sage mountains at lower middle, tranquil warm stone courtyard pathway across lower third. A few quiet dark merlot flowering trees and muted olive foliage only at far outer edges in distance. Delicate luxurious printed stationery, subtle paper grain, soft warm light, natural painterly details, restrained merlot, ivory and antique gold palette. No building, no pavilion, no architectural arch, no foreground flowers, no large leaves in foreground, no people, no birds, no text, no calligraphy, no emblems, no watermark. Central 65 percent very quiet and luminous for dark wedding names overlaid by website. Separate scene layers will be composited in web code, so background should be only landscape and empty courtyard."
+    },
+    {
+      "path": "public/images/refresh-v2/joglo.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 667
+      },
+      "transparent": true,
+      "bytes": 151060,
+      "sha256": "3fdb937a3824ace5cfd5bb6909d70bbe9c4a71a0a9f7651818c8692c9d8dc2a3",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One standalone traditional Central Javanese inspired JOGLO pavilion viewed straight from front, perfectly centered symmetrical roof and four slender carved teak pillars, warm dark terracotta tiled tall tiered roof with correct restrained joglo silhouette, exquisite dark teak carving with subtle warm antique gold foliate accents, low ivory stone steps and small platform completely visible. Open airy interior, no people and no statues, no furniture, no flowers, no trees, no landscape, no sky, no wall backdrop. Fine art watercolor and gouache architectural illustration matching luxury Laras Pradipta merlot and ivory wedding stationery. Landscape 3:2 composition with full roof tips and steps uncropped and transparent margin all around. True transparent background including between pillars and around building, no colored rectangle, no ground shadow outside platform, no text, no logos, no watermark. Elegant refined heritage architecture, calm poised hand painted artwork."
+    },
+    {
+      "path": "public/images/refresh-v2/gunungan.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 500,
+        "height": 750
+      },
+      "transparent": true,
+      "bytes": 150972,
+      "sha256": "31621f0ab2c4bb9ec7ad354e2eff99e70de0789c5ba9e8d8714bc9487b494fd6",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One standalone tall pointed symmetrical gunungan kayon inspired decorative cutout for original Laras Pradipta Javanese wedding stationery. An elegant tapered leaf mountain silhouette with a central stylized branching tree of life composed solely of decorative botanical filigree, merlot lacquer and antique champagne gold carved detailing, quiet warm ivory inlays, delicate perforated gold edges, graceful wide rounded base narrowing to one slender point. No human or animal figures, no faces, no religious text, no letters, no deity figures, no emblems copied from real institutions. Fine art hand painted gouache illustration with tactile carved wood and gold detail, premium refined art, not shiny plastic. Tall portrait 2:3, entire ornament fully visible with true transparent background and generous transparent margins. No rectangle, no background paper, no floor, no cast shadow, no text, no watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/champaca.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 46478,
+      "sha256": "c2a7faf0a006cade4fa6bc7711db1a21a564d1c58b26bad7b9b5bcd0ce0392be",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE ivory champaca flower on one slender curving muted dark sage stem with two elegant narrow leaves and one tiny unopened bud. Individual standalone botanical cutout for Laras Pradipta Javanese garden wedding invitation. Graceful elongated creamy ivory petals, delicate warm champagne shadows, soft muted olive foliage with natural veins. Fine art watercolor and gouache illustration, exquisite hand painted texture, romantic refined heritage stationery, not photo, not bouquet. Tall 2:3 portrait, entire full plant visible and uncropped with transparent space around silhouette. True transparent background, no vase, no floor, no cast shadow, no paper, no rectangle, no lettering or watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/dahlia.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 51614,
+      "sha256": "1cc3889a9dce326c550f54d1cf097c0b1672a34b890fc33225e3e5e5efce501c",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE deep merlot burgundy dahlia in open bloom on one graceful slender dark green stem, with two small muted olive leaves and a small bud. Standalone single flower cutout, not bouquet, for original Laras Pradipta luxury Javanese inspired wedding stationery. Layered sculptural petals, rich wine red with quiet russet highlights, refined detailed watercolor and gouache botanical illustration with fine paper-like painted texture and soft natural lighting. Tall 2:3 portrait, entire flower and long stem fully visible, ample transparent margin. True transparent background, absolutely no rectangle, no background paper, no vase, no floor, no cast shadow, no text, no watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/jasmine.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 45398,
+      "sha256": "44b30e2c5af7a0d36c001e4dbf7a4aee99283212bef3c901573aa873342c885c",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE trailing jasmine stem with five small ivory five-petal jasmine blossoms and a few tiny buds, slender graceful gently curving dark sage stem and sparse small olive green leaves. Individual transparent botanical cutout for original Laras Pradipta refined Javanese garden wedding stationery, no other species, no bouquet. Delicate natural ivory petals, tiny pale gold centers, soft fine art watercolor and gouache painted detail, exquisite quiet elegance matching antique ivory and merlot palette. Tall 2:3 portrait, full long stem and flowers uncropped. True transparent background, no rectangle, no paper background, no vase, no floor, no cast shadow, no text or watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/janur.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 97186,
+      "sha256": "2066df51990b3a913c092fbf8eb86fd65f2f2d9a958a0de13548932f079ec5e2",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE young coconut palm frond with slender gracefully arcing stem and long airy narrow leaflets in pale warm golden yellow green and muted sage, an individual botanical cutout for original Laras Pradipta Javanese inspired wedding stationery. Not woven ornament, not bouquet, no flowers. Refined fine art watercolor and gouache illustration with delicate leaf veins, warm antique ivory and sage tonal palette, elegant airy silhouette curving slightly outward left. Tall 2:3 portrait, entire branch visible with ample transparent space, no cropping. True transparent background, no rectangle, no paper background, no pot, no floor, no cast shadow, no text, no watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/corner.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 384,
+        "height": 384
+      },
+      "transparent": true,
+      "bytes": 36984,
+      "sha256": "7a24b33ed599603c9c46fde7f73c7b3ebfdfbaed4e04aa8021eff670a07b0d22",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE decorative RIGHT ANGLE picture frame corner for original Laras Pradipta luxury Javanese wedding invitation. The corner is shaped like an L at upper LEFT: horizontal carved border extends right and vertical carved border extends downward, empty inner corner is transparent. Deep merlot stained teak carving with delicate antique warm gold foliate tendrils and tiny ivory jasmine blossom accents, inspired by refined Javanese ukiran woodwork, restrained elegant symmetrical balanced carving, no European rococo faces, no fleur-de-lis. Square composition, full two arms uncropped with a little transparent margin, central and lower-right majority empty transparent. Fine art watercolor and gouache hand painted tactile detail, premium stationery asset to rotate into all four corners of photo and video frames. True transparent background everywhere outside woodwork, no photo, no solid inner fill, no complete frame, no rectangle, no paper texture background, no letters, no text, no watermark."
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing project Rimba monogram, shared with Maison Monochrome",
+      "licenseStatus": "project-original"
+    }
+  ],
+  "refresh": {
+    "version": 2,
+    "direction": "Layered merlot and ivory joglo garden, individual botanical stems, antique carved photo and film corners",
+    "generatedAt": "2026-11-13"
+  }
+}

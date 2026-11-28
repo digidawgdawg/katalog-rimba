@@ -1,0 +1,2 @@
+import type {CSSProperties} from "react";import BotanicalSpray from "./BotanicalSpray";
+export default function FloralDivider({width="60vw",maxWidth=280,flip=false,style}:{width?:string;maxWidth?:number;flip?:boolean;style?:CSSProperties}){return <div className="pavilion-floral-divider" aria-hidden="true" style={{width,maxWidth,transform:flip?"scaleX(-1)":undefined,...style}}><BotanicalSpray compact/><BotanicalSpray compact/></div>;}

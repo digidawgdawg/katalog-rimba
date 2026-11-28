@@ -1,0 +1,2 @@
+import BotanicalSpray from "./BotanicalSpray";
+export default function EdgeGarden({sides=["left","right"],width="clamp(88px,24vw,148px)",opacity=.45,zIndex=1}:{sides?:("left"|"right")[];width?:string;opacity?:number;zIndex?:number}) {return <>{sides.map(s=><div key={s} aria-hidden="true" data-enter={s} style={{position:"absolute",bottom:"12%",[s]:-40,width,opacity,zIndex,pointerEvents:"none",transform:s==="right"?"scaleX(-1)":undefined}}><BotanicalSpray/></div>)}</>;}

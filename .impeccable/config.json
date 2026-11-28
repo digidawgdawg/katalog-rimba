@@ -1,0 +1,231 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/customer-editor-15-fixture.html",
+          "storage/screenshots/customer-editor-25-fixture.html",
+          "storage/screenshots/customer-editor-unlimited-fixture.html",
+          "storage/screenshots/dashboard-empty-fixture.html",
+          "storage/screenshots/dashboard-fixture.html"
+        ],
+        "createdAt": "2026-11-17T01:37:21.897Z",
+        "reason": "Codex triage: these five generated screenshot fixtures predate this preview-navigation task (16 Nov captures), contain no inline CSS and reference an old app-CF4w6Dyx.css build. CustomerWorkspaceTest writes the editor fixtures as captured HTML; current source defines explicit 28/24px main headings and 20/18px section headings. Exclude only this typography rule on these fixture paths; live Blade and CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/framework/testing/port-8000-review.html",
+          "storage/screenshots/live-preview/saved.html",
+          "storage/screenshots/master-section-editor.html",
+          "storage/screenshots/taste-admin-themes/after/create.html",
+          "storage/screenshots/taste-admin-themes/after/edit.html",
+          "storage/screenshots/taste-admin-themes/after/import-error.html",
+          "storage/screenshots/taste-admin-themes/after/import.html",
+          "storage/screenshots/taste-admin-themes/after/library.html"
+        ],
+        "createdAt": "2026-11-17T01:44:40.869Z",
+        "reason": "Codex triage: archived HTML screenshot/test captures dated 2-6 Nov, before the preview-navbar task. All eight contain zero inline style blocks and depend on external stylesheets; detector cache reports every role as fallback 16px. Current CSS defines explicit heading sizes (customer 28/24px, admin28/26px, nativecover36-64px). Ignore only flat-type-hierarchy on these eight archive paths; production views and styles remain checked."
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "storage/screenshots/master-section-editor.html"
+        ],
+        "createdAt": "2026-11-17T01:44:40.980Z",
+        "reason": "Codex triage: this 6 Nov archived test fixture has six intentionally hidden portrait-preview img placeholders without src. Current resources/views/components/invitation-portrait-field.blade.php emits img only when a photo exists; invitation-editor.js creates the img for a selected upload and sets its blob URL. Archived markup predates the current fix; ignore only broken-image in this fixture, with production views still checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/checkout-errors-fixture.html",
+          "storage/screenshots/checkout-fixture.html",
+          "storage/screenshots/live-preview/editor.html",
+          "storage/screenshots/live-preview/preview.html",
+          "storage/screenshots/minimalis-review/preview.html",
+          "storage/screenshots/taste-admin-themes/after/library-delete.html"
+        ],
+        "createdAt": "2026-11-17T02:31:23.105Z",
+        "reason": "Codex triage: these six generated screenshot/test HTML captures contain no inline styles and load typography from external app, editor, invitation or admin stylesheets. The detector cache reports all roles at fallback16px for minimalis-review; active CSS explicitly separates customer heading24-28px, checkout28-44px and invitation36-80px. Exception is limited to flat-type-hierarchy on these six fixture paths, leaving active Blade/CSS checks enabled."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/customer-editor-master-fixture.html"
+        ],
+        "createdAt": "2026-11-17T03:24:00.209Z",
+        "reason": "Codex triage: generated screenshot/test HTML contains no inline styles and depends on external CSS; detect reports every role as fallback 16px. Current CSS separates customer headings 24-28px from 15px body, editor headings 23-26px from 13-14px body, and home section headings 22-32px. Home/admin captures are archived 31 Oct fixtures. Limit this exception to flat-type-hierarchy in this one fixture; active views and CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/customer-dashboard-incomplete-fixture.html"
+        ],
+        "createdAt": "2026-11-17T03:24:00.279Z",
+        "reason": "Codex triage: generated screenshot/test HTML contains no inline styles and depends on external CSS; detect reports every role as fallback 16px. Current CSS separates customer headings 24-28px from 15px body, editor headings 23-26px from 13-14px body, and home section headings 22-32px. Home/admin captures are archived 31 Oct fixtures. Limit this exception to flat-type-hierarchy in this one fixture; active views and CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/home-reviews-fixture.html"
+        ],
+        "createdAt": "2026-11-17T03:24:00.347Z",
+        "reason": "Codex triage: generated screenshot/test HTML contains no inline styles and depends on external CSS; detect reports every role as fallback 16px. Current CSS separates customer headings 24-28px from 15px body, editor headings 23-26px from 13-14px body, and home section headings 22-32px. Home/admin captures are archived 31 Oct fixtures. Limit this exception to flat-type-hierarchy in this one fixture; active views and CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-fixture.html"
+        ],
+        "createdAt": "2026-11-17T03:24:00.416Z",
+        "reason": "Codex triage: generated screenshot/test HTML contains no inline styles and depends on external CSS; detect reports every role as fallback 16px. Current CSS separates customer headings 24-28px from 15px body, editor headings 23-26px from 13-14px body, and home section headings 22-32px. Home/admin captures are archived 31 Oct fixtures. Limit this exception to flat-type-hierarchy in this one fixture; active views and CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-reviews-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:19.708Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-overview-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:19.922Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-empty-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:20.060Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-moderation-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:20.194Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-attention-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:20.314Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/home-reviews-empty.html"
+        ],
+        "createdAt": "2026-11-17T04:44:20.430Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-footer-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:20.564Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-faq-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:20.690Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-package-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:20.846Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-catalog-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:21.128Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-process-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:21.243Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-benefits-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:21.354Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-content-hero-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:21.465Z",
+        "reason": "Codex triage: generated visual-test HTML has zero inline style blocks and relies on external Vite/app and admin-workspace CSS. Raw detector reports body and all headings as fallback 16px; active admin CSS sets body15px, h1 28px and h2 20px, while home h2 uses22-32px. Confirmed test fixture writers in AdminUsabilityTest, AdminContentEditorTest and CustomerReviewTest. Exception is limited to this typography rule in this fixture; active Blade/CSS remain checked."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-review-fixture.html"
+        ],
+        "createdAt": "2026-11-17T04:44:21.582Z",
+        "reason": "Codex triage: CustomerReviewTest embeds only admin-workspace CSS in this fixture, while base rimba.css remains external. Missing base rules define flex/inline-flex with vertical centering. The real desktop toolbar is56px with a44px action and6px vertical padding, keeping text inset; mobile toolbar removes its border. Partial-style wrapper analysis flags the child action box instead of centered text. Ignore only cramped-padding for this fixture; live toolbar remains checked."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "storage/screenshots/admin-themes-fixture.html"
+        ],
+        "createdAt": "2026-11-17T09:14:23.834Z",
+        "reason": "Codex review: generated fixture loads external admin CSS. Browser audit measured the main heading at 28px and body text at 14px (2:1); the source detector assumes 16px for all roles. Evidence: premium-audit-2026-11-17/measurements-admin-overview.json and public/assets/admin-workspace.css lines 25-26."
+      }
+    ]
+  }
+}

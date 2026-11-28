@@ -1,0 +1,9 @@
+{
+  "name": "rimba-amour-lace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs amour-lace-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "templateId": "amour-lace-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/amour-paper-v1.webp",
+      "sourcePath": "assets/generated/amour-paper-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 62512,
+      "sha256": "0fe76b9f02de7d451d6e99be1e272c43bf05b7f94fb9fffcc9fcc3967bcacd07",
+      "sourceSha256": "28cbca8279221054927616fb18165c36ac4b1a90467059b879f2e02c745b0a5c",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. Final square material texture for elegant wedding invitation stationery, not a website or mockup. Uniform warm ivory cotton rag paper #F5F0E7, delicate handmade fibres and very subtle pressed-paper texture, soft flat diffuse light, nearly uniform low contrast suitable under dark readable text. Entire canvas filled edge to edge and tileable on all sides. Slight fine tooth, luxurious letterpress stock rather than fabric. No lace, no flowers, no objects, no creases, no stains, no shadow, no vignette, no text, no watermark, no border."
+    },
+    {
+      "path": "public/images/amour-lace-v1.webp",
+      "sourcePath": "assets/generated/amour-lace-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 683
+      },
+      "transparent": true,
+      "bytes": 105724,
+      "sha256": "6ac26898cbc432a2998d5bec4bb51ba7026af046d8c54ff2617195e0e92c94ad",
+      "sourceSha256": "29395c2fb0dde2181ec99d9a48ee86c64372a502e6d914631141197548ade1e0",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. Production decorative asset: ONE delicate antique ivory Chantilly crochet lace corner on TRUE TRANSPARENT alpha background, including every opening in the lace. The lace falls naturally from the TOP RIGHT corner, with a small band across the top right quarter and a narrow gently scalloped cascade down the right edge. Fine individual cream threads, tiny woven flowers and airy openwork mesh, refined bridal heirloom lace photographed as a straight-on flat lay, very soft warm diffuse light, subtle dimensional thread detail. Most of canvas (left 70% and center) fully transparent, no white cloth or opaque background behind it. Low bulk, gently irregular edge. Entire lace edge inside canvas, no harsh clipping except touching top and right canvas edges. Palette ivory #E8DFD0, no gold, no green, no ribbon, no bouquet, no objects, no text, no watermark, no checkerboard. This asset will decorate margins without covering invitation text."
+    },
+    {
+      "path": "public/images/amour-estate-v1.webp",
+      "sourcePath": "assets/generated/amour-estate-v1.png",
+      "dimensions": {
+        "width": 1350,
+        "height": 900
+      },
+      "transparent": true,
+      "bytes": 552908,
+      "sha256": "768d275acfa78ff1b19471d437adeb6a125a60cda880061c5a633ec5534cd89d",
+      "sourceSha256": "70c8f0e2c35e9443d7cf2793f5b318e080b2d4de121c93c9312f67ead0f76965",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. Production wedding stationery illustration asset on TRUE TRANSPARENT background. Original delicate hand-engraved sepia pencil and ink sketch of a fictional elegant garden manor wedding venue: graceful two-storey countryside house, small entrance porch and gabled roofs, a slender tree on each side, low garden shrubs, a short path leading toward the front door. Fine copperplate linework in warm taupe #736454, sparse refined hatching, no solid white or beige rectangular background, no opaque sky. Landscape composition with airy negative space and fine lines that gradually fade into transparency at all outer edges. Restrained European-inspired garden estate, original imaginary building, no identifiable real building, no people, no signage, no label, no title, no logo, no watermark. Whole house and trees visible, not cropped. Intended as a quiet illustrative ornament on ivory paper, not a photo."
+    },
+    {
+      "path": "public/images/amour-couple-v1.webp",
+      "sourcePath": "assets/generated/amour-couple-v1.png",
+      "dimensions": {
+        "width": 1080,
+        "height": 1440
+      },
+      "transparent": false,
+      "bytes": 82332,
+      "sha256": "9180c01be55076be684bdec086529ac87f62c50b5a054b9495d09a4b631408ab",
+      "sourceSha256": "c294385e725ea9e95fc0970381a64a76311353eff6c8dafb3e633d3db8aa2769",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Original wedding editorial demo photograph, portrait 3:4. A fictional Indonesian couple, both clearly adults around 29-33, standing together in a graceful ivory heritage ballroom with wall mouldings, tall pale curtains and soft afternoon window light. Man with wavy black hair, clean-shaven, black tailored dinner jacket, black shirt and warm taupe trousers. Woman with dark hair in a neat low chignon, elegant plain black evening gown, modest square neckline, tiny pearl earrings. They look at each other with affectionate natural smiles and hold hands gently. Both bodies from head to below the knees visible, realistic hands and proportions. Fine film grain, real skin texture, soft editorial lighting, ivory/espresso/taupe palette, no exaggerated glamour retouching. Comfortable headroom and clean uncluttered composition. Not the same faces as any earlier Rimba demo. No lace overlay, no frame, no text, no logos, no watermark. Fictional demo people, not a real wedding client."
+    },
+    {
+      "path": "public/images/amour-moment-v1.webp",
+      "sourcePath": "assets/generated/amour-moment-v1.png",
+      "dimensions": {
+        "width": 1440,
+        "height": 1080
+      },
+      "transparent": false,
+      "bytes": 61026,
+      "sha256": "2106ed81fcb9fafd78037a4a8b10f1c5f48134bdff48832bbcbbb2344b7bba34",
+      "sourceSha256": "c6816a303c4a94b931a74a8ed5192fdf22721cb5ad60b4b93bdb75547a08952e",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Create a second original wedding editorial photograph of the SAME fictional adult Indonesian couple in the reference. Preserve their faces, wavy black hair and clean-shaven face for the man, low chignon for the woman, the exact black jacket/shirt/taupe trousers and modest black gown with pearl earrings. Landscape 4:3 half-body portrait in the same ivory ballroom with classical mouldings and linen curtains. They stand close facing each other, forehead nearly touching, natural affectionate smiles, hands gently held, no kiss. Soft warm side window light, tactile film grain, natural skin and realistic anatomy. Different candid framing from the reference, clean ivory/espresso palette. No text, logo, watermark or decorative overlays. Fictional demo photo, not a real customer's wedding."
+    },
+    {
+      "path": "public/images/amour-bride-v1.webp",
+      "sourcePath": "assets/generated/amour-bride-v1.png",
+      "dimensions": {
+        "width": 720,
+        "height": 960
+      },
+      "transparent": false,
+      "bytes": 30598,
+      "sha256": "dc9cdbd6ab4d7a62487933867600eeee3d37b38d9f44300186fed69fcf503b1a",
+      "sourceSha256": "543c830ddc0311b1a296679114f137812e2a9fae13baff97d2b4ea741f5e2055",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Single portrait 3:4 editorial photograph of ONLY the SAME fictional adult Indonesian woman in the reference. Preserve her face, age around 30, neat low dark chignon, pearl earrings and elegant plain black dress with modest square neckline. Half-body portrait standing alone beside the same ivory ballroom mouldings and soft linen curtain, gentle natural smile toward camera, natural skin texture, subtle film grain, warm diffuse window light. Both shoulders and comfortable headroom visible. No man, no extra people, no new identity, no ornate frame, no text, no watermark. Fictional demo person."
+    },
+    {
+      "path": "public/images/amour-groom-v1.webp",
+      "sourcePath": "assets/generated/amour-groom-v1.png",
+      "dimensions": {
+        "width": 720,
+        "height": 960
+      },
+      "transparent": false,
+      "bytes": 32618,
+      "sha256": "e4de0c6b057d89d48beeeda83632ffe91af6b70667d2a321f402821efbe2d139",
+      "sourceSha256": "fd7865f72ffbfb623c3f55e0d87aea9f82d3bfc8a1df63f85ef93fed4ab93aef",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Single portrait 3:4 editorial photograph of ONLY the SAME fictional adult Indonesian man in the reference. Preserve his face, age around 30, wavy black hair, clean-shaven face, black tailored jacket over black shirt. Half-body portrait standing alone beside the same ivory ballroom mouldings and soft linen curtain, relaxed natural smile toward camera, natural skin texture, subtle film grain, warm diffuse window light. Both shoulders and comfortable headroom visible. No woman, no extra people, no new identity, no ornate frame, no text, no watermark. Fictional demo person."
+    },
+    {
+      "path": "public/audio/amour-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/amour-film.webm",
+      "bytes": 257768,
+      "sha256": "1f985adde3e4052f5bbaa123dc34270da37d69658beaf8bd5a437aaf9213edc7",
+      "licenseStatus": "original-generated",
+      "source": "Own generated amour-couple-v1.webp and amour-moment-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 118184,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "2a8e19340aaa6673306d73338b3e7e8010729242fde80da100b37d98eb7158e7",
+      "licenseStatus": "generated",
+      "source": "public/images/amour-couple-v1.webp",
+      "purpose": "Catalog photograph matching this master; real static cover is catalog-cover.html"
+    }
+  ]
+}

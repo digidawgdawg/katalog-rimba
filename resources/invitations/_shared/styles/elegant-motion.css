@@ -1,0 +1,18 @@
+[data-elegant-state=pending]{opacity:0}
+[data-elegant-state=shown]{animation:elegant-copy var(--elegant-duration,720ms) var(--elegant-ease,cubic-bezier(.22,1,.36,1)) both;animation-delay:var(--elegant-delay,0ms)}
+[data-elegant-motion=heading][data-elegant-state=shown]{animation-name:elegant-heading}
+[data-elegant-motion=photo][data-elegant-state=shown]{animation-name:elegant-photo;animation-duration:var(--elegant-photo-duration,1050ms)}
+[data-elegant-motion=ornament][data-elegant-state=shown]{animation-name:elegant-ornament}
+[data-elegant-motion=item][data-elegant-state=shown]{animation-name:elegant-item}
+[data-elegant-motion=row][data-elegant-state=shown],[data-elegant-motion=row-reverse][data-elegant-state=shown]{animation-name:elegant-row;animation-duration:var(--elegant-photo-duration,1050ms)}
+[data-elegant-motion=row-reverse]{--elegant-row-offset:-22px}
+[data-elegant-motion=item][data-elegant-state=shown] [class$="person-photo"] img{animation:elegant-portrait var(--elegant-photo-duration,1050ms) var(--elegant-ease,cubic-bezier(.22,1,.36,1)) both}
+@keyframes elegant-copy{from{opacity:0;transform:translateY(var(--elegant-copy-distance,12px))}to{opacity:1;transform:translateY(0)}}
+@keyframes elegant-heading{from{opacity:0;transform:translateY(var(--elegant-heading-distance,20px));clip-path:inset(0 0 30%)}to{opacity:1;transform:translateY(0);clip-path:inset(0)}}
+@keyframes elegant-photo{from{opacity:.3;clip-path:inset(8% 0 0);transform:translateY(12px)}to{opacity:1;clip-path:inset(0);transform:translateY(0)}}
+@keyframes elegant-ornament{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@keyframes elegant-item{from{opacity:0;transform:translateX(var(--elegant-item-distance,-12px))}to{opacity:1;transform:translateX(0)}}
+@keyframes elegant-row{from{opacity:.2;transform:translateX(var(--elegant-row-offset,22px))}to{opacity:1;transform:translateX(0)}}
+@keyframes elegant-portrait{from{transform:scale(1.04)}to{transform:scale(1)}}
+.ov-master[data-animation=off] [data-elegant-motion],.sg-master[data-animation=off] [data-elegant-motion]{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important}
+@media(prefers-reduced-motion:reduce){[data-elegant-motion],[data-elegant-motion] img{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important}}

@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "templateId": "minimalis-burgundy",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Sebuah hari, untuk selamanya.",
+    "text": "Di antara segala perjalanan, kami menemukan rumah dalam satu sama lain. Dengan hangat, kami mengundang Anda menjadi bagian dari hari bahagia kami."
+  },
+  "closing": {
+    "heading": "Sampai bertemu di hari bahagia.",
+    "text": "Terima kasih telah menjadi bagian dari cerita kami. Kehadiran dan doa Anda akan kami kenang selamanya.",
+    "source": "#AdeliaDanFarhan"
+  },
+  "couple": {
+    "bride": {
+      "name": "Adelia",
+      "fullName": "Adelia Putri",
+      "parents": "Putri dari Bapak dan Ibu tercinta",
+      "photo": "/assets/renderers/minimalis-burgundy/images/demo-couple.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Farhan",
+      "fullName": "Farhan Pratama",
+      "parents": "Putra dari Bapak dan Ibu tercinta",
+      "photo": "/assets/renderers/minimalis-burgundy/images/demo-couple.webp",
+      "instagram": ""
+    },
+    "hashtag": "#AdeliaDanFarhan",
+    "quote": "Bersamamu, hal-hal sederhana menjadi istimewa."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "12 Desember 2027",
+      "time": "09:00 WIB",
+      "venue": "Pendopo Taman Cerita",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-12-12T09:00:00+07:00",
+      "endISO": "2027-12-12T11:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "12 Desember 2027",
+      "time": "13:00 WIB",
+      "venue": "Taman Cerita",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-12-12T13:00:00+07:00",
+      "endISO": "2027-12-12T16:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-12-12T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/minimalis-burgundy/images/demo-couple.webp",
+      "alt": "Foto pasangan ilustratif untuk demo desain"
+    },
+    {
+      "src": "/assets/renderers/minimalis-burgundy/images/demo-rings.webp",
+      "alt": "Detail cincin ilustratif untuk demo desain"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/minimalis-burgundy/audio/ivory-waltz.wav",
+    "file": "",
+    "title": "Ivory Waltz",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama berjumpa",
+      "year": "2022",
+      "description": "Percakapan kecil yang tumbuh menjadi tempat paling nyaman untuk pulang.",
+      "image": "/assets/renderers/minimalis-burgundy/images/demo-rings.webp"
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kami memilih melanjutkan setiap cerita berikutnya bersama.",
+      "image": "/assets/renderers/minimalis-burgundy/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Burgundy & ivory",
+    "description": "Kenakan warna lembut yang membuat Anda merasa nyaman.",
+    "colors": [
+      {
+        "hex": "#51142F",
+        "name": "Burgundy"
+      },
+      {
+        "hex": "#B77E91",
+        "name": "Dusty rose"
+      },
+      {
+        "hex": "#F1E6D7",
+        "name": "Ivory"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08:30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10:00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": []
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "hero",
+      "greeting",
+      "couple",
+      "countdown",
+      "akad",
+      "resepsi",
+      "gallery",
+      "lovestory",
+      "dresscode",
+      "gift",
+      "rsvp",
+      "video",
+      "extras",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "hero": true,
+      "greeting": true,
+      "couple": true,
+      "countdown": true,
+      "akad": true,
+      "resepsi": true,
+      "gallery": true,
+      "lovestory": true,
+      "dresscode": true,
+      "gift": true,
+      "rsvp": true,
+      "extras": true,
+      "closing": true,
+      "video": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FAF8F4",
+      "surface": "#FFFDF9",
+      "surface2": "#E8E1E1",
+      "text": "#282328",
+      "textMuted": "#766A6F",
+      "textDim": "#766A6F",
+      "accent": "#51142F",
+      "gold": "#51142F",
+      "goldLight": "#B77E91",
+      "goldDim": "#BDA57D"
+    },
+    "typography": {
+      "displayFont": "Georgia",
+      "bodyFont": "Arial",
+      "scriptFont": "Palatino Linotype"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/minimalis-burgundy/video/paper-memories.webm"
+}

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "templateId": "serambi-kencana",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Dengan doa dan restu",
+    "text": "Assalamu'alaikum warahmatullahi wabarakatuh.\nDengan memohon rahmat Allah SWT, kami mengundang Bapak, Ibu, Saudara, dan sahabat terkasih untuk hadir serta memberikan doa restu pada pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima kasih",
+    "text": "Doa restu dan kehadiran Anda adalah bagian terindah dari hari bahagia kami. Semoga langkah ini senantiasa dilimpahi keberkahan.",
+    "source": "#AlyaDanFaris"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Safira",
+      "parents": "Putri dari Bapak H. Rahman & Ibu Hj. Salmah",
+      "photo": "/assets/renderers/serambi-kencana/images/demo-bride.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Faris",
+      "fullName": "Faris Alfarizi",
+      "parents": "Putra dari Bapak H. Iskandar & Ibu Hj. Nuraini",
+      "photo": "/assets/renderers/serambi-kencana/images/demo-groom.webp",
+      "instagram": ""
+    },
+    "quote": "Dua hati berlabuh, dua keluarga bertaut. Bersama, merawat cinta dan doa sepanjang usia.",
+    "hashtag": "#AlyaDanFaris"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "16.00 WIB",
+      "venue": "Serambi Keluarga",
+      "address": "Pekanbaru, Riau",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pekanbaru",
+      "startISO": "2028-02-20T16:00:00+07:00",
+      "endISO": "2028-02-20T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "18.00 WIB",
+      "venue": "Balairung Kencana",
+      "address": "Pekanbaru, Riau",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pekanbaru",
+      "startISO": "2028-02-20T18:00:00+07:00",
+      "endISO": "2028-02-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-02-20T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/serambi-kencana/images/demo-couple.webp",
+      "alt": "Alya dan Faris di serambi istana ? foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/serambi-kencana/images/demo-bride.webp",
+      "alt": "Potret mempelai wanita - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/serambi-kencana/images/demo-groom.webp",
+      "alt": "Potret mempelai pria - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/serambi-kencana/audio/ivory-waltz.wav",
+    "file": "",
+    "title": "Ivory Waltz",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Sebuah pertemuan",
+      "year": "2022",
+      "description": "Dari perkenalan sederhana, kami menemukan percakapan yang selalu ingin dilanjutkan.",
+      "image": "/assets/renderers/serambi-kencana/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Menuju satu tujuan",
+      "year": "2027",
+      "description": "Dengan restu kedua keluarga, kami memilih untuk melangkah bersama, menjaga cinta dan saling menguatkan.",
+      "image": ""
+    }
+  ],
+  "dressCode": {
+    "theme": "Songket & warna hangat",
+    "description": "Kami menyambut busana adat atau formal yang nyaman dengan sentuhan warna perayaan berikut.",
+    "colors": [
+      {
+        "hex": "#71466E",
+        "name": "Plum"
+      },
+      {
+        "hex": "#C7AA6B",
+        "name": "Champagne"
+      },
+      {
+        "hex": "#F4EBDD",
+        "name": "Ivory"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar H. Rahman",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar H. Iskandar",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "extras",
+      "guestinfo",
+      "dresscode",
+      "gift",
+      "lovestory",
+      "gallery",
+      "video",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F8F2E6",
+      "surface": "#F1E7D7",
+      "surface2": "#DED0BB",
+      "text": "#332637",
+      "textMuted": "#675768",
+      "textDim": "#756476",
+      "accent": "#71466E",
+      "gold": "#A17A36",
+      "goldLight": "#D6B96E",
+      "goldDim": "#85642D",
+      "paper": "#F8F2E6",
+      "ink": "#513454",
+      "paperMuted": "#675768"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Playfair Display SC"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/serambi-kencana/video/paper-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-02-10",
+  "shareMessage": "Dengan memohon doa restu, Alya dan Faris mengundang Anda untuk menjadi bagian dari hari bahagia kami."
+}

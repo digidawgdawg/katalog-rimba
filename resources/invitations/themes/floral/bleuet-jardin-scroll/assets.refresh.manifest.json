@@ -1,0 +1,69 @@
+{
+  "templateId": "bleuet-jardin-scroll",
+  "assets": [
+    {
+      "path": "public/images/refresh/bleuet-garland-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-garland-v2.png",
+      "dimensions": {
+        "width": 1200,
+        "height": 777
+      },
+      "transparent": true,
+      "bytes": 276722,
+      "sha256": "99e773333fc968d7a58d5aaed755dbc4bcb36d799a6aabd3d7c3cb20976d020a",
+      "sourceSha256": "4e457715de34cdeaa6b8c95383a51564470255ee85442959786e8d76ea70d5f2",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "Original luxury wedding botanical illustration for Bleuet Jardin: a celebratory abundant but airy overhead floral garland forming a broad shallow arch. Dusty French-blue hydrangea clusters, cornflower-blue delphinium and small cornflowers, ivory garden roses, pale periwinkle sweet peas, tiny white flowers and fresh soft sage eucalyptus leaves. Two lush asymmetrical clusters at upper left and upper right linked by a light graceful spray across the very top. Long slender flower stems trail gently down the far outer sides, while the lower middle two thirds remains completely empty and transparent for live invitation names. Refined fine watercolor and gouache on the objects only, sophisticated soft natural daylight, delicate visible paper pigment texture, lifelike floral anatomy. Wide 3:2 composition, all leaves and stems fully inside generous transparent margins. Genuine transparent alpha background, no opaque paper rectangle or color wash, no background haze, no cast shadow or glow. Fresh spring French garden atmosphere, no pine cones, no evergreen branches, no Christmas items, no vase or frame, no text, letters or watermark. This is one independent floral cutout for a pale ivory and dusty-blue digital wedding cover, not a complete invitation design."
+    },
+    {
+      "path": "public/images/refresh/bleuet-bouquet-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-bouquet-v2.png",
+      "dimensions": {
+        "width": 650,
+        "height": 877
+      },
+      "transparent": true,
+      "bytes": 264942,
+      "sha256": "6155fbbe0aaf2209ee600359a9ce48cea3ecaaa7e3ad9a70d4e88fda5f2f291d",
+      "sourceSha256": "c9aa52d6003364e65b6d04277028fad53cb5b8474552aee2434bbe53a6801e8a",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "One independent luxurious wedding flower bouquet for Bleuet Jardin on genuine transparent alpha background. A fresh tall loose hand-tied arrangement of dusty French-blue hydrangeas, delicate cornflower-blue delphinium stalks, ivory garden roses, periwinkle sweet peas and small white meadow flowers, with airy sage eucalyptus leaves. A few taller stems reach upward from the left, the arrangement opens naturally toward the right, with slender stems tied at the bottom in a soft pale powder-blue silk ribbon with two relaxed narrow tails. Elegant asymmetry, fine realistic watercolor and gouache with softly visible pigment texture, gentle daylight, premium botanical illustration matching a blue-white French garden wedding. Portrait 3:4 composition, full bouquet silhouette and ribbon ends inside generous transparent margins. No vase, no pedestal, no hands, no people, no opaque background wash, no shadow or glow, no text or watermark, no pinecones or winter foliage. This is a separate animation-ready flower cutout to frame the bottom corner of an ivory wedding opening cover and the edges of photo albums. Keep the blooms abundant and festive while the outer stems remain delicate."
+    },
+    {
+      "path": "public/images/refresh/bleuet-sprig-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-sprig-v2.png",
+      "dimensions": {
+        "width": 450,
+        "height": 693
+      },
+      "transparent": true,
+      "bytes": 69470,
+      "sha256": "83644fd85bf6b278190c4c8b4ccba915768f3e1afb251be7c0f7daac171a2acd",
+      "sourceSha256": "c65cbcdf39b854642b137012549a8d4d407de1909983dbb00d3412a17c545e76",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "One graceful slender flowering sprig for Bleuet Jardin, independent botanical animation cutout on a genuinely transparent alpha background. A single fine delphinium stem bending gently upward to the right, with two clear cornflower-blue blossoms and a few smaller pale periwinkle buds, two tiny ivory sweet-pea flowers near its base and a handful of soft sage green leaves. Keep each bloom distinct and airy, realistic flower anatomy, no dense bouquet. Premium fine watercolor and gouache illustration with delicate hand-painted pigment texture, soft daylight, matching a refined blue-white French garden wedding invitation. Portrait 3:4 composition, complete stem and every petal inside generous transparent margins. No container, ribbon, soil, scenery, opaque background wash, cast shadow, haze or glow, no words or logos, no pine or winter elements. This small individual flower stem will gently sway beside the wedding-event stationery and the dress-code palette."
+    },
+    {
+      "path": "public/images/refresh/bleuet-swag-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-swag-v2.png",
+      "dimensions": {
+        "width": 900,
+        "height": 391
+      },
+      "transparent": true,
+      "bytes": 140748,
+      "sha256": "e6e38e6293ffb17ef8c61d856e6be3600162f4c67cda844d0698405b2c885065",
+      "sourceSha256": "e4dc5ae786e2f2fa82b9cec30315234ca2d49dad67ee7a0aa250062d61a131a4",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "An original refined horizontal wedding floral swag for Bleuet Jardin, as one independent watercolor and gouache cutout on genuine transparent alpha background. A low generous crescent arrangement of fresh pale French-blue hydrangeas, small cornflower-blue delphinium blossoms, two ivory garden roses and soft periwinkle sweet peas, airy muted sage eucalyptus leaves, a loose fine powder-blue silk ribbon woven lightly through the base with two short flowing tails. The flowers sit mainly across the lower middle and gently taper into delicate stems at both ends, balanced but not rigidly symmetrical. Fresh celebratory spring garden mood, exquisite natural flower anatomy, fine paper pigment texture on the objects only, restrained blue, ivory and sage palette matching a premium French-garden wedding invitation. Wide 3:2 composition, all floral and ribbon tips inside generous transparent margins, large transparent open space above. No vase, no opaque paper or background wash, no shadow, haze or glow, no pinecones or evergreen, no lettering, frame, logo or watermark. This low floral cutout will sit beside an album heading and below wedding stationery, so keep it airy and avoid tall stems blocking live text."
+    }
+  ]
+}

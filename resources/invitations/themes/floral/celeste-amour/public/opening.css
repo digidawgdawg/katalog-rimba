@@ -1,0 +1,185 @@
+/* Celeste Amour: the paper rises as the envelope slips away beneath it. */
+.rimba-opening[data-cover=celeste-amour][data-react-opening] {
+    --celeste-paper:color-mix(in srgb,var(--opening-bg) 68%,white);
+    --celeste-fold:color-mix(in srgb,var(--opening-bg) 86%,var(--opening-accent));
+    --celeste-rule:color-mix(in srgb,var(--opening-accent) 22%,transparent);
+    display:block;
+    overflow-x:hidden;
+    overflow-y:auto;
+    background:var(--opening-bg);
+    color:var(--opening-ink);
+    font-family:Mazzard,Arial,sans-serif;
+    isolation:isolate;
+    scrollbar-width:thin;
+}
+.rimba-opening[data-cover=celeste-amour][data-react-opening]::before {
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:url('/assets/renderers/celeste-amour/images/celeste-paper.webp') center/cover;
+    opacity:.16;
+}
+.rimba-opening[data-cover=celeste-amour][data-react-opening]::after { display:none; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-scene {
+    position:relative;display:grid;align-content:center;min-height:100%;padding:48px 28px 40px;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-content {
+    position:relative;z-index:1;display:grid;justify-items:center;gap:24px;
+    width:min(100%,410px);margin:auto;text-align:center;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-bloom {
+    position:absolute;left:-32px;width:calc(100% + 64px);max-width:none;height:auto;
+    pointer-events:none;opacity:.62;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-bloom-top { top:-32px;transform:rotate(180deg); }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-bloom-bottom { bottom:-20px; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-identity { width:100%; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-title {
+    margin:0;color:var(--opening-accent);font-size:13px;line-height:1.6;letter-spacing:.035em;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-identity h1 {
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px 10px;
+    margin:14px 0 12px;color:var(--opening-ink);font:400 clamp(30px,9cqw,44px)/1.18 var(--opening-heading);
+    letter-spacing:-.02em;text-align:center;text-shadow:none;overflow-wrap:anywhere;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-identity h1 span { display:inline;max-width:100%; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-identity h1 em {
+    display:inline;margin:0;color:var(--opening-accent);font:italic .64em/1 Georgia,serif;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-date {
+    margin:0;color:var(--opening-ink);font-size:14px;line-height:1.65;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-stage {
+    position:relative;width:min(100%,364px);aspect-ratio:3/2;margin:12px auto 58px;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope {
+    position:absolute;inset:0;perspective:1100px;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-back {
+    position:absolute;z-index:1;inset:0;border:1px solid var(--celeste-rule);border-radius:3px;
+    background:var(--celeste-fold);
+    box-shadow:0 12px 24px color-mix(in srgb,var(--opening-accent) 15%,transparent);
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-letter {
+    position:absolute;z-index:2;top:6%;left:6%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:12px;width:88%;height:88%;padding:22px 18px;border:1px solid var(--celeste-rule);border-radius:2px;
+    background:var(--celeste-paper);color:var(--opening-ink);box-shadow:0 3px 12px #40324712;
+    transform:translateY(0);transform-origin:50% 50%;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-letter-flowers {
+    position:absolute;top:0;left:0;width:100%;height:auto;opacity:.68;pointer-events:none;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-monogram {
+    display:flex;align-items:center;gap:5px;color:var(--opening-accent);font:italic 42px/1.1 var(--opening-heading);
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-monogram em { font-size:22px; }
+.rimba-opening[data-cover=celeste-amour] .celeste-letter-date { font-size:12px;line-height:1.6; }
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-pocket { position:absolute;z-index:3;inset:0;pointer-events:none; }
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-fold { position:absolute;inset:0; }
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-fold-left {
+    background:linear-gradient(120deg,var(--celeste-paper),var(--celeste-fold));clip-path:polygon(0 0,54% 54%,0 100%);
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-fold-right {
+    background:linear-gradient(240deg,var(--celeste-paper),var(--celeste-fold));clip-path:polygon(100% 0,46% 54%,100% 100%);
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-fold-bottom {
+    background:linear-gradient(0deg,var(--celeste-paper),var(--opening-bg));clip-path:polygon(0 100%,50% 47%,100% 100%);
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-flap {
+    position:absolute;z-index:6;top:0;left:0;width:100%;aspect-ratio:2/1;
+    perspective:1100px;perspective-origin:50% 0;transform-origin:50% 0;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-flap-leaf {
+    position:absolute;inset:0;transform-origin:50% 0;transform:rotateX(0deg);transform-style:preserve-3d;
+}
+.rimba-opening[data-cover=celeste-amour] :is(.celeste-envelope-flap-front,.celeste-envelope-flap-back) {
+    position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-flap-front::before,
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-flap-back::before {
+    content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%);
+    background:linear-gradient(170deg,var(--celeste-paper) 20%,var(--opening-bg) 88%,var(--celeste-fold));
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-flap-back { transform:rotateY(180deg);clip-path:polygon(0 0,100% 0,50% 100%); }
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-flap-back::before { background:var(--celeste-fold); }
+.rimba-opening[data-cover=celeste-amour] .celeste-flap-lining {
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-envelope-lace { position:absolute;inset:0;width:100%;height:100%;object-fit:contain; }
+.rimba-opening[data-cover=celeste-amour][data-react-opening] .celeste-opening-content .rimba-opening-button {
+    position:absolute;z-index:8;top:calc(75% - 48px);left:50%;right:auto;bottom:auto;
+    display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:20px;
+    width:190px;height:144px;min-width:0;min-height:144px;margin:0;padding:0;border:0;border-radius:4px;
+    background:transparent;color:var(--opening-accent);box-shadow:none;transform:translateX(-50%);
+    font:400 14px/1.6 Mazzard,Arial,sans-serif;letter-spacing:.015em;text-align:center;text-transform:none;
+    transition:opacity 160ms ease;
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-seal::before,
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-seal::after { content:none; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-seal-art { display:block;flex:none;width:96px;height:96px; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-seal-art img {
+    display:block;width:144px;max-width:none;height:96px;margin-left:-24px;object-fit:contain;
+    transition:transform 180ms cubic-bezier(.23,1,.32,1);
+}
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-seal:disabled { opacity:.65;cursor:wait; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-seal:active .celeste-opening-seal-art img { transform:scale(.96); }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-seal:focus-visible { outline:2px solid var(--opening-accent);outline-offset:6px; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-guest { display:grid;justify-items:center;gap:7px;max-width:100%; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-guest>span { color:var(--opening-accent);font-size:13px;line-height:1.6; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-guest>strong { font:400 19px/1.5 var(--opening-heading);overflow-wrap:anywhere;max-width:100%; }
+.rimba-opening[data-cover=celeste-amour] .celeste-opening-note { margin:0;color:var(--opening-accent);font-size:12px;line-height:1.6; }
+@media(hover:hover) and (pointer:fine) {
+    .rimba-opening[data-cover=celeste-amour] .celeste-opening-seal:hover:not(:disabled) .celeste-opening-seal-art img { transform:translateY(-3px) rotate(2deg); }
+}
+.rimba-opening[data-cover=celeste-amour][data-react-opening][data-state=leaving] {
+    transform:none;opacity:0;transition:opacity 740ms cubic-bezier(.4,0,.2,1) 2560ms;
+}
+.rimba-opening[data-cover=celeste-amour][data-state=leaving] .celeste-opening-seal-art {
+    animation:celeste-seal-release 360ms cubic-bezier(.4,0,.2,1) both;
+}
+.rimba-opening[data-cover=celeste-amour][data-state=leaving] .celeste-opening-button-label {
+    opacity:0;transition:opacity 200ms ease;
+}
+.rimba-opening[data-cover=celeste-amour][data-state=leaving] .celeste-envelope-flap-leaf {
+    animation:celeste-flap-open 1220ms cubic-bezier(.4,0,.18,1) 120ms both;
+}
+.rimba-opening[data-cover=celeste-amour][data-state=leaving] .celeste-envelope-letter {
+    animation:celeste-letter-lift 1960ms cubic-bezier(.4,0,.2,1) 900ms both,
+        celeste-letter-reveal 640ms cubic-bezier(.4,0,.2,1) 2660ms forwards;
+    will-change:transform,opacity;
+}
+.rimba-opening[data-cover=celeste-amour][data-state=leaving] :is(.celeste-envelope-back,.celeste-envelope-pocket,.celeste-envelope-flap) {
+    animation:celeste-envelope-slip 1560ms cubic-bezier(.4,0,.2,1) 1120ms both,
+        celeste-envelope-fade 740ms cubic-bezier(.4,0,.2,1) 1940ms both;
+    will-change:transform,opacity;
+}
+.rimba-opening[data-cover=celeste-amour][data-state=leaving] .celeste-envelope-flap {
+    animation:celeste-envelope-slip 1560ms cubic-bezier(.4,0,.2,1) 1120ms both,
+        celeste-envelope-fade 740ms cubic-bezier(.4,0,.2,1) 1940ms both,
+        celeste-flap-depth 1ms step-end 760ms forwards;
+    /* The flap is 3/4 of the body's height; keep all paper layers moving together. */
+    --celeste-slip:90.6667%;
+}
+.rimba-opening[data-cover=celeste-amour][data-state=leaving] :is(.celeste-opening-identity,.celeste-opening-guest,.celeste-opening-note) {
+    opacity:0;transform:translateY(-8px);transition:opacity 480ms ease 160ms,transform 640ms cubic-bezier(.4,0,.2,1) 160ms;
+}
+@keyframes celeste-seal-release { to { opacity:0;transform:translateY(-8px) rotate(-4deg) scale(.96); } }
+@keyframes celeste-flap-open { to { transform:rotateX(176deg); } }
+@keyframes celeste-flap-depth { to { z-index:1; } }
+@keyframes celeste-letter-lift {
+    0% { transform:translateY(0) scale(1); }
+    58% { transform:translateY(-44%) scale(1.02); }
+    100% { transform:translateY(-14%) scale(1.1); }
+}
+@keyframes celeste-envelope-slip { to { transform:translateY(var(--celeste-slip,68%)); } }
+@keyframes celeste-envelope-fade { to { opacity:0; } }
+@keyframes celeste-letter-reveal { to { opacity:0; } }
+@media(max-width:359px) {
+    .rimba-opening[data-cover=celeste-amour] .celeste-opening-scene { padding:32px 24px; }
+    .rimba-opening[data-cover=celeste-amour] .celeste-opening-content { gap:20px; }
+    .rimba-opening[data-cover=celeste-amour] .celeste-opening-identity h1 { font-size:30px; }
+}
+.rimba-opening[data-cover=celeste-amour][data-opening-motion=reduced] * { animation:none!important;transition:none!important; }
+.rimba-opening[data-cover=celeste-amour][data-react-opening][data-state=leaving][data-opening-motion=reduced] { transition:opacity 160ms ease; }
+@media(prefers-reduced-motion:reduce) {
+    .rimba-opening[data-cover=celeste-amour] * { animation:none!important;transition:none!important; }
+    .rimba-opening[data-cover=celeste-amour][data-react-opening][data-state=leaving] { transition:opacity 160ms ease; }
+}

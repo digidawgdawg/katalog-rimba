@@ -1,0 +1,123 @@
+{
+  "templateId": "serambi-kencana",
+  "mode": "builtin-imagegen",
+  "references": [
+    "https://ppid.riau.go.id/berita/17334/index.html",
+    "https://www.indonesia.travel/id/id/destination/sumatra/riau/tanjak-melayu-riau"
+  ],
+  "assets": [
+    {
+      "path": "public/images/refresh/serambi-portal-v2.webp",
+      "sourcePath": "assets/generated/refresh/serambi-portal-v2.png",
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "transparent": true,
+      "bytes": 195690,
+      "sha256": "7b4d1ef14761a5c9d04442e4915ff6e3b9adc5bd6155481347009b9917377519",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "generate",
+      "generationPrompt": "An original premium Malay Riau wedding invitation architectural frame, one complete perfectly bilateral symmetrical rectangular serambi portal in antique gilt carved wood. Straight slender left and right carved timber jambs, a horizontal top lintel with a modest central triangular pucuk rebung crest and refined awan larat scrolling foliage, small hanging lebah bergantung carved edge details. The form is inspired by a Malay Riau timber house veranda, not a mosque arch. Tall portrait 2:3 composition. The entire central 72 percent is genuinely transparent empty alpha, the exterior around the frame is also genuinely transparent, no background scenery or door panels. Narrow exquisitely detailed warm champagne gold carved beams with muted plum-brown shadow tones, elegant fine gouache and realistic antique gilding texture, soft diffuse front lighting. The complete frame and every edge fully visible inside generous equal outer margins. Bottom has only a thin simple threshold, no stairs. No people, no lanterns, no flowers, no writing or logos. No European baroque, Chinese or Balinese ornament, no dome or pointed ogee arch, no opaque paper or glow. This transparent architectural cutout will frame live text and photographs in a refined plum, ivory and gold Malay digital invitation."
+    },
+    {
+      "path": "public/images/refresh/serambi-riau-v2.webp",
+      "sourcePath": "assets/generated/refresh/serambi-riau-v2.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 207240,
+      "sha256": "14bf0ffb1f79fb9b9eafa7b3ca09eb7fd0c83c860fa889503960838fbe1831a4",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "generate",
+      "generationPrompt": "Original fine-art watercolor and gouache background plate for Serambi Kencana, a refined Malay Riau wedding invitation in warm ivory, antique champagne gold, muted plum and soft tropical olive. Portrait 2:3. A calm frontal view of a traditional Riau Malay timber balai serambi on a low raised platform beside a quiet river garden: long rectangular veranda, warm yellow-ivory timber columns, simple layered pitched roof with modest Malay carved finials, delicate pucuk rebung and lebah bergantung eave carving, broad welcoming steps. The architecture and all foreground garden detail occupy only the LOWER 38 percent. Upper 62 percent is luminous nearly empty warm ivory handmade paper and pale dawn sky reserved for live invitation names and a separate portrait, with only faint palm fronds at the far edges. Balanced calm centered composition, natural light, soft pigment edges, painterly paper grain, elegant archival illustration quality, no black outlines. No people, no bride or groom, no text, no symbols or watermark, no decorative frame. No mosque, no domes or minarets, no European palace, no Balinese temple, no Chinese lanterns. The Malay timber veranda must be clearly recognizable as the setting. Quiet airy illustration rather than busy fantasy architecture."
+    },
+    {
+      "path": "public/images/refresh/tepak-sirih-v2.webp",
+      "sourcePath": "assets/generated/refresh/tepak-sirih-v2.png",
+      "dimensions": {
+        "width": 650,
+        "height": 510
+      },
+      "transparent": true,
+      "bytes": 131598,
+      "sha256": "d377af31873e41b1caa9609391757cc8c8500d9e4cbd68723a9c42076c972a12",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "generate",
+      "generationPrompt": "One original Malay Riau ceremonial tepak sirih set as a refined fine-art watercolor and gouache cutout on genuinely transparent alpha background. A low antique brass and gold rectangular hinged betel-leaf box, its lid opened gently backward, with delicate geometric pucuk rebung and awan larat engraved sides. In front and within the box are a few small traditional lidded brass containers, natural heart-shaped fresh sirih leaves arranged respectfully, a few sliced areca nuts and one tiny ivory jasmine sprig. A balanced low three-quarter frontal still life, not a wedding altar or Balinese offering. Wide 3:2 composition, whole ensemble visible with generous equal transparent margins, restrained palette of antique champagne gold, warm ivory, muted olive leaves and plum-brown shadows. Fine pigment and paper texture only on the objects, no background paper rectangle, no cast shadow, no surface plane or halo. Elegant realistic crafted heirloom details, delicate and airy rather than ornate clutter. No hands, people, candles, lanterns, lettering or logo. This independent illustration will anchor the welcome section of the Serambi Kencana Malay digital wedding invitation."
+    },
+    {
+      "path": "public/images/refresh/songket-plum-v2.webp",
+      "sourcePath": "assets/generated/refresh/songket-plum-v2.png",
+      "dimensions": {
+        "width": 800,
+        "height": 800
+      },
+      "transparent": false,
+      "bytes": 189160,
+      "sha256": "fef0354e2e108aa2e7747cc78adac9473676ae615091bf02f96391a3ef5e1f2f",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "generate",
+      "generationPrompt": "A single premium textile texture swatch for Serambi Kencana, a Malay Riau wedding invitation. Square 1:1 crop photographed perfectly flat straight on, fine matte woven silk songket in deep muted plum aubergine approximately #513454, with a sparse elegant repeat of tiny antique-gold pucuk rebung triangular bamboo-shoot motifs, small gold diamond dots and very restrained awan larat scrolling thread accents. Authentic-looking woven gold-thread texture, subtle imperfections and visible silk warp and weft, soft even studio light, quiet low-contrast pattern suitable as a background behind ivory live text. Repeat fills the entire image evenly at the same small scale, no border or central medallion, no draping, no folds, no objects, no scenery, no human figures, no writing, no logo or watermark. Sophisticated antique textile, not metallic foil, not shiny glitter, not geometric wallpaper, not batik or European damask. Keep the pattern sparse with ample rich plum fabric between motifs."
+    },
+    {
+      "path": "public/images/refresh/awan-larat-v2.webp",
+      "sourcePath": "assets/generated/refresh/awan-larat-v2.png",
+      "dimensions": {
+        "width": 650,
+        "height": 635
+      },
+      "transparent": true,
+      "bytes": 118988,
+      "sha256": "84bfc4216e08985d5c4718f0578bf746c3354cf52b53d4ed7438c2951ec566d7",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "generate",
+      "generationPrompt": "An original small refined Malay awan larat and pucuk rebung ornamental corner, isolated on genuinely transparent alpha background. Fine antique champagne-gold tekat raised embroidery and delicate carved floral scrollwork, with a slender branching leaf tendril sweeping from the lower left upward then across the top left corner toward the right; one modest triangular bamboo-shoot motif at its origin, tiny ivory cempaka petals woven naturally into the scroll. Airy open composition with lots of transparent space toward the center and bottom right. Square composition, complete leaf tips and gold curls all inside generous margins. Muted warm gold, ivory and subtle plum-brown depth, fine hand-painted gouache texture, quiet matte handcrafted luxury, natural narrow foliage rather than large roses or wedding bouquets. No opaque paper wash, no background, no frame around the whole canvas, no cast shadow, no glow, no words or logos, no mosque, no Chinese or Balinese elements. It will decorate photo corners and section seams in a plum, ivory and gold Malay digital wedding invitation; preserve large clear areas for live readable text."
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "licenseStatus": "project-provided",
+      "source": "Existing Rimba R mark, reused unchanged from the Linen Letter master"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpeg",
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      },
+      "bytes": 310281,
+      "sha256": "300a736b76a575aefce36990746e1139792460d39861908bd35486a658603c8e",
+      "licenseStatus": "generated",
+      "source": "Static rendering of the refreshed Malay CoverSection.tsx with original generated serambi and portal assets",
+      "purpose": "390 x 844 master cover rendered at 2x"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpeg",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "bytes": 191409,
+      "sha256": "2795b5ccc5f59efa944cdab6a6de8c2096cc56dc610b2f26d8ebc7eac3fb8080",
+      "licenseStatus": "generated",
+      "source": "Static rendering of the refreshed Malay CoverSection.tsx with original generated serambi and portal assets",
+      "purpose": "1080 x 1350 catalog crop"
+    }
+  ]
+}

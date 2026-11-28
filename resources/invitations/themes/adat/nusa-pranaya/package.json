@@ -1,0 +1,10 @@
+{
+  "name": "rimba-nusa-pranaya",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs nusa-pranaya",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/nusa-pranaya-renderer.test.mjs"
+  }
+}

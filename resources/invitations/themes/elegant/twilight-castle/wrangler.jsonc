@@ -1,0 +1,30 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "rimba-twilight-castle",
+  "main": ".open-next/worker.js",
+  "workers_dev": false,
+  "preview_urls": false,
+  "compatibility_date": "2026-06-25",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "routes": [
+    {
+      "pattern": "twilight-castle.rimba.io",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "INVITATION_API_PATH": "/api/v1/invitations",
+    "NEXT_PUBLIC_THEMES_CDN": "https://assets-themes.rimba.io",
+    // Go API the theme fetches invitation content from when the wildcard
+    // router forwards a request with an x-rimba-slug header.
+    "API_URL": "https://api.rimba.io"
+  }
+}

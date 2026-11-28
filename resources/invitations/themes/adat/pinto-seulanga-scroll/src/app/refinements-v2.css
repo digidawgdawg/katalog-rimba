@@ -1,0 +1,94 @@
+/* Frame and photograph share the source ornament's natural 2:3 geometry. */
+.ps-master{--ps-line:color-mix(in srgb,var(--gold) 38%,var(--bg))}
+.ps-master .ps-portrait-frame{position:absolute;inset:0;isolation:isolate}
+.ps-master .ps-portrait-window{position:absolute;inset:14% 10% 8%;overflow:hidden;background:var(--surface2);z-index:1;mask:url('/assets/renderers/pinto-seulanga-scroll/images/pinto-photo-mask-v2.svg') center/100% 100% no-repeat;-webkit-mask:url('/assets/renderers/pinto-seulanga-scroll/images/pinto-photo-mask-v2.svg') center/100% 100% no-repeat}
+.ps-master .ps-portrait-window>img,.ps-master .ps-portrait-window>.ps-photo-fallback{display:block;width:100%;height:100%;object-fit:cover;object-position:center 32%;border:0;border-radius:0;outline:0;opacity:1}
+.ps-master .ps-portrait-window>.ps-photo-fallback{display:grid;place-items:center}
+.ps-master .ps-portrait-frame>.ps-frame{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;z-index:2}
+.ps-master .ps-cover{padding:48px 30px 58px;background-image:linear-gradient(color-mix(in srgb,var(--bg) 83%,transparent),color-mix(in srgb,var(--bg) 83%,transparent)),url('/assets/renderers/pinto-seulanga-scroll/images/pinto-paper-v1.webp');background-size:auto,500px auto}
+.ps-master .ps-cover::before{background-image:url('/assets/renderers/pinto-seulanga-scroll/images/pinto-scene-v1.webp');background-position:center 68%;opacity:.14;mask-image:linear-gradient(transparent 5%,#000 35%,#000 56%,transparent 100%);z-index:0}
+.ps-master .ps-cover .ps-kicker{font-size:11px;line-height:1.8;letter-spacing:.1em}
+.ps-master .ps-names{flex-direction:row;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 12px;font-size:clamp(34px,10cqw,45px);line-height:1.35;margin:20px 0 17px}
+.ps-master .ps-names em{font-size:.65em}
+.ps-master .ps-date{font-size:14px;line-height:1.8}
+.ps-master .ps-cover-image{flex:none;width:min(74%,250px);height:auto;aspect-ratio:2/3;margin:25px auto 25px}
+.ps-master .ps-person-photo{width:min(88%,275px);height:auto;aspect-ratio:2/3}
+.ps-master .ps-guest{gap:8px}.ps-master .ps-guest small{font-size:12px}.ps-master .ps-guest strong{font-size:18px;line-height:1.6}
+.ps-master .ps-scroll{font-size:12px;line-height:1.8;margin-top:23px}
+.ps-master .ps-cover>.ps-flowers{width:66px;height:auto;max-width:none;aspect-ratio:3/4;top:auto;bottom:22px;opacity:.75;z-index:1;object-fit:contain}
+.ps-master .ps-cover>.ps-flowers-top{left:8px;right:auto;transform:rotate(-12deg)}
+.ps-master .ps-cover>.ps-flowers-bottom{left:auto;right:8px;transform:scaleX(-1) rotate(-12deg)}
+.ps-master .ps-cover[data-has-photo=false]{gap:35px;min-height:100svh;padding-block:90px}
+.ps-master .ps-sheet>.ps-flowers{width:105px;height:auto;aspect-ratio:3/4;right:-30px;bottom:15px;opacity:.27;object-fit:contain}
+.ps-master .ps-sheet>.ps-flowers-top{left:8px;right:auto;top:10px;bottom:auto;width:60px;transform:rotate(-16deg)}
+.ps-master .ps-greeting{padding-top:95px;padding-bottom:68px}
+.ps-master .ps-crest{display:block;width:40px;height:auto;aspect-ratio:3/4;object-fit:contain;pointer-events:none}
+.ps-master .ps-rundown{padding-block:72px}
+.ps-master .ps-rundown>.ps-heading{margin-bottom:35px}
+.ps-master .ps-program-heading{padding-bottom:21px;margin-bottom:27px;border-bottom:1px solid var(--ps-line);text-align:left}
+.ps-master .ps-program-heading h3{font-size:26px;line-height:1.5;margin:0 0 9px;color:var(--accent)}
+.ps-master .ps-program-heading>time{font-size:14px;line-height:1.8;color:var(--textMuted)}
+.ps-master .ps-itinerary+.ps-itinerary{margin-top:34px}
+.ps-master .ps-program-track{position:relative}
+.ps-master .ps-timeline::before,.ps-master .ps-timeline li::before{content:none}
+.ps-master .ps-timeline li{display:grid;grid-template-columns:63px minmax(0,1fr);gap:0 18px;align-items:start;min-height:108px;padding:0 0 29px 29px}
+.ps-master .ps-timeline li:not(:has(time)){grid-template-columns:minmax(0,1fr)}
+.ps-master .ps-timeline time{grid-column:1;grid-row:1;padding:0;text-align:left;font:20px/1.7 var(--font-display);white-space:pre-line;overflow-wrap:anywhere}
+.ps-master .ps-timeline .ps-program-copy{grid-column:2;grid-row:1;padding:3px 0 0;font:16px/1.9 var(--font-body)}
+.ps-master .ps-timeline li:not(:has(time)) .ps-program-copy{grid-column:1}
+.ps-master .ps-program-line{position:absolute;left:4px;top:var(--ps-rail-top,0px);width:2px;height:var(--ps-rail-height,100%);overflow:visible;pointer-events:none}
+.ps-master .ps-program-line path{fill:none;stroke:var(--gold);stroke-width:1;stroke-dasharray:1;stroke-dashoffset:0}
+.ps-master .ps-program-dot{position:absolute;left:1px;top:13px;width:8px;height:8px;border:1px solid var(--gold);border-radius:50%;background:var(--bg);z-index:1}
+.ps-master .ps-program-branch{position:absolute;left:5px;top:17px;width:15px;height:1px;background:var(--ps-line);transform-origin:left center}
+.ps-master [data-ps-rundown=pending] .ps-program-line path{stroke-dashoffset:1}
+.ps-master [data-ps-rundown=pending] :is(.ps-program-dot,.ps-program-branch){opacity:0}
+.ps-master [data-ps-rundown=drawing] .ps-program-line path{animation:ps-ink-draw var(--ps-draw-duration,3000ms) linear both}
+.ps-master [data-ps-rundown=drawing] .ps-program-dot{animation:ps-dot-draw 240ms var(--ps-ease) both;animation-delay:var(--ps-dot-delay,0ms)}
+.ps-master [data-ps-rundown=drawing] .ps-program-branch{animation:ps-branch-draw 360ms var(--ps-ease) both;animation-delay:var(--ps-branch-delay,100ms)}
+.ps-master .ps-dresscode{padding-block:72px}
+.ps-master .ps-dresscode>.ps-heading{margin-bottom:35px}
+.ps-master .ps-attire-note{padding:28px 22px 32px;background:color-mix(in srgb,var(--surface) 76%,transparent);border-block:1px solid var(--ps-line)}
+.ps-master .ps-attire-note>.ps-crest{width:34px;margin:0 auto 25px}
+.ps-master .ps-attire-note h3{font-size:clamp(28px,8.3cqw,36px);line-height:1.5;color:var(--accent);margin:0 0 23px}
+.ps-master .ps-attire-note>p{font-size:16px;line-height:1.9;color:var(--textMuted);white-space:pre-line;overflow-wrap:anywhere}
+.ps-master .ps-attire-palette{margin-top:30px}
+.ps-master .ps-attire-palette>p{font-size:14px;color:var(--textMuted);margin-bottom:25px}
+.ps-master .ps-swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;margin:0;width:100%}
+.ps-master .ps-swatches>button{display:flex;flex-direction:column;align-items:stretch;gap:12px;min-width:0;width:100%;min-height:44px;padding:0;border:0;background:transparent;color:var(--text);text-align:left}
+.ps-master .ps-swatches>button:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 20px)/2)}
+.ps-master .ps-cloth{position:relative;display:block;height:126px;width:100%;overflow:hidden;border:1px solid color-mix(in srgb,var(--textMuted) 35%,var(--ps-cloth));border-radius:2px;background:linear-gradient(110deg,color-mix(in srgb,var(--ps-cloth) 80%,var(--text)),var(--ps-cloth) 26%,color-mix(in srgb,var(--ps-cloth) 78%,var(--surface)) 50%,var(--ps-cloth) 76%,color-mix(in srgb,var(--ps-cloth) 88%,var(--text)));transition:transform 180ms var(--ps-ease)}
+.ps-master .ps-cloth::after{content:"";position:absolute;inset:8px;border:1px dashed color-mix(in srgb,var(--ps-cloth) 50%,var(--surface))}
+.ps-master .ps-cloth>i{position:absolute;left:29%;top:-10%;height:120%;width:1px;background:color-mix(in srgb,var(--surface) 30%,transparent);rotate:8deg}
+.ps-master .ps-cloth>i:nth-child(2){left:71%;rotate:-8deg;background:color-mix(in srgb,var(--text) 9%,transparent)}
+.ps-master .ps-cloth-stitch{position:absolute;bottom:20px;left:0;right:0;height:13px;border-block:1px solid color-mix(in srgb,var(--ps-cloth) 50%,var(--surface));background:repeating-linear-gradient(45deg,transparent 0 7px,color-mix(in srgb,var(--ps-cloth) 50%,var(--surface)) 7px 8px,transparent 8px 15px)}
+.ps-master .ps-swatches small{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;width:100%;font-size:14px;line-height:1.7;color:var(--text)}
+.ps-master .ps-swatches small>svg{width:19px;height:19px;flex:none;margin-top:2px;opacity:0}
+.ps-master .ps-swatches>button[aria-pressed=true] .ps-cloth{outline:2px solid var(--accent);outline-offset:5px}
+.ps-master .ps-swatches>button[aria-pressed=true] small>svg{opacity:1}
+.ps-master .ps-swatches>button:active .ps-cloth{transform:scale(.985)}
+.ps-master .ps-attire-avoid{margin-top:30px;padding-top:23px;border-top:1px solid var(--ps-line);text-align:left}
+.ps-master .ps-attire-avoid h4{margin:0 0 10px;font:500 14px/1.7 var(--font-body);color:var(--accent)}
+.ps-master .ps-attire-avoid p{font-size:15px;line-height:1.9;color:var(--textMuted);white-space:pre-line;overflow-wrap:anywhere}
+.ps-master .ps-dresscode>.ps-feedback{margin-top:20px;min-height:0}.ps-master .ps-dresscode>.ps-feedback:empty{display:none}
+.ps-master .ps-gallery{padding:72px 30px}
+.ps-master .ps-gallery .ps-heading{padding:0;margin-bottom:25px}
+.ps-master .ps-album-seal{width:30px;margin:0 auto 34px}
+.ps-master .ps-album{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px;width:100%;align-items:start}
+.ps-master .ps-album-photo{display:block;position:relative;width:100%;min-width:0;padding:7px;border:1px solid var(--gold);border-radius:48% 48% 3px 3px;background:var(--surface);cursor:zoom-in;transition:transform 180ms var(--ps-ease)}
+.ps-master .ps-album-photo:first-child{grid-column:1/-1;width:88%;max-width:310px;justify-self:center}
+.ps-master .ps-album-photo:not(:first-child):nth-child(2n+1){margin-top:22px}
+.ps-master .ps-album-window{display:block;position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:inherit;background:var(--surface2)}
+.ps-master .ps-album-window img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.ps-master .ps-album-hint{font-size:12px;line-height:1.8;color:var(--textMuted);margin-top:30px}
+.ps-master .ps-album-photo:active{transform:scale(.985)}
+.ps-master .ps-gallery [data-gallery-dialog]{background:color-mix(in srgb,var(--text) 92%,#000)!important;color:var(--surface)!important;border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);border-radius:4px}
+.ps-master [data-gallery-dialog] [data-gallery-controls]{color:var(--surface)!important;font-size:13px}
+.ps-master [data-gallery-dialog] [data-gallery-close]{color:var(--surface);border-color:var(--surface);min-width:44px;min-height:44px}
+.ps-master [data-ps-reveal]:focus-within{opacity:1!important;transform:none!important;transition:none!important}
+.ps-master[data-animation=off] :is(.ps-program-line path,.ps-program-dot,.ps-program-branch){animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+@media(max-width:350px){.ps-master .ps-cover{padding:42px 25px 54px}.ps-master .ps-cover-image{width:78%}.ps-master .ps-names{font-size:34px}.ps-master .ps-cover>.ps-flowers{width:54px;bottom:14px}.ps-master .ps-gallery,.ps-master .ps-dresscode,.ps-master .ps-rundown{padding-inline:24px}.ps-master .ps-cloth{height:110px}.ps-master .ps-timeline li{grid-template-columns:54px minmax(0,1fr);gap:0 14px}.ps-master .ps-timeline .ps-program-copy{font-size:15px}.ps-master .ps-album{gap:24px 14px}.ps-master .ps-album-photo{padding:5px}}
+@media(hover:hover) and (pointer:fine){.ps-master .ps-swatches>button:hover .ps-cloth,.ps-master .ps-album-photo:hover{transform:translateY(-3px)}}
+@keyframes ps-ink-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes ps-dot-draw{from{opacity:0;transform:scale(.25)}to{opacity:1;transform:scale(1)}}
+@keyframes ps-branch-draw{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.ps-master :is(.ps-program-line path,.ps-program-dot,.ps-program-branch){animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}.ps-master .ps-cloth,.ps-master .ps-album-photo{transition:none!important;transform:none!important}}

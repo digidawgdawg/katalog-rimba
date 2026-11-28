@@ -1,0 +1,162 @@
+{
+  "templateId": "sienna-tapestry",
+  "version": "1.0.0",
+  "reference": "elegant 2.jpg",
+  "assets": [
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpg",
+      "bytes": 205922,
+      "sha256": "7368480e317e4b646bbb8fefb59f4db1ae23d9cbdf39ba08f104050be9c87e38",
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      },
+      "transparent": false,
+      "source": "Browser capture of the real Sienna Tapestry cover"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpg",
+      "bytes": 118440,
+      "sha256": "34ffa001fb55a2330a8b0085364f535c510ecc7f4a846ab835b43b7ee94670e8",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of the real Sienna Tapestry cover"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "source": "Existing original Rimba monogram"
+    },
+    {
+      "path": "public/opening.css",
+      "format": "css",
+      "bytes": 2646,
+      "sha256": "8297aac485e048893cd31e18df5d4e94946ecf5843144a2cf8d8d0215abb85ee",
+      "source": "Authored theme-specific cover stylesheet"
+    },
+    {
+      "path": "public/audio/sienna-piano.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba illustrative piano composition"
+    },
+    {
+      "path": "public/images/sienna-damask.webp",
+      "format": "webp",
+      "bytes": 260778,
+      "sha256": "a39b47709c3970304d300e188b4a3436566c471e8cf358258d4e833d2dccabc6",
+      "dimensions": {
+        "width": 1024,
+        "height": 683
+      },
+      "transparent": true,
+      "source": "Original asset generated with the built-in image generation tool",
+      "prompt": "Symmetrical antique flax gold embroidered botanical damask flourish, acanthus and bellflowers, isolated on transparent background, no text."
+    },
+    {
+      "path": "public/images/sienna-embrace.webp",
+      "format": "webp",
+      "bytes": 93394,
+      "sha256": "8c70675057945418e401593aa1afc34c9d9b61c6981422177dd1b38f6d87be72",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original asset generated with the built-in image generation tool",
+      "prompt": "Same couple and wardrobe as the portrait reference, viewed from behind embracing over a sunset mountain valley, portrait 2:3, warm muted film, no text."
+    },
+    {
+      "path": "public/images/sienna-lakeside.webp",
+      "format": "webp",
+      "bytes": 85266,
+      "sha256": "ff1202330a4a6da703cfade804dc80834e219a6f1bcefff6f8fd952df7a369f8",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original asset generated with the built-in image generation tool",
+      "prompt": "Same couple and wardrobe as the portrait reference, full body holding hands by a highland lake, wide 3:2 landscape, warm muted film, no text."
+    },
+    {
+      "path": "public/images/sienna-portrait.webp",
+      "format": "webp",
+      "bytes": 137480,
+      "sha256": "31435f23d25ecaa0c3cff68a4e30cd8a83796ea6983750c0d8d5708934f2cd8e",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original asset generated with the built-in image generation tool",
+      "prompt": "Original photorealistic Indonesian wedding couple by a woodland lake, ivory lace dress and sand linen suit, foreheads almost touching, warm sepia film, portrait 2:3. No text or frames."
+    },
+    {
+      "path": "public/images/sienna-textile.webp",
+      "format": "webp",
+      "bytes": 42524,
+      "sha256": "392e1f77318933a50ae636276f97bf6f80637e190a54c1ec52dc665bac3d275c",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "transparent": false,
+      "source": "Original asset generated with the built-in image generation tool",
+      "prompt": "Seamless espresso brown woven linen, subtle aged flax threads, low contrast flat material scan, no text or ornaments."
+    },
+    {
+      "path": "public/video/sienna-memories.webm",
+      "format": "webm",
+      "bytes": 351110,
+      "sha256": "f92fd87cd5caeb882398410be325084cda1550988a3bd9d70834e6cf7c122b30",
+      "source": "Finite 6-second photo film made from the original Sienna wedding photographs"
+    },
+    {
+      "path": "public/images/sienna-embroidered-corner-v2.webp",
+      "original": "assets/source/sienna-embroidered-corner-v2.png",
+      "format": "webp",
+      "bytes": 139032,
+      "sha256": "10a5d08986d8b64f5c365640e0edecf57588aea13bcf274a7c8b318f72e1d53b",
+      "originalSha256": "c564d83130f1dc59eabfa65b38376063c724283e7d37b77ea7ef2fb1cd72b02b",
+      "dimensions": {
+        "width": 720,
+        "height": 720
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "Create a refined antique embroidery ornament cutout for Sienna Tapestry, a luxury warm brown textile digital wedding invitation. One asymmetrical L-shaped corner flourish of slender curving acanthus leaves, delicate bellflowers, a few tiny ivory five-petal blossoms, embroidered entirely in warm aged flax-gold and ivory silk threads, realistic tactile fine stitched fibers. Flat textile applique photographed straight on with soft even light; muted champagne-gold, cream and taupe; subtle variations in thread, handcraft, no shiny metal or jewelry. Composition: organic growth from lower LEFT corner upward along the left and flowing out to the right across the lower quarter. Central and upper right area completely empty transparent. Airy, much thinner than a picture frame, no solid fabric backing, no full enclosing border. Single complete ornament fully in frame, TRUE TRANSPARENT alpha background, no opaque brown or white background, no text, no initials, no logo, no ribbon bow, no people. It must complement espresso woven linen and existing flax-gold botanical damask, and remain legible at 130px size. Square high resolution PNG."
+    },
+    {
+      "path": "public/images/sienna-embroidered-garland-v2.webp",
+      "original": "assets/source/sienna-embroidered-garland-v2.png",
+      "format": "webp",
+      "bytes": 83868,
+      "sha256": "d7f7dad760a898cace533f602add6c1f3d13c8fe7be4a9eed713edb2c7f5e625",
+      "originalSha256": "6e9513734b5d2b1c533b066261d6e58e1bad529b2bc4bd8f00e341979fff9909",
+      "dimensions": {
+        "width": 1000,
+        "height": 333
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "A single horizontal airy embroidered botanical garland isolated on TRUE transparent alpha background, for an elegant warm sienna brown and flax-gold textile wedding invitation. Fine realistic ivory and soft antique champagne-gold silk thread stitches forming gentle trailing acanthus, tiny bellflowers and one small central five-petal ivory flower; narrow delicate stems with generous open transparent gaps. Flat textile applique, straight-on macro product photograph under soft even light, real tactile fibers, understated hand embroidery, slightly organic asymmetry yet balanced endpoints. Low wide landscape composition about 3:1, complete uncut ends, no fabric sheet behind it, no metallic solid gold or jewel crest, no glossy bevel, no wedding names, lettering, logo, UI, picture frame, people, giant flowers or bouquet. A companion to antique floral damask on dark espresso woven linen, muted gold/taupe/cream colors. Transparent PNG, production ornament intended as a quiet separator below dresscode and between chapters."
+    }
+  ],
+  "visualRevision": 2
+}

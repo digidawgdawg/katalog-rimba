@@ -1,0 +1,144 @@
+{
+  "templateId": "olive-vow-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 113848,
+      "sha256": "1252cab9f97f336e2dbd985142fd6154c069dc226dab8e894a5c1c9266021fad",
+      "source": "Original built-in imagegen asset for Olive Vow",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog photograph, never merged into customer media"
+    },
+    {
+      "path": "public/images/demo-walk.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 123376,
+      "sha256": "8e38ce081096dbf707e364aa762f252349fe9d67060c05f567481b6c04762fa3",
+      "source": "Original built-in imagegen asset for Olive Vow",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog photograph, never merged into customer media"
+    },
+    {
+      "path": "public/images/olive-branch.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 500,
+        "height": 750
+      },
+      "transparent": true,
+      "bytes": 103052,
+      "sha256": "a8ddffccc95423f80dadbc0e0405a8288bc1bc1ec885329f70f1dd725960335a",
+      "source": "Original built-in imagegen asset for Olive Vow",
+      "licenseStatus": "generated",
+      "purpose": "Local theme asset"
+    },
+    {
+      "path": "public/images/paper-grain.svg",
+      "format": "svg",
+      "bytes": 324,
+      "sha256": "c0eb104b183a0b32437a5fe42f039d7b48b62ec00016560029ffcf1f644c9253",
+      "source": "Original Rimba code-native artwork",
+      "licenseStatus": "owned",
+      "purpose": "Local theme asset"
+    },
+    {
+      "path": "public/audio/green-hour.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Original synthesized Rimba phrase",
+      "licenseStatus": "owned",
+      "purpose": "Local theme asset"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "format": "webm",
+      "bytes": 479794,
+      "sha256": "6f68a4ba8b02afa305fa1d55f3b5fcc8dff4b0bb9eb4e2af00b4eb738f7a2576",
+      "source": "Locally encoded film from original Olive Vow demo photos",
+      "licenseStatus": "owned",
+      "purpose": "Local theme asset"
+    },
+    {
+      "path": "src/components/Ornaments.tsx",
+      "format": "tsx",
+      "bytes": 1795,
+      "sha256": "87e946c0d3fae339f984f467fad7dd121f8af99f5db6bf2a64cc2d99b8a5a333",
+      "source": "Original Rimba code-native artwork",
+      "licenseStatus": "owned",
+      "purpose": "Local theme asset"
+    },
+    {
+      "path": "src/app/globals.css",
+      "format": "css",
+      "bytes": 20000,
+      "sha256": "7a77977b707bf398dde96b2ea715ab45000549cd39bbd866b36dec23a2eb490c",
+      "source": "Original Rimba code-native artwork",
+      "licenseStatus": "owned",
+      "purpose": "Local theme asset"
+    },
+    {
+      "path": "public/icon.png",
+      "purpose": "Rimba branding in the Twilight-style closing bar; unchanged original brand asset",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing Rimba icon copied from Twilight Castle",
+      "licenseStatus": "existing-brand-asset"
+    },
+    {
+      "path": "public/images/demo-rings-bouquet.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 900
+      },
+      "transparent": false,
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery; never used as fallback customer media",
+      "bytes": 125296,
+      "sha256": "5627ac7569434680bc8d9202dc4064cf37481f088fee3206a0f540358fa8d9e6"
+    },
+    {
+      "path": "public/images/demo-garden-celebration.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery; never used as fallback customer media",
+      "bytes": 325162,
+      "sha256": "367ccbf7f1cb9df4549479651b9879c4c80c9f0a348c97f23933f5b9d6e8cb22"
+    }
+  ],
+  "platformFonts": [
+    {
+      "url": "/assets/fonts/PlayfairDisplaySC-Regular.ttf",
+      "source": "Existing Rimba platform font; verify accompanying OFL when distributing"
+    },
+    {
+      "url": "/assets/fonts/MazzardM-Regular.otf",
+      "source": "Existing user-provided font; commercial license not independently verified"
+    }
+  ]
+}

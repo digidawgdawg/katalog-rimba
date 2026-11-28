@@ -1,0 +1,2 @@
+import BotanicalSpray from "./BotanicalSpray";
+export default function WishFrame({opacity=.8,outset="2%",zIndex=2}:{opacity?:number;outset?:string;zIndex?:number}) {return <div aria-hidden="true" className="pavilion-wish-frame" style={{inset:`calc(0px - ${outset})`,opacity,zIndex}}><BotanicalSpray compact className="pavilion-wish-top"/><BotanicalSpray compact className="pavilion-wish-bottom"/></div>;}

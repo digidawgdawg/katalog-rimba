@@ -1,0 +1,20 @@
+export type Locale = "id" | "en";
+export type Person = { name: string; fullName: string; parents: string; photo: string; instagram: string };
+export type WeddingEvent = { title: string; day: string; date: string; time: string; venue: string; address: string; mapsUrl: string; startISO: string; endISO: string };
+export type GalleryPhoto = { src: string; alt: string };
+export type InvitationConfig = {
+  schemaVersion: 1; templateId: "modern-editorial-slideshow"; templateVersion: string; locale: Locale;
+  coverTitle: string; greeting: { heading: string; text: string }; closing: { heading: string; text: string; source: string };
+  couple: { bride: Person; groom: Person; hashtag: string; quote: string };
+  weddingDate: string; events: { akad: WeddingEvent; resepsi: WeddingEvent }; gallery: GalleryPhoto[];
+  music: { src: string; file: string; title?: string; artist?: string };
+  loveStory: { chapter: string; year: string; description: string; image: string }[];
+  dressCode: { theme: string; description: string; colors: { hex: string; name: string }[]; avoid: string[] };
+  bankAccounts: { bank: string; name: string; number: string }[];
+  rundown: { akad: { time: string; title: string }[]; resepsi: { time: string; title: string }[] };
+  turutMengundang: { name: string; note: string }[];
+  sections: { order: string[]; enabled: Record<string, boolean> }; rsvp: { slug: string } | null;
+  theme?: { colors: Record<string, string>; typography: Record<string, string> };
+};
+export type RendererMode = "catalog" | "private" | "public";
+export type ResponseData = { name: string; attendance: "yes" | "no"; guests: number; message: string };

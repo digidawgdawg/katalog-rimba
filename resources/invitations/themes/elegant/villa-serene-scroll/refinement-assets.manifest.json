@@ -1,0 +1,58 @@
+{
+  "templateId": "villa-serene-scroll",
+  "version": "2.0.0",
+  "direction": "Italian lakeside villa stationery, warm limestone, muted olive and champagne silk. Individually generated transparent ornaments for Warisan.",
+  "assets": [
+    {
+      "key": "olive",
+      "path": "public/images/villa-olive-v2.webp",
+      "original": "assets/generated/villa-olive-v2.png",
+      "width": 480,
+      "height": 733,
+      "alpha": true,
+      "bytes": 78100,
+      "sha256": "09ca880b479954176ae834dc85c408e9c253c737ebab19f342ac0fda03812a54",
+      "originalSha256": "978dde0c18f3b94215106905c981c5d409d5fbb834946922026d7e3bd91e8ca9",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "prompt": "Use case: illustration-story. Asset type: ONE isolated transparent botanical ornament for Villa Serene, a premium Italian lakeside villa wedding invitation. A single elegant airy OLIVE BRANCH with long slender curved woody stem, fine grey-green and muted sage leaves, a few tiny deep olive fruits, natural asymmetrical growth. Tall gently curving diagonal composition, entire branch and all leaf tips visible, generous transparent padding. Refined botanical watercolour with realistic detailed veins, soft silvery leaf undersides, restrained painterly edges, warm daylight, understated luxury Italian wedding stationery. Very muted sage, grey olive and pale warm taupe only. True transparent alpha background all around the branch and in all gaps; no paper or white rectangle, no opaque haze, no cast shadow, no pot, no flowers, no extra branches, no text, no logo, no frame or border. One separately usable slim sprig, suitable for a slow gentle sway at an ivory page edge. Match warm limestone architecture, Lake Como villa photography and champagne silk.",
+        "source": "exec-ef60d13f-b61f-4ceb-bcff-8fded3148011.png"
+      }
+    },
+    {
+      "key": "ribbon",
+      "path": "public/images/villa-ribbon-v2.webp",
+      "original": "assets/generated/villa-ribbon-v2.png",
+      "width": 280,
+      "height": 500,
+      "alpha": true,
+      "bytes": 28562,
+      "sha256": "be5092fca36e6dc63ea69e90fc1e4d1a25acac3d29a3afd3c5616f3a0311a117",
+      "originalSha256": "84fc2438c0f46acd7cff6cd873944e53afb9c28dd700fe774247348d04b95a86",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "prompt": "Use case: stylized-concept. Asset type: ONE isolated transparent silk ribbon asset for Villa Serene, an elegant Italian lakeside wedding invitation. A beautifully tied narrow CHAMPAGNE-IVORY SILK BOW, two relaxed asymmetrical loops with two long thin flowing tails, subtle natural folds and realistic fine woven silk texture. Slim airy proportions, graceful understated couture detail. Warm ivory, pale champagne and muted taupe shadows only, no yellow gold. Gentle soft natural studio daylight. Entire bow and all tail tips visible with ample transparent padding, tall composition. Actual transparent alpha background all around and between the loops and tails, clean cutout silhouette, absolutely no glow, no blurry haze, no cast shadow, no paper or solid backdrop, no flowers or leaves, no objects, no person, no printed words, no emblem or logo, no border. One individual ribbon only, to decorate an attire note on warm ivory paper.",
+        "source": "exec-836bdb03-60c8-494d-81b2-3e46a99f4105.png"
+      }
+    },
+    {
+      "key": "villa",
+      "path": "public/images/villa-villa-v2.webp",
+      "original": "assets/generated/villa-villa-v2.png",
+      "width": 640,
+      "height": 453,
+      "alpha": true,
+      "bytes": 114366,
+      "sha256": "96ae2c7f274a94ab8b14e9ca21dc3054b02fbdc50ec32ef6572193127d2c3f2c",
+      "originalSha256": "5ab8264aff69995eed4e2d40b06cef750a867435d8cc4de54aa41b5984f20d98",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "prompt": "Use case: illustration-story. Asset type: ONE transparent architectural cameo for Villa Serene, an elegant Italian lakeside villa wedding invitation. A fictional historic Italian lakeside VILLA in a refined hand-painted architectural watercolour, front three-quarter view. Pale warm limestone facade, three stories, slender shuttered windows, a small portico, soft terracotta roof, one slim Italian cypress tree on each side, a little stone terrace grounding the building. Entire modest villa and both tree tips visible, balanced wide compact composition with generous transparent margins. Fine nuanced watercolour brushwork and restrained thin pencil detail, warm ivory and champagne masonry, muted grey-sage shutters and cypress, soft intimate daylight. Airy classic wedding stationery illustration matching warm Lake Como-style terrace photography. No sky, water, scenery, horizon or rectangular vignette. True transparent alpha outside the precisely isolated building, trees and small terrace; no paper rectangle, no white or colored background, no soft glow or opaque haze, no cast shadow, no flowers, no people, no text, no lettering or label, no logo, no frame, no border. This is decorative fictional architecture, not a named real venue.",
+        "source": "exec-53611607-59cf-45f5-be8c-a95b9d10fa5d.png"
+      }
+    }
+  ]
+}

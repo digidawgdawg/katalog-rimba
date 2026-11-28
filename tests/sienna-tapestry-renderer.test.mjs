@@ -1,0 +1,241 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { createRequire } from 'node:module';
+import { observeSectionMotion } from '../resources/invitations/themes/elegant/sienna-tapestry/src/lib/section-motion.mjs';
+import { appearanceVariables, calendarUrl, visibleSections, readingProgress, activeSection, sectionFromHash, agendaItems, countdown, formatDate, instagramUrl, safeUrl } from '../resources/invitations/themes/elegant/sienna-tapestry/src/lib/presentation.mjs';
+
+const root = path.resolve(import.meta.dirname, '..');
+const source = path.join(root, 'resources/invitations/themes/elegant/sienna-tapestry');
+const runtime = createRequire(path.join(root, 'resources/js/build/package.json'));
+const ts = runtime('typescript'), React = runtime('react');
+const { renderToStaticMarkup } = runtime('react-dom/server');
+const example = () => JSON.parse(fs.readFileSync(path.join(source, 'invitation.config.json'), 'utf8'));
+
+function modules(overrides = {}, globals = {}) {
+  const cache = new Map();
+  function load(file) {
+    if (file.endsWith('.json')) return JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (cache.has(file)) return cache.get(file).exports;
+    const module = { exports: {} }; cache.set(file, module);
+    const result = ts.transpileModule(fs.readFileSync(file, 'utf8'), { fileName: file.replace(/\.mjs$/, '.ts'), compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, esModuleInterop: true } });
+    function require(name) {
+      if (name in overrides) return overrides[name];
+      if (name.startsWith('.')) {
+        const base = path.resolve(path.dirname(file), name);
+        const target = [base, base + '.ts', base + '.tsx', base + '.mjs', base + '.json'].find(candidate => fs.existsSync(candidate) && fs.statSync(candidate).isFile());
+        if (!target) throw Error('Missing module: ' + name);
+        return load(target);
+      }
+      return runtime(name);
+    }
+    vm.runInNewContext(result.outputText, { module, exports: module.exports, require, URL, URLSearchParams, Intl, console, process: { env: { RIMBA_BUNDLED_RENDERER: '1' } }, ...globals }, { filename: file });
+    return module.exports;
+  }
+  return { load, component: file => load(path.join(source, 'src', file)).default };
+}
+function find(tree, match) {
+  if (!tree || typeof tree !== 'object') return null;
+  if (match(tree)) return tree;
+  return React.Children.toArray(tree.props?.children).map(child => find(child, match)).find(Boolean);
+}
+
+test('the tapestry master includes every Warisan section and a real wedding calendar',()=>{
+  const config=example(),Master=modules().component('components/MasterInvitation.tsx');
+  const html=renderToStaticMarkup(React.createElement(Master,{config,mode:'catalog',guest:'Keluarga Tercinta',videoUrl:config.demoVideo,submitResponse:async()=>{}}));
+  for(const id of config.sections.order)assert.ok(html.includes(`data-sienna-section="${id}"`),id);
+  for(const text of ['Agustus 2027','is-wedding-day">8<','Keluarga Tercinta','st-preview-palette','st-preview-font','BANK DEMO','data-invitation-gallery'])assert.ok(html.includes(text),text);
+  assert.match(html,/<footer class="st-brand-footer"><span class="st-rimba-mark" role="img" aria-label="Rimba Digital"[^>]*><\/span><\/footer>/);
+  assert.doesNotMatch(html,/Dibuat oleh|Made by|\/assets\/logo\.png/);
+  assert.match(html,/icon\.png/);
+  assert.equal((html.match(/<h1[ >]/g)||[]).length,1);
+  assert.doesNotMatch(html,/<nav\b|rimba-slideshow|master-navigation|st-scroll-cue/);
+});
+
+test('customer guest guidance and RSVP dates render safely and disappear when empty',()=>{
+  const config=example(),Master=modules().component('components/MasterInvitation.tsx');
+  config.guestInfo={transport:'Our shuttle <east>',accommodation:'Our family stay',note:'Please wear comfortable shoes'};
+  config.rsvpDeadline='2027-07-20';
+  let html=renderToStaticMarkup(React.createElement(Master,{config,mode:'public',guest:'Sahabat',submitResponse:async()=>{}}));
+  for(const text of ['Our shuttle &lt;east&gt;','Our family stay','Please wear comfortable shoes','20 Juli 2027'])assert.ok(html.includes(text),text);
+  config.guestInfo={transport:'',accommodation:'',note:''};config.rsvpDeadline='';
+  html=renderToStaticMarkup(React.createElement(Master,{config,mode:'public',guest:'Sahabat',submitResponse:async()=>{}}));
+  assert.doesNotMatch(html,/data-sienna-section="guestinfo"|Mohon konfirmasi sebelum/);
+});
+
+test('package rights exclude video, story, schedule and shipping without adding demo content',()=>{
+  const config=example(),manifest=JSON.parse(fs.readFileSync(path.join(source,'template.manifest.json')));
+  config.entitlements={...config.entitlements,story:false,video:false,customStyle:false,shipping:false};config.bankAccounts=[];
+  const ids=visibleSections(manifest,config,config.demoVideo);
+  for(const id of ['lovestory','resepsi','dresscode','video','extras','gift'])assert.ok(!ids.includes(id),id);
+  const publicConfig={...config,gallery:[],sectionPhotos:{},couple:{...config.couple,bride:{...config.couple.bride,photo:''},groom:{...config.couple.groom,photo:''}}};
+  const Master=modules().component('components/MasterInvitation.tsx');
+  const html=renderToStaticMarkup(React.createElement(Master,{config:publicConfig,mode:'public',guest:'Sahabat',submitResponse:async()=>{}}));
+  assert.doesNotMatch(html,/sienna-portrait\.webp|sienna-embrace\.webp|sienna-lakeside\.webp/);
+  assert.match(html,/st-hero-empty/);assert.match(html,/data-animation="on"/,'lower packages retain section entrances');
+});
+
+test('an unlimited album renders every customer photo and keeps semantic lightbox triggers',()=>{
+  const config=example();config.gallery=Array.from({length:37},(_,i)=>({src:`/storage/our-${i}.webp`,alt:`Kenangan ${i}`}));config.sectionPhotos={};
+  const Master=modules().component('components/MasterInvitation.tsx');
+  const html=renderToStaticMarkup(React.createElement(Master,{config,mode:'public',guest:'Sahabat',videoUrl:config.demoVideo,submitResponse:async()=>{}}));
+  for(const photo of config.gallery)assert.ok(html.includes(photo.src));
+  assert.equal((html.match(/aria-label="Perbesar foto/g)||[]).length,37);
+});
+
+test('customer section photographs stay local to the hero, location and RSVP artwork',()=>{
+  const config=example();config.sectionPhotos={cover:[{src:'/storage/our-cover.webp',alt:'Cover'}],location:[{src:'/storage/our-venue.webp',alt:'Venue'}],rsvp:[{src:'/storage/our-rsvp.webp',alt:'RSVP'}]};
+  const Master=modules().component('components/MasterInvitation.tsx');
+  const html=renderToStaticMarkup(React.createElement(Master,{config,mode:'public',guest:'Sahabat',submitResponse:async()=>{}}));
+  for(const src of ['/storage/our-cover.webp','/storage/our-venue.webp','/storage/our-rsvp.webp'])assert.ok(html.includes(src),src);
+  assert.equal(config.gallery[0].src,'/assets/renderers/sienna-tapestry/images/sienna-portrait.webp');
+});
+
+test('English, private previews and escaped customer strings use the same template',()=>{
+  const config=example();config.locale='en';config.couple.bride.name='<script>unsafe</script>';
+  const Master=modules().component('components/MasterInvitation.tsx');
+  const html=renderToStaticMarkup(React.createElement(Master,{config,mode:'private',guest:'Guest <One>',videoUrl:config.demoVideo,submitResponse:async()=>{}}));
+  assert.match(html,/lang="en"/);assert.match(html,/Two hearts, one story/);assert.match(html,/Guest &lt;One&gt;/);
+  assert.doesNotMatch(html,/<script>unsafe/);assert.match(html,/data-animation="on"/);assert.doesNotMatch(html,/st-preview-palette/);
+  assert.match(html,/<button class="st-button" type="submit" disabled=""/);
+});
+
+test('the boundary validates this template and rejects another template, malformed rights and photos',()=>{
+  const validate=modules().load(path.join(source,'src/lib/validate-config.ts')).isInvitationConfig;
+  assert.equal(validate(example()),true);
+  for(const mutate of [c=>c.templateId='ivory-bloom-scroll',c=>c.gallery=[{src:42,alt:'Bad'}],c=>c.entitlements.customStyle='yes']){const c=example();mutate(c);assert.equal(validate(c),false);}
+});
+
+test('calendar math handles leap days and date failures without showing NaN or Infinity',()=>{
+  const config=example(),Master=modules().component('components/MasterInvitation.tsx');
+  for(const date of ['2028-02-29T12:00:00+07:00','invalid']){config.weddingDate=date;const html=renderToStaticMarkup(React.createElement(Master,{config,mode:'private',guest:'Sahabat',submitResponse:async()=>{}}));assert.doesNotMatch(html,/NaN|Infinity/);if(date.startsWith('2028'))assert.match(html,/is-wedding-day">29</);}
+});
+
+function motionHarness({enabled=true,reduced=false,supported=true,opened=true,mutation=true}={}){
+  const listeners=new Map(),frames=new Map(),observers=[],mutations=[],nodes=new Map();let sequence=0,modal=false;
+  const media={matches:reduced,addEventListener:(name,callback)=>listeners.set('media:'+name,callback),removeEventListener:name=>listeners.delete('media:'+name)};
+  const view={matchMedia:()=>media,requestAnimationFrame:callback=>{const id=++sequence;frames.set(id,callback);return id;},cancelAnimationFrame:id=>frames.delete(id)};
+  if(supported)view.IntersectionObserver=class{
+    constructor(callback,options){this.callback=callback;this.options=options;this.observed=new Set();observers.push(this);}
+    observe(node){this.observed.add(node);}unobserve(node){this.observed.delete(node);}disconnect(){this.observed.clear();}
+  };
+  if(mutation)view.MutationObserver=class{
+    constructor(callback){this.callback=callback;mutations.push(this);}observe(){}disconnect(){this.disconnected=true;}
+  };
+  const doc={defaultView:view,documentElement:{dataset:{rimbaOpening:opened?'open':'closed'}},hidden:false,addEventListener:(name,callback)=>listeners.set(name,callback),removeEventListener:name=>listeners.delete(name)};
+  const pane={dataset:{},ownerDocument:doc,getBoundingClientRect:()=>({top:0,bottom:800,left:0,right:390,height:800,width:390}),
+    addEventListener:(name,callback)=>listeners.set(name,callback),removeEventListener:name=>listeners.delete(name),
+    querySelector:()=>modal?{}:null,
+    querySelectorAll(selector){
+      const node={dataset:{},rect:{top:100,bottom:220,left:30,right:360,width:330,height:120},style:{setProperty(){},removeProperty(){}},closest:()=>null,contains:()=>false,getBoundingClientRect(){return this.rect;},
+        removeAttribute(name){delete this.dataset[name==='data-reveal'?'reveal':'siennaMotion'];}};
+      nodes.set(selector,node);return[node];
+    }};
+  const cleanup=observeSectionMotion(pane,{enabled});
+  const flush=()=>{for(let pass=0;pass<2;pass++){const pending=[...frames.values()];frames.clear();pending.forEach(callback=>callback());}};
+  return{pane,doc,view,nodes,media,observers,listeners,mutations,frames,cleanup,flush,modal(value){modal=value;mutations.forEach(item=>{if(!item.disconnected)item.callback();});}};
+}
+
+test('motion observes individual compositions once in the reader without animating whole story or form containers',()=>{
+  const app=motionHarness(),observer=app.observers[0],targets=[...app.nodes.values()];
+  assert.equal(observer.options.root,app.pane);
+  assert.ok(new Set(targets.map(node=>node.dataset.siennaMotion)).size>=6);
+  for(const selector of app.nodes.keys())for(const leaf of selector.split(','))assert.doesNotMatch(leaf.trim(),/\b(?:article|form|fieldset|video|footer|button|\.st-event|\.st-hero-copy|\.st-swatches)$/);
+  observer.callback([{target:targets[0],isIntersecting:false}]);
+  assert.equal(targets[0].dataset.reveal,'pending');
+  observer.callback([{target:targets[0],isIntersecting:true}]);app.flush();
+  assert.equal(targets[0].dataset.reveal,'shown');assert.equal(observer.observed.has(targets[0]),false);
+  app.cleanup();assert.equal(observer.observed.size,0);assert.equal(app.listeners.size,0);assert.equal(app.frames.size,0);
+  for(const node of targets)assert.deepEqual(node.dataset,{});
+});
+
+test('opening does not consume or replay entrances and live reduced motion releases pending content',()=>{
+  const app=motionHarness({opened:false}),node=[...app.nodes.values()][0];
+  app.observers[0].callback([{target:node,isIntersecting:true}]);app.flush();
+  assert.equal(node.dataset.reveal,'pending');assert.equal(app.frames.size,0);
+  app.doc.documentElement.dataset.rimbaOpening='open';app.listeners.get('invitation-open')();app.flush();
+  assert.equal(node.dataset.reveal,'shown');assert.equal(app.observers.length,1);
+  app.listeners.get('invitation-open')();app.flush();assert.equal(node.dataset.reveal,'shown');assert.equal(app.observers.length,1);
+  app.media.matches=true;app.listeners.get('media:change')();
+  assert.equal(node.dataset.reveal,undefined);assert.equal(app.observers[0].observed.size,0);assert.equal(app.frames.size,0);
+  app.media.matches=false;app.listeners.get('media:change')();assert.equal(node.dataset.reveal,'instant');
+  app.cleanup();
+});
+
+test('disabled motion, device preferences and missing observers leave content readable immediately',()=>{
+  for(const options of [{enabled:false},{reduced:true},{supported:false},{mutation:false}]){
+    const app=motionHarness(options);assert.equal(app.observers.length,0);assert.equal(app.frames.size,0);
+    for(const node of app.nodes.values())assert.equal(node.dataset.reveal,undefined);
+    app.cleanup();
+  }
+});
+
+test('hidden tabs, lightboxes and video defer entrances and stale offscreen callbacks never consume them',()=>{
+  const app=motionHarness(),node=[...app.nodes.values()][0];
+  node.rect={...node.rect,top:1000,bottom:1120};app.flush();
+  app.observers[0].callback([{target:node,isIntersecting:true}]);app.flush();assert.equal(node.dataset.reveal,'pending');
+  node.rect={...node.rect,top:100,bottom:220};
+  app.doc.hidden=true;app.listeners.get('visibilitychange')();app.observers[0].callback([{target:node,isIntersecting:true}]);app.flush();assert.equal(node.dataset.reveal,'pending');
+  app.doc.hidden=false;app.listeners.get('visibilitychange')();app.modal(true);app.flush();assert.equal(node.dataset.reveal,'pending');
+  app.modal(false);app.listeners.get('invitation-video-play')();app.flush();assert.equal(node.dataset.reveal,'pending');
+  app.listeners.get('invitation-video-stop')();app.flush();assert.equal(node.dataset.reveal,'shown');
+  app.cleanup();app.observers[0].callback([{target:node,isIntersecting:true}]);app.flush();assert.equal(node.dataset.reveal,undefined);assert.equal(app.frames.size,0);
+});
+
+test('keyboard focus shows photo leaves immediately without moving their button or dialog ancestors',()=>{
+  const app=motionHarness(),node=[...app.nodes.values()][0],button={contains:target=>target===node};
+  app.pane.contains=()=>true;app.listeners.get('focusin')({target:app.pane});assert.equal(node.dataset.reveal,'pending','focusing the reader must not finish every future entrance');
+  app.listeners.get('focusin')({target:button});assert.equal(node.dataset.reveal,'instant');assert.equal(app.observers[0].observed.has(node),false);
+  app.flush();assert.equal(node.dataset.reveal,'instant');app.cleanup();
+});
+
+test('Sienna fabric samples keep all edited colours, reject CSS URLs and expose a readable label when unavailable',()=>{
+  const config=example(),Dress=modules().component('components/sections/DressCodeSection.tsx');
+  config.dressCode={theme:'Linen <Pilihan>',description:'Busana nyaman untuk keluarga',colors:[{name:'Cokelat',hex:'#632'},{name:'Gading',hex:'#F5EAD6'},{name:'Referensi belum ada',hex:'url(https://evil.example/test)'},...Array.from({length:8},(_,index)=>({name:'Warna '+index,hex:'#A58D6F'}))],avoid:['Putih penuh']};
+  const html=renderToStaticMarkup(React.createElement(Dress,{config,locale:'id'}));
+  assert.equal((html.match(/class="st-fabric"/g)||[]).length,11);assert.equal((html.match(/type="button"/g)||[]).length,10);
+  assert.match(html,/--st-swatch:#632/);assert.match(html,/--st-swatch:#F5EAD6/);assert.match(html,/Linen &lt;Pilihan&gt;/);
+  assert.match(html,/Referensi warna belum tersedia/);assert.match(html,/Mohon hindari/);assert.match(html,/Putih penuh/);
+  assert.doesNotMatch(html,/evil.example|url\(|src=""/);
+  const css=fs.readFileSync(path.join(source,'src/app/globals.css'),'utf8');assert.match(css,/background-color:var\(--st-swatch,/);
+  config.dressCode={theme:'',description:'',colors:[],avoid:[]};
+  const empty=renderToStaticMarkup(React.createElement(Dress,{config,locale:'en'}));assert.doesNotMatch(empty,/class="st-swatches"|st-dress-avoid|<h3|<p/);
+});
+
+test('a selected fabric colour has one pressed state and changing the editor palette clears stale feedback',()=>{
+  const state=[];let cursor=0;
+  const react={...React,useState:initial=>{const index=cursor++;if(!(index in state))state[index]=initial;return[state[index],value=>{state[index]=value;}];}};
+  const Dress=modules({react}).component('components/sections/DressCodeSection.tsx'),config=example();
+  config.dressCode.colors=[{name:'Sand',hex:'#a89'},{name:'Sand',hex:'#a89'}];
+  const render=()=>{cursor=0;return Dress({config,locale:'en'});};
+  let tree=render();find(tree,node=>node.type==='button').props.onClick();tree=render();
+  const html=renderToStaticMarkup(tree);assert.equal((html.match(/aria-pressed="true"/g)||[]).length,1);assert.match(html,/Selected color: Sand/);
+  config.dressCode.colors=[];tree=render();assert.doesNotMatch(renderToStaticMarkup(tree),/Selected color|st-swatches/);
+});
+
+test('new embroidery assets preserve alpha, original sources and checksums and are used in the real template',async()=>{
+  const sharp=runtime('sharp'),{createHash}=await import('node:crypto');
+  const assetManifest=JSON.parse(fs.readFileSync(path.join(source,'assets.manifest.json'),'utf8'));
+  const Master=modules().component('components/MasterInvitation.tsx'),config=example();
+  const html=renderToStaticMarkup(React.createElement(Master,{config,mode:'catalog',guest:'Tamu',submitResponse:async()=>{}}));
+  for(const name of ['sienna-embroidered-corner-v2','sienna-embroidered-garland-v2']){
+    assert.ok(html.includes(name+'.webp'));const entry=assetManifest.assets.find(asset=>asset.path==='public/images/'+name+'.webp');assert.ok(entry);
+    const file=path.join(source,entry.path),metadata=await sharp(file).metadata(),stats=await sharp(file).stats();
+    assert.equal(metadata.hasAlpha,true);assert.equal(stats.channels[3].min,0);
+    assert.equal(createHash('sha256').update(fs.readFileSync(file)).digest('hex'),entry.sha256);assert.ok(entry.bytes<200000);
+    assert.ok(fs.existsSync(path.join(source,entry.original)));assert.ok(entry.prompt.length>200);
+  }
+});
+
+test('foreground video always releases section motion on pause, completion, error, replacement and unmount',()=>{
+  const effects=[],events=[],listeners=new Map(),video={pause(){}};
+  const react={...React,useRef:()=>({current:video}),useState:initial=>[initial,()=>{}],useEffect:callback=>effects.push(callback)};
+  const Video=modules({react},{document:{hidden:false,dispatchEvent:event=>events.push(event.type),addEventListener:(key,callback)=>listeners.set(key,callback),removeEventListener:key=>listeners.delete(key)},CustomEvent:class{constructor(type){this.type=type}}}).component('components/sections/VideoSection.tsx');
+  const tree=Video({src:'/customer/video.webm',locale:'id',mode:'public'}),player=find(tree,node=>node.props?.controls&&node.props?.src);
+  player.props.onPlay();assert.deepEqual(events,['invitation-video-play']);
+  for(const handler of ['onPause','onEnded','onEmptied','onError']){player.props[handler]();assert.equal(events.at(-1),'invitation-video-stop');}
+  const cleanup=effects[0]();assert.equal(listeners.size,1);cleanup();assert.equal(listeners.size,0);assert.equal(events.at(-1),'invitation-video-stop');
+});
+

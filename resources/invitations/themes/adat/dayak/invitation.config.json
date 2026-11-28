@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "templateId": "dayak",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Bersama keluarga tercinta",
+    "text": "Dengan penuh hormat dan sukacita, kami mengundang Bapak, Ibu, Saudara dan Saudari untuk hadir serta menjadi bagian dari hari bahagia kami."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa",
+    "text": "Terima kasih atas doa, kasih, dan kehadiran Anda. Bersama keluarga, kami menantikan hangatnya perayaan ini.",
+    "source": "#AndraMishelMenikah"
+  },
+  "couple": {
+    "groom": {
+      "name": "Andra",
+      "fullName": "Andra Pradipta",
+      "parents": "Putra Bapak Arman Pradipta & Ibu Nirmala",
+      "photo": "/assets/renderers/dayak/images/demo-groom.webp",
+      "instagram": ""
+    },
+    "bride": {
+      "name": "Mishel",
+      "fullName": "Mishel Anindita",
+      "parents": "Putri Bapak Surya Anindita & Ibu Larasati",
+      "photo": "/assets/renderers/dayak/images/demo-bride.webp",
+      "instagram": ""
+    },
+    "hashtag": "#AndraMishelMenikah",
+    "quote": "\"Dari dua cerita yang berbeda, kami memilih untuk pulang ke rumah yang sama.\""
+  },
+  "events": {
+    "akad": {
+      "title": "Upacara Pernikahan",
+      "day": "Rabu",
+      "date": "07 Juli 2027",
+      "time": "09.00 - 10.30 WIB",
+      "venue": "Balai Pertemuan Keluarga",
+      "address": "Palangka Raya, Kalimantan Tengah",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palangka+Raya",
+      "embedUrl": "https://maps.google.com/maps?q=-7.8101,110.3592&z=16&output=embed",
+      "startISO": "2027-07-07T09:00:00+07:00",
+      "endISO": "2027-07-07T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Keluarga",
+      "day": "Rabu",
+      "date": "07 Juli 2027",
+      "time": "11.30 - 15.00 WIB",
+      "venue": "Balai Pertemuan Keluarga",
+      "address": "Palangka Raya, Kalimantan Tengah",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palangka+Raya",
+      "embedUrl": "https://maps.google.com/maps?q=-7.7372,110.4115&z=16&output=embed",
+      "startISO": "2027-07-07T11:30:00+07:00",
+      "endISO": "2027-07-07T15:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-07-07T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/dayak/images/demo-couple.webp",
+      "alt": "Ilustrasi pasangan di hari bahagia"
+    },
+    {
+      "src": "/assets/renderers/dayak/images/demo-walk.webp",
+      "alt": "Ilustrasi perjalanan bersama"
+    },
+    {
+      "src": "/assets/renderers/dayak/images/demo-rings-bouquet.webp",
+      "alt": "Ilustrasi cincin dan buket pernikahan"
+    },
+    {
+      "src": "/assets/renderers/dayak/images/demo-garden-celebration.webp",
+      "alt": "Ilustrasi taman perayaan"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/dayak/audio/dayak-instrumental.wav",
+    "file": "",
+    "title": "Instrumental Perayaan",
+    "artist": "Musik ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan Pertama",
+      "year": "2021",
+      "description": "Kami bertemu di sebuah acara komunitas fotografi di Yogyakarta. Obrolan singkat tentang cahaya senja ternyata jadi awal segalanya.",
+      "image": "/assets/renderers/dayak/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Tumbuh Bersama",
+      "year": "2023",
+      "description": "Dari teman berbagi cerita menjadi rumah untuk pulang. Kami belajar saling mengerti di setiap musim yang berganti.",
+      "image": "/assets/renderers/dayak/images/demo-walk.webp"
+    },
+    {
+      "chapter": "Lamaran",
+      "year": "2026",
+      "description": "Di taman tempat kami pertama berjalan berdua, Andra berlutut dan Mishel menjawab dengan air mata bahagia.",
+      "image": "/assets/renderers/dayak/images/demo-garden-celebration.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Adat dan formal",
+    "description": "Kenakan busana terbaik yang nyaman. Nuansa maroon, ivory, emas, dan warna kayu akan melengkapi suasana perayaan.",
+    "colors": [
+      {
+        "hex": "#8C2F28",
+        "name": "Maroon"
+      },
+      {
+        "hex": "#F7F0E4",
+        "name": "Ivory"
+      },
+      {
+        "hex": "#A77D3D",
+        "name": "Emas"
+      },
+      {
+        "hex": "#35221B",
+        "name": "Kayu gelap"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan tamu & keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Upacara pernikahan"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan restu keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11.30",
+        "title": "Pembukaan resepsi"
+      },
+      {
+        "time": "12.00",
+        "title": "Penyambutan kedua mempelai"
+      },
+      {
+        "time": "13.00",
+        "title": "Ramah tamah & santap siang"
+      },
+      {
+        "time": "14.30",
+        "title": "Sesi foto bersama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Kel. Besar Pradipta",
+      "note": "Yogyakarta"
+    },
+    {
+      "name": "Kel. Besar Anindita",
+      "note": "Sleman"
+    },
+    {
+      "name": "Ir. Bambang Wicaksono & Keluarga",
+      "note": "Rekan Bapak Arman"
+    },
+    {
+      "name": "dr. Ratna Kusuma & Keluarga",
+      "note": "Sahabat keluarga"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "rundown",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F7F0E4",
+      "surface": "#FFFAF0",
+      "surface2": "#DFCFB7",
+      "text": "#30221C",
+      "textMuted": "#69574A",
+      "accent": "#8C2F28",
+      "gold": "#A77D3D",
+      "goldDim": "#CCAE78",
+      "wood": "#35221B"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "KELUARGA DEMO",
+    "address": "Alamat ilustrasi. Jangan mengirimkan hadiah ke alamat ini.",
+    "notes": "Silakan hubungi pasangan untuk alamat sebenarnya."
+  },
+  "demoVideo": "/assets/renderers/dayak/video/dayak-memories.webm"
+}

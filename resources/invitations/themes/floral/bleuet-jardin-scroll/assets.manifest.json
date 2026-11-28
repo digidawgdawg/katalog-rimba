@@ -1,0 +1,234 @@
+{
+  "templateId": "bleuet-jardin-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/bleuet-canopy-v1.webp",
+      "sourcePath": "assets/generated/bleuet-canopy-v1.png",
+      "dimensions": {
+        "width": 1200,
+        "height": 900
+      },
+      "transparent": true,
+      "bytes": 418996,
+      "sha256": "0ac3b898811ea6e4263dbf5728f38b2947ad368ee9e947cc18cbec4e298061e8",
+      "sourceSha256": "3dfd4ead8708b07d5d85c17adc8fb5daa1ffd688d8acd8dd0a6be15965bd464e",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original botanical watercolor production cutout for a refined blue-and-white winter wedding invitation. A luxuriant asymmetrical floral canopy along the TOP EDGE only, cascading in tapered airy stems downward at both sides. Powder-blue roses, periwinkle-blue dahlia and hydrangea, cream-white anemone and white roses, sage eucalyptus leaves, slender evergreen pine needles, tiny dark blue berries, a few discreet small brown pinecones. Dense flowers at the very top, loose elegant foliage below, center lower half entirely empty and transparent for readable invitation names. Horizontal 4:3 composition, all tips fully visible, realistic fine hand-painted watercolor stationery aesthetic, transparent background with true alpha, no lettering, no card, no border, no vase, no logo."
+    },
+    {
+      "path": "public/images/bleuet-swag-v1.webp",
+      "sourcePath": "assets/generated/bleuet-swag-v1.png",
+      "dimensions": {
+        "width": 1100,
+        "height": 550
+      },
+      "transparent": true,
+      "bytes": 162156,
+      "sha256": "a2009ef69cc707d1996494d076972fa57aef93d6f09d8bb8920ac71ffc075866",
+      "sourceSha256": "7ec0aba5de3d9732e9454ce74ca0eac28a121012cc5d14cf8e957874a9e0f397",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original watercolor floral horizontal swag cutout for blue and ivory wedding stationery. A small central powder-blue rose with tiny cream blossoms and dark blue berries, long finely painted silver-sage eucalyptus and evergreen pine branches extending gracefully left and right, one discreet pinecone each side. Airy elongated balanced silhouette, greenery never looks plastic, subtle watercolor paper grain inside leaves. Transparent outside the botanical arrangement, genuine alpha, no background, no lettering, no vase, no frame. Wide 2:1 production decoration, entire asset visible with breathing room."
+    },
+    {
+      "path": "public/images/bleuet-paper-v1.webp",
+      "sourcePath": "assets/generated/bleuet-paper-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 59640,
+      "sha256": "249ccca3c97986d3f266cc7078e7b90f7573787659ad423966203e06b5c44ab9",
+      "sourceSha256": "6b54214797cd35607a1289192c0da8e69f3715340f67497a4ba6b7a39b771844",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original blank white handmade cold-pressed watercolor paper texture for blue wedding stationery. Square production texture, near ivory-white #FAFAF7, fine visible natural cotton fibers and delicate watercolor tooth, very low contrast, evenly lit straight on. Completely blank: no marks, no flowers, no objects, no folds, no text, no border, no shadows, no vignette. Readable as a refined subtle paper background."
+    },
+    {
+      "path": "public/images/bleuet-couple-v1.webp",
+      "sourcePath": "assets/generated/bleuet-couple-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 147588,
+      "sha256": "0fd8891af8a32f9e6a1575cc7dbb59de2e06d1792939b84353ba073b103eb1e7",
+      "sourceSha256": "0bdeadd8b17c73a99b4095f7f39aa94f2da6c0ca3acf420a90a868a9adc888e1",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original romantic wedding editorial photograph for a blue-white botanical invitation. Fictional adult Indonesian bride and groom in their late twenties holding hands and smiling softly at each other in an elegant botanical garden, groom in navy suit and ivory shirt, bride in ivory silk gown with a long veil holding a small blue hydrangea and white rose bouquet. Waist-up to knees portrait 2:3 with complete heads and breathing room. Pale cool daylight, soft focus evergreen and hydrangeas behind them, fine analog film style, natural warm faces and restrained powder-blue, ivory and sage palette. No text, no frame, no logo or UI."
+    },
+    {
+      "path": "public/images/bleuet-petal-v1.webp",
+      "sourcePath": "assets/generated/bleuet-petal-v1.png",
+      "dimensions": {
+        "width": 160,
+        "height": 146
+      },
+      "transparent": true,
+      "bytes": 4798,
+      "sha256": "c2102decf77959830fbd3189370ff96969afd8163dc2df0358c2298f7791c87e",
+      "sourceSha256": "6f6e62ce968a9504c4f1cd1aac5b481191a8ea06aed98304f2c3bc982f846494",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Single small powder-blue hydrangea flower petal cutout, one soft organic teardrop oval petal seen from above, delicately curved with subtle veins and pale blue watercolor shading, airy translucent edges. Centered fully visible on a genuinely transparent background. Production sprite for slow falling petals in a blue floral wedding invitation, simple natural silhouette, no stem, no additional objects, no text, no shadows or frame."
+    },
+    {
+      "path": "public/images/bleuet-bride-v1.webp",
+      "sourcePath": "assets/generated/bleuet-bride-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 96162,
+      "sha256": "8ee34c2c076b94aa27f89c5a2de4f55f1388e46e2c684a68339a7e3427817252",
+      "sourceSha256": "e03709da6acd1bffc56d7f0bfcc7b519f5d5858618e495d5cfac1c3e8a4f0ae5",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Standalone portrait of the fictional adult Indonesian bride from the reference couple photograph. Preserve her face, softly gathered dark hair, pearl earrings, ivory silk gown and translucent veil. Waist-up framing with complete head and breathing room, she smiles warmly at camera, holding her blue hydrangea and white rose bouquet. Same softly blurred botanical garden, cool pearly daylight, natural facial tones, premium analog wedding editorial photography, portrait 4:5. No groom, no lettering, no frame or logo."
+    },
+    {
+      "path": "public/images/bleuet-groom-v1.webp",
+      "sourcePath": "assets/generated/bleuet-groom-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 88108,
+      "sha256": "61227473c02134d9cd297b8785962c518187e212053fccf22aaa4ae57ebd8416",
+      "sourceSha256": "333b5655065fd0a556a58e49cd280530ae1585331fa03d1a55805db9c86204a1",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Standalone portrait of the fictional adult Indonesian groom from the reference couple photograph. Preserve his face, wavy short dark hair, navy suit and ivory shirt with small white boutonniere. Waist-up framing with complete head and breathing room, relaxed natural smile at camera. Same softly blurred botanical garden with pale blue flowers, cool pearly daylight, natural facial tones, premium analog wedding editorial photography, portrait 4:5. No bride, no words, no frame or logo."
+    },
+    {
+      "path": "public/audio/bleuet-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/bleuet-film.webm",
+      "bytes": 553430,
+      "sha256": "29d46a90dbb2055495ba4b1e8a0e5d6f9efa58d29fbeed05a2871f9ec8a1c6f2",
+      "licenseStatus": "original-generated",
+      "source": "Own generated bleuet-couple-v1.webp and bleuet-groom-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 229304,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "bba99eb7a88677fb9dcef6ed8df91eaffcf0195882f212d056d15944ff63dde7",
+      "licenseStatus": "generated",
+      "source": "Local paper/canopy/swag, Playfair Display SC and Mazzard plus invitation.config.json; native typography composition in build-assets.mjs",
+      "purpose": "Static cover thumbnail matching the botanical stationery design; not a browser screenshot. Interactive component also rendered in catalog-cover.html"
+    },
+    {
+      "path": "public/images/refresh/bleuet-garland-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-garland-v2.png",
+      "dimensions": {
+        "width": 1200,
+        "height": 777
+      },
+      "transparent": true,
+      "bytes": 276722,
+      "sha256": "99e773333fc968d7a58d5aaed755dbc4bcb36d799a6aabd3d7c3cb20976d020a",
+      "sourceSha256": "4e457715de34cdeaa6b8c95383a51564470255ee85442959786e8d76ea70d5f2",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "Original luxury wedding botanical illustration for Bleuet Jardin: a celebratory abundant but airy overhead floral garland forming a broad shallow arch. Dusty French-blue hydrangea clusters, cornflower-blue delphinium and small cornflowers, ivory garden roses, pale periwinkle sweet peas, tiny white flowers and fresh soft sage eucalyptus leaves. Two lush asymmetrical clusters at upper left and upper right linked by a light graceful spray across the very top. Long slender flower stems trail gently down the far outer sides, while the lower middle two thirds remains completely empty and transparent for live invitation names. Refined fine watercolor and gouache on the objects only, sophisticated soft natural daylight, delicate visible paper pigment texture, lifelike floral anatomy. Wide 3:2 composition, all leaves and stems fully inside generous transparent margins. Genuine transparent alpha background, no opaque paper rectangle or color wash, no background haze, no cast shadow or glow. Fresh spring French garden atmosphere, no pine cones, no evergreen branches, no Christmas items, no vase or frame, no text, letters or watermark. This is one independent floral cutout for a pale ivory and dusty-blue digital wedding cover, not a complete invitation design."
+    },
+    {
+      "path": "public/images/refresh/bleuet-bouquet-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-bouquet-v2.png",
+      "dimensions": {
+        "width": 650,
+        "height": 877
+      },
+      "transparent": true,
+      "bytes": 264942,
+      "sha256": "6155fbbe0aaf2209ee600359a9ce48cea3ecaaa7e3ad9a70d4e88fda5f2f291d",
+      "sourceSha256": "c9aa52d6003364e65b6d04277028fad53cb5b8474552aee2434bbe53a6801e8a",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "One independent luxurious wedding flower bouquet for Bleuet Jardin on genuine transparent alpha background. A fresh tall loose hand-tied arrangement of dusty French-blue hydrangeas, delicate cornflower-blue delphinium stalks, ivory garden roses, periwinkle sweet peas and small white meadow flowers, with airy sage eucalyptus leaves. A few taller stems reach upward from the left, the arrangement opens naturally toward the right, with slender stems tied at the bottom in a soft pale powder-blue silk ribbon with two relaxed narrow tails. Elegant asymmetry, fine realistic watercolor and gouache with softly visible pigment texture, gentle daylight, premium botanical illustration matching a blue-white French garden wedding. Portrait 3:4 composition, full bouquet silhouette and ribbon ends inside generous transparent margins. No vase, no pedestal, no hands, no people, no opaque background wash, no shadow or glow, no text or watermark, no pinecones or winter foliage. This is a separate animation-ready flower cutout to frame the bottom corner of an ivory wedding opening cover and the edges of photo albums. Keep the blooms abundant and festive while the outer stems remain delicate."
+    },
+    {
+      "path": "public/images/refresh/bleuet-sprig-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-sprig-v2.png",
+      "dimensions": {
+        "width": 450,
+        "height": 693
+      },
+      "transparent": true,
+      "bytes": 69470,
+      "sha256": "83644fd85bf6b278190c4c8b4ccba915768f3e1afb251be7c0f7daac171a2acd",
+      "sourceSha256": "c65cbcdf39b854642b137012549a8d4d407de1909983dbb00d3412a17c545e76",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "One graceful slender flowering sprig for Bleuet Jardin, independent botanical animation cutout on a genuinely transparent alpha background. A single fine delphinium stem bending gently upward to the right, with two clear cornflower-blue blossoms and a few smaller pale periwinkle buds, two tiny ivory sweet-pea flowers near its base and a handful of soft sage green leaves. Keep each bloom distinct and airy, realistic flower anatomy, no dense bouquet. Premium fine watercolor and gouache illustration with delicate hand-painted pigment texture, soft daylight, matching a refined blue-white French garden wedding invitation. Portrait 3:4 composition, complete stem and every petal inside generous transparent margins. No container, ribbon, soil, scenery, opaque background wash, cast shadow, haze or glow, no words or logos, no pine or winter elements. This small individual flower stem will gently sway beside the wedding-event stationery and the dress-code palette."
+    },
+    {
+      "path": "public/images/refresh/bleuet-swag-v2.webp",
+      "sourcePath": "assets/generated/refresh/bleuet-swag-v2.png",
+      "dimensions": {
+        "width": 900,
+        "height": 391
+      },
+      "transparent": true,
+      "bytes": 140748,
+      "sha256": "e6e38e6293ffb17ef8c61d856e6be3600162f4c67cda844d0698405b2c885065",
+      "sourceSha256": "e4dc5ae786e2f2fa82b9cec30315234ca2d49dad67ee7a0aa250062d61a131a4",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "An original refined horizontal wedding floral swag for Bleuet Jardin, as one independent watercolor and gouache cutout on genuine transparent alpha background. A low generous crescent arrangement of fresh pale French-blue hydrangeas, small cornflower-blue delphinium blossoms, two ivory garden roses and soft periwinkle sweet peas, airy muted sage eucalyptus leaves, a loose fine powder-blue silk ribbon woven lightly through the base with two short flowing tails. The flowers sit mainly across the lower middle and gently taper into delicate stems at both ends, balanced but not rigidly symmetrical. Fresh celebratory spring garden mood, exquisite natural flower anatomy, fine paper pigment texture on the objects only, restrained blue, ivory and sage palette matching a premium French-garden wedding invitation. Wide 3:2 composition, all floral and ribbon tips inside generous transparent margins, large transparent open space above. No vase, no opaque paper or background wash, no shadow, haze or glow, no pinecones or evergreen, no lettering, frame, logo or watermark. This low floral cutout will sit beside an album heading and below wedding stationery, so keep it airy and avoid tall stems blocking live text."
+    },
+    {
+      "path": "public/images/events/bleuet-akad-garden-v3.webp",
+      "sourcePath": "assets/generated/events/bleuet-akad-garden-v3.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 661
+      },
+      "transparent": true,
+      "bytes": 297148,
+      "sha256": "05d5e981b196518b586acc1f57c781b9838036d9577e1d5f2027c8835e0f7822",
+      "sourceSha256": "3bce13db08b66918b598c187d832e863c3848fc237be364e36335221c71bcc01",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "Original fine-art watercolor illustration asset for Bleuet Jardin, a refined blue-and-ivory floral digital wedding invitation. Paint an intimate outdoor Indonesian akad nikah ceremony setting in a beautiful French-inspired hydrangea garden, with a simple graceful white rectangular marriage-signing table draped with ivory linen, two elegant empty white wooden chairs behind it, a low abundant arrangement of dusty French-blue hydrangeas, cornflowers and ivory garden roses on the table, and two delicate asymmetric floral columns framing the setting. Soft sage foliage, faint distant garden trees and slender white garden balustrades, very airy natural morning light. Gentle perspective, sophisticated editorial wedding stationery illustration, lifelike architecture and flowers, fine translucent watercolor brushwork with delicate gouache details. Main setup centered, no people. Landscape 3:2 composition. The garden is lush at the outer lower corners and opens around the signing table. The painted scene has irregular naturally feathered edges that dissolve to genuine transparent alpha at all outer borders, especially the bottom; not a rectangle, no paper background or opaque watercolor wash outside the vignette. Calm white and dusty blue palette, fresh spring greenery, no pinecones, no winter foliage, no mosque domes, no religious symbols, no palace, no gold frame, no lettering, numbers, logo or watermark. This is one complete independent decorative garden ceremony vignette, with no text embedded, to sit above live wedding-date and venue text."
+    },
+    {
+      "path": "public/images/events/bleuet-resepsi-garden-v3.webp",
+      "sourcePath": "assets/generated/events/bleuet-resepsi-garden-v3.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 662
+      },
+      "transparent": true,
+      "bytes": 305016,
+      "sha256": "8bd075b3f7307f94a89798371e65181bfbc0a1f0f6422fe42130c863ba96c2cf",
+      "sourceSha256": "5ba19c77a7f042c4d3a32aa9c11c07f5bc1e9fa68838276de8aa840d42f95444",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "Original fine-art watercolor illustration asset for Bleuet Jardin, matching refined blue-and-ivory floral wedding stationery. An intimate elegant outdoor garden wedding reception ready for guests, with one beautifully set long table running gently into the distance, white wooden chairs, ivory table linen with a dusty French-blue silk runner, a generous low line of blue hydrangeas and ivory garden roses, delicate transparent glasses and a few slim ivory taper candles. A subtle canopy of small warm festoon lights hangs high between airy sage garden trees. Soft blue hydrangea borders and white rose bushes at the lower outer corners, a faint white French-garden balustrade behind. No people. Romantic early-evening daylight with a pale fresh atmosphere; tiny warm lights only, not a dark night scene. Sophisticated editorial watercolor and gouache with translucent hand-painted pigments, lifelike flower and furniture anatomy, elegant gentle perspective. Landscape 3:2 composition, scene centered with a complete visible table and flowers, not tightly cropped. All outer borders naturally feather and dissolve to genuine transparent alpha, especially the bottom; no rectangular backdrop, no opaque paper outside the vignette. A calm restrained dusty blue, ivory and sage palette with sparse warm candlelight. No marquee tent, no palace, no gold ornament, no pinecones or winter foliage, no text, lettering, numerals, logos or watermark. One independent decorative reception garden vignette, no live UI or text included, to sit above the wedding's real date, time and venue text."
+    }
+  ]
+}

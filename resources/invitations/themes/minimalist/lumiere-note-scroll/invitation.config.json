@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "templateId": "lumiere-note-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Wedding invitation",
+  "greeting": {
+    "heading": "Kepada yang terkasih",
+    "text": "Ada satu hari yang ingin kami rayakan bersama orang-orang tersayang. Dengan penuh syukur, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal perjalanan baru kami."
+  },
+  "closing": {
+    "heading": "Sampai bertemu",
+    "text": "Kehadiran dan doa Anda akan menjadi bagian terindah dari hari kami. Terima kasih telah menemani cerita ini, hingga pertemuan yang kami nantikan.",
+    "source": "#MiraDanAdrian"
+  },
+  "couple": {
+    "bride": {
+      "name": "Mira",
+      "fullName": "Mira Anindita",
+      "parents": "Putri dari Bapak Aditya & Ibu Rani",
+      "instagram": "@mira.anindita",
+      "photo": "/assets/renderers/lumiere-note-scroll/images/demo-bride.webp"
+    },
+    "groom": {
+      "name": "Adrian",
+      "fullName": "Adrian Mahendra",
+      "parents": "Putra dari Bapak Bayu & Ibu Dina",
+      "instagram": "@adrian.mahendra",
+      "photo": "/assets/renderers/lumiere-note-scroll/images/demo-groom.webp"
+    },
+    "quote": "Bersamamu, hal-hal sederhana menjadi kenangan yang paling berharga.",
+    "hashtag": "#MiraDanAdrian"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "09.00 WIB",
+      "venue": "Rumah Nawasena - lokasi ilustratif",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T09:00:00+07:00",
+      "endISO": "2028-09-24T10:00:00+07:00",
+      "photo": "/assets/renderers/lumiere-note-scroll/images/demo-venue.webp"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "11.00 WIB",
+      "venue": "Teras Nawasena - lokasi ilustratif",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T11:00:00+07:00",
+      "endISO": "2028-09-24T14:00:00+07:00",
+      "photo": "/assets/renderers/lumiere-note-scroll/images/demo-venue.webp"
+    }
+  },
+  "weddingDate": "2028-09-24T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/lumiere-note-scroll/images/demo-couple.webp",
+      "alt": "Mira dan Adrian - foto pasangan ilustratif"
+    },
+    {
+      "src": "/assets/renderers/lumiere-note-scroll/images/demo-terrace.webp",
+      "alt": "Bersama di hadapan kota - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/lumiere-note-scroll/images/demo-portrait.webp",
+      "alt": "Potret cerita kami - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/lumiere-note-scroll/images/demo-detail.webp",
+      "alt": "Janji dalam genggaman - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/lumiere-note-scroll/audio/lumiere-nocturne.wav",
+    "file": "",
+    "title": "Lumiere Nocturne",
+    "artist": "Rimba - original instrumental"
+  },
+  "loveStory": [
+    {
+      "year": "2020",
+      "chapter": "Sebuah pertemuan",
+      "description": "Kami berkenalan lewat percakapan sederhana. Tanpa banyak rencana, kami menemukan kenyamanan untuk terus saling bercerita.",
+      "image": "/assets/renderers/lumiere-note-scroll/images/demo-couple.webp"
+    },
+    {
+      "year": "2025",
+      "chapter": "Menjaga langkah",
+      "description": "Dalam hari yang tenang maupun penuh tantangan, kami belajar tumbuh dan memilih untuk berjalan berdampingan.",
+      "image": "/assets/renderers/lumiere-note-scroll/images/demo-terrace.webp"
+    },
+    {
+      "year": "2028",
+      "chapter": "Menuju selamanya",
+      "description": "Dengan restu keluarga, kami memulai bab baru dan mengundang Anda menjadi bagian dari hari yang berarti ini.",
+      "image": "/assets/renderers/lumiere-note-scroll/images/demo-portrait.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Monochrome",
+    "description": "Hitam, putih, dan abu-abu. Pilih busana yang membuat Anda nyaman merayakan kebersamaan.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#252525"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Gray",
+        "hex": "#B8B8B8"
+      }
+    ],
+    "avoid": [
+      "gaun pengantin dan busana putih dari ujung kepala hingga kaki."
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "09:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10:00",
+        "title": "Foto bersama keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12:00",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "13:00",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "14:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "extras",
+      "gallery",
+      "video",
+      "dresscode",
+      "gift",
+      "guestinfo",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FFFFFF",
+      "surface": "#F4F4F2",
+      "surface2": "#CACAC7",
+      "text": "#292927",
+      "textMuted": "#62625E",
+      "accent": "#292927",
+      "gold": "#77776F",
+      "goldLight": "#D9D9D4",
+      "ink": "#292927",
+      "paper": "#FFFFFF",
+      "paperMuted": "#62625E"
+    },
+    "typography": {
+      "display": "Cormorant Garamond",
+      "body": "Jost",
+      "script": "Great Vibes"
+    },
+    "name": "Lumiere Note"
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/lumiere-note-scroll/video/lumiere-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-09-14",
+  "shareMessage": "Dengan penuh cinta, Nara dan Damar mengundang Anda untuk merayakan hari bahagia kami. Kehadiran dan doa Anda sangat berarti.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-couple.webp",
+        "alt": "Mira dan Adrian - foto pasangan ilustratif"
+      }
+    ],
+    "greeting": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-terrace.webp",
+        "alt": "Bersama di hadapan kota - foto ilustratif"
+      }
+    ],
+    "couple": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-bride.webp",
+        "alt": "Mempelai wanita ilustratif"
+      },
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-groom.webp",
+        "alt": "Mempelai pria ilustratif"
+      }
+    ],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-couple.webp",
+        "alt": "Mira dan Adrian - foto pasangan ilustratif"
+      },
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-terrace.webp",
+        "alt": "Bersama di hadapan kota - foto ilustratif"
+      },
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-portrait.webp",
+        "alt": "Potret cerita kami - foto ilustratif"
+      }
+    ],
+    "akad": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-venue.webp",
+        "alt": "Lokasi upacara ilustratif"
+      }
+    ],
+    "resepsi": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-venue.webp",
+        "alt": "Lokasi resepsi ilustratif"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-couple.webp",
+        "alt": "Mira dan Adrian - foto pasangan ilustratif"
+      },
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-terrace.webp",
+        "alt": "Bersama di hadapan kota - foto ilustratif"
+      },
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-portrait.webp",
+        "alt": "Potret cerita kami - foto ilustratif"
+      },
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-detail.webp",
+        "alt": "Janji dalam genggaman - foto ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/lumiere-note-scroll/images/demo-terrace.webp",
+        "alt": "Bersama di hadapan kota - foto ilustratif"
+      }
+    ]
+  }
+}

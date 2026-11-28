@@ -1,0 +1,10 @@
+{
+  "name": "rimba-dayak",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs dayak",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/dayak-renderer.test.mjs"
+  }
+}

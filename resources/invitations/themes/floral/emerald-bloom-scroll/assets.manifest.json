@@ -1,0 +1,242 @@
+{
+  "templateId": "emerald-bloom-scroll",
+  "version": "1.0.0",
+  "reference": "floral 1.jpg - user-provided visual reference",
+  "generator": "built-in image_gen; no CLI fallback",
+  "assets": [
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing Rimba project asset",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/audio/garden-serenade.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "e64879e8c4a87904c1190cff29ff2eff44b1b5abb83eb4d132718e22296dec6e",
+      "source": "Original synthesized demo composition",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 297490,
+      "sha256": "8eeb259ca6268a168f66dedfa889caae3afb781ed7c7a5cdc58bf6f822174d82",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: photorealistic-natural. Create an elegant vertical editorial wedding photograph for an illustrative digital invitation demo, no text or graphics. Fictional Indonesian bride and groom in their late twenties, groom on LEFT in a very dark emerald green formal suit and white shirt, bride on RIGHT in an ivory satin bridal gown with modest elegant neckline and softly flowing veil, holding a small ivory anemone and emerald foliage bouquet. They stand close, looking affectionately toward each other, calm candid moment in a lush formal garden beside an old pale stone arch. Refined high-fashion wedding photography, natural skin texture, subtle film grain, warm soft afternoon light with deep forest green shadows, classic tasteful styling, intimate romantic mood. Three-quarter/full-length portrait framing with ample air above heads, centered balanced composition and room at lower third for website names overlay. Rich deep emerald and warm ivory palette matching green-and-white luxury floral stationery. Realistic hands and anatomy, two people only, no text, no watermark, no jewelry closeups, no venue signage, no collage."
+    },
+    {
+      "path": "public/images/demo-rings.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 71820,
+      "sha256": "52af57a0b11f3668407041b740031c238a8f737de4e41c3d53ce358557d41dde",
+      "source": "Existing Rimba project asset",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/images/demo-venue.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1440,
+        "height": 960
+      },
+      "transparent": false,
+      "bytes": 287870,
+      "sha256": "2ce72b434a3e8a849b752b588a5c86ffe3cbdfafa03e987462948f70bb2e7484",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: illustrative venue mood photograph for a luxury emerald floral digital wedding invitation, horizontal landscape, no text. A refined pale-stone historic garden manor viewed across its formal lawn in the blue hour just after sunset, warmly illuminated windows and garden lanterns, clipped emerald hedges and deep forest trees, a restrained ivory-flower wedding arrangement near the foreground, subtle romantic atmosphere and believable architectural detail. Elegant European-influenced manor architecture, no specific real landmark, intimate scale and tasteful symmetrical facade, expensive editorial wedding photography, realistic soft lighting. Leave dark trees and night sky in the upper portion for a section heading overlay. Palette nearly black emerald, warm ivory stone, subtle champagne window light. No people, no cars, no signs, no lettering, no watermark, no giant palace or fantasy castle. This is an illustrative demo scene, not an actual named wedding venue."
+    },
+    {
+      "path": "public/images/emerald-corner.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "transparent": true,
+      "bytes": 161738,
+      "sha256": "ef9696c285316353dd2f45856373a5a2ca32c49778098f72e45377bc27fb2e0d",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Create a companion image asset based on this floral cutout's palette and photographic texture. New composition: an isolated LIGHTWEIGHT L-SHAPED CORNER SPRAY for framing wedding photographs. One medium deep emerald garden rose, two small ivory white anemones and one ivory rosebud, a few thin eucalyptus leaves. Arrange flowers ONLY along the bottom edge and the right edge of a square image, with the main cluster at the bottom-right corner. Keep the entire central 65% and upper-left area COMPLETELY TRANSPARENT so this accent cannot cover a photo. Delicate sparse stems taper to the lower-left and upper-right, no hard border lines. Lush fine realistic petals but airy, small and elegant rather than a massive bouquet. Same deep emerald, warm ivory, muted sage colors. Actual transparent background including empty middle, not a checkerboard. No text, no vase, no frame, no background, no pink, no gold shapes. All flowers fully within image edges with 5 percent transparent safety margins."
+    },
+    {
+      "path": "public/images/emerald-swag.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1600,
+        "height": 533
+      },
+      "transparent": true,
+      "bytes": 276660,
+      "sha256": "12c3325dd493c9a139e20505c5488ef5ca65ce8801e6070e30e670ef0fce11c4",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: production floral ornament for a luxury Indonesian digital wedding invitation called Emerald Bloom. Generate one isolated WIDE HORIZONTAL FLOWER SWAG with actual transparent background, no text, no border, no mockup, no scenery. Composition: wide low arrangement of realistic deep emerald-green garden roses, ivory white anemones and white garden roses with small yellow-green centers, a few delicate sage/eucalyptus leaves and hanging small white buds. Three main deep emerald roses separated by ivory blooms, refined lush but airy silhouette, finest detailed natural petals, editorial luxury floral photography soft diffuse natural light, velvety botanical texture. Color palette: nearly-black emerald #06281f and #163e30 roses, warm ivory #f2eee3, muted sage. Arrangement occupies the middle horizontal band, approximate aspect ratio 3:1, leaves taper delicately toward both ends. Every flower fully within frame, generous transparent margins around all edges for web compositing. No gold ornament, no pink, no bright lime green, no vase, no table, no lettering. This is a ready-to-use transparent floral cutout, not a screenshot or poster."
+    },
+    {
+      "path": "public/images/paper-grain.svg",
+      "format": "svg",
+      "bytes": 324,
+      "sha256": "c0eb104b183a0b32437a5fe42f039d7b48b62ec00016560029ffcf1f644c9253",
+      "source": "Existing Rimba project asset",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/video/garden-memories.webm",
+      "format": "webm",
+      "bytes": 738044,
+      "sha256": "db3f4b4525e1fb34d7eb4296617b79b12b1a43988ea7e4afe615e1c42b82391b",
+      "source": "Photo-film from this theme original illustrative assets",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/images/emerald-door.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1086,
+        "height": 1448
+      },
+      "transparent": true,
+      "bytes": 347680,
+      "sha256": "0732bd3db534fd983fb234d2ff18404b75aad1cde32a2ba140f3da04c13f1e21",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: precise-object-edit. Asset type: transparent floral double-door illustration for an interactive wedding invitation cover. Edit the supplied Rimba floral door image: recolor ONLY the pink roses and pink hydrangeas to rich natural dark emerald green roses and warm ivory-white flowers, recolor the foliage to deep forest/emerald with subtle sage. Keep the ivory sculpted double doors, pale stone arched frame, antique champagne-gold fittings, same fine carved botanical details. Preserve exactly the door geometry, centered vertical seam at x=50%, arch opening apex at x50% y21.6%, vertical opening jambs at x22.8% and77.2%, threshold y95.5%. Preserve the whole silhouette, 3:4 portrait aspect ratio, frontal orthographic composition and transparent exterior. This is an image recolor with strict geometric invariants for the existing clip masks: no added background, no scene through the closed doors, no text, no people, no watermark, no shadows outside the cutout. Elegant realistic dimensional render, crisp petal details, restrained emerald and ivory, no pink."
+    },
+    {
+      "path": "public/images/album-botanical.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 768,
+        "height": 768
+      },
+      "transparent": true,
+      "bytes": 105702,
+      "sha256": "6d2f8eb04fd56399383b5c629514f1dc3db8e87d4a92d18128bbef6d2307b6da",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: small transparent botanical corner embellishment for wedding photo album frames. Generate one single delicate L-shaped botanical spray confined to the BOTTOM RIGHT corner of a square transparent canvas, leaving the central and upper-left 75% completely empty and transparent so photographs stay visible. A tiny deep emerald-green garden rose, two small ivory white anemone blossoms with dark green centres, airy thin stems with slender forest-green leaves, a few antique champagne-gold botanical tendrils. Elegant realistic dimensional fine-art floral cutout, detailed natural petals, gentle side light, restrained lighter and much more delicate than a full wedding bouquet. Main cluster near bottom-right, short trailing stems toward left along the bottom and upward along the right edge; no broad frame, no picture, no card, no text, no opaque ground, no white background, no shadow outside the botanical silhouette, no pink. Intended to be used at 50 to70 px on a moving photo collage, so maintain a clear readable sparse silhouette."
+    },
+    {
+      "path": "public/images/refresh-v2/gate.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 272888,
+      "sha256": "c04c8b9730ec3099972c71bf34ce6bda3c920af7eee0943071488ef3f0d9e8a6",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Create an original luxury wedding invitation door background for Emerald Bloom. Vertical 2:3 portrait, edge-to-edge CLOSED double conservatory doors, perfectly frontal orthographic elevation, no perspective tilt. Exact straight vertical meeting seam at 50% of image width from very top to bottom, two symmetric leaves. Deep rich emerald lacquered lower panels with elegant inset arches and extremely fine champagne brass beading; upper panels antique translucent reeded glass with muted forest foliage softly visible behind, slim emerald metal mullions curved like a botanical conservatory. Refined sculptural Art Nouveau inspired 2026 wedding stationery, restrained antique brass twin handles at center, subtle patina, tactile paint, dusk garden light. Entire rectangular canvas is occupied by the doors, no exterior frame or surrounding room, no arch above canvas, no borders, no text, no letters, no monogram, no people, no flowers or leaves in front of doors. Quiet sophisticated warm emerald tones, high-end architectural illustration, painterly photoreal detail, warm light shining gently through glass. Must split cleanly into left and right door leaves for web animation."
+    },
+    {
+      "path": "public/images/refresh-v2/magnolia.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 44626,
+      "sha256": "6a89ccb872ad40fcecbaa3b9933e59af992d50e789572b31e916bff005822ab2",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE ivory magnolia flower on one elegant slender dark emerald stem, with two glossy sculptural magnolia leaves. Standalone botanical cutout for a luxury Emerald Bloom wedding invitation, no bouquet, no other flowers. Tall portrait 2:3, complete stem visible to bottom with room around petals, blossom in upper middle, elegant slightly leftward curve. Creamy porcelain white petals, soft buttery center, dark forest leaves with natural veins. Fine art hand painted botanical illustration with softly realistic depth, refined editorial wedding stationery, delicate soft lighting. True transparent background, absolutely no rectangle, no paper, no floor, no shadow behind the plant, no text, no watermark. Organic asymmetry and exquisite petal detail."
+    },
+    {
+      "path": "public/images/refresh-v2/calla.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 25762,
+      "sha256": "d9b47f53ced81ae53b32f353ad37efd446f8cfe844ec47661d4ae3db979c78c0",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE sculptural ivory calla lily on one long thin graceful dark green stem with one slender deep emerald leaf. Standalone individual botanical cutout, not bouquet, for luxury Emerald Bloom wedding invitation. Tall portrait 2:3 full stem uncropped, large trumpet bloom toward top, curved elegant silhouette. Warm porcelain ivory petals, tiny champagne yellow spadix, glossy dark emerald foliage. Fine art hand painted botanical illustration with softly realistic depth, refined modern editorial wedding stationery. True transparent background, no background rectangle, no paper, no vase, no floor, no cast shadow, no text or watermark. Delicate natural lighting, poised sculptural form."
+    },
+    {
+      "path": "public/images/refresh-v2/orchid.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 33784,
+      "sha256": "b67ffe9a28fdb283a2f106c53ff451853c24c2e7bccfc8cd4a8724777ef43c09",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE slim phalaenopsis orchid branch with three small ivory-white orchid blossoms and one bud on a slender curving emerald stem. Individual standalone botanical stem cutout for Emerald Bloom wedding invitation, no other plant species or bouquet. Tall portrait 2:3, entire stem visible, gracefully curving slightly right, flowers in upper half. Porcelain ivory petals with pale champagne throats, dark green stem, understated refined detail. Fine art hand painted botanical illustration with softly realistic depth, luxurious editorial wedding stationery. True transparent background, no background rectangle, no paper, no vase, no floor, no cast shadow, no text, no watermark. Ample breathing room around silhouette."
+    },
+    {
+      "path": "public/images/refresh-v2/hellebore.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 37460,
+      "sha256": "ce544a8d48b40157dbb9e43d7346eb0076252e51080dc62047a125a03a89810a",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE botanical stem of pale ivory green hellebore, one softly cupped five-petal bloom near top and one small downward bud with two small deep emerald leaves. Individual cutout, no bouquet, no other flowers. Tall portrait 2:3, entire slender gracefully curved stem visible, light airy silhouette. Creamy white and palest chartreuse petals, tiny warm golden stamens, dark green leaves. Fine art hand painted botanical illustration with softly realistic depth for luxury Emerald Bloom wedding invitation. True transparent background, no rectangle, no paper, no vase, no floor, no shadows outside plant silhouette, no text, no watermark."
+    },
+    {
+      "path": "public/images/refresh-v2/fern.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 86356,
+      "sha256": "ba5fcb5ad9d2996f156ae47c24993a983bd9ffb14ed87bf00468b7c0b4518b96",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "One SINGLE elegant maidenhair fern frond on a delicate curving deep emerald stem, with fine small fan-shaped dark green leaflets, softly lighter sage tips. Individual standalone botanical cutout, no bouquet, no flowers. Tall portrait 2:3 full branch uncropped, slender airy diagonal silhouette curving gently left, not a dense bush. Exquisite fine art hand painted botanical illustration with softly realistic depth, luxury Emerald Bloom editorial wedding stationery. True transparent background, no rectangle, no paper, no vase, no floor, no cast shadow, no text or watermark."
+    }
+  ],
+  "refresh": {
+    "version": 2,
+    "direction": "Emerald conservatory, champagne brass, individual ivory botanicals",
+    "generatedAt": "2026-11-13",
+    "motion": "Separate stems with base pivots, reader-visible ambient motion and one-time ceremonial entrances"
+  },
+  "preview": {
+    "path": "public/catalog-preview.jpg",
+    "source": "Screenshot of the implemented Emerald conservatory opening",
+    "dimensions": {
+      "width": 1080,
+      "height": 1350
+    },
+    "bytes": 390895,
+    "sha256": "37781ecfa43085bca7e8d264ab8071df7e3e249a67bd57d0290a2b958b40768f"
+  }
+}

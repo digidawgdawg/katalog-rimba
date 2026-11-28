@@ -1,0 +1,31 @@
+/* First-reading botanical choreography; controls and the footer do not enter with the scenery. */
+.av-master{--au-ease:cubic-bezier(.22,.68,.3,1)}
+.av-master[data-animation=on] [data-au-state=pending]{opacity:0;transform:translate3d(0,18px,0)}
+.av-master[data-animation=on] [data-au-reveal=photo][data-au-state=pending]{transform:translate3d(0,24px,0) scale(.97)}
+.av-master[data-animation=on] [data-au-state=shown]{animation:au-copy-enter 3200ms var(--au-ease) var(--au-delay,0ms) backwards}
+.av-master[data-animation=on] [data-au-reveal=heading][data-au-state=shown]{animation-name:au-heading-enter;animation-duration:3400ms}
+.av-master[data-animation=on] [data-au-reveal=signature][data-au-state=shown]{animation-name:au-heading-enter;animation-duration:3800ms}
+.av-master[data-animation=on] [data-au-reveal=photo][data-au-state=shown]{animation-name:au-photo-enter;animation-duration:3800ms}
+.av-master[data-animation=on] [data-au-reveal=story][data-au-state=shown]{animation-name:au-story-enter;animation-duration:3800ms}
+.av-master[data-animation=on] [data-au-reveal=ornament][data-au-state=shown]{animation-name:au-ornament-enter;animation-duration:3800ms}
+.av-master[data-animation=on] [data-au-reveal=fabric][data-au-state=shown]{animation-duration:2800ms}
+/* A finite SVG stroke traces the itinerary; neither its box nor the text slides with it. */
+.av-agenda-ink{stroke-dasharray:1;stroke-dashoffset:0}
+.av-master[data-animation=on] [data-au-reveal=draw][data-au-state]{opacity:1;transform:none;animation:none;transition:none}
+.av-master[data-animation=on] [data-au-reveal=draw][data-au-state=pending] .av-agenda-ink{stroke-dashoffset:1}
+.av-master[data-animation=on] [data-au-reveal=draw][data-au-state=shown] .av-agenda-ink{animation:au-agenda-draw 4.8s linear backwards}
+.av-master[data-motion-state=paused] .av-agenda-ink{animation-play-state:paused}
+.av-master[data-animation=off] .av-agenda-ink{stroke-dashoffset:0;animation:none}
+.av-master[data-motion-state=paused] [data-au-state=shown]{animation-play-state:paused}
+.av-master[data-decoration-animation=off] [data-au-reveal=ornament],.av-master[data-animation=off] [data-au-reveal]{opacity:1!important;transform:none!important;animation:none!important}
+.av-color-option:focus-within [data-au-reveal],.av-gallery-photo:focus-visible [data-au-reveal]{opacity:1!important;transform:none!important;animation:none!important}
+.av-story-chapters article:nth-child(even) .av-story-photo{--au-story-x:20px}
+.av-story-copy>time{display:block}
+@keyframes au-copy-enter{from{opacity:0;transform:translate3d(0,18px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes au-heading-enter{from{opacity:0;transform:translate3d(0,24px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes au-photo-enter{from{opacity:0;transform:translate3d(0,24px,0) scale(.97)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes au-story-enter{from{opacity:0;transform:translate3d(var(--au-story-x,-20px),12px,0) scale(.99)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes au-ornament-enter{from{opacity:0;transform:translate3d(0,14px,0) scale(.98)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes au-agenda-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.av-master [data-au-reveal]{opacity:1!important;transform:none!important;animation:none!important}}
+@media(prefers-reduced-motion:reduce){.av-master .av-agenda-ink{stroke-dashoffset:0!important;animation:none!important}}

@@ -1,0 +1,149 @@
+{
+  "templateId": "sage-amour-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 246198,
+      "sha256": "63f867fc873c2c43fd11fc27c468af38c03cd0ceae14e9635c68360a6fff50c5",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/demo-walk.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 256446,
+      "sha256": "fd603fc3e3c044c3b483128efcc4b00bfb6230d4ba5a8187d97ee789275969a5",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/eucalyptus.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 720,
+        "height": 480
+      },
+      "transparent": true,
+      "bytes": 81448,
+      "sha256": "482e7fc7699db5f2fd357967a0e6ae9e124bccb452b5e010bc80c7d2cd8166fa",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/sage-wash.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 900
+      },
+      "transparent": true,
+      "bytes": 76268,
+      "sha256": "d9622d4a7cf7c3e1a4952ebba60654eec6aac23214c05a1daf73934bf7804eed",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/paper-grain.svg",
+      "format": "svg",
+      "bytes": 324,
+      "sha256": "c0eb104b183a0b32437a5fe42f039d7b48b62ec00016560029ffcf1f644c9253",
+      "source": "Original Rimba code-native stationery layout/texture",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/audio/sage-letter.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "5f9ab3b659daecf3e17ff4785f311fe7999223984d0c9236a0077d872821551f",
+      "source": "Original synthesized Rimba demo phrase",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/video/garden-moments.webm",
+      "format": "webm",
+      "bytes": 1139640,
+      "sha256": "45342659cca2c915e36b9c0bf85dc2fd3271fd37b00f1397fe05312676540b70",
+      "source": "Original local film generated from Sage Amour photos",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "src/components/Ornaments.tsx",
+      "format": "tsx",
+      "bytes": 1760,
+      "sha256": "5f4781e50deabd8896c1c9a6c034479a86601eefc4a1e6b92f55fb3b4b1eefd8",
+      "source": "Existing Rimba line-icon kit with Sage Amour eucalyptus composition",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "src/app/globals.css",
+      "format": "css",
+      "bytes": 22681,
+      "sha256": "24b60a59cd7e083dca41f6680593719de32fceb1d3283042151f2ffdac7d2cb3",
+      "source": "Original Rimba code-native stationery layout/texture",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/icon.png",
+      "purpose": "Rimba branding in the Twilight-style closing bar; unchanged original brand asset",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing Rimba icon copied from Twilight Castle",
+      "licenseStatus": "existing-brand-asset"
+    },
+    {
+      "path": "public/images/demo-rings-bouquet.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 900
+      },
+      "transparent": false,
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery; never used as fallback customer media",
+      "bytes": 125296,
+      "sha256": "5627ac7569434680bc8d9202dc4064cf37481f088fee3206a0f540358fa8d9e6"
+    },
+    {
+      "path": "public/images/demo-garden-celebration.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery; never used as fallback customer media",
+      "bytes": 325162,
+      "sha256": "367ccbf7f1cb9df4549479651b9879c4c80c9f0a348c97f23933f5b9d6e8cb22"
+    }
+  ],
+  "platformFonts": [
+    {
+      "url": "/assets/fonts/PlayfairDisplaySC-Regular.ttf",
+      "source": "Existing Rimba font; accompany distribution with its font license"
+    },
+    {
+      "url": "/assets/fonts/MazzardM-Regular.otf",
+      "source": "User-provided Rimba font; commercial license not independently verified"
+    }
+  ]
+}

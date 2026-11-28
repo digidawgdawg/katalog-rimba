@@ -1,0 +1,20 @@
+/* Google mark from the local login-form.tsx reference; surrounding form follows Rimba. */
+.customer-access .auth-social { margin:0 0 24px; }
+.customer-access .google-signin {
+    display:grid; grid-template-columns:20px minmax(0,1fr) 20px; align-items:center; gap:10px;
+    width:100%; min-height:52px; padding:12px; border:1px solid #747775; border-radius:4px;
+    background:#fff; color:#1f1f1f; font:500 14px/20px 'Google Sans',Arial,sans-serif; text-align:center;
+    text-decoration:none; transition:background-color 160ms ease;
+}
+.customer-access .google-signin-mark {
+    display:block; width:20px; height:20px;
+    background:url('google-mark.svg') center/contain no-repeat;
+}
+.customer-access .google-signin:focus-visible { outline:2px solid var(--color-deep-forest,#23472B); outline-offset:4px; }
+.customer-access .google-signin:disabled { cursor:not-allowed; background:#f2f2f2; color:#5f6368; border-color:#c4c7c5; }
+.customer-access .google-signin:disabled .google-signin-mark { opacity:.6; }
+.customer-access .google-signin:not(:disabled):active { background:#e9edf6; }
+.customer-access .google-signin-status { margin:8px 0 0; color:var(--color-charcoal,#353631); font:400 13px/1.6 var(--font-sans,Arial,sans-serif); text-align:center; }
+.customer-access .auth-method-separator { margin:20px 0 0; color:var(--color-charcoal,#353631); font:400 14px/1.6 var(--font-sans,Arial,sans-serif); text-align:center; }
+@media(hover:hover) and (pointer:fine) { .customer-access .google-signin:not(:disabled):hover { background:#f5f7fc; } }
+@media(prefers-reduced-motion:reduce) { .customer-access .google-signin { transition:none; } }

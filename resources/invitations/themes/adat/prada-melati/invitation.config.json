@@ -1,0 +1,165 @@
+{
+  "greeting": {
+    "heading": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+    "text": "Assalamu'alaikum Warahmatullahi Wabarakatuh. Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya.",
+    "source": "QS. Ar-Rum: 21"
+  },
+  "couple": {
+    "groom": {
+      "name": "Bagas",
+      "fullName": "Bagas Adiwijaya",
+      "parents": "Putra dari Bapak H. Suryanto & Ibu Hj. Wahyuni",
+      "photo": "https://picsum.photos/seed/groomprada/400/533",
+      "instagram": "@bagas.adiwijaya"
+    },
+    "bride": {
+      "name": "Larasati",
+      "fullName": "Larasati Kusuma Wardani",
+      "parents": "Putri dari Bapak H. Hartono & Ibu Hj. Sulastri",
+      "photo": "https://picsum.photos/seed/brideprada/400/533",
+      "instagram": "@larasati.kusuma"
+    },
+    "hashtag": "#BagasLarasati2026",
+    "quote": "Dua hati yang dipertemukan dan disatukan atas kehendak-Nya."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "19 Juni 2027",
+      "time": "08.00 – 10.00 WIB",
+      "venue": "Masjid Agung Keraton Surakarta",
+      "address": "Jl. Alun-Alun Utara, Surakarta, Jawa Tengah",
+      "mapsUrl": "https://maps.google.com/?q=Masjid+Agung+Surakarta",
+      "embedUrl": "https://maps.google.com/maps?q=Masjid+Agung+Surakarta&z=16&output=embed",
+      "startISO": "20270619T010000Z",
+      "endISO": "20270619T030000Z"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "19 Juni 2027",
+      "time": "11.00 – 15.00 WIB",
+      "venue": "Pendhapa Ageng Sasana Sewaka",
+      "address": "Jl. Slamet Riyadi No. 275, Surakarta, Jawa Tengah",
+      "mapsUrl": "https://maps.google.com/?q=Keraton+Surakarta",
+      "embedUrl": "https://maps.google.com/maps?q=Keraton+Surakarta&z=16&output=embed",
+      "startISO": "20270619T040000Z",
+      "endISO": "20270619T080000Z"
+    }
+  },
+  "weddingDate": "2027-06-19T08:00:00",
+  "gallery": [
+    { "src": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80", "alt": "Foto 1" },
+    { "src": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80", "alt": "Foto 2" },
+    { "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80", "alt": "Foto 3" },
+    { "src": "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=600&q=80", "alt": "Foto 4" },
+    { "src": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80", "alt": "Foto 5" }
+  ],
+  "bankAccounts": [
+    { "bank": "BCA", "name": "Bagas Adiwijaya", "number": "1234 5678 9012" },
+    { "bank": "Mandiri", "name": "Larasati Kusuma Wardani", "number": "9876 5432 1098" }
+  ],
+  "loveStory": [
+    {
+      "chapter": "Awal Bertemu",
+      "year": "2019",
+      "description": "Dipertemukan di sebuah acara kampus, berbagi cerita hingga larut.",
+      "image": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "chapter": "Jatuh Cinta",
+      "year": "2021",
+      "description": "Kedekatan tumbuh menjadi rasa yang tak lagi bisa disembunyikan.",
+      "image": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "chapter": "Bersama",
+      "year": "2023",
+      "description": "Melangkah beriringan melewati suka dan duka, saling menguatkan.",
+      "image": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "chapter": "Lamaran",
+      "year": "2025",
+      "description": "Dengan restu kedua keluarga, ia berkata iya untuk selamanya.",
+      "image": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "dressCode": {
+    "theme": "Sogan & Prada Emas",
+    "description": "Kenakan busana batik atau adat Jawa bernuansa sogan dengan aksen emas.",
+    "colors": [
+      { "hex": "#2A1D12", "name": "Sogan" },
+      { "hex": "#4A3524", "name": "Kayu Jati" },
+      { "hex": "#C9A227", "name": "Prada" },
+      { "hex": "#F3E9D2", "name": "Gading" }
+    ],
+    "avoid": ["Putih polos", "Warna neon terang"]
+  },
+  "rundown": {
+    "akad": [
+      { "time": "07.30", "title": "Kedatangan tamu & registrasi" },
+      { "time": "08.00", "title": "Ijab kabul" },
+      { "time": "09.00", "title": "Sungkeman & doa" },
+      { "time": "09.30", "title": "Sesi foto keluarga" }
+    ],
+    "resepsi": [
+      { "time": "11.00", "title": "Pembukaan & tari gambyong" },
+      { "time": "11.30", "title": "Kirab pengantin" },
+      { "time": "12.00", "title": "Ramah tamah & santap siang" },
+      { "time": "13.30", "title": "Sesi foto bersama tamu" }
+    ]
+  },
+  "turutMengundang": [
+    { "name": "Kel. Bapak H. Soerjono & Ibu Hj. Wardani", "note": "Sahabat Ayahanda" },
+    { "name": "Kel. Bapak Prawoto Widagdo", "note": "Kerabat Keluarga" },
+    { "name": "Kel. Ibu Dra. Sri Wulandari", "note": "Rekan Keluarga" },
+    { "name": "Keluarga Besar Trah Notokusumo", "note": "Surakarta" }
+  ],
+  "theme": {
+    "colors": {
+      "bg":          "#2A1D12",
+      "surface":     "#3A2A1B",
+      "surface2":    "#4A3524",
+      "gold":        "#C9A227",
+      "goldLight":   "#E3C766",
+      "goldDim":     "#A68430",
+      "text":        "#F3E9D2",
+      "textMuted":   "#C9BCA1",
+      "textDim":     "#B3AA9D"
+    },
+    "typography": {
+      "displayFont": "Marcellus",
+      "bodyFont":    "Lora"
+    }
+  },
+  "music": {
+    "src": "https://assets-invitations.rimba.io/music/catalog/gamelan-dawn-dd2ce5a2.mp3",
+    "coverArt": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=240&h=240&q=80",
+    "title": "Gamelan Dawn",
+    "artist": "Instrumental"
+  },
+  "sections": {
+    "order": ["cover", "greeting", "couple", "lovestory", "akad", "resepsi", "dresscode", "gallery", "rsvp", "gift", "rundown", "turut", "closing"],
+    "enabled": {
+      "cover":     true,
+      "greeting":  true,
+      "couple":    true,
+      "lovestory": true,
+      "akad":      true,
+      "resepsi":   true,
+      "dresscode": true,
+      "gallery":   true,
+      "rsvp":      true,
+      "gift":      true,
+      "rundown":   true,
+      "turut":     true,
+      "closing":   true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+/* Laravel adaptation of the local digitalrimba theme palettes and ornaments. */
+.native-invitation[data-workspace-theme] { max-width:1440px; --workspace-line:color-mix(in srgb,var(--workspace-accent) 28%,transparent); }
+.native-invitation[data-workspace-theme] .invitation-cover { position:relative; isolation:isolate; background:var(--invite-bg); min-height:100svh; }
+.native-invitation[data-workspace-theme] .invitation-cover-copy { position:relative; z-index:1; text-align:center; padding:100px clamp(24px,5vw,84px); }
+.native-invitation[data-workspace-theme] .invitation-cover h1 { font-size:clamp(44px,5.5vw,84px); line-height:1.18; letter-spacing:-.025em; }
+.native-invitation[data-workspace-theme] .invitation-cover h1 span { display:block; margin:12px 0; color:var(--workspace-accent); font-size:.48em; }
+.native-invitation[data-workspace-theme] .invitation-cover-title { font-size:14px; letter-spacing:.16em; text-transform:uppercase; }
+.native-invitation[data-workspace-theme] .invitation-cover-venue,.native-invitation[data-workspace-theme] .invitation-countdown { color:var(--workspace-muted); }
+.native-invitation[data-workspace-theme] .invitation-cover-photo { min-height:100svh; }
+.native-invitation[data-workspace-theme] .invitation-section { max-width:800px; margin-inline:auto; padding-block:88px; text-align:center; }
+.native-invitation[data-workspace-theme] .invitation-section>p { margin-inline:auto; }
+.native-invitation[data-workspace-theme] .couple-names { justify-content:center; }
+.native-invitation[data-workspace-theme] #invitation-content { border-top:1px solid var(--workspace-line); }
+.native-invitation[data-workspace-theme] .event-section { margin-block:20px; border:1px solid var(--workspace-line); }
+.native-invitation[data-workspace-theme] .form-stack { text-align:left; margin-inline:auto; }
+.native-invitation[data-workspace-theme] .form-stack :is(input,select,textarea) { border:1px solid var(--workspace-line); }
+.native-invitation[data-workspace-theme] .button { background:var(--invite-color); color:var(--invite-bg); }
+.native-invitation[data-workspace-theme] .button-outline { background:transparent; color:var(--invite-color); border:1px solid var(--workspace-line); }
+.native-invitation[data-workspace-theme] .workspace-ornament { position:absolute; z-index:0; bottom:0; left:0; width:min(32%,240px); height:auto; pointer-events:none; opacity:.8; }
+.native-invitation[data-workspace-theme=insang-kencana] .workspace-ornament { opacity:.3; filter:sepia(1); }
+.native-invitation:is([data-workspace-theme=prada-melati],[data-workspace-theme=insang-kencana],[data-workspace-theme=twilight-castle]) .invitation-cover-copy { outline:1px solid var(--workspace-line); outline-offset:-28px; }
+.native-invitation[data-workspace-theme=noir-vow] .invitation-cover-photo { filter:grayscale(1); }
+.native-invitation[data-workspace-theme=noir-vow] .invitation-cover h1 { letter-spacing:.02em; }
+.native-invitation:is([data-workspace-theme=soft-bloom],[data-workspace-theme=pavilion-romance]) .invitation-cover-photo { border-radius:45% 45% 0 0; margin:40px 32px 0 0; min-height:calc(100svh - 40px); }
+.native-invitation[data-workspace-theme=warm-narrative] .invitation-cover-copy { border-block:1px solid var(--workspace-line); margin:40px 28px; width:auto; }
+@media(max-width:700px) {
+    .native-invitation[data-workspace-theme] .invitation-cover.has-cover-photo { grid-template-columns:1fr; }
+    .native-invitation[data-workspace-theme] .invitation-cover-copy { padding:88px 28px 64px; }
+    .native-invitation[data-workspace-theme] .invitation-cover-photo { min-height:0; height:52svh; margin:0 24px 24px; }
+    .native-invitation[data-workspace-theme] .invitation-section { padding:60px 24px; }
+    .native-invitation[data-workspace-theme] .event-section { margin-inline:20px; }
+    .native-invitation[data-workspace-theme] .demo-bar { padding-inline:16px; gap:12px; flex-wrap:wrap; }
+}
+@media(prefers-reduced-motion:reduce) { .native-invitation[data-workspace-theme] * { scroll-behavior:auto; animation:none; transition:none; } }

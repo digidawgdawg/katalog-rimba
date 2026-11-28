@@ -1,0 +1,9 @@
+{
+    "format": "rimba-template",
+    "version": 1,
+    "name": "Minimalis Interaktif",
+    "slug": "minimalis-interaktif",
+    "category": "Minimalis",
+    "design": "minimal",
+    "thumbnail": "assets/preview.png"
+}

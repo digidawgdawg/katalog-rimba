@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 780" fill="none" stroke="#805575" stroke-width=".65">
+  <defs>
+    <g id="leaf"><path d="M0 0Q-13-19 2-31 10-12 0 0ZM0 0 2-25M0 0Q19-14 29-2 13 6 0 0ZM0 0 25-2"/></g>
+    <g id="bloom"><path d="M0 0C-22-7-19-26-4-19 3-38 19-25 13-10 34-13 27 8 11 9 19 28-3 30-8 13-25 26-33 6-15 1-32-11-14-24 0 0Z"/><path d="M-9-2Q-12-16-2-9 8-24 9-8 26-5 10 2 19 17 4 10-4 24-6 9-23 9-9-2ZM-5 0q8-10 12 0-2 10-10 4-7-4 2-5"/></g>
+    <g id="spray"><path d="M0 0C24 17 50 37 69 77M9 14C-9 36 10 56 28 57M20 23C42 13 63 23 65 43M35 43C16 63 34 84 51 84"/><use href="#bloom" transform="translate(5 12) scale(.9)"/><use href="#bloom" transform="translate(42 46) scale(.65) rotate(20)"/><use href="#leaf" transform="translate(59 64) rotate(-50) scale(.7)"/><use href="#leaf" transform="translate(15 41) rotate(30) scale(.65)"/><use href="#leaf" transform="translate(43 24) rotate(75) scale(.6)"/><path d="M62 82q-12 10-10 20 12-3 10-20Zm-31-16q-17 2-21 13 14 1 21-13Z"/></g>
+  </defs>
+  <path d="M18 87V693M18 18H303M303 18h69v675M18 762H303M23 98V684M98 23H292M367 98V684M98 757H292"/>
+  <use href="#spray" transform="translate(24 22)"/><use href="#spray" transform="translate(366 22) scale(-1 1)"/>
+  <use href="#spray" transform="translate(24 758) scale(1 -1)"/><use href="#spray" transform="translate(366 758) scale(-1 -1)"/>
+  <path d="M18 205c16-24-8-45 2-64m-2 64c-8 54 20 70 0 111m354 200c-16 24 8 45-2 64m2-64c8-54-20-70 0-111"/>
+  <use href="#leaf" transform="translate(18 252) scale(.43) rotate(-10)"/><use href="#leaf" transform="translate(373 485) scale(-.43) rotate(-10)"/>
+</svg>

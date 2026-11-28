@@ -1,0 +1,175 @@
+{
+  "templateId": "pinto-seulanga-scroll",
+  "version": "2.0.0",
+  "assets": [
+    {
+      "path": "public/images/pinto-scene-v1.webp",
+      "sourcePath": "assets/generated/pinto-scene-v1.png",
+      "dimensions": {
+        "width": 1086,
+        "height": 1448
+      },
+      "transparent": false,
+      "bytes": 341080,
+      "sha256": "2b300708d1a6cfaeb5720f52542b1deef3b265b59498e2d91fd766103ffd0752",
+      "sourceSha256": "1fd5f2ea3ac101c563bca613d7bd8a8c2c25640ac19106a3577bc9f9d8b08906",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original refined painterly watercolor illustration of a traditional Rumoh Aceh in a peaceful tropical wedding garden, portrait 3:4. A raised carved timber house on wooden stilts with a straight long pitched thatch roof and carved triangular gable, broad stairs, warm brown wood with restrained maroon and antique gold carved accents. White jasmine and pale yellow ylang-ylang flowers low in foreground, soft palms and leafy garden, muted green tropical foliage, warm ivory luminous sky with quiet empty upper third for invitation typography. Acehnese architectural inspiration, not Minangkabau horn-shaped roof, no mosque fantasy, no temple. Delicate artisan wedding stationery painting, clear layered depth, natural subdued colors, no people, no lettering or logos."
+    },
+    {
+      "path": "public/images/pinto-frame-v1.webp",
+      "sourcePath": "assets/generated/pinto-frame-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1200
+      },
+      "transparent": true,
+      "bytes": 183768,
+      "sha256": "0cb968535f706c5d5fdefb1cc1d194fc000c1cffb19abb85ea6ed754bad5b495",
+      "sourceSha256": "66ac63a27180844a7e99e9736408371b30c723041fc134ea952e76b428d60fc5",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original production ornament cutout for an Acehnese wedding invitation. A slender antique-gold portrait frame inspired by Pinto Aceh jewelry: gentle gate-shaped pointed rounded top, delicate filigree fern curls, tiny floral rosettes and beadlike dots, warm restrained gold rather than shiny yellow. Thin side rails and a small matching scrollwork foot. Entire central photo opening completely transparent, transparent background outside the frame too, genuine alpha. Frame must occupy only outer 12 percent and leave 76 percent of central area clear for a portrait, complete ornament fully visible with breathing room. Flat front view, fine artisan detail, no text, no Arabic calligraphy, no crown, no logo, no photograph inside."
+    },
+    {
+      "path": "public/images/pinto-flowers-v1.webp",
+      "sourcePath": "assets/generated/pinto-flowers-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 667
+      },
+      "transparent": true,
+      "bytes": 188428,
+      "sha256": "846a7898632cf8ba9e733fbc280eef631c6beaa139cc7ad28e6d46b98d6b39cc",
+      "sourceSha256": "c7f10cbd4b3fe6d149ce9bf02caaea1826964d8d12a20a3c7968340f79e25085",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original watercolor cutout of a graceful low horizontal cluster of pale yellow ylang-ylang flowers (seulanga) and a few small white jasmine blossoms, with slender muted olive green leaves. Warm natural tropical wedding stationery illustration, long narrow curled ylang-ylang petals visibly different from roses, delicate soft artisan brushwork, airy asymmetrical ends, entire plant arrangement visible. Genuine transparent background outside petals and leaves, no rectangle shadow, no vase, no ribbons, no frame, no lettering or logo. Wide 3:2 production decoration."
+    },
+    {
+      "path": "public/images/pinto-paper-v1.webp",
+      "sourcePath": "assets/generated/pinto-paper-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 87068,
+      "sha256": "d33f39634bce68a1f260109f3d9d5ac113c789e167533fe5d66bbdb3c1ed43e8",
+      "sourceSha256": "2d9d1e3dec4455a182cd154a04ae5e4dd01bad1dfc6a87c639d7baaa22ddf8a0",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original blank warm ivory handmade paper texture for Acehnese wedding stationery. Square production texture close to #F5EFE3, very fine subtle natural fiber and gentle woven texture, extremely low contrast, even diffuse light across whole image. No ornaments, no stains, no folds, no objects, no text or calligraphy, no border, no gradients. Quiet readable paper backdrop."
+    },
+    {
+      "path": "public/images/pinto-couple-v1.webp",
+      "sourcePath": "assets/generated/pinto-couple-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 369372,
+      "sha256": "d037493551e595667e530eeea041c0fe271620b12501a4a9e52b7ad8f02e5760",
+      "sourceSha256": "28a6d8f136884a788790281d1c616890173913b2c82a44417b08f4d90425be48",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic wedding editorial portrait of a fictional adult Acehnese Indonesian bride and groom in their late twenties, standing together with relaxed warm smiles in a softly lit tropical garden beside a traditional carved timber Rumoh Aceh. Bride in a modest deep maroon Acehnese embroidered long-sleeve bridal outfit with antique gold embroidery, matching traditional gold forehead ornament (patam dhoe), delicate hair ornaments and jasmine, groom in black-and-maroon long-sleeve traditional Acehnese wedding attire with gold embroidery, woven cloth at waist and an Acehnese meukeutop head covering. No Minangkabau horn-shaped crown, no exaggerated fantasy props. Full heads clearly visible, knee-up portrait 2:3 with breathing room, rich natural skin tones, restrained luxury editorial photography, no text, no logo, no border."
+    },
+    {
+      "path": "public/images/pinto-bride-v1.webp",
+      "sourcePath": "assets/generated/pinto-bride-v1.png",
+      "dimensions": {
+        "width": 733,
+        "height": 1100
+      },
+      "transparent": false,
+      "bytes": 152814,
+      "sha256": "eba22a1b44e383519dc3d9b0879d2cae2fac0682668a9e1d71cc0a8eeb6e33f5",
+      "sourceSha256": "e311f1e05138ecc3a3c2820407cb7dfa9dcfda16416c0b8e52272ce335ccffde",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Standalone waist-up portrait of the fictional adult Acehnese bride from the reference couple photo. Preserve her face, maroon modest embroidered bridal outfit, maroon head covering, antique-gold forehead ornament and small gold hair ornaments with white jasmine. She smiles gently toward camera, complete head and all ornaments visible with generous breathing room, soft tropical garden and carved timber house behind her blurred. Natural warm color editorial wedding photography, no groom, no text, no frame, no logo."
+    },
+    {
+      "path": "public/images/pinto-groom-v1.webp",
+      "sourcePath": "assets/generated/pinto-groom-v1.png",
+      "dimensions": {
+        "width": 733,
+        "height": 1100
+      },
+      "transparent": false,
+      "bytes": 138524,
+      "sha256": "492f59f0c9861adbe323d72402aa6ba830e8bca8022ac6de94fcfc1713015078",
+      "sourceSha256": "82b9ecccbc040e8e6c13020b2231f05c180dc801c8e950e2f5dc69b39ec302ef",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Standalone waist-up portrait of the fictional adult Acehnese groom from the reference couple photo. Preserve his face, black and maroon gold-embroidered traditional wedding clothing, woven cloth and traditional maroon Acehnese head covering. He smiles naturally toward camera, complete headwear visible with generous breathing room, soft tropical garden and carved timber house behind him blurred. Natural warm color editorial wedding photography, no bride, no text, no frame, no logo."
+    },
+    {
+      "path": "public/audio/pinto-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/pinto-film.webm",
+      "bytes": 1157782,
+      "sha256": "59bbd06ad5fa1d895a8ab3a98e527d48e94bdf1e24db29e04431236e46a98d85",
+      "licenseStatus": "original-generated",
+      "source": "Own generated pinto-couple-v1.webp and pinto-groom-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 330949,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "3c4af36afa85ffc36d4f349014b9124e87df815bf8d8b607cf475b1da04eef24",
+      "licenseStatus": "generated",
+      "source": "public/images/pinto-couple-v1.webp",
+      "purpose": "Catalog photograph matching this master; real static cover is catalog-cover.html"
+    },
+    {
+      "path": "public/images/pinto-seulanga-v2.webp",
+      "sourcePath": "assets/generated/pinto-seulanga-v2.png",
+      "dimensions": {
+        "width": 600,
+        "height": 800
+      },
+      "transparent": true,
+      "bytes": 145848,
+      "sha256": "19b7a6cd69648832269c574998dc81abe4221af1947b7a0e4a02e0ad58d1b2a8",
+      "sourceSha256": "245328cdcacf9b74e4fbc4d7908602e3e902c4a223eb236dbce920feec6faa4a",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: illustration-story. One isolated slender botanical sprig for Pinto Seulanga, a refined Acehnese wedding invitation. Three pale butter-cream ylang-ylang (seulanga) blossoms with distinctive long narrow softly curling petals, a few tiny buds and slender muted olive-green leaves, a single natural curved stem. Delicate antique botanical engraving blended with soft watercolor on genuine transparent alpha background. Elegant warm ivory, pale champagne yellow, muted olive, subtle brown ink, no bright saturated yellow. Entire sprig visible with generous transparent margins, vertical 3:4 composition. Airy curved silhouette suitable for a small portrait-frame corner, no large bouquet, no vase, no rose, no text, no logo, no shadow, no rectangular paper or backdrop. Exquisite natural details, premium restrained wedding stationery."
+    },
+    {
+      "path": "public/images/pinto-crest-v2.webp",
+      "sourcePath": "assets/generated/pinto-crest-v2.png",
+      "dimensions": {
+        "width": 480,
+        "height": 640
+      },
+      "transparent": true,
+      "bytes": 115250,
+      "sha256": "2d681e0d1d9ee366349b23ead78e1e7c515937a0105d832204541b0d5298d7e3",
+      "sourceSha256": "b335db204bd2d11a31b5affa65d796d6585998d5d0f3d4966e6abaa49f7e0198",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. One small isolated antique-gold filigree ornament inspired by the Pinto Aceh gate motif, for the Pinto Seulanga wedding invitation. A strictly symmetrical delicate pointed teardrop-shaped goldwork crest, gentle curved fern filigree and tiny central floral rosette, five small bead accents, warm brushed bronze-gold rather than shiny yellow. Front orthographic view, refined artisan jewelry engraving with restrained three-dimensional relief, very thin fine workmanship, self-contained decorative crest only, no entire frame. Both halves mirror precisely. Entire object fully visible with generous transparent margin, vertical 3:4 composition. Genuine transparent alpha background, no background color, no floor or cast shadow, no typography, no Arabic lettering, no crown, no logo, no gemstones, no hanging chain."
+    },
+    {
+      "path": "public/images/pinto-photo-mask-v2.svg",
+      "bytes": 227,
+      "sha256": "4f3d46fc2f776b716ac0ff68df69a7f6928cadf85cae6d9ad1708ac9bab2f47e",
+      "source": "Original code-native SVG matching the Pinto frame opening",
+      "licenseStatus": "project-original"
+    }
+  ]
+}

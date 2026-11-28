@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "templateId": "forma-vow-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Wedding invitation",
+  "greeting": {
+    "heading": "Keluarga & sahabat",
+    "text": "Dengan hati yang penuh syukur, kami mengundang Anda untuk hadir dan merayakan awal perjalanan baru kami. Sebuah hari sederhana, bersama orang-orang yang berarti."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa",
+    "text": "Kami menanti satu hari yang akan kita kenang bersama. Terima kasih atas doa, cinta, dan kehadiran Anda dalam cerita kami.",
+    "source": "#AlinaDanRaka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alina",
+      "fullName": "Alina Maharani",
+      "parents": "Putri dari Bapak Arman & Ibu Sinta",
+      "instagram": "@alina.maharani",
+      "photo": "/assets/renderers/forma-vow-scroll/images/demo-bride.webp"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Adinata",
+      "parents": "Putra dari Bapak Arya & Ibu Maya",
+      "instagram": "@raka.adinata",
+      "photo": "/assets/renderers/forma-vow-scroll/images/demo-groom.webp"
+    },
+    "quote": "Dari semua arah yang pernah kita tuju, bersama adalah tempat yang kita pilih.",
+    "hashtag": "#AlinaDanRaka"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "09.00 WIB",
+      "venue": "Galeri Sela - lokasi ilustratif",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T09:00:00+07:00",
+      "endISO": "2028-09-24T10:00:00+07:00",
+      "photo": "/assets/renderers/forma-vow-scroll/images/demo-venue.webp"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "11.00 WIB",
+      "venue": "Ruang Sela - lokasi ilustratif",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T11:00:00+07:00",
+      "endISO": "2028-09-24T14:00:00+07:00",
+      "photo": "/assets/renderers/forma-vow-scroll/images/demo-venue.webp"
+    }
+  },
+  "weddingDate": "2028-09-24T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/forma-vow-scroll/images/demo-couple.webp",
+      "alt": "Alina dan Raka - pasangan ilustratif"
+    },
+    {
+      "src": "/assets/renderers/forma-vow-scroll/images/demo-hands.webp",
+      "alt": "Dua tangan dan cincin - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/forma-vow-scroll/images/demo-portrait.webp",
+      "alt": "Potret hari bahagia - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/forma-vow-scroll/images/demo-detail.webp",
+      "alt": "Detail janji pernikahan - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/forma-vow-scroll/audio/forma-nocturne.wav",
+    "file": "",
+    "title": "Forma Nocturne",
+    "artist": "Rimba - original instrumental"
+  },
+  "loveStory": [
+    {
+      "year": "2021",
+      "chapter": "Pertama bertemu",
+      "description": "Satu pertemuan sederhana membuka percakapan yang tak pernah ingin kami akhiri.",
+      "image": "/assets/renderers/forma-vow-scroll/images/demo-couple.webp"
+    },
+    {
+      "year": "2025",
+      "chapter": "Tumbuh bersama",
+      "description": "Kami belajar mendengarkan, berbagi mimpi, dan memilih satu sama lain setiap hari.",
+      "image": "/assets/renderers/forma-vow-scroll/images/demo-hands.webp"
+    },
+    {
+      "year": "2028",
+      "chapter": "Satu tujuan",
+      "description": "Dengan restu keluarga, kami melangkah menuju hari ketika dua cerita menjadi satu.",
+      "image": "/assets/renderers/forma-vow-scroll/images/demo-portrait.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Black & white",
+    "description": "Siluet sederhana, warna yang abadi. Mari merayakan dengan gaya Anda sendiri.",
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#353535"
+      },
+      {
+        "name": "Silver",
+        "hex": "#BDBDBD"
+      }
+    ],
+    "avoid": [
+      "gaun pengantin dan busana putih dari ujung kepala hingga kaki."
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "09:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10:00",
+        "title": "Foto bersama keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12:00",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "13:00",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "14:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "extras",
+      "gallery",
+      "video",
+      "dresscode",
+      "gift",
+      "guestinfo",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FFFFFF",
+      "surface": "#EAEAEA",
+      "surface2": "#C6C6C6",
+      "text": "#202020",
+      "textMuted": "#5A5A5A",
+      "accent": "#353535",
+      "gold": "#555555",
+      "goldLight": "#DADADA",
+      "ink": "#202020",
+      "paper": "#FFFFFF",
+      "paperMuted": "#5A5A5A"
+    },
+    "typography": {
+      "display": "Bodoni Moda",
+      "body": "Jost",
+      "script": "Mrs Saint Delafield"
+    },
+    "name": "Forma Vow"
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/forma-vow-scroll/video/forma-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-09-14",
+  "shareMessage": "Dengan penuh cinta, Nara dan Damar mengundang Anda untuk merayakan hari bahagia kami. Kehadiran dan doa Anda sangat berarti.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-couple.webp",
+        "alt": "Alina dan Raka - pasangan ilustratif"
+      }
+    ],
+    "greeting": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-hands.webp",
+        "alt": "Dua tangan dan cincin - foto ilustratif"
+      }
+    ],
+    "couple": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-bride.webp",
+        "alt": "Mempelai wanita ilustratif"
+      },
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-groom.webp",
+        "alt": "Mempelai pria ilustratif"
+      }
+    ],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-couple.webp",
+        "alt": "Alina dan Raka - pasangan ilustratif"
+      },
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-hands.webp",
+        "alt": "Dua tangan dan cincin - foto ilustratif"
+      },
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-portrait.webp",
+        "alt": "Potret hari bahagia - foto ilustratif"
+      }
+    ],
+    "akad": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-venue.webp",
+        "alt": "Ruang upacara ilustratif"
+      }
+    ],
+    "resepsi": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-venue.webp",
+        "alt": "Ruang resepsi ilustratif"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-couple.webp",
+        "alt": "Alina dan Raka - pasangan ilustratif"
+      },
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-hands.webp",
+        "alt": "Dua tangan dan cincin - foto ilustratif"
+      },
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-portrait.webp",
+        "alt": "Potret hari bahagia - foto ilustratif"
+      },
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-detail.webp",
+        "alt": "Detail janji pernikahan - foto ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/forma-vow-scroll/images/demo-portrait.webp",
+        "alt": "Potret hari bahagia - foto ilustratif"
+      }
+    ]
+  }
+}

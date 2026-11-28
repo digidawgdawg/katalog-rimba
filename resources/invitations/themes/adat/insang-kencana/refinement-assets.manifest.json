@@ -1,0 +1,114 @@
+{
+  "templateId": "insang-kencana",
+  "version": "2.0.0",
+  "purpose": "Individually rendered transparent artwork for independent motion and coherent forest/gold sections",
+  "culturalReference": "https://pontianak.go.id/pontianak-hari-ini/berita/Dekranasda-Pontianak-Pantik-Kreativitas-Lewat-Lomba-Desain-Motif-Corak-Insang",
+  "assets": [
+    {
+      "path": "public/images/kencana-corner-v2.webp",
+      "original": "assets/source/imported/kencana-corner-v2.png",
+      "width": 800,
+      "height": 785,
+      "alpha": true,
+      "bytes": 139214,
+      "sha256": "06221514c6f7c5eb14078e414d97de7cabe26e50551ea8f8a14e364bd66b4e64",
+      "originalSha256": "79a6060bb138fd77a637cd678b11ca8f10bc254624cd2b95ec9efe87feb5bb1b",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Production web asset, ONE isolated embroidered CORNER ORNAMENT for an elegant forest-green and antique champagne-gold Indonesian wedding invitation. True transparent alpha background. An airy top-left L-shaped composition made of fine woven gold threads: stepped chevrons, staggered ikat-like gill diamonds inspired by Pontianak Corak Insang weaving, a restrained geometric tapering border, and a few delicate curved gold thread tendrils at the outside tip. Main structure follows angular stair-step weave rather than a flower bouquet. Almost all of the inner lower-right area must be completely empty and transparent, so text can sit beside it. Elegant flat embroidery relief, very fine material detail, muted antique gold, soft realistic highlights, no bright yellow glare. Entire corner silhouette visible, generous transparent padding, no clipped edges. No text, no logo, no monogram, no crown, no mosque, no Minangkabau roof, no headdress, no birds, no flowers, no rectangular background, no cast shadow, no opaque haze. Square canvas. One corner only, not a collection or asset sheet."
+      }
+    },
+    {
+      "path": "public/images/kencana-band-v2.webp",
+      "original": "assets/source/imported/kencana-band-v2.png",
+      "width": 1100,
+      "height": 149,
+      "alpha": true,
+      "bytes": 72856,
+      "sha256": "ef59d68229d7be6185840833cd37825f5906d83b879d03bc5a6e4472d3b730e3",
+      "originalSha256": "c2cd4df7f5e25d7db097a2a97613b0a3933b2c8156ee51807f74ad91513a156d",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Create ONE standalone HORIZONTAL EMBROIDERED TRIM for a premium dark emerald Indonesian wedding invitation. True transparent alpha background. A slim symmetrical band made of antique champagne gold woven threads, angular stair-step ikat chevrons and interlocking stepped diamonds inspired by Corak Insang textile craft. Finely textured gold stitches, small airy openings, clean rhythmic geometry. Both ends taper gracefully to fine gold threads. The middle has a slightly larger stepped diamond, not a crown or gem. Entire trim visible, centered across a wide landscape 4:1 composition, generous transparent margins above and below. Restrained old-gold highlights, realistic embroidery relief, sophisticated material detail. No colored cloth backing, no solid background, no flowers, no leaves, no architecture, no lettering, no logo, no monogram, no watermark, no shadows outside the threads, no glowing haze. This is one continuous reusable divider asset, NOT a contact sheet, NOT multiple borders."
+      }
+    },
+    {
+      "path": "public/images/kencana-pendant-v2.webp",
+      "original": "assets/source/imported/kencana-pendant-v2.png",
+      "width": 300,
+      "height": 1540,
+      "alpha": true,
+      "bytes": 127852,
+      "sha256": "51e84d331dd5a88e6b6b85eb4633dd622503ec85dbb75ceaf076e16e78d14540",
+      "originalSha256": "572685aace595a1da436f890da21e2ca3c468d7c8614fab3ea60841ca0b3bafe",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated hanging ornament as a transparent production animation asset for a luxury dark forest green and antique gold Indonesian wedding website. True alpha transparent background. A very slender gold chain hangs vertically from the exact top center of the canvas, connected to one airy stepped diamond-shaped embroidered medallion. Medallion is made of fine woven antique champagne gold threads arranged as stair-step ikat gill chevrons, inspired by Corak Insang textile geometry. A tiny dark emerald bead at the central joint and three delicate short gold thread tassels at the bottom. Entire object is narrow, physically balanced and plausible to sway from the chain; attachment point completely visible. Quiet fine craft, understated metal/thread relief, old gold rather than neon yellow. Portrait 1:2 composition, all object visible, generous transparent side margins. No crown, no house or mosque shape, no bird, no flower, no leaves, no text, no logo, no watermark, no glowing haze, no ground shadow, no solid background, no collection sheet. One pendant only."
+      }
+    },
+    {
+      "path": "public/images/kencana-fabric-v2.webp",
+      "original": "assets/source/imported/kencana-fabric-v2.png",
+      "width": 700,
+      "height": 846,
+      "alpha": true,
+      "bytes": 108444,
+      "sha256": "0e2f19d35c17f7f2c93a39e02bdfaa781f3c04a95f69213278b912abed3b8b69",
+      "originalSha256": "26a890d552e813cc955dd54b33ae6b41e1797e87be86ea26ded6915ddbfee5f6",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "One isolated premium fabric swatch as a transparent production web asset for a forest-green and antique-gold Indonesian wedding invitation. TRUE transparent alpha background. A small piece of deep forest emerald woven silk, draped over itself into THREE gentle vertical folds, hanging in a softly curved diagonal silhouette. Along its lower edge, fine muted champagne-gold embroidered stair-step ikat chevrons and stepped gill diamonds inspired by Corak Insang weaving. The woven geometry must be angular like textile stair steps, not smooth printed circles. Fine thread texture and soft satin highlights, realistic material, calm old-gold detail. The cloth is a compact elegant object, full silhouette visible, no pole, no hand, no mannequin, no floor, no table, no shadows outside the fabric. Portrait 3:4 composition with generous transparent margins. No bouquet, no flower, no architecture, no letters, no logo, no watermark, no opaque background. One piece of folded cloth only, not an outfit, not an asset sheet."
+      }
+    },
+    {
+      "path": "public/images/kencana-spark-v2.webp",
+      "original": "assets/source/imported/kencana-spark-v2.png",
+      "width": 160,
+      "height": 183,
+      "alpha": true,
+      "bytes": 15926,
+      "sha256": "eefb502ed358dd65b3b1f43676cb536c480293e6e00d919427b7b78d5fbecd04",
+      "originalSha256": "70aca547b6a96a4c84e5b0bfa26382ac868488500a303f330f9d47fc1481c8e5",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "One single tiny lightweight ornament for a refined falling-particle animation on a forest green wedding invitation. TRUE transparent alpha background. A delicate open angular diamond made of antique champagne-gold thread, two nested stair-step chevrons joined at their narrow tips, airy ikat-like textile geometry inspired by Corak Insang weaving. Slight gentle three-dimensional twist, clean small silhouette that reads clearly at 18 pixels. Soft realistic old-gold highlights, no luminous bloom. Only ONE small object centered with generous transparent margins, square canvas. No flowers, no leaf shape, no crown, no architecture, no surrounding sparkles, no text, no logo, no shadow outside the object, no opaque haze, no checkerboard. Designed as a standalone animation asset, not a sheet."
+      }
+    }
+  ],
+  "reusedCatalogPhotography": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "reusedFrom": "../melayu/public/images/demo-couple.webp",
+      "purpose": "Local catalog sample only; published invitations use their saved photos",
+      "sha256": "4adeeecb8dd4a74e97e0cb0a18bf76f59cab5753b04cb14655823e4b056f899a"
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "reusedFrom": "../melayu/public/images/demo-bride.webp",
+      "purpose": "Local catalog sample only; published invitations use their saved photos",
+      "sha256": "dbef3af8bfacdef4ea1b99518da1adfb8c3838b60db60b38324528a28fb65011"
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "reusedFrom": "../melayu/public/images/demo-groom.webp",
+      "purpose": "Local catalog sample only; published invitations use their saved photos",
+      "sha256": "979430d0f07c3cc076d3122745180f2b1d33899fc5b2579d71f3cd4c40f0fb8c"
+    },
+    {
+      "path": "public/images/demo-walk.webp",
+      "reusedFrom": "../melayu/public/images/demo-walk.webp",
+      "purpose": "Local catalog sample only; published invitations use their saved photos",
+      "sha256": "ca56a93dd5858edf013ba9815a4bdd8389506df6734d78a8e85eba01b0c1575e"
+    }
+  ]
+}

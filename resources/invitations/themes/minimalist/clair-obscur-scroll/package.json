@@ -1,0 +1,9 @@
+{
+  "name": "rimba-clair-obscur",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs clair-obscur-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

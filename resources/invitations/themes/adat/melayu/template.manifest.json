@@ -1,0 +1,101 @@
+{
+  "templateId": "melayu",
+  "name": "Melayu",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "renderer": "continuous-scroll",
+  "navigation": {
+    "kind": "scroll",
+    "axis": "vertical",
+    "durationMs": 450
+  },
+  "preview": {
+    "width": 390,
+    "height": 844,
+    "package": "warisan"
+  },
+  "locales": [
+    "id",
+    "en"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam pembuka"
+    },
+    {
+      "id": "couple",
+      "title": "Mempelai"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah kami"
+    },
+    {
+      "id": "akad",
+      "title": "Akad nikah"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "gallery",
+      "title": "Kenangan terindah"
+    },
+    {
+      "id": "video",
+      "title": "Kisah dalam gerak"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & ucapan"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda kasih"
+    },
+    {
+      "id": "rundown",
+      "title": "Susunan acara"
+    },
+    {
+      "id": "turut",
+      "title": "Turut mengundang"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "assetsManifest": "./assets.manifest.json",
+  "capabilities": [
+    "continuous-scroll",
+    "rsvp",
+    "wedding-wish",
+    "countdown",
+    "calendar",
+    "maps",
+    "photo-lightbox",
+    "music-player",
+    "video",
+    "love-story",
+    "dresscode",
+    "digital-envelope",
+    "gift-shipping",
+    "itinerary",
+    "inviting-families",
+    "custom-palette-font",
+    "reduced-motion"
+  ],
+  "entitlementSource": "Laravel order.plan_snapshot.limits"
+}

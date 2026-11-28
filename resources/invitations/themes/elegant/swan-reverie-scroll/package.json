@@ -1,0 +1,9 @@
+{
+  "name": "rimba-swan-reverie",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs swan-reverie-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

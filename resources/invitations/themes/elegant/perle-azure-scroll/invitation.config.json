@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "templateId": "perle-azure-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Untuk keluarga dan sahabat",
+    "text": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk berbagi kebahagiaan pada hari pernikahan kami. Doa serta kehadiran Anda akan membuat hari ini terasa lengkap."
+  },
+  "closing": {
+    "heading": "Sampai bertemu di hari bahagia",
+    "text": "Terima kasih atas cinta dan doa yang menyertai perjalanan kami. Sampai berjumpa di awal kisah baru kami.",
+    "source": "#AlyaDanRaka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Maharani",
+      "parents": "Putri dari Bapak Arman dan Ibu Ratih",
+      "photo": "/assets/renderers/perle-azure-scroll/images/perle-bride-v1.webp",
+      "instagram": "@alya.contoh"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Adiputra",
+      "parents": "Putra dari Bapak Surya dan Ibu Dewi",
+      "photo": "/assets/renderers/perle-azure-scroll/images/perle-groom-v1.webp",
+      "instagram": "@raka.contoh"
+    },
+    "hashtag": "#AlyaDanRaka",
+    "quote": "Di antara banyak perjalanan, bersamamu selalu terasa seperti pulang."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "09:00 WIB",
+      "venue": "Paviliun Seruni",
+      "address": "Bandung, Jawa Barat. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-11-21T09:00:00+07:00",
+      "endISO": "2027-11-21T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "12:00 WIB",
+      "venue": "Paviliun Seruni",
+      "address": "Bandung, Jawa Barat. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-11-21T12:00:00+07:00",
+      "endISO": "2027-11-21T15:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-11-21T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/perle-azure-scroll/images/perle-couple-v1.webp",
+      "alt": "Foto ilustratif Perle Azure couple"
+    },
+    {
+      "src": "/assets/renderers/perle-azure-scroll/images/perle-venue-v1.webp",
+      "alt": "Ilustrasi paviliun taman Perle Azure"
+    },
+    {
+      "src": "/assets/renderers/perle-azure-scroll/images/perle-bride-v1.webp",
+      "alt": "Foto ilustratif Perle Azure bride"
+    },
+    {
+      "src": "/assets/renderers/perle-azure-scroll/images/perle-groom-v1.webp",
+      "alt": "Foto ilustratif Perle Azure groom"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/perle-azure-scroll/audio/perle-notes.wav",
+    "file": "",
+    "title": "Perle Notes",
+    "artist": "Rimba - Original demo"
+  },
+  "loveStory": [
+    {
+      "chapter": "Percakapan pertama",
+      "year": "2022",
+      "description": "Sebuah pertemuan sederhana membawa kami pada percakapan yang tidak ingin segera berakhir.",
+      "image": "/assets/renderers/perle-azure-scroll/images/perle-couple-v1.webp"
+    },
+    {
+      "chapter": "Tempat untuk pulang",
+      "year": "2025",
+      "description": "Dari banyak perjalanan kecil, kami menemukan cara untuk selalu saling memilih.",
+      "image": "/assets/renderers/perle-azure-scroll/images/perle-venue-v1.webp"
+    },
+    {
+      "chapter": "Satu cerita berikutnya",
+      "year": "2027",
+      "description": "Bersama keluarga dan sahabat, kami bersiap memulai lembar yang baru.",
+      "image": "/assets/renderers/perle-azure-scroll/images/perle-couple-v1.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Pearl & powder blue",
+    "description": "Kami mengundang Anda mengenakan busana formal yang nyaman dengan sentuhan biru lembut, abu mutiara atau sage.",
+    "colors": [
+      {
+        "hex": "#A7BDC9",
+        "name": "Biru"
+      },
+      {
+        "hex": "#C4CECF",
+        "name": "Mutiara"
+      },
+      {
+        "hex": "#B8C3B4",
+        "name": "Sage"
+      },
+      {
+        "hex": "#D6D2C8",
+        "name": "Taupe"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "12.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12.30",
+        "title": "Jamuan dan perayaan"
+      },
+      {
+        "time": "15.00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Bapak Arman dan Ibu Ratih",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Bapak Surya dan Ibu Dewi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "rundown",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F8F9F7",
+      "surface": "#FFFFFF",
+      "surface2": "#E8EEF0",
+      "text": "#303C43",
+      "textMuted": "#56666E",
+      "textDim": "#69767C",
+      "accent": "#486571",
+      "gold": "#8DA5B1",
+      "goldLight": "#E4EBEF",
+      "goldDim": "#A6B7C0"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Georgia"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/perle-azure-scroll/video/perle-film.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Alya dan Raka.",
+  "sectionPhotos": {
+    "video": [
+      {
+        "src": "/assets/renderers/perle-azure-scroll/images/perle-couple-v1.webp",
+        "alt": "Foto ilustratif Perle Azure couple"
+      }
+    ],
+    "cover": [
+      {
+        "src": "/assets/renderers/perle-azure-scroll/images/perle-couple-v1.webp",
+        "alt": "Foto ilustratif Perle Azure couple"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/perle-azure-scroll/images/perle-couple-v1.webp",
+        "alt": "Foto ilustratif Perle Azure couple"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-11-14",
+  "guestInfo": {
+    "transport": "Transportasi bersama tersedia dari titik kumpul. Informasi ini merupakan contoh tampilan.",
+    "accommodation": "Pilihan penginapan akan diinformasikan oleh keluarga.",
+    "note": "Hubungi keluarga untuk kebutuhan aksesibilitas atau informasi lainnya."
+  }
+}

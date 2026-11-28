@@ -1,0 +1,304 @@
+{
+  "templateId": "dayak",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/dayak-bouquet.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 800,
+        "height": 800
+      },
+      "transparent": true,
+      "bytes": 249466,
+      "sha256": "6c6ff52430e66cc7b7062caaf7b679131179f3c56b9eeb2e58f7233182dda9df",
+      "source": "Original PNG artwork supplied in this Dayak folder",
+      "licenseStatus": "user-provided",
+      "purpose": "Dayak invitation ornament and framing"
+    },
+    {
+      "path": "public/images/dayak-corners.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1100,
+        "height": 1100
+      },
+      "transparent": true,
+      "bytes": 406158,
+      "sha256": "df35ef2a7ca3d4421d4193058872a4f59f39c78737ba66cc429f9749b4f2762b",
+      "source": "Original PNG artwork supplied in this Dayak folder",
+      "licenseStatus": "user-provided",
+      "purpose": "Dayak invitation ornament and framing"
+    },
+    {
+      "path": "public/images/dayak-crown.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1400,
+        "height": 467
+      },
+      "transparent": true,
+      "bytes": 263290,
+      "sha256": "077290307bc870ac7910015f1d25f96fee11e9bc7bc9e1305e733e028c2851b7",
+      "source": "Original PNG artwork supplied in this Dayak folder",
+      "licenseStatus": "user-provided",
+      "purpose": "Dayak invitation ornament and framing"
+    },
+    {
+      "path": "public/images/dayak-frame.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1086,
+        "height": 1448
+      },
+      "transparent": true,
+      "bytes": 427480,
+      "sha256": "4341b273542bfeddba1b79e1c609e7656442cd40362f188681c6da57049d4d3c",
+      "source": "Original PNG artwork supplied in this Dayak folder",
+      "licenseStatus": "user-provided",
+      "purpose": "Dayak invitation ornament and framing"
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 640,
+        "height": 853
+      },
+      "transparent": false,
+      "bytes": 58364,
+      "sha256": "dbef3af8bfacdef4ea1b99518da1adfb8c3838b60db60b38324528a28fb65011",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 113848,
+      "sha256": "1252cab9f97f336e2dbd985142fd6154c069dc226dab8e894a5c1c9266021fad",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/images/demo-garden-celebration.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 325162,
+      "sha256": "367ccbf7f1cb9df4549479651b9879c4c80c9f0a348c97f23933f5b9d6e8cb22",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 640,
+        "height": 853
+      },
+      "transparent": false,
+      "bytes": 62282,
+      "sha256": "979430d0f07c3cc076d3122745180f2b1d33899fc5b2579d71f3cd4c40f0fb8c",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/images/demo-rings-bouquet.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 900
+      },
+      "transparent": false,
+      "bytes": 125296,
+      "sha256": "5627ac7569434680bc8d9202dc4064cf37481f088fee3206a0f540358fa8d9e6",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/images/demo-walk.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 123376,
+      "sha256": "8e38ce081096dbf707e364aa762f252349fe9d67060c05f567481b6c04762fa3",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/audio/dayak-instrumental.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "9705dbf5f80809659b1ea5d4d2cab866b1f3bfd4e8cb2f4634331be047ae0205",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/video/dayak-memories.webm",
+      "format": "webm",
+      "bytes": 479794,
+      "sha256": "6f68a4ba8b02afa305fa1d55f3b5fcc8dff4b0bb9eb4e2af00b4eb738f7a2576",
+      "source": "Existing generated Rimba illustrative catalog media",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative demo only, not customer media"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Original Rimba brand mark",
+      "licenseStatus": "owned",
+      "purpose": "Brand attribution"
+    },
+    {
+      "path": "public/images/dayak-riverside.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 240120,
+      "sha256": "c2a646ae5a9b309643bf21ca59902c64ed4b161eac9cf2940656330ec6576317",
+      "source": "Generated with built-in image_gen for the Dayak master refinement",
+      "sourcePath": "assets/generated/dayak-riverside.png",
+      "licenseStatus": "generated",
+      "purpose": "Full-bleed cinematic hand-painted Borneo riverside at dusk, dark quiet upper sky, warm glowing Rumah Betang in lower third, rainforest and ivory orchids; espresso, antique gold, olive and burgundy; no people or text.",
+      "generationPrompt": "Use case: illustration-story. Asset type: full-bleed scenic background for a luxury Dayak wedding invitation website, portrait 2:3. Create an original sophisticated hand-painted cinematic storybook matte painting of a Borneo tropical riverside at blue-brown dusk. Earthy warm espresso and umber, antique brass gold, muted olive, burgundy highlights. Misty rainforest canopy, tall palms, distant hills, gentle luminous river reflections. A beautifully crafted wooden Rumah Betang inspired longhouse on stilts with elongated gable roof, subtly carved hornbill-inspired finials, warm amber lights, located across the LOWER THIRD of the composition, not dominating centre. Dense rich layered tropical leaves and a few ivory orchids along far edges. Deep shadowed upper and central 65 percent with quiet low-contrast detail to allow ivory wedding typography and a separate photo frame overlaid by code. Sophisticated warm light, fine painted textures, atmospheric depth, truly lavish premium invitation illustration, not cartoon, not flat icon, not photography. Entire canvas painted edge to edge. No people, no text, no letters, no borders, no watermark. Not Javanese architecture, no joglo, no temples. Render usable final background asset, not a mockup of a website or phone. Desired dimensions 1536 by 2304 or equivalent 2:3."
+    },
+    {
+      "path": "public/images/dayak-gateway.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 1333
+      },
+      "transparent": true,
+      "bytes": 367612,
+      "sha256": "d5434b891387d63c8a191b22ee6f45e4e3f76c5aea1655746c83b65deb937796",
+      "source": "Generated with built-in image_gen for the Dayak master refinement",
+      "sourcePath": "assets/generated/dayak-gateway.png",
+      "licenseStatus": "generated",
+      "purpose": "Transparent carved Dayak-inspired ceremonial timber gateway with twin hornbills, antique gold, oxblood inlay, hanging beads and ivory orchids; empty central aperture for a real customer photo; no text.",
+      "generationPrompt": "Use case: illustration-story. Asset type: transparent decorative architectural frame for a Dayak wedding invitation, portrait 3:4. Create ONE opulent symmetrical Borneo Dayak inspired wooden ceremonial gateway frame. Entirely transparent empty central rectangular aperture occupying x=21% to79%, y=22% to84%, for a customer portrait to be layered behind in code. Elaborately carved weathered dark meranti wood columns, swept elongated lintel with tasteful stylized hornbill crests, muted aged gold inlays, small oxblood and ivory painted geometric accents, a few fine hanging bead strands confined to sides, delicate ivory orchids with burgundy tropical hibiscus and olive fronds at the two bases. Tall precise full visible freestanding gateway, includes both feet and whole crest, moderate narrow pillars; central opening must be empty transparent with NO interior scene, NO translucent backdrop. Outer background also genuinely transparent. Sophisticated hand-painted cinematic luxury invitation illustration, detailed textured antique wood, warm golden highlights, same consistent espresso/antique-gold/ivory/burgundy palette. No people, no photo, no letters, no text, no watermarks, no mockup, no wall. Avoid Javanese joglo and temple forms, no weapons. Frame straight-on facing camera. Desired1536x2048."
+    },
+    {
+      "path": "public/images/dayak-betang.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1300,
+        "height": 867
+      },
+      "transparent": true,
+      "bytes": 334442,
+      "sha256": "3c62ab9f5f54ab898105952706a682bb588a0ca554626b48f325aa795a1eaa25",
+      "source": "Generated with built-in image_gen for the Dayak master refinement",
+      "sourcePath": "assets/generated/dayak-betang.png",
+      "licenseStatus": "generated",
+      "purpose": "Transparent wide illustrated Rumah Betang on stilts beside a glowing river, rainforest palms, ivory orchids and burgundy hibiscus, softly feathered edges; warm dusk, no people or text.",
+      "generationPrompt": "Use case: illustration-story. Asset type: transparent wide scenic bottom vignette for an elegant Dayak wedding website. Original hand-painted cinematic miniature landscape of a Borneo Rumah Betang inspired longhouse on tall stilts, long elongated timber gabled roof, carved dark wood with subtle hornbill finials, soft amber lit veranda, a slender wooden landing beside still river. Lush layered olive rainforest leaves, palms, ivory orchid flowers and a few oxblood hibiscus flowers surrounding house at sides and bottom; glowing evening haze and river reflections. Rich antique-gold, espresso, muted olive and burgundy palette. Wide low composition aspect ratio3:2, all architecture in lower-middle, organically shaped painted edge that feathers naturally into genuine TRANSPARENCY on all four sides and above roof; upper third mostly empty transparent. Standalone illustrated landscape cutout with transparent background outside artwork; no white canvas. Premium refined storybook artwork, detailed but quiet, NOT cartoon, not flat icon. No people, text, letters, logos, watermarks, not a website screenshot. No temples, joglo or generic Balinese gates. Desired1800x1200."
+    },
+    {
+      "path": "public/images/dayak-foliage.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 700,
+        "height": 1400
+      },
+      "transparent": true,
+      "bytes": 291336,
+      "sha256": "ff97bbdbc7e5b7d66b998f0d2b2f64ae717021c3e5a6379830147378b02274ff",
+      "source": "Generated with built-in image_gen for the Dayak master refinement",
+      "sourcePath": "assets/generated/dayak-foliage.png",
+      "licenseStatus": "generated",
+      "purpose": "Transparent vertical left-edge botanical border with antique brass palms, olive ferns, ivory orchids and burgundy hibiscus, empty right side; detailed hand-painted texture, no text.",
+      "generationPrompt": "Use case: illustration-story. Asset type: one long vertical transparent botanical border for the left edge of a luxury Dayak wedding invitation. Original hand-painted cinematic tropical foliage with antique-brass toned palm fronds, delicate muted olive ferns, small ivory orchid blossoms, two deep burgundy hibiscus flowers, subtle russet leaves and fine trailing stems. Dense detailed foliage begins along LEFT edge and reaches inward, centre and right75percent mostly EMPTY transparent negative space. Tall long flowing asymmetrical arrangement, whole plant arrangement visible with breathing room around it; about a 1:2 canvas. Rich three-dimensional painted texture with warm golden edges matching dark carved Dayak wood, espresso shadow, graceful and lush; not a flat botanical icon. TRUE transparent background everywhere not occupied by leaves. No pot, vase, text, people, frame, watermark, phone, mockup. Delicate ivory orchid flowers should remain visible against espresso website backgrounds. Desired1024x2048."
+    },
+    {
+      "path": "public/images/dayak-weave.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 800,
+        "height": 800
+      },
+      "transparent": false,
+      "bytes": 154622,
+      "sha256": "a350aca7259ab3b485b366e21268abdccacb84362a1da830da3f4e442b17130a",
+      "source": "Generated with built-in image_gen for the Dayak master refinement",
+      "sourcePath": "assets/generated/dayak-weave.png",
+      "licenseStatus": "generated",
+      "purpose": "Seamless quiet dark espresso rattan weave, subtle antique-gold and oxblood thread, flowing Borneo-inspired vine and geometric motifs, tactile fibre texture; low contrast behind ivory text, no text.",
+      "generationPrompt": "Use case: stylized-concept. Asset type: dark ornamental texture background for luxury Dayak wedding invitation website, square1:1 seamless repeat. Macro handcrafted fine dark espresso-brown rattan woven textile with very subtle antique-gold and oxblood thread accents. Quiet rhythm of small Borneo Dayak inspired flowing vine and geometric angular weave motifs, not recognizable animals or symbols, not text. Tone-on-tone very restrained low contrast, deep rich wood umber, almost black brown #211A16 with texture raised warm highlights #463527. Fine organic woven fibre tactile texture, soft even illumination. Entire canvas filled edge to edge, tileable on all sides. Needs to work BEHIND ivory body text with high readability. No border, no frame, no paper white, no typography, no lettering, no logos, no watermark, no shadows falling across panel, no website mockup. Premium hand-painted artisanal surface, not generic polka dots."
+    },
+    {
+      "path": "public/images/dayak-opening-v2.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 195984,
+      "sha256": "f2405b876caa9b81b381cae350fa818f18e772bea0363c71decdb44903d96620",
+      "source": "Generated with built-in image_gen for Dayak refinement v2",
+      "sourcePath": "assets/generated/dayak-opening-v2.png",
+      "sourceSha256": "02d8ffc8b0abb0759b0cccd068c45006aab26c6c6c9468cc78c84bacf72c755e",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: illustration-story. Asset type: one final full-bleed portrait 2:3 background painting for a Dayak-inspired wedding invitation from Rimba. Original sophisticated fine-art cinematic illustration of a quiet Borneo riverside and rainforest garden at warm dawn, painted with delicate textures and natural atmospheric depth. One modest elongated timber Rumah Betang inspired longhouse on stilts sits far across the river in the LOWER QUARTER, warm timber, softly lit windows, subtle small hornbill-inspired roof finials. Rich layered tropical rainforest and slender palm fronds grow naturally from the FAR LEFT and FAR RIGHT edges, with a few ivory orchid blossoms and deep russet leaves near the lower corners. Centre and upper 65 percent are soft misty dark espresso / warm umber negative space with low detail, intended for separately rendered wedding names and one real portrait photo. Existing theme palette: espresso #211A16, warm ivory #F7F0E4, muted antique brass #DEBD7E, discreet oxblood #612B25 and forest olive. Natural sunrise light reflected in the river at the bottom, quiet and romantic, not a bright fantasy palace. A single tiny pair of hornbills flies in the distant upper side sky, not in the centre text area. Entire canvas painted edge to edge. No frame, no carved gateway, no pillars, no large mask or face, no people, no text, no logo, no mockup, no weapons, no temples or joglo, no high-contrast central objects. Keep cultural motifs subtle, inspired ornament not a claim of historical ceremonial authenticity. Deliver a clean artwork that is usable as a website background, not a screenshot."
+    },
+    {
+      "path": "public/images/dayak-portrait-spray-v2.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 640,
+        "height": 585
+      },
+      "transparent": true,
+      "bytes": 58368,
+      "sha256": "cbfd52a7cae6f5b5ec972caf359508247b120b5d866852475ec3ffd8c80419cd",
+      "source": "Generated with built-in image_gen for Dayak refinement v2",
+      "sourcePath": "assets/generated/dayak-portrait-spray-v2.png",
+      "sourceSha256": "597e9fb7dc477fadfd3beb04fdb148fcc2b5d4706382c99240c8f3ebded9bf76",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. Asset type: ONE isolated lightweight lower-left portrait-corner ornament for a refined Dayak-inspired wedding invitation. TRUE transparent alpha background, including all gaps. Fine-art painted rendering matching espresso timber, muted antique-brass, oxblood, ivory and olive. A small slender L-shaped piece of carved dark meranti wood, with restrained flowing vine and small diamond inlays in worn brass, wraps just the LOWER LEFT corner of an imaginary photo. Two delicate ivory orchid flowers and a few slim olive fern leaves grow naturally around the lower-left junction; one small burgundy leaf and a short red/ivory seed-bead tassel hang down gently. Art occupies a narrow diagonal/left-bottom silhouette, with at least upper-right 65 percent entirely empty transparent space so a real person's face will remain fully visible. No top bar, no complete border, no circular wreath, no portal, no heavy full arch, no giant hornbill heads, no feathers covering photo, no opaque central mat. The entire ornament fully visible with breathing room, tapered organic ends, soft natural material lighting, no surrounding glow or external cast shadow. Sophisticated hand-painted invitation artwork, not cartoon or flat icon. No people, photo, background, checkerboard, text, logo or watermark. This is a single corner ornament, not a contact sheet or full invitation layout."
+    },
+    {
+      "path": "public/images/dayak-forest-leaf-v2.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 144,
+        "height": 96
+      },
+      "transparent": true,
+      "bytes": 2184,
+      "sha256": "be8314dfb7972dcf55c2a90b6215f6f9e80e583d2dcd5b1f11d6196be2ea4719",
+      "source": "Generated with built-in image_gen for Dayak refinement v2",
+      "sourcePath": "assets/generated/dayak-forest-leaf-v2.png",
+      "sourceSha256": "20bf7396d0319a58f9a249ac6f37e82534b2fa7040baef1f70be17487c4b9e8c",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. Asset type: ONE small rainforest leaf for a falling-leaf animation on an elegant Dayak-inspired wedding invitation. TRUE transparent alpha background. A single slender gently curved tropical leaf with a fine midrib and delicate visible veins, warm muted olive with restrained bronze-gold edges and a little russet at the tip. Natural asymmetrical shape, slight three-dimensional twist as it floats slowly downward. Sophisticated softly lit hand-painted illustration, matching a warm espresso, ivory, olive and antique-brass invitation, not bright yellow or neon. Entire leaf and short thin stem visible, centred with generous transparent padding, all outside pixels fully transparent. No branch, no second leaf, no bouquet, no glitter, no glow, no haze, no rectangle, no checkerboard, no text or logo. Intended to appear 16-26px tall in a subtle ambient effect; silhouette should remain readable at small size."
+    }
+  ]
+}

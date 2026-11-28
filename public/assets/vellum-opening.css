@@ -1,0 +1,67 @@
+﻿/* Vellum Vow: one closed envelope, a real extraction, one continuous paper handoff. */
+.rimba-opening[data-cover-design=vellum]{--vv-ease:cubic-bezier(.16,1,.3,1);--vv-paper:#F5EEE6;display:block;padding:32px 24px;background:var(--opening-bg,#F7F7F2);color:var(--opening-ink,#353631);isolation:isolate;overflow:auto;overscroll-behavior:contain;text-align:center;font-family:Jost,Mazzard,Arial,sans-serif}
+.rimba-opening[data-cover-design=vellum]::before,.rimba-opening[data-cover-design=vellum]::after{display:none}
+.vv-opening-scene{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;min-height:100%;max-width:360px;margin:auto}
+.vv-opening-heading{position:relative;z-index:7;display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+.rimba-opening[data-cover-design=vellum] h1{display:flex;flex-direction:column;align-items:center;gap:0;width:100%;margin:0 0 9px;font:400 clamp(46px,16cqw,66px)/1.02 var(--opening-heading,'Mrs Saint Delafield',cursive);letter-spacing:0;color:inherit;text-transform:none}
+.rimba-opening[data-cover-design=vellum] h1 span{max-width:100%;overflow-wrap:anywhere;text-wrap:balance}
+.rimba-opening[data-cover-design=vellum] h1 em{margin:4px 0 6px;font:italic 23px/1.1 Georgia,serif;color:inherit}
+.rimba-opening[data-cover-design=vellum] .vv-opening-long-names h1{font-size:clamp(30px,10cqw,42px)}
+.vv-opening-heading p,.vv-opening-heading time{margin:0;font:400 13px/1.6 Jost,Mazzard,Arial,sans-serif;text-transform:none;letter-spacing:0;text-wrap:balance}
+.vv-opening-heading time{font:italic 15px/1.6 Georgia,serif}
+.vv-opening-trigger{display:flex;flex-direction:column;align-items:center;gap:28px;width:100%;padding:0;border:0;border-radius:0;background:transparent;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.vv-opening-trigger:disabled{cursor:wait}
+.vv-opening-trigger:focus{outline:none}
+.vv-opening-trigger:focus-visible .vv-opening-action{outline:2px solid var(--opening-ink);outline-offset:5px}
+.vv-opening-action{position:relative;z-index:7;display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:48px;padding:12px 24px;background:var(--opening-ink,#353631);color:var(--opening-bg,#F7F7F2);font:400 14px/1.65 Jost,Mazzard,Arial,sans-serif;transition:opacity 160ms ease,scale 140ms var(--vv-ease)}
+.vv-opening-action svg{flex:none}
+.vv-opening-trigger:disabled .vv-opening-action{opacity:.55}
+.vv-opening-trigger:not(:disabled):active .vv-opening-action{scale:.98}
+.vv-opening-guest{position:relative;z-index:7;display:flex;flex-direction:column;align-items:center;gap:5px;width:100%;max-width:32ch;font:400 13px/1.6 Jost,Mazzard,Arial,sans-serif}
+.vv-opening-guest strong{font:400 19px/1.5 Georgia,serif;overflow-wrap:anywhere;max-width:100%}
+.vv-opening-note{position:relative;z-index:7;margin:0;font:400 11px/1.6 Jost,Mazzard,Arial,sans-serif}
+.vv-opening-envelope-wrap{position:relative;display:block;flex:none;width:100%;aspect-ratio:1000/684;pointer-events:none}
+.vv-opening-envelope{position:absolute;z-index:9;inset:0;display:block;width:100%;height:100%;object-fit:fill}
+.vv-opening-back,.vv-opening-pocket,.vv-opening-flap,.vv-opening-seal{position:absolute;inset:0;display:block;pointer-events:none}
+.vv-opening-back{z-index:1;border-radius:3px;background:var(--vv-paper) url('/assets/renderers/vellum-vow-scroll/images/ivory-envelope.webp') center bottom/100% 600% no-repeat}
+.vv-opening-pocket{z-index:4;border-radius:0 0 5px 5px;clip-path:polygon(0 8%,50% 64%,100% 8%,100% 100%,0 100%);background:var(--vv-paper) url('/assets/renderers/vellum-vow-scroll/images/ivory-envelope.webp') center bottom/100% 600% no-repeat}
+.vv-opening-flap{z-index:6;transform-origin:50% 0;transform-style:preserve-3d}
+.vv-flap-outer,.vv-flap-inner{position:absolute;inset:0;display:block;clip-path:polygon(0 0,100% 0,100% 8%,50% 64%,0 8%);backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--vv-paper) url('/assets/renderers/vellum-vow-scroll/images/ivory-envelope.webp') center 20%/100% 220% no-repeat}
+.vv-flap-inner{background-position:center bottom;background-size:100% 600%;transform:rotateX(180deg)}
+.vv-opening-seal{z-index:8;clip-path:ellipse(9.6% 14% at 50% 60%)}
+.vv-opening-seal img{display:block;width:100%;height:100%;max-width:none}
+.vv-opening-letter-viewport{position:absolute;z-index:2;inset:0;width:100%;height:100%;visibility:hidden;pointer-events:none}
+.vv-opening-letter{position:absolute;top:0;left:12%;display:flex;align-items:center;justify-content:center;width:min(280px,76%);min-height:320px;padding:28px 22px;background:#FFFDF8;color:var(--opening-ink,#353631);transform-origin:50% 50%;box-shadow:0 12px 24px #35363118}
+.vv-opening-letter-copy{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;text-align:center}
+.vv-opening-letter-names{display:flex;flex-direction:column;align-items:center;width:100%;font:400 clamp(38px,13cqw,52px)/1.05 var(--opening-heading,'Mrs Saint Delafield',cursive)}
+.vv-opening-letter-names span{max-width:100%;overflow-wrap:anywhere;text-wrap:balance}
+.vv-opening-letter-names em{margin:5px 0;font:italic 20px/1.1 Georgia,serif}
+.vv-opening-letter-copy time{font:italic 14px/1.6 Georgia,serif}
+.vv-opening-letter-copy p{margin:0;font:400 12px/1.6 Jost,Mazzard,Arial,sans-serif;text-wrap:balance}
+.rimba-opening[data-cover-design=vellum][data-state=leaving]{overflow:hidden;transform:none;transition:none}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full]{animation:vv-cover-dissolve 2700ms linear both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] :is(.vv-opening-heading,.vv-opening-action,.vv-opening-guest,.vv-opening-note){animation:vv-address-release 350ms var(--vv-ease) both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] .vv-opening-envelope{animation:vv-image-release 140ms linear both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] .vv-opening-seal{animation:vv-seal-release 300ms var(--vv-ease) both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] .vv-opening-flap{animation:vv-flap-unfold 660ms cubic-bezier(.42,0,.2,1) 80ms both,vv-envelope-away 1100ms cubic-bezier(.4,0,.2,1) 900ms both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] :is(.vv-opening-back,.vv-opening-pocket){animation:vv-envelope-away 1100ms cubic-bezier(.4,0,.2,1) 900ms both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] .vv-opening-letter-viewport{visibility:visible;animation:vv-letter-window 2700ms linear both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] .vv-opening-letter{animation:vv-letter-visible 160ms linear 440ms both,vv-letter-extract 1200ms var(--vv-ease) 440ms both,vv-letter-enter 1200ms cubic-bezier(.42,0,.2,1) 1300ms both,vv-paper-match 400ms linear 1900ms both}
+.rimba-opening[data-cover-design=vellum][data-state=leaving][data-opening-motion=full] .vv-opening-letter-copy{animation:vv-letter-ink 2700ms linear both}
+.rimba-opening[data-cover-design=vellum][data-opening-motion=reduced][data-state=leaving]{opacity:0;transition:opacity 160ms linear}
+@keyframes vv-image-release{from{opacity:1}to{opacity:0}}
+@keyframes vv-address-release{from{opacity:1;translate:0 0}to{opacity:0;translate:0 -5px}}
+@keyframes vv-seal-release{from{opacity:1;translate:0 0;rotate:0deg}to{opacity:0;translate:0 12px;rotate:-5deg}}
+@keyframes vv-flap-unfold{from{transform:perspective(1000px) rotateX(0);z-index:6}to{transform:perspective(1000px) rotateX(172deg);z-index:1}}
+@keyframes vv-envelope-away{from{opacity:1;translate:0 0}to{opacity:0;translate:0 90px}}
+@keyframes vv-letter-visible{from{opacity:0}to{opacity:1}}
+@keyframes vv-letter-window{0%,48%{z-index:2;clip-path:inset(0 0 var(--vv-pocket-mask,0px))}60%,100%{z-index:10;clip-path:inset(0)}}
+@keyframes vv-letter-extract{from{translate:0 18px}to{translate:0 var(--vv-letter-lift,0px)}}
+@keyframes vv-letter-enter{from{transform:translateY(0) scale(var(--vv-letter-scale,1)) rotate(.8deg)}to{transform:translateY(var(--vv-letter-approach,0px)) scale(var(--vv-letter-fill,3)) rotate(0)}}
+@keyframes vv-letter-ink{0%,48%{opacity:1}72%,100%{opacity:0}}
+@keyframes vv-paper-match{from{background:#FFFDF8}to{background:var(--opening-bg,#F7F7F2)}}
+@keyframes vv-cover-dissolve{0%,82%{opacity:1}100%{opacity:0}}
+@container rimba-preview (max-height:700px){.rimba-opening[data-cover-design=vellum]{padding:18px 24px}.vv-opening-scene{gap:16px;max-width:310px}.rimba-opening[data-cover-design=vellum] h1{font-size:46px;margin-bottom:4px}.rimba-opening[data-cover-design=vellum] h1 em{font-size:20px;margin:2px 0}.vv-opening-heading{gap:4px}.vv-opening-heading p{font-size:12px}.vv-opening-heading time{font-size:14px}.vv-opening-trigger{gap:20px}.vv-opening-guest{gap:3px}.vv-opening-guest strong{font-size:18px}.vv-opening-letter{min-height:300px;padding-block:22px}}
+@container rimba-preview (max-width:350px){.rimba-opening[data-cover-design=vellum]{padding-inline:22px}.vv-opening-letter{padding-inline:18px}}
+@media(hover:hover) and (pointer:fine){.vv-opening-trigger:not(:disabled):hover .vv-opening-action{opacity:.85}}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover-design=vellum] *{animation:none!important;transition:none!important}.rimba-opening[data-cover-design=vellum][data-state=leaving]{animation:none;opacity:0;transition:opacity 160ms linear}}

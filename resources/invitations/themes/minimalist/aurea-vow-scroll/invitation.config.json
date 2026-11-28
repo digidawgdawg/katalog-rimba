@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "templateId": "aurea-vow-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "The wedding of",
+  "greeting": {
+    "heading": "Untuk yang terkasih",
+    "text": "Dengan rasa syukur dan bahagia, kami mengundang keluarga dan sahabat terkasih untuk menjadi bagian dari hari pernikahan kami. Kehadiran serta doa restu Anda akan membuat hari ini semakin berarti."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa",
+    "text": "Terima kasih telah menjadi bagian dari perjalanan kami. Kami menanti kehadiran Anda, untuk berbagi cerita, doa, dan kenangan yang akan selalu kami simpan.",
+    "source": "#AlunaDanRaka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Aluna",
+      "fullName": "Aluna Putri",
+      "parents": "Putri dari Bapak Aditya & Ibu Laras",
+      "photo": "/assets/renderers/aurea-vow-scroll/images/demo-bride.webp",
+      "instagram": "@aluna.putri"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Pratama",
+      "parents": "Putra dari Bapak Bagas & Ibu Ratih",
+      "photo": "/assets/renderers/aurea-vow-scroll/images/demo-groom.webp",
+      "instagram": "@raka.pratama"
+    },
+    "quote": "Dalam setiap doa, ada namamu. Dalam setiap langkah, ada kita.",
+    "hashtag": "#AlunaDanRaka"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "18 Juni 2028",
+      "time": "16.00 WIB",
+      "venue": "Rumah Kebun",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-06-18T16:00:00+07:00",
+      "endISO": "2028-06-18T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "18 Juni 2028",
+      "time": "18.00 WIB",
+      "venue": "Taman Rumah Kebun",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-06-18T18:00:00+07:00",
+      "endISO": "2028-06-18T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-06-18T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/aurea-vow-scroll/images/demo-couple.webp",
+      "alt": "Aluna dan Raka - foto pasangan ilustratif"
+    },
+    {
+      "src": "/assets/renderers/aurea-vow-scroll/images/demo-hands.webp",
+      "alt": "Dua tangan, satu janji - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/aurea-vow-scroll/images/demo-portrait.webp",
+      "alt": "Sepasang cerita - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/aurea-vow-scroll/images/demo-detail.webp",
+      "alt": "Detail hari bahagia - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/aurea-vow-scroll/audio/aurea-nocturne.wav",
+    "file": "",
+    "title": "Aurea Nocturne",
+    "artist": "Rimba - original instrumental"
+  },
+  "loveStory": [
+    {
+      "year": "2021",
+      "chapter": "Pertemuan yang sederhana",
+      "description": "Di antara percakapan dan doa yang tumbuh pelan, kami menemukan seseorang yang ingin selalu kami temui lagi.",
+      "image": "/assets/renderers/aurea-vow-scroll/images/demo-couple.webp"
+    },
+    {
+      "year": "2025",
+      "chapter": "Bertumbuh bersama",
+      "description": "Kami berbagi tawa, mendengrakan mimpi, dan belajar untuk selalu saling menguatkan.",
+      "image": "/assets/renderers/aurea-vow-scroll/images/demo-hands.webp"
+    },
+    {
+      "year": "2028",
+      "chapter": "Memilih selamanya",
+      "description": "Dengan doa keluarga, kami memulai lembar baru. Kini, kami ingin membagikan kebahagiaan ini bersama Anda.",
+      "image": "/assets/renderers/aurea-vow-scroll/images/demo-portrait.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Garden neutrals",
+    "description": "Warna hangat dan lembut untuk merayakan hari bahagia bersama kami.",
+    "colors": [
+      {
+        "hex": "#5B342F",
+        "name": "Burgundy"
+      },
+      {
+        "hex": "#787C56",
+        "name": "Olive"
+      },
+      {
+        "hex": "#BC8F79",
+        "name": "Terracotta"
+      },
+      {
+        "hex": "#D8C8B0",
+        "name": "Sand"
+      },
+      {
+        "hex": "#B5C1AF",
+        "name": "Sage"
+      },
+      {
+        "hex": "#A9B7BA",
+        "name": "Dusty blue"
+      }
+    ],
+    "avoid": [
+      "Mohon hindari putih pengantin dari ujung kepala hingga kaki."
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO ? jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "extras",
+      "guestinfo",
+      "dresscode",
+      "gift",
+      "lovestory",
+      "gallery",
+      "video",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F7F4EA",
+      "surface": "#EFEBDD",
+      "surface2": "#898B7A",
+      "text": "#33382D",
+      "textMuted": "#626650",
+      "accent": "#74794F",
+      "gold": "#A08C62",
+      "goldLight": "#D3C19B",
+      "ink": "#33382D",
+      "paper": "#F7F4EA",
+      "paperMuted": "#626650"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Jost",
+      "scriptFont": "Mrs Saint Delafield"
+    },
+    "name": "Aurea Vow"
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/aurea-vow-scroll/video/aurea-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-06-08",
+  "shareMessage": "Dengan penuh cinta, Aluna dan Raka mengundang Anda untuk merayakan hari bahagia kami. Kehadiran dan doa Anda sangat berarti.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/aurea-vow-scroll/images/demo-couple.webp",
+        "alt": "Aluna dan Raka - foto pasangan ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/aurea-vow-scroll/images/demo-portrait.webp",
+        "alt": "Sepasang cerita - foto ilustratif"
+      }
+    ],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/aurea-vow-scroll/images/demo-couple.webp",
+        "alt": "Aluna dan Raka - foto pasangan ilustratif"
+      },
+      {
+        "src": "/assets/renderers/aurea-vow-scroll/images/demo-hands.webp",
+        "alt": "Dua tangan, satu janji - foto ilustratif"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/aurea-vow-scroll/images/demo-couple.webp",
+        "alt": "Aluna dan Raka - foto pasangan ilustratif"
+      }
+    ]
+  }
+}

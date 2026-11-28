@@ -1,0 +1,378 @@
+{
+  "tf179a509d32bd92c": {
+    "original": "center",
+    "section": "rsvp"
+  },
+  "tebbb138f26694ca4": {
+    "original": "Undangan belum dapat ditampilkan",
+    "section": "copy"
+  },
+  "t86eba31c96929240": {
+    "original": "Silakan coba kembali beberapa saat lagi atau hubungi pemilik undangan.",
+    "section": "copy"
+  },
+  "te87c4533e7a0cdf1": {
+    "original": "Coba lagi",
+    "section": "copy"
+  },
+  "t16f1ad1da4d7e62d": {
+    "original": "Terima Kasih",
+    "section": "closing"
+  },
+  "t727fc3f5bb471d8e": {
+    "original": "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak / Ibu / Saudara/i berkenan hadir untuk memberikan doa restu.",
+    "section": "closing"
+  },
+  "t3f6b9c9c29c60eb1": {
+    "original": "Mempelai",
+    "section": "couple"
+  },
+  "t2c37e049375c2c83": {
+    "original": "Undangan Pernikahan",
+    "section": "cover"
+  },
+  "t9af24f508e9ae14f": {
+    "original": "Tanggal akan diumumkan",
+    "section": "cover"
+  },
+  "t8efb091ffef13665": {
+    "original": "Panduan Busana",
+    "section": "dresscode"
+  },
+  "t1f4cd4a36a93b77b": {
+    "original": "Dress Code",
+    "section": "dresscode"
+  },
+  "t8eabf79e8a935b49": {
+    "original": "Pilihan warna busana",
+    "section": "dresscode"
+  },
+  "t98b2f790e9ee0c7f": {
+    "original": "Warna belum tersedia",
+    "section": "dresscode"
+  },
+  "t7ccf26b5668df200": {
+    "original": "Mohon hindari",
+    "section": "dresscode"
+  },
+  "td6356a773434130a": {
+    "original": "Busana yang sebaiknya dihindari",
+    "section": "dresscode"
+  },
+  "t3ff88c805321503e": {
+    "original": "Petunjuk Arah ↗",
+    "section": "event"
+  },
+  "t581c8b62d9946ea5": {
+    "original": "Simpan Tanggal",
+    "section": "event"
+  },
+  "tc325d1737923f22f": {
+    "original": "Kenangan Kami",
+    "section": "gallery"
+  },
+  "td745f91fa7e2baec": {
+    "original": "Amplop Digital",
+    "section": "gift"
+  },
+  "tb891ba56161393de": {
+    "original": "Tanda Kasih",
+    "section": "gift"
+  },
+  "t0db2b9300ba9e36c": {
+    "original": "Doa dan kehadiran Anda adalah hadiah terindah bagi kami. Namun bila ingin memberi tanda kasih, berikut rekening kami.",
+    "section": "gift"
+  },
+  "t6995fbb9fe7455c5": {
+    "original": "a.n. ",
+    "section": "gift"
+  },
+  "t3d7a8de5d0d80187": {
+    "original": "Salin nomor rekening",
+    "section": "gift"
+  },
+  "t7ea7f5770e4b4b19": {
+    "original": "Dengan Sukacita",
+    "section": "greeting"
+  },
+  "t3d6735c6b0bb905c": {
+    "original": "Kepada Yth.",
+    "section": "greeting"
+  },
+  "t218ea9d177ed850f": {
+    "original": "Tamu Undangan",
+    "section": "greeting"
+  },
+  "t5c07023ebcead0d3": {
+    "original": "Dengan penuh sukacita, kami mengundang Anda untuk hadir dan turut berbahagia di hari pernikahan kami. Kehadiran serta doa Anda akan membuat hari ini semakin berarti.",
+    "section": "greeting"
+  },
+  "t2988285e4a49b0aa": {
+    "original": "Kisah Kami",
+    "section": "story"
+  },
+  "t50e71b97ab884e89": {
+    "original": "Konfirmasi Kehadiran",
+    "section": "rsvp"
+  },
+  "t1dfe8a8e0cb2d1da": {
+    "original": "RSVP",
+    "section": "rsvp"
+  },
+  "t40d1bdb82847ecc4": {
+    "original": "Konfirmasi Anda telah kami terima.",
+    "section": "rsvp"
+  },
+  "tde29f9a879884952": {
+    "original": "Kami menantikan kehadiran Anda.",
+    "section": "rsvp"
+  },
+  "t78d1ab9f954e7a89": {
+    "original": "Nama Tamu",
+    "section": "rsvp"
+  },
+  "t42c61cb820309a1d": {
+    "original": "Nama lengkap Anda",
+    "section": "rsvp"
+  },
+  "te240bcd79ab03d81": {
+    "original": "Konfirmasi",
+    "section": "rsvp"
+  },
+  "t65d277fa7b5ddcc8": {
+    "original": "Hadir",
+    "section": "rsvp"
+  },
+  "tfd7359e17e63578a": {
+    "original": "Tidak Hadir",
+    "section": "rsvp"
+  },
+  "tf6da69a197f66efb": {
+    "original": "Jumlah Tamu",
+    "section": "rsvp"
+  },
+  "ta041e29f84745573": {
+    "original": "Kurangi jumlah tamu",
+    "section": "rsvp"
+  },
+  "t413a6c7ea07de01f": {
+    "original": "Tambah jumlah tamu",
+    "section": "rsvp"
+  },
+  "tc0fc02a7104ec8d4": {
+    "original": "Ucapan (opsional)",
+    "section": "rsvp"
+  },
+  "te0e5759b623b788b": {
+    "original": "Tuliskan ucapan & doa...",
+    "section": "rsvp"
+  },
+  "tf41b5b2a56ec3889": {
+    "original": "Mengirim...",
+    "section": "rsvp"
+  },
+  "t8b9dd8ade97336c1": {
+    "original": "Kirim Konfirmasi",
+    "section": "rsvp"
+  },
+  "tda343b07bfa65562": {
+    "original": "Rundown",
+    "section": "rundown"
+  },
+  "tae52bc06debe858c": {
+    "original": "Susunan Acara",
+    "section": "rundown"
+  },
+  "te087067dfe6c3012": {
+    "original": "Akad Nikah",
+    "section": "rundown"
+  },
+  "td682ed660603a287": {
+    "original": "Resepsi",
+    "section": "rundown"
+  },
+  "t3fe887e351998389": {
+    "original": "Turut Mengundang",
+    "section": "inviting"
+  },
+  "t2f9362d6cf40647c": {
+    "original": "Keluarga & Kerabat",
+    "section": "inviting"
+  },
+  "t808e0f01b251a3dd": {
+    "original": "Terima kasih kepada keluarga dan kerabat yang turut mengundang serta mendoakan kebahagiaan kami.",
+    "section": "inviting"
+  },
+  "tac8716593e9e5229": {
+    "original": "Ketuk untuk membuka undangan",
+    "section": "copy"
+  },
+  "t95a23ce5e966b376": {
+    "original": "Ketuk untuk membuka",
+    "section": "copy"
+  },
+  "td2cf63c704ae8eec": {
+    "original": "uppercase",
+    "section": "copy"
+  },
+  "tad46834129a37db8": {
+    "original": "Cerita dalam Gerak",
+    "section": "copy"
+  },
+  "t8ff93160579529e4": {
+    "original": "Musik",
+    "section": "copy"
+  },
+  "t05082dc1436b589a": {
+    "original": "Instrumental",
+    "section": "copy"
+  },
+  "t4bf026af2c6e63de": {
+    "original": "Jeda musik",
+    "section": "copy"
+  },
+  "t934879ed4efc48f9": {
+    "original": "Putar musik",
+    "section": "copy"
+  },
+  "t1c40d16552ca1058": {
+    "original": "--text",
+    "section": "copy"
+  },
+  "t3ef883400f324902": {
+    "original": "--text-muted",
+    "section": "copy"
+  },
+  "t8c622db5ed8344a7": {
+    "original": "--text-dim",
+    "section": "copy"
+  },
+  "t7324ed169eae6ac0": {
+    "original": "Photo unavailable",
+    "section": "gallery"
+  },
+  "ta08139e2d23eefbb": {
+    "original": "Foto belum dapat dimuat",
+    "section": "gallery"
+  },
+  "t118fb65601f78178": {
+    "original": "Choose a photo",
+    "section": "gallery"
+  },
+  "t0a9cb816fb483220": {
+    "original": "Pilih foto",
+    "section": "gallery"
+  },
+  "tcd6354c9eb57c2df": {
+    "original": "Simulasi RSVP. Respons tidak dikirim atau disimpan.",
+    "section": "rsvp"
+  },
+  "t1d5a3810c124ce1d": {
+    "original": "Nama Anda",
+    "section": "rsvp"
+  },
+  "tcf193eb5e0d9dab1": {
+    "original": "Kehadiran",
+    "section": "rsvp"
+  },
+  "td1bb39c9dd71a332": {
+    "original": "Dengan senang hati",
+    "section": "rsvp"
+  },
+  "t1345f144a66ffe8d": {
+    "original": "Maaf, berhalangan",
+    "section": "rsvp"
+  },
+  "t3001a80f5e82f882": {
+    "original": "Jumlah tamu",
+    "section": "rsvp"
+  },
+  "te21d6081938ca77f": {
+    "original": "Ucapan & doa",
+    "section": "rsvp"
+  },
+  "t51d7ff4c44ad2efe": {
+    "original": "Coba konfirmasi",
+    "section": "rsvp"
+  },
+  "tca4de31928d53a55": {
+    "original": "Simulasi berhasil. Respons Anda tidak disimpan ke server.",
+    "section": "rsvp"
+  },
+  "t82850d3ba28f51bd": {
+    "original": "Play prewedding video",
+    "section": "video"
+  },
+  "t066a66c29e2d63c5": {
+    "original": "Putar video prewedding",
+    "section": "video"
+  },
+  "t818cd7480430ffb4": {
+    "original": "Watch on YouTube",
+    "section": "video"
+  },
+  "t510bf990d2a6f32d": {
+    "original": "Tonton di YouTube",
+    "section": "video"
+  },
+  "t944969efb294d464": {
+    "original": "underline",
+    "section": "video"
+  },
+  "t3411a76548c311e7": {
+    "original": "Swipe photo gallery",
+    "section": "gallery"
+  },
+  "tc7006483e30444d5": {
+    "original": "Galeri foto yang dapat digeser",
+    "section": "gallery"
+  },
+  "t2f55863e032e37f9": {
+    "original": "Previous photo",
+    "section": "gallery"
+  },
+  "t62df4b395fa07b9a": {
+    "original": "Foto sebelumnya",
+    "section": "gallery"
+  },
+  "t894bb2b7ac07d55d": {
+    "original": "Next photo",
+    "section": "gallery"
+  },
+  "t0cf770cb3b3f9ffa": {
+    "original": "Foto berikutnya",
+    "section": "gallery"
+  },
+  "t267fb1d4af1b1fcb": {
+    "original": "Swipe left or right. Tap a photo to enlarge it.",
+    "section": "gallery"
+  },
+  "t378c20eca1b6e873": {
+    "original": "Geser kiri atau kanan. Ketuk foto untuk memperbesar.",
+    "section": "gallery"
+  },
+  "tce4a45043213f33e": {
+    "original": "Photos will appear here.",
+    "section": "gallery"
+  },
+  "t3aada6a133b8a59a": {
+    "original": "Foto akan ditampilkan di sini.",
+    "section": "gallery"
+  },
+  "t83185eb0307470f6": {
+    "original": "Photo gallery",
+    "section": "gallery"
+  },
+  "t2ca1266116cb33e9": {
+    "original": "Galeri foto",
+    "section": "gallery"
+  },
+  "t69e9e2930ad049fa": {
+    "original": "Close gallery",
+    "section": "gallery"
+  },
+  "tfcb7092c6c9abf2e": {
+    "original": "Tutup galeri",
+    "section": "gallery"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "templateId": "modern-editorial-slideshow",
+  "name": "Modern Editorial",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "preset": "burgundy-letterpress-slideshow",
+  "reference": "Warm Narrative technical audit; user-provided visual brief",
+  "supportedFeatures": [
+    "portraits",
+    "gallery",
+    "rsvp",
+    "wishes",
+    "music",
+    "gift",
+    "story",
+    "video",
+    "rundown",
+    "inviting",
+    "palette",
+    "font",
+    "locale"
+  ],
+  "navigation": {
+    "axis": "vertical",
+    "durationMs": 520,
+    "openingDurationMs": 700
+  },
+  "assets": {
+    "status": "original-local-kit",
+    "localKit": "public",
+    "preserveOriginalAssets": true
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam"
+    },
+    {
+      "id": "couple",
+      "title": "Mempelai"
+    },
+    {
+      "id": "akad",
+      "title": "Hari Bahagia"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah Kami"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri"
+    },
+    {
+      "id": "video",
+      "title": "Film Kami"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP"
+    },
+    {
+      "id": "wishes",
+      "title": "Ucapan"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda Kasih"
+    },
+    {
+      "id": "extras",
+      "title": "Keluarga & Acara"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "colors": {
+    "bg": "#F8F5F0",
+    "surface": "#EFE8DD",
+    "surface2": "#E5DBCA",
+    "text": "#302620",
+    "textMuted": "#6B5A50",
+    "textDim": "#857264",
+    "accent": "#570E28",
+    "gold": "#570E28",
+    "goldLight": "#9F7478",
+    "goldDim": "#927B58"
+  }
+}

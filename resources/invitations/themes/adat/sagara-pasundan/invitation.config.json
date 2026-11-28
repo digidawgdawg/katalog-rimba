@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "templateId": "sagara-pasundan",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Sampurasun, keluarga terkasih",
+    "text": "Assalamu'alaikum warahmatullahi wabarakatuh.\nDengan memohon rahmat Allah SWT, kami mengundang Bapak, Ibu, Saudara, dan sahabat terkasih untuk hadir serta memberikan doa restu pada pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima kasih",
+    "text": "Doa restu dan kehadiran Anda adalah bagian terindah dari hari bahagia kami. Semoga langkah ini senantiasa dilimpahi keberkahan.",
+    "source": "#NaylaDanRizky"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nayla",
+      "fullName": "Nayla Puspa Kirana",
+      "parents": "Putri dari Bapak Dedi & Ibu Rina",
+      "photo": "/assets/renderers/sagara-pasundan/images/demo-bride.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Rizky",
+      "fullName": "Rizky Pratama",
+      "parents": "Putra dari Bapak Asep & Ibu Yanti",
+      "photo": "/assets/renderers/sagara-pasundan/images/demo-groom.webp",
+      "instagram": ""
+    },
+    "quote": "Dua hati berlabuh, dua keluarga bertaut. Bersama, merawat cinta dan doa sepanjang usia.",
+    "hashtag": "#NaylaDanRizky"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "16.00 WIB",
+      "venue": "Bumi Keluarga Kirana",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-02-20T16:00:00+07:00",
+      "endISO": "2028-02-20T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "18.00 WIB",
+      "venue": "Bale Pasundan",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-02-20T18:00:00+07:00",
+      "endISO": "2028-02-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-02-20T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/sagara-pasundan/images/demo-couple.webp",
+      "alt": "Nayla dan Rizky di bale - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/sagara-pasundan/images/demo-bride.webp",
+      "alt": "Potret mempelai wanita - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/sagara-pasundan/images/demo-groom.webp",
+      "alt": "Potret mempelai pria - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/sagara-pasundan/audio/ivory-waltz.wav",
+    "file": "",
+    "title": "Ivory Waltz",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Sebuah pertemuan",
+      "year": "2022",
+      "description": "Dari perkenalan sederhana, kami menemukan percakapan yang selalu ingin dilanjutkan.",
+      "image": "/assets/renderers/sagara-pasundan/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Menuju satu tujuan",
+      "year": "2027",
+      "description": "Dengan restu kedua keluarga, kami memilih untuk melangkah bersama, menjaga cinta dan saling menguatkan.",
+      "image": ""
+    }
+  ],
+  "dressCode": {
+    "theme": "Busana adat & nuansa biru",
+    "description": "Kami menyambut busana adat atau formal yang nyaman dengan sentuhan warna perayaan berikut.",
+    "colors": [
+      {
+        "hex": "#244B6B",
+        "name": "Indigo"
+      },
+      {
+        "hex": "#A9C0D3",
+        "name": "Biru kabut"
+      },
+      {
+        "hex": "#DFC7CA",
+        "name": "Blush"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Dedi",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Asep",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "gallery",
+      "video",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "extras",
+      "guestinfo",
+      "gift",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#EFF4F7",
+      "surface": "#E0EAF1",
+      "surface2": "#CBDCE7",
+      "text": "#203B50",
+      "textMuted": "#4D6577",
+      "textDim": "#59758A",
+      "accent": "#244B6B",
+      "gold": "#547F9C",
+      "goldLight": "#BAD0DF",
+      "goldDim": "#3C6683",
+      "paper": "#F7FAFC",
+      "ink": "#193B56",
+      "paperMuted": "#4D6577"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Georgia"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/sagara-pasundan/video/paper-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-02-10",
+  "shareMessage": "Dengan memohon doa restu, Nayla dan Rizky mengundang Anda untuk menjadi bagian dari hari bahagia kami."
+}

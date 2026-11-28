@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "templateId": "vellum-vow-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Wedding invitation",
+  "greeting": {
+    "heading": "Untuk yang terkasih",
+    "text": "Dengan rasa syukur dan bahagia, kami mengundang keluarga dan sahabat terkasih untuk menjadi bagian dari hari pernikahan kami. Kehadiran serta doa restu Anda akan membuat hari ini semakin berarti."
+  },
+  "closing": {
+    "heading": "Dengan penuh cinta",
+    "text": "Terima kasih telah menjadi bagian dari perjalanan kami. Kami menanti kehadiran Anda, untuk berbagi cerita, doa, dan kenangan yang akan selalu kami simpan.",
+    "source": "#NaraDanDamar"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nara",
+      "fullName": "Nara Putri",
+      "parents": "Putri dari Bapak Aditya & Ibu Laras",
+      "photo": "/assets/renderers/vellum-vow-scroll/images/demo-bride.webp",
+      "instagram": "@nara.putri"
+    },
+    "groom": {
+      "name": "Damar",
+      "fullName": "Damar Pratama",
+      "parents": "Putra dari Bapak Bagas & Ibu Ratih",
+      "photo": "/assets/renderers/vellum-vow-scroll/images/demo-groom.webp",
+      "instagram": "@damar.pratama"
+    },
+    "quote": "Ada begitu banyak cerita. Namun, bersamamu adalah yang paling ingin kami tulis selamanya.",
+    "hashtag": "#NaraDanDamar"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "09.00 WIB",
+      "venue": "Rumah Pesisir",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T09:00:00+07:00",
+      "endISO": "2028-09-24T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "11.00 WIB",
+      "venue": "Teras Rumah Pesisir",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T11:00:00+07:00",
+      "endISO": "2028-09-24T14:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-09-24T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/vellum-vow-scroll/images/demo-couple.webp",
+      "alt": "Nara dan Damar - foto pasangan ilustratif"
+    },
+    {
+      "src": "/assets/renderers/vellum-vow-scroll/images/demo-hands.webp",
+      "alt": "Dua tangan, satu janji - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/vellum-vow-scroll/images/demo-portrait.webp",
+      "alt": "Sepasang cerita - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/vellum-vow-scroll/images/demo-detail.webp",
+      "alt": "Detail hari bahagia - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/vellum-vow-scroll/audio/vellum-nocturne.wav",
+    "file": "",
+    "title": "Vellum Nocturne",
+    "artist": "Rimba - original instrumental"
+  },
+  "loveStory": [
+    {
+      "year": "2021",
+      "chapter": "Di awal cerita",
+      "description": "Di antara percakapan dan doa yang tumbuh pelan, kami menemukan seseorang yang ingin selalu kami temui lagi.",
+      "image": "/assets/renderers/vellum-vow-scroll/images/demo-couple.webp"
+    },
+    {
+      "year": "2025",
+      "chapter": "Memilih bersama",
+      "description": "Kami berbagi tawa, mendengdamarn mimpi, dan belajar untuk selalu saling menguatkan.",
+      "image": "/assets/renderers/vellum-vow-scroll/images/demo-hands.webp"
+    },
+    {
+      "year": "2028",
+      "chapter": "Memilih selamanya",
+      "description": "Dengan doa keluarga, kami memulai lembar baru. Kini, kami ingin membagikan kebahagiaan ini bersama Anda.",
+      "image": "/assets/renderers/vellum-vow-scroll/images/demo-portrait.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Soft neutrals",
+    "description": "Nuansa lembut dan sederhana untuk merayakan kebersamaan.",
+    "colors": [
+      {
+        "hex": "#DFDBD0",
+        "name": "Ivory"
+      },
+      {
+        "hex": "#9A8A77",
+        "name": "Taupe"
+      },
+      {
+        "hex": "#5A5A56",
+        "name": "Charcoal"
+      }
+    ],
+    "avoid": [
+      "putih pengantin dari ujung kepala hingga kaki."
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO ? jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "09:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10:00",
+        "title": "Foto bersama keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12:00",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "13:00",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "14:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "extras",
+      "gallery",
+      "video",
+      "dresscode",
+      "gift",
+      "guestinfo",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F7F7F2",
+      "surface": "#EAE9E3",
+      "surface2": "#B7B1A3",
+      "text": "#353631",
+      "textMuted": "#60615A",
+      "accent": "#565950",
+      "gold": "#A59B87",
+      "goldLight": "#D8D1C3",
+      "ink": "#353631",
+      "paper": "#F7F7F2",
+      "paperMuted": "#60615A"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Jost",
+      "scriptFont": "Mrs Saint Delafield"
+    },
+    "name": "Vellum Vow"
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/vellum-vow-scroll/video/vellum-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-09-14",
+  "shareMessage": "Dengan penuh cinta, Nara dan Damar mengundang Anda untuk merayakan hari bahagia kami. Kehadiran dan doa Anda sangat berarti.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/vellum-vow-scroll/images/demo-couple.webp",
+        "alt": "Nara dan Damar - foto pasangan ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/vellum-vow-scroll/images/demo-portrait.webp",
+        "alt": "Sepasang cerita - foto ilustratif"
+      }
+    ],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/vellum-vow-scroll/images/demo-couple.webp",
+        "alt": "Nara dan Damar - foto pasangan ilustratif"
+      },
+      {
+        "src": "/assets/renderers/vellum-vow-scroll/images/demo-hands.webp",
+        "alt": "Dua tangan, satu janji - foto ilustratif"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/vellum-vow-scroll/images/demo-couple.webp",
+        "alt": "Nara dan Damar - foto pasangan ilustratif"
+      }
+    ]
+  }
+}

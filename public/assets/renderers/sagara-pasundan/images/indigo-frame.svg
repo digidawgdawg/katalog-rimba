@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="280" viewBox="0 0 390 280" fill="none">
+ <defs>
+  <path id="crown" d="M195 35c-13 7-16 28-31 25-9-13-25-9-28 8-16-2-28 8-24 23-19-1-30 11-25 27-21 3-28 16-20 31-21 7-25 23-15 35-21 11-24 29-12 42-15 13-14 33-14 54"/>
+  <path id="field" d="M195 35c-13 7-16 28-31 25-9-13-25-9-28 8-16-2-28 8-24 23-19-1-30 11-25 27-21 3-28 16-20 31-21 7-25 23-15 35-21 11-24 29-12 42-15 13-14 33-14 54H0V0h195Z"/>
+  <pattern id="vine" width="56" height="70" patternUnits="userSpaceOnUse"><path d="M28 70C3 51 51 20 28 0m0 48c-19-2-19-18 0-14m0-13c18-2 18-17 0-14" stroke="#769AB2" stroke-width=".7"/><path d="m28 53 4 5-4 5-4-5Z" stroke="#9EBECD" stroke-width=".7"/></pattern>
+ </defs>
+ <use href="#field" fill="#193B56"/><use href="#field" fill="url(#vine)" opacity=".45"/>
+ <g transform="translate(390) scale(-1 1)"><use href="#field" fill="#193B56"/><use href="#field" fill="url(#vine)" opacity=".45"/></g>
+ <use href="#crown" stroke="#BAD0DF" stroke-width="1.5"/>
+ <use href="#crown" transform="translate(390) scale(-1 1)" stroke="#BAD0DF" stroke-width="1.5"/>
+ <path d="m195 9 6 8-6 8-6-8Z" stroke="#BAD0DF" stroke-width="1"/><circle cx="195" cy="17" r="1.5" fill="#BAD0DF"/>
+</svg>

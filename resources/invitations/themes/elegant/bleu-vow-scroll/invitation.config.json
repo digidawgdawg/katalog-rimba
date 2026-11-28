@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "templateId": "bleu-vow-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "The wedding of",
+  "greeting": {
+    "heading": "Dengan penuh cinta",
+    "text": "Dengan rasa syukur dan bahagia, kami mengundang keluarga dan sahabat terkasih untuk menjadi bagian dari hari pernikahan kami. Kehadiran serta doa restu Anda akan membuat hari ini semakin berarti."
+  },
+  "closing": {
+    "heading": "Sampai di hari bahagia",
+    "text": "Terima kasih telah menjadi bagian dari perjalanan kami. Kami menanti kehadiran Anda, untuk berbagi cerita, doa, dan kenangan yang akan selalu kami simpan.",
+    "source": "#NadineDanArka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nadine",
+      "fullName": "Nadine Putri",
+      "parents": "Putri dari Bapak Aditya & Ibu Laras",
+      "photo": "/assets/renderers/bleu-vow-scroll/images/demo-couple.webp",
+      "instagram": "@nadine.putri"
+    },
+    "groom": {
+      "name": "Arka",
+      "fullName": "Arka Pratama",
+      "parents": "Putra dari Bapak Bagas & Ibu Ratih",
+      "photo": "/assets/renderers/bleu-vow-scroll/images/demo-couple.webp",
+      "instagram": "@arka.pratama"
+    },
+    "quote": "Bersamamu, setiap langkah menemukan jalan pulang.",
+    "hashtag": "#NadineDanArka"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "16.00 WIB",
+      "venue": "Paviliun Senja",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-02-20T16:00:00+07:00",
+      "endISO": "2028-02-20T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "18.00 WIB",
+      "venue": "Taman Paviliun",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-02-20T18:00:00+07:00",
+      "endISO": "2028-02-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-02-20T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/bleu-vow-scroll/images/demo-couple.webp",
+      "alt": "Potret Nadine dan Arka - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/bleu-vow-scroll/images/demo-rings.webp",
+      "alt": "Detail cincin pernikahan - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/bleu-vow-scroll/images/demo-couple.webp",
+      "alt": "Momen bersama di tepi laut - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/bleu-vow-scroll/audio/pavilion-nocturne.wav",
+    "file": "",
+    "title": "Pavilion Nocturne",
+    "artist": "Rimba - komposisi ilustratif original"
+  },
+  "loveStory": [
+    {
+      "year": "2021",
+      "chapter": "Awal sebuah cerita",
+      "description": "Percakapan sederhana membawa kami pada pertemuan-pertemuan yang selalu ingin diulang.",
+      "image": "/assets/renderers/bleu-vow-scroll/images/demo-couple.webp"
+    },
+    {
+      "year": "2025",
+      "chapter": "Bertumbuh bersama",
+      "description": "Kami berbagi tawa, mendengarkan mimpi, dan belajar untuk selalu saling menguatkan.",
+      "image": "/assets/renderers/bleu-vow-scroll/images/demo-rings.webp"
+    },
+    {
+      "year": "2028",
+      "chapter": "Memilih selamanya",
+      "description": "Dengan doa keluarga, kami memulai lembar baru. Kini, kami ingin membagikan kebahagiaan ini bersama Anda.",
+      "image": "/assets/renderers/bleu-vow-scroll/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Something blue",
+    "description": "Kami mengundang Anda mengenakan busana semiformal dalam nuansa biru atau ivory. Pilih potongan yang nyaman agar Anda dapat menikmati perayaan bersama kami.",
+    "colors": [
+      {
+        "hex": "#F3EFE5",
+        "name": "Ivory"
+      },
+      {
+        "hex": "#A8BCC9",
+        "name": "Mist blue"
+      },
+      {
+        "hex": "#617F98",
+        "name": "Dusty blue"
+      },
+      {
+        "hex": "#294962",
+        "name": "Navy"
+      }
+    ],
+    "avoid": [
+      "Mohon hindari putih pengantin dari ujung kepala hingga kaki."
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO ? jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "extras",
+      "guestinfo",
+      "dresscode",
+      "gift",
+      "lovestory",
+      "gallery",
+      "video",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F7F3E9",
+      "surface": "#EFEADF",
+      "surface2": "#E1DBCF",
+      "text": "#2E4558",
+      "textMuted": "#546473",
+      "textDim": "#596C7B",
+      "accent": "#294962",
+      "gold": "#47647B",
+      "goldLight": "#687F91",
+      "goldDim": "#718391",
+      "paper": "#F7F3E9",
+      "ink": "#294962",
+      "paperMuted": "#546473"
+    },
+    "typography": {
+      "displayFont": "Mrs Saint Delafield",
+      "bodyFont": "Jost",
+      "scriptFont": "Mrs Saint Delafield"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/bleu-vow-scroll/video/pavilion-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-02-10",
+  "shareMessage": "Dengan penuh cinta, Nadine dan Arka mengundang Anda untuk merayakan hari bahagia kami. Kehadiran dan doa Anda sangat berarti."
+}

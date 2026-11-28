@@ -1,0 +1,2 @@
+import BotanicalSpray from "./BotanicalSpray";
+export default function SectionDecor({corners=["bl","br"],size="clamp(110px,28vw,180px)",opacity=.8,zIndex=1}:{corners?:("tl"|"tr"|"bl"|"br")[];size?:string;opacity?:number;zIndex?:number}) {return <>{corners.map(c=><div key={c} className={`pavilion-corner pavilion-corner-${c}`} aria-hidden="true" data-enter={c} style={{width:size,opacity,zIndex}}><BotanicalSpray/></div>)}</>;}

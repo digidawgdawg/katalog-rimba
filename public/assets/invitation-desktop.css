@@ -1,0 +1,43 @@
+.invitation-desktop-layout{width:100%;height:100%;min-height:0;background:var(--desktop-bg,#FAF9F6);color:var(--desktop-ink,#26332A)}
+.invitation-desktop-panel{display:none}
+.invitation-desktop-floral-scene{display:none}
+.invitation-desktop-reader{width:100%;height:100%;min-width:0;min-height:0;position:relative}
+.invitation-desktop-reader>iframe{display:block;width:100%;height:100%;border:0;background:var(--desktop-bg,#FAF9F6)}
+@media(min-width:1024px){
+    .invitation-desktop-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(360px,35vw,500px) minmax(0,1fr);align-items:stretch;overflow:clip}
+    .invitation-desktop-panel{display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate;min-width:0;min-height:0;padding:48px clamp(24px,3.5vw,64px);overflow:auto;overscroll-behavior-y:contain}
+    .invitation-desktop-panel-content{position:relative;z-index:1;width:100%;max-width:360px;text-align:center;overflow-wrap:anywhere;transition:opacity 220ms cubic-bezier(.23,1,.32,1),transform 220ms cubic-bezier(.23,1,.32,1)}
+    .invitation-desktop-layout[data-revealed=false] .invitation-desktop-panel-content{opacity:0;transform:translateY(8px)}
+    .invitation-desktop-reader{border-inline:1px solid color-mix(in srgb,var(--desktop-accent) 16%,transparent)}
+    .invitation-desktop-title{margin:0;font:400 clamp(26px,2.8vw,42px)/1.35 var(--desktop-heading,'Playfair Display SC',Georgia,serif);color:inherit;text-wrap:balance}
+    .invitation-desktop-guest{display:grid;gap:12px;margin-top:40px;padding:24px 20px;background:color-mix(in srgb,var(--desktop-accent) 9%,var(--desktop-bg));font:400 14px/1.7 Mazzard,Arial,sans-serif}
+    .invitation-desktop-guest strong{font-weight:400;font-size:20px;line-height:1.6;overflow-wrap:anywhere}
+    .invitation-desktop-couple{display:grid;gap:10px;margin:0;font:400 clamp(32px,3.5vw,54px)/1.25 var(--desktop-heading,'Playfair Display SC',Georgia,serif);color:inherit}
+    .invitation-desktop-couple em{font-size:.55em;font-style:normal;color:var(--desktop-accent);line-height:1.5}
+    .invitation-desktop-date{display:block;margin-top:32px;font:400 16px/1.7 Mazzard,Arial,sans-serif}
+    .invitation-desktop-layout[data-desktop-style=garden] .invitation-desktop-panel-content{padding:24px 12px;background:radial-gradient(ellipse,var(--desktop-bg) 36%,color-mix(in srgb,var(--desktop-bg) 94%,transparent) 64%,transparent 84%)}
+    .invitation-desktop-floral-scene{--desktop-bouquet-width:105%;--desktop-bouquet-height:64%;--desktop-curtain-width:min(110%,47svh,540px);display:block;position:absolute;inset:0;z-index:0;overflow:clip;pointer-events:none;transition:opacity 220ms cubic-bezier(.23,1,.32,1)}
+    .invitation-desktop-layout[data-revealed=false] .invitation-desktop-floral-scene{opacity:0}
+    .invitation-desktop-floral-backdrop{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:left center;opacity:.45}
+    .invitation-desktop-floral-scene[data-desktop-art=right] .invitation-desktop-floral-backdrop{object-position:right center}
+    .invitation-desktop-floral-bouquet{position:absolute;top:-4%;width:var(--desktop-bouquet-width);height:var(--desktop-bouquet-height)}
+    .invitation-desktop-floral-bouquet-left{left:-18%;transform:rotate(10deg);transform-origin:top left}
+    .invitation-desktop-floral-bouquet-right{right:-18%;transform:rotate(-10deg);transform-origin:top right}
+    .invitation-desktop-floral-bouquet-art{width:100%;height:100%}
+    .invitation-desktop-floral-bouquet img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top}
+    .invitation-desktop-floral-bouquet-right .invitation-desktop-floral-bouquet-art{transform:scaleX(-1)}
+    .invitation-desktop-layout[data-desktop-template=warm-narrative] .invitation-desktop-floral-bouquet-right .invitation-desktop-floral-bouquet-art{transform:none}
+    .invitation-desktop-floral-curtain{position:absolute;bottom:-2%;width:var(--desktop-curtain-width)}
+    .invitation-desktop-floral-curtain-left{left:-2%}
+    .invitation-desktop-floral-curtain-right{right:-2%}
+    .invitation-desktop-floral-curtain-art{width:100%;line-height:0;aspect-ratio:50/63;overflow:hidden}
+    .invitation-desktop-floral-curtain-art img{display:block;width:100%;height:auto;transform:translateY(-16%)}
+    .invitation-desktop-floral-curtain-right .invitation-desktop-floral-curtain-art{transform:scaleX(-1)}
+}
+.invitation-desktop-floral-scene img[hidden]{display:none}
+@media(min-width:1024px) and (max-height:700px){.invitation-desktop-floral-scene{--desktop-bouquet-height:58%;--desktop-curtain-width:min(100%,40svh)}}
+@media(prefers-reduced-motion:reduce){.invitation-desktop-panel-content{transition:opacity 140ms cubic-bezier(.23,1,.32,1)}.invitation-desktop-layout[data-revealed=false] .invitation-desktop-panel-content{transform:none}}
+.invitation-desktop-layout[data-desktop-motion=reduced] .invitation-desktop-panel-content{transition:opacity 140ms cubic-bezier(.23,1,.32,1)}
+.invitation-desktop-layout[data-desktop-motion=reduced][data-revealed=false] .invitation-desktop-panel-content{transform:none}
+@media(prefers-reduced-motion:reduce){.invitation-desktop-floral-scene{transition:opacity 140ms cubic-bezier(.23,1,.32,1)}}
+.invitation-desktop-layout[data-desktop-motion=reduced] .invitation-desktop-floral-scene{transition:opacity 140ms cubic-bezier(.23,1,.32,1)}

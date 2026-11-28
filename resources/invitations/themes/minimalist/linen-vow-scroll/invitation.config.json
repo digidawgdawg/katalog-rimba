@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "templateId": "linen-vow-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Untuk keluarga dan sahabat",
+    "text": "Dengan penuh syukur, kami mengundang Anda untuk berbagi bahagia pada hari pernikahan kami. Kehadiran dan doa Anda akan menjadi bagian indah dari kisah ini."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa di hari bahagia",
+    "text": "Terima kasih telah menjadi bagian dari perjalanan kami. Kami menantikan kehadiran Anda untuk merayakan awal cerita yang baru.",
+    "source": "#SeutasKisahNadyaAksa"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nadya",
+      "fullName": "Nadya Ayuningrum",
+      "parents": "Putri dari Bapak Arman dan Ibu Ratih",
+      "photo": "/assets/renderers/linen-vow-scroll/images/linen-bride-v1.webp",
+      "instagram": "@nadya.contoh"
+    },
+    "groom": {
+      "name": "Aksa",
+      "fullName": "Aksa Pradana",
+      "parents": "Putra dari Bapak Surya dan Ibu Dewi",
+      "photo": "/assets/renderers/linen-vow-scroll/images/linen-groom-v1.webp",
+      "instagram": "@aksa.contoh"
+    },
+    "hashtag": "#SeutasKisahNadyaAksa",
+    "quote": "Hal-hal sederhana terasa istimewa, ketika kita menjalaninya bersama."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "09:00 WIB",
+      "venue": "Rumah Taman Senandika",
+      "address": "Bandung, Jawa Barat. Alamat ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-11-21T09:00:00+07:00",
+      "endISO": "2027-11-21T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "12:00 WIB",
+      "venue": "Rumah Taman Senandika",
+      "address": "Bandung, Jawa Barat. Alamat ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-11-21T12:00:00+07:00",
+      "endISO": "2027-11-21T15:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-11-21T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/linen-vow-scroll/images/linen-couple-v1.webp",
+      "alt": "Foto pasangan ilustratif Linen Vow"
+    },
+    {
+      "src": "/assets/renderers/linen-vow-scroll/images/linen-moment-v1.webp",
+      "alt": "Momen bahagia pasangan ilustratif Linen Vow"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/linen-vow-scroll/audio/linen-notes.wav",
+    "file": "",
+    "title": "Linen Notes",
+    "artist": "Rimba - Original demo"
+  },
+  "loveStory": [
+    {
+      "chapter": "Percakapan pertama",
+      "year": "2022",
+      "description": "Sebuah pertemuan sederhana membawa kami pada percakapan yang tidak ingin segera berakhir.",
+      "image": "/assets/renderers/linen-vow-scroll/images/linen-moment-v1.webp"
+    },
+    {
+      "chapter": "Tempat untuk pulang",
+      "year": "2025",
+      "description": "Dari banyak perjalanan kecil, kami menemukan cara untuk selalu saling memilih.",
+      "image": "/assets/renderers/linen-vow-scroll/images/linen-couple-v1.webp"
+    },
+    {
+      "chapter": "Satu cerita berikutnya",
+      "year": "2027",
+      "description": "Bersama keluarga dan sahabat, kami bersiap memulai lembar yang baru.",
+      "image": "/assets/renderers/linen-vow-scroll/images/linen-moment-v1.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Earth tones",
+    "description": "Kenakan busana yang nyaman dalam warna-warna hangat berikut. Kehadiran Anda adalah bagian terindah dari hari kami.",
+    "colors": [
+      {
+        "hex": "#603D29",
+        "name": "Cocoa"
+      },
+      {
+        "hex": "#B5A08C",
+        "name": "Taupe"
+      },
+      {
+        "hex": "#EEE9DF",
+        "name": "Ivory"
+      },
+      {
+        "hex": "#2B2824",
+        "name": "Espresso"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO ? Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "12.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12.30",
+        "title": "Jamuan dan perayaan"
+      },
+      {
+        "time": "15.00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Bapak Arman dan Ibu Ratih",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Bapak Surya dan Ibu Dewi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "rundown",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F4F1E8",
+      "surface": "#FCFAF5",
+      "surface2": "#E6DDCF",
+      "text": "#302820",
+      "textMuted": "#695A4C",
+      "textDim": "#806E5C",
+      "accent": "#603D29",
+      "gold": "#603D29",
+      "goldLight": "#AB8C73",
+      "goldDim": "#B5A08C"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/linen-vow-scroll/video/linen-film.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Nadya dan Aksa.",
+  "sectionPhotos": {
+    "video": [
+      {
+        "src": "/assets/renderers/linen-vow-scroll/images/linen-moment-v1.webp",
+        "alt": "Momen Nadya dan Aksa"
+      }
+    ]
+  }
+}

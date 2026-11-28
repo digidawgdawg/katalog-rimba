@@ -1,0 +1,24 @@
+.sr-scene{position:absolute;inset:0;overflow:hidden;pointer-events:none;isolation:isolate;background:#edeadd;z-index:0}
+.sr-scene img{display:block;width:100%;height:auto;max-width:none;user-select:none}
+.sr-scene .sr-scene-lake{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 65%;z-index:0}
+.sr-scene-haze{position:absolute;inset:0;z-index:1;background:linear-gradient(#f5f2e62e,transparent 45%,transparent 80%,#f4f1e870)}
+.sr-scene-bough{position:absolute;top:-1%;left:-6%;width:94%;z-index:3;transform-origin:8% 6%;animation:sr-bough-sway 18s ease-in-out infinite alternate}
+.sr-scene-bird{position:absolute;z-index:2;animation:sr-swan-drift 16s ease-in-out infinite alternate;transform-origin:50% 80%}
+.sr-scene-bird-left{width:34%;left:14%;bottom:17%;--swan-x:7px;--swan-y:-3px}
+.sr-scene-bird-right{width:31%;right:15%;bottom:16%;--swan-x:-5px;--swan-y:2px;animation-duration:21s;animation-delay:-9s}
+.sr-scene-bird img{position:relative;z-index:1}
+.sr-scene-ripple{position:absolute;left:-5%;bottom:-5%;width:110%;height:14%;border:1px solid #6c77652b;border-radius:50%;animation:sr-water-ripple 8s ease-in-out infinite;transform-origin:center}
+.sr-scene-bird-right .sr-scene-ripple{animation-delay:-4s}
+.sr-scene-lilies{position:absolute;bottom:-3%;left:-7%;width:80%;z-index:4;transform-origin:20% 85%;animation:sr-lily-drift 23s ease-in-out infinite alternate}
+.sr-scene-bough,.sr-scene-bird,.sr-scene-lilies,.sr-scene-ripple{animation-play-state:paused}
+.sr-master[data-motion-state=running] [data-swan-visible=true] .sr-scene-bough,
+.sr-master[data-motion-state=running] [data-swan-visible=true] .sr-scene-bird,
+.sr-master[data-motion-state=running] [data-swan-visible=true] .sr-scene-lilies,
+.sr-master[data-motion-state=running] [data-swan-visible=true] .sr-scene-ripple,
+.rimba-opening[data-cover=swan-reverie-scroll][data-opening-motion=user]:not([data-ambient=off]):not([data-ambient-hidden=true]):not([data-state=leaving]) .sr-scene :is(.sr-scene-bough,.sr-scene-bird,.sr-scene-lilies,.sr-scene-ripple){animation-play-state:running}
+html[data-rimba-ambient=off] .sr-master .sr-scene :is(.sr-scene-bough,.sr-scene-bird,.sr-scene-lilies,.sr-scene-ripple){animation-play-state:paused}
+@keyframes sr-swan-drift{from{transform:translate3d(0,0,0) rotate(-.3deg)}to{transform:translate3d(var(--swan-x),var(--swan-y),0) rotate(.35deg)}}
+@keyframes sr-bough-sway{from{transform:rotate(-.6deg) translate3d(0,0,0)}to{transform:rotate(.9deg) translate3d(1px,1px,0)}}
+@keyframes sr-lily-drift{from{transform:translate3d(0,0,0) rotate(-.2deg)}to{transform:translate3d(3px,-2px,0) rotate(.45deg)}}
+@keyframes sr-water-ripple{0%,100%{transform:scale(.88);opacity:.22}50%{transform:scale(1.1);opacity:.65}}
+@media(prefers-reduced-motion:reduce){.sr-scene *{animation:none!important}}

@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "templateId": "linen-letter",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Untuk yang terkasih,",
+    "text": "Dengan hati yang penuh syukur, kami mengundang Anda untuk menjadi bagian dari hari pernikahan kami. Sebuah perayaan yang hangat, bersama orang-orang yang paling berarti."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa,",
+    "text": "Terima kasih telah menjadi bagian dari cerita kami. Kehadiran dan doa Anda adalah hal yang paling kami nantikan.",
+    "source": "#SuratUntukAlinaReno"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alina",
+      "fullName": "Alina Putri",
+      "parents": "Putri dari Bapak Arif & Ibu Ratna",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Reno",
+      "fullName": "Reno Pradana",
+      "parents": "Putra dari Bapak Adi & Ibu Laras",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#SuratUntukAlinaReno",
+    "quote": "Di antara banyak cerita, kami memilih untuk menulis yang ini bersama."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "22 Agustus 2027",
+      "time": "16:30 WIB",
+      "venue": "Taman Senja",
+      "address": "Jl. Taman Bahagia No. 22, Bandung",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-22T16:30:00+07:00",
+      "endISO": "2027-08-22T17:15:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "22 Agustus 2027",
+      "time": "18:00 WIB",
+      "venue": "Taman Senja",
+      "address": "Jl. Taman Bahagia No. 22, Bandung",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-22T18:00:00+07:00",
+      "endISO": "2027-08-22T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-08-22T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/linen-letter/images/linen-couple.webp",
+      "alt": "Sebuah awal untuk selamanya"
+    },
+    {
+      "src": "/assets/renderers/linen-letter/images/linen-hands.webp",
+      "alt": "Saling menggenggam, melangkah bersama"
+    },
+    {
+      "src": "/assets/renderers/linen-letter/images/linen-walk.webp",
+      "alt": "Percakapan yang tidak pernah selesai"
+    },
+    {
+      "src": "/assets/renderers/linen-letter/images/linen-table.webp",
+      "alt": "Tempat untuk merayakan kebersamaan"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/linen-letter/audio/linen-piano.wav",
+    "file": "/assets/renderers/linen-letter/audio/linen-piano.wav",
+    "title": "Letters at Dusk",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan sederhana",
+      "year": "2022",
+      "description": "Sebuah percakapan singkat membawa kami pada banyak pertemuan berikutnya.",
+      "image": ""
+    },
+    {
+      "chapter": "Menjadi tempat pulang",
+      "year": "2025",
+      "description": "Dalam perjalanan dan keseharian, kami menemukan rumah di dalam satu sama lain.",
+      "image": ""
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kini kami siap menulis bab baru, dengan doa dan orang-orang tersayang di dekat kami.",
+      "image": ""
+    }
+  ],
+  "dressCode": {
+    "theme": "Warna bumi",
+    "description": "Kenakan warna netral yang hangat dan nyaman. Kehadiran Anda akan melengkapi suasana hari kami.",
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#E8E1D1"
+      },
+      {
+        "name": "Sage",
+        "hex": "#A4AC8C"
+      },
+      {
+        "name": "Taupe",
+        "hex": "#B49480"
+      },
+      {
+        "name": "Espresso",
+        "hex": "#645749"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "16:30",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:15",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Jamuan & resepsi"
+      },
+      {
+        "time": "20:00",
+        "title": "Bersulang untuk cerita baru"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "location",
+      "lovestory",
+      "gallery",
+      "dresscode",
+      "gift",
+      "video",
+      "rsvp",
+      "extras",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "location": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "extras": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FAF7F0",
+      "surface": "#FFFCF6",
+      "surface2": "#E9E1D5",
+      "text": "#3D342C",
+      "textMuted": "#6C5D52",
+      "textDim": "#76685E",
+      "accent": "#8B523B",
+      "gold": "#8B523B",
+      "goldLight": "#B58A70",
+      "goldDim": "#D4C3B2"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Segoe Script"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/linen-letter/video/linen-memories.webm",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-couple.webp",
+        "alt": "Sebuah awal untuk selamanya"
+      }
+    ],
+    "greeting": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-couple.webp",
+        "alt": "Sebuah awal untuk selamanya"
+      }
+    ],
+    "couple": [],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-walk.webp",
+        "alt": "Percakapan yang tidak pernah selesai"
+      }
+    ],
+    "location": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-table.webp",
+        "alt": "Tempat untuk merayakan kebersamaan"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-couple.webp",
+        "alt": "Sebuah awal untuk selamanya"
+      },
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-hands.webp",
+        "alt": "Saling menggenggam, melangkah bersama"
+      },
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-walk.webp",
+        "alt": "Percakapan yang tidak pernah selesai"
+      },
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-table.webp",
+        "alt": "Tempat untuk merayakan kebersamaan"
+      }
+    ],
+    "rsvp": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-hands.webp",
+        "alt": "Saling menggenggam, melangkah bersama"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-couple.webp",
+        "alt": "Sebuah awal untuk selamanya"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/linen-letter/images/linen-walk.webp",
+        "alt": "Percakapan yang tidak pernah selesai"
+      }
+    ]
+  },
+  "shareMessage": "Dengan sukacita, kami mengundang Anda untuk hadir di hari pernikahan kami."
+}

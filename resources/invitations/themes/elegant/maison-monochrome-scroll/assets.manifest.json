@@ -1,0 +1,138 @@
+{
+  "templateId": "maison-monochrome-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/maison-couple-v1.webp",
+      "sourcePath": "assets/generated/maison-couple-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 118690,
+      "sha256": "bf318c687b68e6dd15c685799e59960dc35c4056a5876b00edf5dbf74786236c",
+      "sourceSha256": "6d63cb7f45d822174c86ee2198ba3584d1fcbff530b09b8dca177a7cf1e10458",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic black-and-white luxury wedding editorial photograph for Maison Monochrome, portrait vertical 2:3. Fictional adult Indonesian bride and groom in late twenties embracing closely and smiling before a kiss on a historic European city street, groom in black tuxedo and white shirt, bride in elegant ivory silk gown with an ivory rose bouquet, dark hair in a low soft bun. Full couple from knees upward, faces visible and natural, stone buildings recede in gentle bokeh, rich charcoal blacks and soft luminous whites, subtle analog film grain, intimate cinematic editorial fashion image, no text, no handwriting, no logos, no frame, no device."
+    },
+    {
+      "path": "public/images/maison-venue-v1.webp",
+      "sourcePath": "assets/generated/maison-venue-v1.png",
+      "dimensions": {
+        "width": 900,
+        "height": 1125
+      },
+      "transparent": false,
+      "bytes": 227176,
+      "sha256": "0aad303fddd8afb82cd0f93cde5a3837c20f5987f0adbdc198189731c4b56195",
+      "sourceSha256": "8333f2664392414bf69f49d48df1d5f83fe0a8311fad63e451fac5eaf6d04558",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original fine-art black-and-white photograph of a fictional historic riverside wedding mansion in a European city, portrait 4:5. Elegant neoclassical facade, arched windows, stone balustrade and calm canal foreground, cloudy luminous sky, no people or cars, architectural wedding editorial film photograph with subtle grain, clear gray midtones and rich black detail, balanced composition suitable inside a paper polaroid. No text, no signage, no logos, no frame or UI."
+    },
+    {
+      "path": "public/images/maison-detail-v1.webp",
+      "sourcePath": "assets/generated/maison-detail-v1.png",
+      "dimensions": {
+        "width": 900,
+        "height": 1125
+      },
+      "transparent": false,
+      "bytes": 115254,
+      "sha256": "3288a439b729e9ef3923e34702626971fa50bb22bf0e5dd6d4309dba2d3ad682",
+      "sourceSha256": "3d0c3afb5d927f54906fdd781c53636605f11405dfcf29a1c78768d7a7b246c5",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic black-and-white wedding editorial still life, portrait 4:5. Candlelit dinner table with one pair of champagne coupes, a blank ivory folded cotton-paper wedding card with no lettering, simple gold wedding rings rendered in grayscale resting on the table, linen cloth, blurred lights and flowers in background, rich charcoal shadows and soft whites, analog 35mm grain, quiet intimate photographic composition. No text, no logos, no border, no device or UI."
+    },
+    {
+      "path": "public/images/maison-rose-v1.webp",
+      "sourcePath": "assets/generated/maison-rose-v1.png",
+      "dimensions": {
+        "width": 700,
+        "height": 875
+      },
+      "transparent": true,
+      "bytes": 102670,
+      "sha256": "082844607244b41329f9c88b9790b81cbebe04afc8cf62231fba5e381b5d8929",
+      "sourceSha256": "bd785c966ee3a29167086119e954636c03e81ba2eab93985e834889e60adcbf8",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original small cutout cluster of three realistic ivory white garden roses with a few muted gray sage leaves, elegant loose arrangement for an editorial wedding invitation corner. Petals detailed and softly lit, restrained natural shape, no vase, no ribbon, no background, transparent outside the flowers and leaves, no cast shadow rectangle, no lettering, no border. Portrait 4:5 composition, entire cluster fully visible with breathing room. Production transparent decoration asset, not a website mockup."
+    },
+    {
+      "path": "public/images/maison-paper-v1.webp",
+      "sourcePath": "assets/generated/maison-paper-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 78886,
+      "sha256": "5e89d5feda23ba9085a07e6c6e03e692246dad38763ba8cdd9a4bf41eeaa15e5",
+      "sourceSha256": "deb6530f0fc316c6b51b7dfae0b31aa48c451e6e5ae8a4a67df02407aea4366e",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Blank premium warm ivory cotton-paper texture, flat square image. Pale unmarked paper close to #EAE1D3, fine subtle visible cotton fibers, very low-contrast natural variation suitable behind dark readable text. Straight-on even diffuse light, no objects, no folds, no illustrations, no text, no border, no gradient. A production background texture for an elegant black-and-ivory wedding invitation."
+    },
+    {
+      "path": "public/images/maison-bride-v1.webp",
+      "sourcePath": "assets/generated/maison-bride-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 47132,
+      "sha256": "8d0bd59c686a3fbbde65cca68582c44966bc964d8b2a60e33699553331f49db4",
+      "sourceSha256": "c7186f13699f64f17c6d71896a90e221493ea2af06cfc533505d281f2b957542",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Create a standalone black-and-white waist-up bridal portrait using the bride from the reference fictional couple. Preserve her face, low soft dark bun, ivory silk gown and pearl earrings. She faces the camera with a relaxed happy smile, holding a small ivory rose bouquet, stone European city background softly blurred, luxurious analog fashion editorial photo, gentle luminous face and rich grayscale, portrait 4:5 with full head and breathing room. No groom, no lettering, no frame, no logo."
+    },
+    {
+      "path": "public/images/maison-groom-v1.webp",
+      "sourcePath": "assets/generated/maison-groom-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 35222,
+      "sha256": "8994a72bf4f3e0d83387308dbf2d5f4e8f06d75daaf03239baeec38b5a02eff9",
+      "sourceSha256": "943b74f0dd53ee0f98a16d7c91fffbe14187fbf4df491d82c1d50dcef7c40572",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Create a standalone black-and-white waist-up groom portrait using the groom from the reference fictional couple. Preserve his face, dark wavy short hair, black tuxedo, white shirt and bow tie. He faces camera with a relaxed natural smile, stone European city background softly blurred, luxurious analog fashion editorial photograph, gentle facial light and rich grayscale, portrait 4:5 with full head and breathing room. No bride, no lettering, no frame, no logo."
+    },
+    {
+      "path": "public/audio/maison-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/maison-film.webm",
+      "bytes": 310695,
+      "sha256": "c802c6087978769697425e76abe430953d3d942e77bf3ffe469c330a81fb14b1",
+      "licenseStatus": "original-generated",
+      "source": "Own generated maison-couple-v1.webp and maison-groom-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 132805,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "93d900661282cea3c6269b818520ebf785bb5b45dc8a6711077b0db25a8b7654",
+      "licenseStatus": "generated",
+      "source": "public/images/maison-couple-v1.webp",
+      "purpose": "Catalog photograph matching this master; real static cover is catalog-cover.html"
+    }
+  ]
+}

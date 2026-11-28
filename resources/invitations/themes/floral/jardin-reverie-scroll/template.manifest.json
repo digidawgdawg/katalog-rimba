@@ -1,0 +1,94 @@
+{
+  "templateId": "jardin-reverie-scroll",
+  "name": "Jardin Reverie",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "preset": "watercolour-estate-garden",
+  "navigation": {
+    "axis": "vertical",
+    "durationMs": 3000
+  },
+  "supportedFeatures": [
+    "portraits",
+    "gallery",
+    "rsvp",
+    "wishes",
+    "music",
+    "gift",
+    "story",
+    "video",
+    "rundown",
+    "inviting",
+    "palette",
+    "font",
+    "locale"
+  ],
+  "assets": {
+    "localKit": "public",
+    "status": "generated-local-assets"
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam"
+    },
+    {
+      "id": "couple",
+      "title": "Mempelai"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah Kami"
+    },
+    {
+      "id": "akad",
+      "title": "Akad Nikah"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "rundown",
+      "title": "Susunan Acara"
+    },
+    {
+      "id": "dresscode",
+      "title": "Dresscode"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri"
+    },
+    {
+      "id": "video",
+      "title": "Film Kami"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & Ucapan"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda Kasih"
+    },
+    {
+      "id": "turut",
+      "title": "Turut Mengundang"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "preview": {
+    "width": 390,
+    "height": 844,
+    "package": "warisan"
+  }
+}

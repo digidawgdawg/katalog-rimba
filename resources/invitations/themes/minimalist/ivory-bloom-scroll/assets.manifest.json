@@ -1,0 +1,138 @@
+{
+  "templateId": "ivory-bloom-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 100652,
+      "sha256": "e8168af4644b77efabc38d47dd217df52638980c2fdab6264b0afd3d8cbf26f6",
+      "source": "Grayscale derivative of an original generated Rimba demo photograph",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery/story; never merged into customer data"
+    },
+    {
+      "path": "public/images/demo-rings.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 51230,
+      "sha256": "e4c2e952bd7bab2423e434005052d1935bcf567b7311c7a593850aefc55a2275",
+      "source": "Grayscale derivative of an original generated Rimba demo photograph",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery/story; never merged into customer data"
+    },
+    {
+      "path": "public/images/ivory-stationery.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 206448,
+      "sha256": "c60d5d6fe8f1c04965d0c41ce7fdaf274aff90b19ce5f528494361f0daea14fa",
+      "source": "Original imagegen asset for Ivory Bloom",
+      "licenseStatus": "generated",
+      "purpose": "RSVP stationery divider"
+    },
+    {
+      "path": "public/images/ivory-vase.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 46862,
+      "sha256": "d050330a1248b032bc3d9b1f426d11944b29634a0640baa0e152755d0a46b931",
+      "source": "Original imagegen asset for Ivory Bloom",
+      "licenseStatus": "generated",
+      "purpose": "Cover still life"
+    },
+    {
+      "path": "public/audio/ivory-waltz.wav",
+      "format": "wav",
+      "durationSeconds": 16,
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Original Rimba demo media generator, run with this master’s local monochrome photographs",
+      "licenseStatus": "generated",
+      "purpose": "Local illustrative catalog media"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "format": "webm",
+      "durationSeconds": 6,
+      "bytes": 376490,
+      "sha256": "328bfa8e1ea628b631dcc3c91c4908bc7e2923e7ec6f6c0287e04c23f9732fde",
+      "source": "Original Rimba demo media generator, run with this master’s local monochrome photographs",
+      "licenseStatus": "generated",
+      "purpose": "Local illustrative catalog media"
+    },
+    {
+      "path": "src/components/Ornaments.tsx",
+      "format": "svg/html",
+      "bytes": 1812,
+      "sha256": "ae55e9db7c60965997d71b987127a44ad7a7c4a8ae20e2995e8d6d92bf627a6d",
+      "source": "Original code-native artwork and layout for Ivory Bloom",
+      "licenseStatus": "owned",
+      "purpose": "Bloom line art, architecture, monogram, paper and layout"
+    },
+    {
+      "path": "src/app/globals.css",
+      "format": "css",
+      "bytes": 16366,
+      "sha256": "034f5a6332f8d995c4017f07bcb8d6bdbf944f4b0f43a33f96466a124ebf5018",
+      "source": "Original code-native artwork and layout for Ivory Bloom",
+      "licenseStatus": "owned",
+      "purpose": "Bloom line art, architecture, monogram, paper and layout"
+    },
+    {
+      "path": "public/images/ivory-celebration-garden.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "source": "Original AI-generated watercolor artwork created for Ivory Bloom using imagegen",
+      "licenseStatus": "generated",
+      "purpose": "Decorative celebration garden illustration; replaced by an assigned location photo when provided",
+      "bytes": 327300,
+      "sha256": "c2050064ab2b497f9919fc98f455096dfc04868045c42b1c1082a769c2ebf0da"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "source": "Existing Rimba Digital brand mark reused from the Noir Vow master",
+      "licenseStatus": "owned",
+      "purpose": "Rimba attribution footer, matching the Noir Vow master",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a"
+    }
+  ],
+  "platformFonts": [
+    {
+      "url": "/assets/fonts/PlayfairDisplaySC-Regular.ttf",
+      "source": "Existing Rimba platform font; no new binary redistributed"
+    },
+    {
+      "url": "/assets/fonts/MazzardM-Regular.otf",
+      "source": "Existing user-provided Rimba body font"
+    }
+  ]
+}

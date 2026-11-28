@@ -1,0 +1,25 @@
+{
+  "templateId": "insang-kencana",
+  "version": "1.0.0",
+  "name": "Insang Kencana",
+  "preset": "forest-gold-botanical",
+  "navigation": { "axis": "vertical", "durationMs": 600 },
+  "supportedFeatures": ["portraits", "gallery", "rsvp", "music", "gift", "story", "video", "rundown", "inviting", "palette", "font"],
+  "assets": { "localKit": "public/images", "status": "local-source-kit", "localOrnamentCount": 28 },
+  "slides": [
+    { "id": "cover", "title": "Pembuka" },
+    { "id": "greeting", "title": "Salam" },
+    { "id": "couple", "title": "Mempelai" },
+    { "id": "video", "title": "Film pernikahan" },
+    { "id": "lovestory", "title": "Kisah kami" },
+    { "id": "akad", "title": "Akad nikah" },
+    { "id": "resepsi", "title": "Resepsi" },
+    { "id": "dresscode", "title": "Busana" },
+    { "id": "gallery", "title": "Galeri" },
+    { "id": "rsvp", "title": "Konfirmasi kehadiran" },
+    { "id": "gift", "title": "Tanda kasih" },
+    { "id": "rundown", "title": "Susunan acara" },
+    { "id": "turut", "title": "Turut mengundang" },
+    { "id": "closing", "title": "Terima kasih" }
+  ]
+}

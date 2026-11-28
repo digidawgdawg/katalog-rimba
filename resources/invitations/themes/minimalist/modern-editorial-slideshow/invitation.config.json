@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "templateId": "modern-editorial-slideshow",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Sebuah hari, untuk selamanya.",
+    "text": "Di antara segala perjalanan, kami menemukan rumah dalam satu sama lain. Dengan hangat, kami mengundang Anda menjadi bagian dari hari bahagia kami."
+  },
+  "closing": {
+    "heading": "Sampai bertemu di hari bahagia.",
+    "text": "Terima kasih telah menjadi bagian dari cerita kami. Kehadiran dan doa Anda akan kami kenang selamanya.",
+    "source": "#NadiaDanArif"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nadia",
+      "fullName": "Nadia Putri",
+      "parents": "Putra / putri dari Bapak dan Ibu tercinta",
+      "photo": "/assets/renderers/modern-editorial-slideshow/images/demo-couple.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Arif",
+      "fullName": "Arif Pratama",
+      "parents": "Putra / putri dari Bapak dan Ibu tercinta",
+      "photo": "/assets/renderers/modern-editorial-slideshow/images/demo-couple.webp",
+      "instagram": ""
+    },
+    "hashtag": "#NadiaDanArif",
+    "quote": "Bersamamu, hal-hal sederhana menjadi istimewa."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "12 Desember 2027",
+      "time": "09:00 WIB",
+      "venue": "Pendopo Taman Cerita",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-12-12T09:00:00+07:00",
+      "endISO": "2027-12-12T11:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "12 Desember 2027",
+      "time": "13:00 WIB",
+      "venue": "Taman Cerita",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-12-12T13:00:00+07:00",
+      "endISO": "2027-12-12T16:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-12-12T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/modern-editorial-slideshow/images/demo-couple.webp",
+      "alt": "Foto pasangan ilustratif untuk demo desain"
+    },
+    {
+      "src": "/assets/renderers/modern-editorial-slideshow/images/demo-rings.webp",
+      "alt": "Detail cincin ilustratif untuk demo desain"
+    }
+  ],
+  "music": {
+    "src": "",
+    "file": "",
+    "title": "",
+    "artist": ""
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama berjumpa",
+      "year": "2022",
+      "description": "Percakapan kecil yang tumbuh menjadi tempat paling nyaman untuk pulang.",
+      "image": "/assets/renderers/modern-editorial-slideshow/images/demo-rings.webp"
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kami memilih melanjutkan setiap cerita berikutnya bersama.",
+      "image": "/assets/renderers/modern-editorial-slideshow/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Burgundy & ivory",
+    "description": "Kenakan warna lembut yang membuat Anda merasa nyaman.",
+    "colors": [
+      {
+        "hex": "#570E28",
+        "name": "Burgundy"
+      },
+      {
+        "hex": "#B17F8B",
+        "name": "Dusty rose"
+      },
+      {
+        "hex": "#E9DFD0",
+        "name": "Ivory"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08:30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10:00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": []
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "lovestory",
+      "resepsi",
+      "dresscode",
+      "gallery",
+      "rsvp",
+      "wishes",
+      "gift",
+      "extras",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "lovestory": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "rsvp": true,
+      "wishes": true,
+      "gift": true,
+      "extras": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F8F5F0",
+      "surface": "#EFE8DD",
+      "surface2": "#E5DBCA",
+      "text": "#302620",
+      "textMuted": "#6B5A50",
+      "textDim": "#857264",
+      "accent": "#570E28",
+      "gold": "#570E28",
+      "goldLight": "#9F7478",
+      "goldDim": "#927B58"
+    },
+    "typography": {
+      "displayFont": "Georgia",
+      "bodyFont": "Arial",
+      "scriptFont": "Palatino Linotype"
+    }
+  }
+}

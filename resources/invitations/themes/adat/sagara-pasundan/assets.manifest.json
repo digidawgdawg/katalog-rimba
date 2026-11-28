@@ -1,0 +1,150 @@
+{
+  "templateId": "sagara-pasundan",
+  "version": "2.0.0",
+  "reference": "https://our-wedding.link/design/traditional-blu-sundanese",
+  "generator": "Built-in imagegen; original code-native SVG frame",
+  "designDirection": {
+    "composition": "Symmetrical indigo carved crown at its natural proportions, pale West Javanese mountain lake, separate jasmine sprigs and one peacock. Porcelain blue paper continues through framed media and woven attire samples.",
+    "palette": "Indigo, porcelain blue, icy paper, faded teal and blush",
+    "culturalDirection": "Sundanese inspired architecture, bridal siger, bendo and original carved floral arch",
+    "motion": "1800ms copy, 2000ms headings, 2400ms photos, 2600ms ornaments, 120ms capped stagger. Native scroll, keyboard bypass, system reduced-motion and explicit on/off."
+  },
+  "assets": [
+    {
+      "path": "public/images/pasundan-lake.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 295908,
+      "sha256": "3064483842ccb9d0ef2a726488911210e88bf5bac0ca746d04c48b3dde4f1096",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Create an original tall 2:3 portrait watercolor landscape for an elegant Sundanese Indonesian wedding invitation. Cool monochromatic indigo blue, misty steel-blue and pale icy rice-paper white. A serene West Javanese mountain lake at dawn, layered mountains in mist behind, a small traditional Sundanese raised wooden pavilion with a simple julang ngapak roof in the LOWER THIRD, a quiet bridge and faint tropical trees, delicate flying birds in the distance. Upper center two thirds is mostly luminous pale blue mist and aged paper texture, spacious for later names and headings. Very fine antique engraved linework blended with refined watercolor wash. No people, no floral foreground, no decorative border, absolutely no text or logos. Restrained blue and white porcelain atmosphere; no warm orange or brown."
+    },
+    {
+      "path": "public/images/peacock-garden.webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 667
+      },
+      "transparent": true,
+      "bytes": 232384,
+      "sha256": "77d0af0d360d360cd4a442aa38564570e9bcc888abcff345c34dd8a72f0f5baa",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original isolated foreground ornament for a premium Sundanese wedding invitation, portrait-ish wide 3:2 composition. A graceful blue peacock on the LOWER RIGHT with a delicately fanned muted teal and indigo tail, among white jasmine flowers, small white and pale blush cosmos flowers, light blue flowers, deep indigo fern leaves and a few soft pink stalks. Leave upper left mostly transparent; arrange a lush sweep along the bottom edge that is taller on the right, so central invitation text above stays clear. Hand painted antique botanical watercolor illustration with finely engraved details, indigo navy and faded teal on icy white. Genuine fully transparent alpha background, no paper sheet, no backdrop, no border, no shadows, no text or logos."
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 376922,
+      "sha256": "9016abdeb8653a1f6dfa2d4219e20b8052e16a87342d51794af16f3a4de28021",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Photorealistic editorial full body wedding portrait of an entirely fictional adult Indonesian Sundanese bride and groom, both about 28, standing together on an elegant traditional West Javanese veranda beside a quiet garden. Bride wears a refined ivory lace Sundanese kebaya and subtle silver-gold siger bridal crown with jasmine garlands, dark blue batik skirt. Groom wears an ivory formal beskap, dark navy Sundanese bendo headcloth and coordinated dark blue batik. Natural skin texture, warm sincere faces, sophisticated understated styling, soft cool diffused daylight, pale stone, muted green garden, aged teak. Vertical 2:3 composition, no text, no watermarks, no logos, no real people or celebrities."
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 181430,
+      "sha256": "6f6626d9de54c7f9212828295cef6b4152881a54689a63d207b6d659ff1a5373",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Make an individual waist-up editorial portrait of ONLY the same entirely fictional adult Sundanese bride shown here. Preserve her same face, ivory lace kebaya, delicate siger crown and jasmine garlands, cool soft light and traditional veranda background. Center her alone, elegant natural pose, no groom, no other people, no text or logos. Vertical 2:3."
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 151500,
+      "sha256": "ad973422e0c8963fc0d7d2ec0362b1216fe9e696b4e7f3bdbf8bbccee84a5fc2",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Make an individual waist-up editorial portrait of ONLY the same entirely fictional adult Sundanese groom shown here. Preserve his same face, ivory beskap, dark navy bendo headcloth, cool soft light and traditional veranda background. Center him alone, elegant natural pose, no bride, no other people, no text or logos. Vertical 2:3."
+    },
+    {
+      "path": "public/audio/ivory-waltz.wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "bytes": 429516,
+      "sha256": "58fd941f641f882c4684b4cc0447738100a40fb6dee0371abc10a6f42a4abbb2",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/images/indigo-frame.svg",
+      "bytes": 1229,
+      "sha256": "b21b19110087cd6c3d79ff32dd516cd18f41236e751713378857e4eb339b3f02",
+      "source": "Original code-native SVG",
+      "licenseStatus": "project-original",
+      "dimensions": {
+        "width": 390,
+        "height": 280
+      }
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "bytes": 486027,
+      "sha256": "14b75a434a3ac28db0c50aa187c2577d0ece45001512aa7cfa0d663955b1c1cc",
+      "source": "Original master rendered with local Chrome",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/images/pasundan-melati-v2.webp",
+      "originalPath": "public/images/originals/pasundan-melati-v2.png",
+      "dimensions": {
+        "width": 750,
+        "height": 1000
+      },
+      "transparent": true,
+      "bytes": 174342,
+      "sha256": "869e46c03ec3f9a8477a52f9dbb2da0dcb66d176b6ea1b4e7f171b24c9dc55c9",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: illustration-story. One isolated botanical asset for the Sagara Pasundan premium Sundanese wedding invitation: a gracefully curving single jasmine sprig, about seven ivory melati blossoms and delicate buds, restrained slate indigo and faded teal leaves, fine antique botanical engraving combined with hand-painted watercolor, porcelain blue and silver-white palette, no pink. A light airy arc with clear natural stem, suitable for a small corner of an indigo carved frame. Entire sprig fully in canvas with generous transparent margin, one object, no pot, no peacock, no frame, no letters or logo, no backdrop, no ground or cast shadow. Genuine transparent alpha background, vertical 3:4 composition, exquisite natural detail, quiet refined wedding stationery."
+    },
+    {
+      "path": "public/images/pasundan-merak-v2.webp",
+      "originalPath": "public/images/originals/pasundan-merak-v2.png",
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      },
+      "transparent": true,
+      "bytes": 98530,
+      "sha256": "07d511a2856f87f2b3c94b37cdf9457f80f7d556f9a1d479527c40cdf80bf5a4",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: illustration-story. One separate isolated elegant blue peacock for a premium Sundanese Indonesian wedding invitation called Sagara Pasundan. A small dignified side-profile blue peacock facing left, body at upper right and long folded tail flowing in a soft curve toward lower left. Entire bird, feet, delicate crest and tail visible with generous transparent margin. Fine antique naturalist engraving blended with watercolor, slate indigo, porcelain blue, muted silver teal, restrained fine feather eyes, realistic graceful anatomy, refined 19th century botanical book style. No flowers, no leaves, no branch, no scenery, no decorative frame, no text or logos, no floor, no cast shadow. Genuine transparent alpha background. One bird only, horizontal 4:3 composition, quiet refined wedding stationery."
+    },
+    {
+      "path": "public/icon.png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing local Rimba R silhouette, shared with Vellum Vow and Linen Vow",
+      "licenseStatus": "project-original"
+    }
+  ]
+}

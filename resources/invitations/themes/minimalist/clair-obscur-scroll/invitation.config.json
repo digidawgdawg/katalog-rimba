@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "templateId": "clair-obscur-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Untuk orang-orang terdekat",
+    "text": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk berbagi kebahagiaan pada hari pernikahan kami. Doa serta kehadiran Anda akan membuat hari ini terasa lengkap."
+  },
+  "closing": {
+    "heading": "Sampai bertemu",
+    "text": "Terima kasih atas cinta dan doa yang menyertai perjalanan kami. Sampai berjumpa di awal kisah baru kami.",
+    "source": "#AlyaDanRaka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Maharani",
+      "parents": "Putri dari Bapak Arman dan Ibu Ratih",
+      "photo": "/assets/renderers/clair-obscur-scroll/images/clair-bride-v1.webp",
+      "instagram": "@alya.contoh"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Adiputra",
+      "parents": "Putra dari Bapak Surya dan Ibu Dewi",
+      "photo": "/assets/renderers/clair-obscur-scroll/images/clair-groom-v1.webp",
+      "instagram": "@raka.contoh"
+    },
+    "hashtag": "#AlyaDanRaka",
+    "quote": "Bersamamu, hal-hal sederhana terasa begitu berarti."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "09:00 WIB",
+      "venue": "Ruang Selaras",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-11-21T09:00:00+07:00",
+      "endISO": "2027-11-21T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "12:00 WIB",
+      "venue": "Ruang Selaras",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-11-21T12:00:00+07:00",
+      "endISO": "2027-11-21T15:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-11-21T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/clair-obscur-scroll/images/clair-couple-v1.webp",
+      "alt": "Foto ilustratif Clair Obscur couple"
+    },
+    {
+      "src": "/assets/renderers/clair-obscur-scroll/images/clair-detail-v1.webp",
+      "alt": "Ilustrasi detail cincin Clair Obscur"
+    },
+    {
+      "src": "/assets/renderers/clair-obscur-scroll/images/clair-bride-v1.webp",
+      "alt": "Foto ilustratif Clair Obscur bride"
+    },
+    {
+      "src": "/assets/renderers/clair-obscur-scroll/images/clair-groom-v1.webp",
+      "alt": "Foto ilustratif Clair Obscur groom"
+    },
+    {
+      "src": "/assets/renderers/clair-obscur-scroll/images/clair-venue-v1.webp",
+      "alt": "Ilustrasi venue Clair Obscur"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/clair-obscur-scroll/audio/clair-notes.wav",
+    "file": "",
+    "title": "Clair Notes",
+    "artist": "Rimba - Original demo"
+  },
+  "loveStory": [
+    {
+      "chapter": "Percakapan pertama",
+      "year": "2022",
+      "description": "Sebuah pertemuan sederhana membawa kami pada percakapan yang tidak ingin segera berakhir.",
+      "image": "/assets/renderers/clair-obscur-scroll/images/clair-couple-v1.webp"
+    },
+    {
+      "chapter": "Tempat untuk pulang",
+      "year": "2025",
+      "description": "Dari banyak perjalanan kecil, kami menemukan cara untuk selalu saling memilih.",
+      "image": "/assets/renderers/clair-obscur-scroll/images/clair-detail-v1.webp"
+    },
+    {
+      "chapter": "Satu cerita berikutnya",
+      "year": "2027",
+      "description": "Bersama keluarga dan sahabat, kami bersiap memulai lembar yang baru.",
+      "image": "/assets/renderers/clair-obscur-scroll/images/clair-couple-v1.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Monochrome evening",
+    "description": "Kami mengundang Anda hadir dengan busana formal yang nyaman dalam nuansa hitam, abu-abu atau taupe.",
+    "colors": [
+      {
+        "hex": "#242424",
+        "name": "Noir"
+      },
+      {
+        "hex": "#8E8E8B",
+        "name": "Abu"
+      },
+      {
+        "hex": "#C3BBB2",
+        "name": "Taupe"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "12.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12.30",
+        "title": "Jamuan dan perayaan"
+      },
+      {
+        "time": "15.00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Bapak Arman dan Ibu Ratih",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Bapak Surya dan Ibu Dewi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "rundown",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FCFCFA",
+      "surface": "#FFFFFF",
+      "surface2": "#EBEBE8",
+      "text": "#20201E",
+      "textMuted": "#62625E",
+      "textDim": "#777771",
+      "accent": "#292925",
+      "gold": "#8A8981",
+      "goldLight": "#E3E2DC",
+      "goldDim": "#A4A39B"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Georgia"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/clair-obscur-scroll/video/clair-film.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Alya dan Raka.",
+  "sectionPhotos": {
+    "video": [
+      {
+        "src": "/assets/renderers/clair-obscur-scroll/images/clair-detail-v1.webp",
+        "alt": "Ilustrasi detail cincin Clair Obscur"
+      }
+    ],
+    "cover": [
+      {
+        "src": "/assets/renderers/clair-obscur-scroll/images/clair-couple-v1.webp",
+        "alt": "Foto ilustratif Clair Obscur couple"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/clair-obscur-scroll/images/clair-couple-v1.webp",
+        "alt": "Foto ilustratif Clair Obscur couple"
+      }
+    ],
+    "event": [
+      {
+        "src": "/assets/renderers/clair-obscur-scroll/images/clair-venue-v1.webp",
+        "alt": "Ilustrasi lokasi acara Clair Obscur"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-11-14",
+  "guestInfo": {
+    "transport": "Transportasi bersama tersedia dari titik kumpul. Informasi ini merupakan contoh tampilan.",
+    "accommodation": "Pilihan penginapan akan diinformasikan oleh keluarga.",
+    "note": "Hubungi keluarga untuk kebutuhan aksesibilitas atau informasi lainnya."
+  }
+}

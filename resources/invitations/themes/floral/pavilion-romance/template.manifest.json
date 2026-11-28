@@ -1,0 +1,88 @@
+{
+  "templateId": "pavilion-romance",
+  "version": "1.0.0",
+  "name": "Pavilion Romance",
+  "preset": "floral-editorial-scroll",
+  "supportedFeatures": [
+    "portraits",
+    "gallery",
+    "rsvp",
+    "music",
+    "gift",
+    "story",
+    "video",
+    "rundown",
+    "inviting",
+    "palette",
+    "font"
+  ],
+  "assets": {
+    "status": "original-cdn",
+    "preserveOriginalAssets": true,
+    "cdn": "https://assets-themes.rimba.io/floral/kenangan/pavilion-romance"
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam"
+    },
+    {
+      "id": "couple",
+      "title": "Mempelai"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah Kami"
+    },
+    {
+      "id": "akad",
+      "title": "Akad"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri"
+    },
+    {
+      "id": "rsvp",
+      "title": "Konfirmasi Kehadiran"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda Kasih"
+    },
+    {
+      "id": "rundown",
+      "title": "Susunan Acara"
+    },
+    {
+      "id": "turut",
+      "title": "Turut Mengundang"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "assetsManifest": "./assets.manifest.json",
+  "motion": {
+    "copyDurationMs": 1800,
+    "headingDurationMs": 2100,
+    "photoDurationMs": 2600,
+    "staggerMs": 110,
+    "independentFlowerStems": 5,
+    "openingDurationMs": 1950,
+    "reducedMotion": true
+  }
+}

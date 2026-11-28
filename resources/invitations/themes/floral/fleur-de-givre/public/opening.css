@@ -1,0 +1,85 @@
+/* Fleur de Givre: an orchid folio with one coordinated opening sequence. */
+.rimba-opening[data-cover=fleur-de-givre] {
+    --givre-ease:cubic-bezier(.16,1,.3,1);
+    --givre-line:color-mix(in srgb,var(--opening-accent) 45%,transparent);
+    color:var(--opening-ink); font-family:'Palatino Linotype',Georgia,serif;
+    background:var(--opening-bg) url('/assets/renderers/fleur-de-givre/images/givre-wash.webp') center/100% 100% no-repeat;
+    background-blend-mode:luminosity;
+}
+.rimba-opening[data-cover=fleur-de-givre]::before,
+.rimba-opening[data-cover=fleur-de-givre] .elegant-cover-visual { display:none; }
+.rimba-opening[data-cover=fleur-de-givre][data-opening-style=elegant] .rimba-opening-layout {
+    position:relative; z-index:4; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    min-height:100%; max-width:520px; margin:auto; gap:0;
+    padding:clamp(100px,17cqh,150px) clamp(40px,11cqw,60px) clamp(88px,13cqh,116px);
+}
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-copy { position:relative; width:100%; max-width:306px; padding:0; }
+.rimba-opening[data-cover=fleur-de-givre] .elegant-cover-identity>p:first-child {
+    margin:0; color:var(--opening-ink); font:400 12px/1.7 Mazzard,Arial,sans-serif; letter-spacing:.02em; text-transform:none;
+}
+.rimba-opening[data-cover=fleur-de-givre] h1 { display:block; margin:20px auto 16px; font-weight:400; color:var(--opening-ink); }
+.rimba-opening[data-cover=fleur-de-givre] h1 span { display:block; font:400 clamp(42px,min(16cqw,8.2cqh),68px)/1.18 var(--opening-heading); letter-spacing:0; overflow-wrap:anywhere; }
+.rimba-opening[data-cover=fleur-de-givre] h1 em { display:block; margin:5px auto 8px; color:var(--opening-accent); font:italic 24px/1.15 'Palatino Linotype',Georgia,serif; }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-date { color:var(--opening-ink); font:italic clamp(14px,2.1cqh,17px)/1.6 'Palatino Linotype',Georgia,serif; }
+.rimba-opening[data-cover=fleur-de-givre] .elegant-cover-divider { width:44px; margin:22px auto; background:var(--givre-line); }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-guest { margin:0 0 22px; gap:6px; }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-guest>span { color:var(--opening-ink); font:400 12px/1.6 Mazzard,Arial,sans-serif; }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-guest>strong { color:var(--opening-ink); font:400 clamp(18px,2.5cqh,21px)/1.5 'Palatino Linotype',Georgia,serif; overflow-wrap:anywhere; }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-button {
+    display:inline-flex; align-items:center; justify-content:center; gap:10px; width:min(100%,226px); min-width:0; min-height:48px;
+    padding:12px 20px; border:1px solid var(--opening-accent); border-radius:3px; background:var(--opening-accent); color:var(--opening-bg);
+    font:500 13px/1.6 Mazzard,Arial,sans-serif; letter-spacing:0; box-shadow:none;
+    transition:background-color 180ms var(--givre-ease),transform 140ms var(--givre-ease);
+}
+.givre-opening-envelope { flex:none; }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-button:active { transform:scale(.98); opacity:1; }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-button:focus-visible { outline:2px solid var(--opening-ink); outline-offset:5px; }
+.rimba-opening[data-cover=fleur-de-givre] .rimba-opening-note { margin-top:16px; color:var(--opening-ink); font:400 11px/1.6 Mazzard,Arial,sans-serif!important; }
+.givre-opening-folio,.givre-opening-botanicals { position:absolute; inset:0; width:min(100%,640px); margin-inline:auto; overflow:hidden; pointer-events:none; }
+.givre-opening-folio { z-index:1; perspective:1200px; }
+.givre-opening-leaf { position:absolute; inset-block:0; width:50%; overflow:hidden; background:var(--opening-bg) url('/assets/renderers/fleur-de-givre/images/givre-wash.webp') left/200% 100% no-repeat; background-blend-mode:luminosity; transition:transform 620ms var(--givre-ease); }
+.givre-opening-leaf-left { left:0; transform-origin:0 50%; }
+.givre-opening-leaf-right { right:0; transform-origin:100% 50%; background-position:right; }
+.givre-opening-frame { position:absolute; inset-block:0; left:0; width:200%; height:100%; max-width:none; }
+.givre-opening-leaf-right .givre-opening-frame { left:auto; right:0; }
+.givre-opening-frame-line { stroke:var(--opening-accent); stroke-width:.8; stroke-opacity:.5; stroke-dasharray:1; stroke-dashoffset:0; }
+.givre-opening-frame-inner { stroke-width:.6; stroke-opacity:.26; }
+.givre-opening-botanicals { z-index:3; }
+.givre-opening-flower { position:absolute; width:114%; aspect-ratio:3/2; transition:transform 620ms var(--givre-ease); }
+.givre-opening-canopy { top:-5%; left:-10%; --givre-flower-x:-10px; --givre-flower-y:-12px; --givre-flower-turn:-2deg; }
+.givre-opening-garden { bottom:-9%; right:-17%; width:108%; --givre-flower-x:12px; --givre-flower-y:14px; --givre-flower-turn:2deg; }
+.givre-opening-flower img { display:block; width:100%; height:100%; max-width:none; object-fit:contain; transform-origin:50% 50%; }
+/* Keep names and action readable while the floral frame is being drawn. */
+.rimba-opening[data-cover=fleur-de-givre][data-arrival=ready]:not([data-opening-motion=reduced]) .rimba-opening-copy { animation:givre-letter-arrive 1100ms var(--givre-ease) both; }
+.rimba-opening[data-cover=fleur-de-givre][data-arrival=ready][data-ambient=on]:not([data-opening-motion=reduced]) .givre-opening-flower img { animation:givre-orchid-unfurl 3600ms var(--givre-ease) both; }
+.rimba-opening[data-cover=fleur-de-givre][data-arrival=ready][data-ambient=on]:not([data-opening-motion=reduced]) .givre-opening-frame-line { animation:givre-frame-trace 4200ms linear both; }
+.rimba-opening[data-cover=fleur-de-givre][data-ambient-hidden=true] :is(.givre-opening-flower img,.givre-opening-frame-line,.rimba-opening-copy),
+.rimba-opening[data-cover=fleur-de-givre][data-state=leaving] :is(.givre-opening-flower img,.givre-opening-frame-line,.rimba-opening-copy) { animation-play-state:paused; }
+@keyframes givre-letter-arrive { from { translate:0 8px; } to { translate:0 0; } }
+@keyframes givre-orchid-unfurl { from { opacity:.65; transform:translate(var(--givre-flower-x),var(--givre-flower-y)) rotate(var(--givre-flower-turn)) scale(.98); } 24% { opacity:1; } to { opacity:1; transform:none; } }
+@keyframes givre-frame-trace { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
+/* Finish at 660ms, before the shared cover handoff removes this scene at 700ms. */
+.rimba-opening[data-cover=fleur-de-givre][data-state=leaving] { transform:none; background:none; opacity:0; transition:opacity 180ms var(--givre-ease) 480ms; }
+.rimba-opening[data-cover=fleur-de-givre][data-state=leaving] .givre-opening-leaf-left { transform:translateX(-108%) rotateY(-8deg); }
+.rimba-opening[data-cover=fleur-de-givre][data-state=leaving] .givre-opening-leaf-right { transform:translateX(108%) rotateY(8deg); }
+.rimba-opening[data-cover=fleur-de-givre][data-state=leaving] .givre-opening-canopy { transform:translate(-28%,-10%) rotate(-3deg); }
+.rimba-opening[data-cover=fleur-de-givre][data-state=leaving] .givre-opening-garden { transform:translate(28%,10%) rotate(3deg); }
+.rimba-opening[data-cover=fleur-de-givre][data-state=leaving] .rimba-opening-copy { opacity:0; transition:opacity 180ms var(--givre-ease); }
+.rimba-opening[data-cover=fleur-de-givre][data-opening-motion=reduced] :is(.rimba-opening-copy,.givre-opening-flower img,.givre-opening-frame-line) { animation:none; }
+.rimba-opening[data-cover=fleur-de-givre][data-opening-motion=reduced][data-state=leaving] { transition:opacity 150ms var(--givre-ease); }
+.rimba-opening[data-cover=fleur-de-givre][data-opening-motion=reduced] :is(.givre-opening-leaf,.givre-opening-flower) { transform:none; transition:none; }
+@container rimba-preview (max-height:680px) {
+    .rimba-opening[data-cover=fleur-de-givre][data-opening-style=elegant] .rimba-opening-layout { padding-block:88px 76px; }
+    .rimba-opening[data-cover=fleur-de-givre] h1 { margin-block:14px 12px; }
+    .rimba-opening[data-cover=fleur-de-givre] .elegant-cover-divider { margin-block:16px; }
+    .rimba-opening[data-cover=fleur-de-givre] .rimba-opening-guest { margin-bottom:16px; }
+    .rimba-opening[data-cover=fleur-de-givre] .rimba-opening-note { margin-top:12px; }
+    .givre-opening-canopy { top:-6%; }
+    .givre-opening-garden { bottom:-12%; }
+}
+@media(hover:hover) and (pointer:fine) { .rimba-opening[data-cover=fleur-de-givre] .rimba-opening-button:not(:disabled):hover { background:color-mix(in srgb,var(--opening-accent) 87%,var(--opening-ink)); } }
+@media(prefers-reduced-motion:reduce) {
+    .rimba-opening[data-cover=fleur-de-givre] :is(.rimba-opening-copy,.givre-opening-flower img,.givre-opening-frame-line) { animation:none!important; translate:none; }
+    .rimba-opening[data-cover=fleur-de-givre] :is(.givre-opening-leaf,.givre-opening-flower) { transform:none!important; transition:none!important; }
+    .rimba-opening[data-cover=fleur-de-givre][data-state=leaving] { transition:opacity 150ms var(--givre-ease); }
+}

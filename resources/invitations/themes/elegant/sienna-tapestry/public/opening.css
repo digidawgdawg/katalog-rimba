@@ -1,0 +1,20 @@
+/* Scoped to this master; existing category covers retain their own composition. */
+.rimba-opening[data-cover=sienna-tapestry]{font-family:Georgia,serif;background:var(--opening-bg);color:var(--opening-ink)}
+.rimba-opening[data-cover=sienna-tapestry]::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('/assets/renderers/sienna-tapestry/images/sienna-textile.webp') repeat;background-size:440px;opacity:.24;mix-blend-mode:luminosity}
+.rimba-opening[data-cover=sienna-tapestry]::after{content:"";position:absolute;inset:12px;pointer-events:none;border:1px solid color-mix(in srgb,var(--opening-accent) 50%,transparent)}
+.invitation-preview-screen .rimba-opening[data-cover=sienna-tapestry] .rimba-opening-layout{padding:28px 34px 32px;gap:12px}
+.rimba-opening[data-cover=sienna-tapestry] .elegant-cover-visual{width:min(72%,260px);padding:7px}
+.rimba-opening[data-cover=sienna-tapestry] .elegant-cover-portrait{aspect-ratio:1/1.08;border:0;clip-path:polygon(0 0,100% 0,100% 97%,92% 99%,84% 97.5%,76% 99.5%,68% 98%,60% 100%,52% 98%,44% 99.5%,36% 98%,28% 99.5%,20% 97.5%,12% 99%,5% 97%,0 99%)}
+.rimba-opening[data-cover=sienna-tapestry] .rimba-opening-art{object-position:50% 62%;opacity:1}
+.rimba-opening[data-cover=sienna-tapestry] .elegant-cover-visual::before{border-color:color-mix(in srgb,var(--opening-accent) 70%,transparent)}
+.rimba-opening[data-cover=sienna-tapestry] .elegant-cover-botanical{width:46%;height:72px;max-height:none;object-fit:contain;right:-15%;bottom:-10%}
+.rimba-opening[data-cover=sienna-tapestry] .rimba-opening-copy{padding:8px 0 0}
+.rimba-opening[data-cover=sienna-tapestry] .elegant-cover-identity>p:first-child{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.rimba-opening[data-cover=sienna-tapestry] h1{font-size:clamp(34px,10cqw,46px);line-height:1.05;margin:14px 0}
+.rimba-opening[data-cover=sienna-tapestry] h1 em{margin:6px 0}
+.rimba-opening[data-cover=sienna-tapestry] .elegant-cover-divider{margin:20px auto}
+.rimba-opening[data-cover=sienna-tapestry] .rimba-opening-guest{margin-bottom:16px}
+.rimba-opening[data-cover=sienna-tapestry] .rimba-opening-guest>strong{font-size:20px}
+.rimba-opening[data-cover=sienna-tapestry] .rimba-opening-button{font:500 12px/1.6 Mazzard,Arial,sans-serif;letter-spacing:.08em;min-height:46px;background:var(--opening-accent);color:var(--opening-bg)}
+.rimba-opening[data-cover=sienna-tapestry] .rimba-opening-note{font-size:11px!important;margin-top:14px}
+@media(max-height:720px){.rimba-opening[data-cover=sienna-tapestry] .elegant-cover-visual{width:150px}.rimba-opening[data-cover=sienna-tapestry] h1{font-size:32px}}

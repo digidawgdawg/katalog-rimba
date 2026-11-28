@@ -1,0 +1,40 @@
+/* Jardin Soleil's striped floral bookplate, scoped to its own native cover. */
+.rimba-opening[data-cover=jardin-soleil]{isolation:isolate;background:repeating-linear-gradient(90deg,#EFE4AD 0 5px,#FFFEF2 5px 10px);color:var(--opening-ink);font-family:'Palatino Linotype',Georgia,serif}
+.rimba-opening[data-cover=jardin-soleil]::before{content:"";position:absolute;inset:20px 16px 22px;z-index:-1;border:1px solid var(--opening-accent);border-radius:190px 190px 0 0;background:var(--opening-bg);pointer-events:none}
+.rimba-opening[data-cover=jardin-soleil]::after{content:"";position:absolute;inset:27px 23px 29px;z-index:-1;border:1px dashed color-mix(in srgb,var(--opening-accent) 28%,transparent);border-radius:180px 180px 0 0;pointer-events:none}
+.rimba-opening[data-cover=jardin-soleil] .elegant-cover-visual{display:none}
+.rimba-opening[data-cover=jardin-soleil][data-opening-style=elegant] .rimba-opening-layout{display:flex;flex-direction:column;min-height:100%;max-width:520px;margin:auto;padding:152px 44px 140px;gap:0;justify-content:center}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-copy{position:relative;z-index:1;width:100%;padding:0;display:block}
+.rimba-opening[data-cover=jardin-soleil] .elegant-cover-identity>p:first-child{font:400 10px/1.8 Mazzard,Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--opening-ink)}
+.rimba-opening[data-cover=jardin-soleil] h1{display:block;margin:22px auto 20px;line-height:1.05;font-weight:400;color:var(--opening-accent)}
+.rimba-opening[data-cover=jardin-soleil] h1 span{display:block;font:400 clamp(52px,15.5cqw,70px)/1.07 var(--opening-heading);letter-spacing:0;overflow-wrap:anywhere}
+.rimba-opening[data-cover=jardin-soleil] h1 em{display:block;font:italic 21px/1.3 Georgia,serif;margin:0 auto 6px}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-date{font:400 19px/1.5 'Palatino Linotype',Georgia,serif;color:var(--opening-accent)}
+.rimba-opening[data-cover=jardin-soleil] .elegant-cover-divider{width:110px;height:0;margin:20px auto;border:0;border-top:1px dashed var(--opening-accent);background:none;opacity:.55}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-guest{gap:7px;margin-bottom:18px}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-guest>span{font-size:13px;color:var(--opening-ink)}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-guest>strong{font:400 20px/1.4 'Palatino Linotype',Georgia,serif;overflow-wrap:anywhere}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-button{width:min(100%,220px);min-width:0;min-height:48px;padding:12px 24px;border:1px solid var(--opening-accent);border-radius:3px;background:var(--opening-bg);color:var(--opening-accent);font:400 12px/1.6 Mazzard,Arial,sans-serif;letter-spacing:.04em;box-shadow:none}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-button:hover{background:var(--opening-accent);color:var(--opening-bg)}
+.rimba-opening[data-cover=jardin-soleil] .rimba-opening-note{font:400 10px/1.6 Mazzard,Arial,sans-serif!important;margin-top:16px;color:var(--opening-ink)}
+.soleil-opening-botanicals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}.soleil-opening-botanicals img{position:absolute;left:-1%;width:102%;height:auto;object-fit:contain}.soleil-opening-garland-top{top:0}.soleil-opening-garland-bottom{bottom:10px;transform:rotate(180deg)}
+@media(max-height:720px){.invitation-preview-screen .rimba-opening[data-cover=jardin-soleil] .rimba-opening-layout{padding:128px 40px 132px}.rimba-opening[data-cover=jardin-soleil] h1{margin-block:14px}.rimba-opening[data-cover=jardin-soleil] h1 span{font-size:54px}.rimba-opening[data-cover=jardin-soleil] .elegant-cover-divider{margin-block:14px}.rimba-opening[data-cover=jardin-soleil] .rimba-opening-guest{margin-bottom:14px}}
+
+@media(max-height:600px){.invitation-preview-screen .rimba-opening[data-cover=jardin-soleil] .rimba-opening-layout{padding:96px 38px 100px}.rimba-opening[data-cover=jardin-soleil] h1{margin-block:10px}.rimba-opening[data-cover=jardin-soleil] h1 span{font-size:42px}.rimba-opening[data-cover=jardin-soleil] .rimba-opening-date{font-size:16px}.rimba-opening[data-cover=jardin-soleil] .elegant-cover-divider{margin-block:12px}.rimba-opening[data-cover=jardin-soleil] .rimba-opening-guest>strong{font-size:17px}.rimba-opening[data-cover=jardin-soleil] .rimba-opening-note{margin-top:10px}}
+
+.soleil-opening-botanicals>span{position:absolute;left:-1%;width:102%;aspect-ratio:2/1;height:auto}
+.soleil-opening-botanicals>span>img{position:static;width:100%;height:100%;object-fit:contain;transform-origin:50% 0;animation:soleil-canopy-sway 22s ease-in-out infinite alternate paused}
+.soleil-opening-garland-bottom{--soleil-phase:-5s}.soleil-opening-garland-bottom>img{animation-delay:var(--soleil-phase)}
+.rimba-opening[data-cover=jardin-soleil][data-ambient=on]:not([data-ambient-hidden=true]) .soleil-opening-botanicals>span>img{animation-play-state:running}
+@keyframes soleil-canopy-sway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg)}}
+.rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced] .soleil-opening-botanicals>span>img{animation:none}
+@media(prefers-reduced-motion:reduce){.soleil-opening-botanicals>span>img{animation:none!important}}
+
+.rimba-opening[data-cover=jardin-soleil] .soleil-opening-effects{width:44px;height:44px;left:14px;bottom:14px;border:1px solid var(--opening-accent);border-radius:50%;background:var(--opening-bg);color:var(--opening-accent)}
+.rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced],.rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced] .rimba-opening-copy{transition:none;transform:none}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=jardin-soleil] .soleil-opening-effects{display:none}}
+.rimba-opening[data-cover=jardin-soleil][data-state=leaving]{transform:none;opacity:0;transition:opacity 620ms cubic-bezier(.76,0,.24,1)}
+.rimba-opening[data-cover=jardin-soleil] .soleil-opening-botanicals>span{transition:translate 620ms cubic-bezier(.22,1,.36,1)}
+.rimba-opening[data-cover=jardin-soleil][data-state=leaving] .soleil-opening-garland-top{translate:0 -24px}
+.rimba-opening[data-cover=jardin-soleil][data-state=leaving] .soleil-opening-garland-bottom{translate:0 24px}
+.rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced],.rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced] .soleil-opening-botanicals>span{transition:none;translate:none}

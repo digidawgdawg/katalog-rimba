@@ -1,0 +1,92 @@
+{
+  "templateId": "minimalis-burgundy",
+  "name": "Minimalis Burgundy",
+  "displayName": "Minimalis Burgundy",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "category": "minimal-luxury",
+  "renderer": "interactive-slideshow",
+  "locales": [
+    "id",
+    "en"
+  ],
+  "preview": {
+    "width": 390,
+    "height": 844,
+    "package": "warisan"
+  },
+  "navigation": {
+    "axis": "vertical",
+    "durationMs": 480,
+    "openingDurationMs": 850
+  },
+  "customizable": [
+    "content",
+    "media",
+    "colors",
+    "fonts"
+  ],
+  "assetsManifest": "./assets.manifest.json",
+  "slides": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "hero",
+      "title": "Hari bahagia"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam"
+    },
+    {
+      "id": "couple",
+      "title": "Mempelai"
+    },
+    {
+      "id": "countdown",
+      "title": "Simpan tanggal"
+    },
+    {
+      "id": "akad",
+      "title": "Akad nikah"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah kami"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda kasih"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & ucapan"
+    },
+    {
+      "id": "video",
+      "title": "Film kami"
+    },
+    {
+      "id": "extras",
+      "title": "Keluarga & acara"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ]
+}

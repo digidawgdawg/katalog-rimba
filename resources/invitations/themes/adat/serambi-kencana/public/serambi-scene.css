@@ -1,0 +1,4 @@
+.sk-portal{position:absolute;inset:0;pointer-events:none;z-index:2}
+.sk-portal-half{position:absolute;inset:0 auto 0 0;width:50%;overflow:hidden;pointer-events:none}
+.sk-portal-half img{display:block;position:absolute;inset:0 auto 0 0;width:200%;max-width:none;height:100%;object-fit:fill}
+.sk-portal-right{left:auto;right:0;transform:scaleX(-1)}

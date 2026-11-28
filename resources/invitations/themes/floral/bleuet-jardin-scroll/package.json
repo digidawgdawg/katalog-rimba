@@ -1,0 +1,9 @@
+{
+  "name": "rimba-bleuet-jardin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs bleuet-jardin-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

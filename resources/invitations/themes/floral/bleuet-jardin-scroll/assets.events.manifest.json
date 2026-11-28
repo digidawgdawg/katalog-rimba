@@ -1,0 +1,37 @@
+{
+  "templateId": "bleuet-jardin-scroll",
+  "assets": [
+    {
+      "path": "public/images/events/bleuet-akad-garden-v3.webp",
+      "sourcePath": "assets/generated/events/bleuet-akad-garden-v3.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 661
+      },
+      "transparent": true,
+      "bytes": 297148,
+      "sha256": "05d5e981b196518b586acc1f57c781b9838036d9577e1d5f2027c8835e0f7822",
+      "sourceSha256": "3bce13db08b66918b598c187d832e863c3848fc237be364e36335221c71bcc01",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "Original fine-art watercolor illustration asset for Bleuet Jardin, a refined blue-and-ivory floral digital wedding invitation. Paint an intimate outdoor Indonesian akad nikah ceremony setting in a beautiful French-inspired hydrangea garden, with a simple graceful white rectangular marriage-signing table draped with ivory linen, two elegant empty white wooden chairs behind it, a low abundant arrangement of dusty French-blue hydrangeas, cornflowers and ivory garden roses on the table, and two delicate asymmetric floral columns framing the setting. Soft sage foliage, faint distant garden trees and slender white garden balustrades, very airy natural morning light. Gentle perspective, sophisticated editorial wedding stationery illustration, lifelike architecture and flowers, fine translucent watercolor brushwork with delicate gouache details. Main setup centered, no people. Landscape 3:2 composition. The garden is lush at the outer lower corners and opens around the signing table. The painted scene has irregular naturally feathered edges that dissolve to genuine transparent alpha at all outer borders, especially the bottom; not a rectangle, no paper background or opaque watercolor wash outside the vignette. Calm white and dusty blue palette, fresh spring greenery, no pinecones, no winter foliage, no mosque domes, no religious symbols, no palace, no gold frame, no lettering, numbers, logo or watermark. This is one complete independent decorative garden ceremony vignette, with no text embedded, to sit above live wedding-date and venue text."
+    },
+    {
+      "path": "public/images/events/bleuet-resepsi-garden-v3.webp",
+      "sourcePath": "assets/generated/events/bleuet-resepsi-garden-v3.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 662
+      },
+      "transparent": true,
+      "bytes": 305016,
+      "sha256": "8bd075b3f7307f94a89798371e65181bfbc0a1f0f6422fe42130c863ba96c2cf",
+      "sourceSha256": "5ba19c77a7f042c4d3a32aa9c11c07f5bc1e9fa68838276de8aa840d42f95444",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationMode": "transparent-background, one asset per call",
+      "generationPrompt": "Original fine-art watercolor illustration asset for Bleuet Jardin, matching refined blue-and-ivory floral wedding stationery. An intimate elegant outdoor garden wedding reception ready for guests, with one beautifully set long table running gently into the distance, white wooden chairs, ivory table linen with a dusty French-blue silk runner, a generous low line of blue hydrangeas and ivory garden roses, delicate transparent glasses and a few slim ivory taper candles. A subtle canopy of small warm festoon lights hangs high between airy sage garden trees. Soft blue hydrangea borders and white rose bushes at the lower outer corners, a faint white French-garden balustrade behind. No people. Romantic early-evening daylight with a pale fresh atmosphere; tiny warm lights only, not a dark night scene. Sophisticated editorial watercolor and gouache with translucent hand-painted pigments, lifelike flower and furniture anatomy, elegant gentle perspective. Landscape 3:2 composition, scene centered with a complete visible table and flowers, not tightly cropped. All outer borders naturally feather and dissolve to genuine transparent alpha, especially the bottom; no rectangular backdrop, no opaque paper outside the vignette. A calm restrained dusty blue, ivory and sage palette with sparse warm candlelight. No marquee tent, no palace, no gold ornament, no pinecones or winter foliage, no text, lettering, numerals, logos or watermark. One independent decorative reception garden vignette, no live UI or text included, to sit above the wedding's real date, time and venue text."
+    }
+  ]
+}

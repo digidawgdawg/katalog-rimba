@@ -1,0 +1,9 @@
+{
+  "name": "rimba-pinto-seulanga",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs pinto-seulanga-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

@@ -1,0 +1,1173 @@
+{
+ "url": "http://localhost:8000/katalog?lang=id",
+ "at": "2026-11-06T07:41:57.548Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.61,
+    0.68,
+    0.72
+   ],
+   "motion": {
+    "elements": 41,
+    "css": 41,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 2162,
+     "screens": 2.4,
+     "words": 192,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 2,
+     "sections": 0,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 8,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "catalog-preview.jpg?v=1793950297",
+      "catalog-preview.jpg?v=1793950180",
+      "catalog-preview.jpg?v=1793950164",
+      "catalog-preview.jpg?v=1793950294",
+      "catalog-preview.jpg?v=1793950174",
+      "catalog-preview.jpg?v=1793950184",
+      "catalog-preview.jpg?v=1793950179",
+      "catalog-preview.jpg?v=1793950167"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Katalog Undangan",
+     "words": 2,
+     "chars": 16,
+     "lines": 1,
+     "size": 64.8,
+     "vw": 4.5,
+     "font": "Playfair Display SC",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.2,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.67,
+     "top": 112,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Katalog Undangan",
+     "words": 2,
+     "lines": 1,
+     "size": 64.8,
+     "font": "Playfair Display SC"
+    },
+    "headings": [
+     {
+      "text": "Katalog Undangan",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 64.8,
+      "vw": 4.5,
+      "font": "Playfair Display SC",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.67,
+      "top": 112,
+      "tag": "h1",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Mazzard",
+       "share": 0.89,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display SC",
+       "share": 0.11,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      20,
+      65
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Mazzard",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.2
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 64.8,
+      "vw": 4.5,
+      "font": "Playfair Display SC",
+      "text": "Katalog Undangan"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0.1,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#23472b",
+       "top": 1841,
+       "hsl": {
+        "h": 133,
+        "s": 0.34,
+        "l": 0.21
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#26332a",
+       "share": 0.45
+      },
+      {
+       "color": "#23472b",
+       "share": 0.36
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.16
+      },
+      {
+       "color": "#346739",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#e4e9e1",
+      "hsl": {
+       "h": 97,
+       "s": 0.15,
+       "l": 0.9
+      },
+      "fg": "#23472b"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 12,
+     "inHero": 7,
+     "radius": 10,
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Lewati ke isi halaman",
+      "Semua",
+      "Lihat Undangan →",
+      "Lihat Undangan →",
+      "Lihat Undangan →"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 16,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 8,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 343
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 6,
+     "fixed": true,
+     "height": 71,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "playfair display sc",
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 2162,
+    "margins": {
+     "left": 120,
+     "right": 120
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 0,
+      "height": 1841,
+      "words": 136,
+      "media": 8,
+      "middle": 37,
+      "heading": {
+       "text": "Katalog Undangan",
+       "size": 65,
+       "tag": "h1"
+      },
+      "left": 140,
+      "right": 147,
+      "textLeft": 140,
+      "textRight": 147,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.site-footer.minimal-footer",
+      "tag": "footer",
+      "top": 1841,
+      "height": 320,
+      "words": 31,
+      "media": 0,
+      "middle": 480,
+      "heading": null,
+      "left": 120,
+      "right": 120,
+      "textLeft": 120,
+      "textRight": 120,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Katalog Undangan",
+      "size": 65,
+      "top": 112,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 1058,
+      "n": 3
+     },
+     {
+      "x": 140,
+      "n": 2
+     },
+     {
+      "x": 446,
+      "n": 2
+     },
+     {
+      "x": 752,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 9,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.07,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 120,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.79,
+    0.86,
+    0.92,
+    0.83
+   ],
+   "motion": {
+    "elements": 41,
+    "css": 41,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 3745,
+     "screens": 3.7,
+     "words": 187,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 2,
+     "sections": 0,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 8,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "catalog-preview.jpg?v=1793950297",
+      "catalog-preview.jpg?v=1793950180",
+      "catalog-preview.jpg?v=1793950164",
+      "catalog-preview.jpg?v=1793950294",
+      "catalog-preview.jpg?v=1793950174",
+      "catalog-preview.jpg?v=1793950184",
+      "catalog-preview.jpg?v=1793950179",
+      "catalog-preview.jpg?v=1793950167"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Katalog Undangan",
+     "words": 2,
+     "chars": 16,
+     "lines": 1,
+     "size": 34.6,
+     "vw": 4.5,
+     "font": "Playfair Display SC",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.2,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 112,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Katalog Undangan",
+     "words": 2,
+     "lines": 1,
+     "size": 34.6,
+     "font": "Playfair Display SC"
+    },
+    "headings": [
+     {
+      "text": "Katalog Undangan",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 34.6,
+      "vw": 4.5,
+      "font": "Playfair Display SC",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 112,
+      "tag": "h1",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Mazzard",
+       "share": 0.89,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display SC",
+       "share": 0.11,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      20,
+      35
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Mazzard",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.2
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 34.6,
+      "vw": 4.5,
+      "font": "Playfair Display SC",
+      "text": "Katalog Undangan"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.13,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 307,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#23472b",
+       "top": 3367,
+       "hsl": {
+        "h": 133,
+        "s": 0.34,
+        "l": 0.21
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#26332a",
+       "share": 0.46
+      },
+      {
+       "color": "#23472b",
+       "share": 0.37
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.17
+      }
+     ],
+     "button": {
+      "bg": "#e4e9e1",
+      "hsl": {
+       "h": 97,
+       "s": 0.15,
+       "l": 0.9
+      },
+      "fg": "#23472b"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 12,
+     "inHero": 5,
+     "radius": 10,
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Lewati ke isi halaman",
+      "Semua",
+      "Lihat Undangan →",
+      "Lihat Undangan →"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 16,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 8,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 307
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.15
+     },
+     {
+      "type": "img",
+      "ratio": 0.15
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 71,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "playfair display sc",
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 3745,
+    "margins": {
+     "left": 24,
+     "right": 52
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 0,
+      "height": 3367,
+      "words": 136,
+      "media": 8,
+      "middle": 0,
+      "heading": {
+       "text": "Katalog Undangan",
+       "size": 35,
+       "tag": "h1"
+      },
+      "left": 44,
+      "right": 52,
+      "textLeft": 44,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.site-footer.minimal-footer",
+      "tag": "footer",
+      "top": 3367,
+      "height": 378,
+      "words": 31,
+      "media": 0,
+      "middle": 221,
+      "heading": null,
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Katalog Undangan",
+      "size": 35,
+      "top": 112,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 416,
+      "n": 5
+     },
+     {
+      "x": 44,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 9,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.63,
+    0.86,
+    0.79,
+    0.81
+   ],
+   "motion": {
+    "elements": 41,
+    "css": 41,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 3020,
+     "screens": 3.6,
+     "words": 171,
+     "img": 10,
+     "video": 0,
+     "canvas": 0,
+     "svg": 2,
+     "sections": 0,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 8,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "catalog-preview.jpg?v=1793950297",
+      "catalog-preview.jpg?v=1793950180",
+      "catalog-preview.jpg?v=1793950164",
+      "catalog-preview.jpg?v=1793950294",
+      "catalog-preview.jpg?v=1793950174",
+      "catalog-preview.jpg?v=1793950184",
+      "catalog-preview.jpg?v=1793950179",
+      "catalog-preview.jpg?v=1793950167"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Katalog Undangan",
+     "words": 2,
+     "chars": 16,
+     "lines": 1,
+     "size": 32,
+     "vw": 8.2,
+     "font": "Playfair Display SC",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.2,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 96,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Katalog Undangan",
+     "words": 2,
+     "lines": 1,
+     "size": 32,
+     "font": "Playfair Display SC"
+    },
+    "headings": [
+     {
+      "text": "Katalog Undangan",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Playfair Display SC",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 96,
+      "tag": "h1",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Mazzard",
+       "share": 0.89,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display SC",
+       "share": 0.11,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      16,
+      18,
+      32
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Mazzard",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.2
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 32,
+      "vw": 8.2,
+      "font": "Playfair Display SC",
+      "text": "Katalog Undangan"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.33,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#23472b",
+       "top": 2561,
+       "hsl": {
+        "h": 133,
+        "s": 0.34,
+        "l": 0.21
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#26332a",
+       "share": 0.47
+      },
+      {
+       "color": "#23472b",
+       "share": 0.36
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.17
+      }
+     ],
+     "button": {
+      "bg": "#e4e9e1",
+      "hsl": {
+       "h": 97,
+       "s": 0.15,
+       "l": 0.9
+      },
+      "fg": "#23472b"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 12,
+     "inHero": 5,
+     "radius": 10,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Lewati ke isi halaman",
+      "Semua",
+      "Lihat Undangan",
+      "Lihat Undangan"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 16,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 344
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 71,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "playfair display sc",
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 3020,
+    "margins": {
+     "left": 16,
+     "right": 28
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 0,
+      "height": 2561,
+      "words": 136,
+      "media": 8,
+      "middle": 0,
+      "heading": {
+       "text": "Katalog Undangan",
+       "size": 32,
+       "tag": "h1"
+      },
+      "left": 28,
+      "right": 28,
+      "textLeft": 28,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.site-footer.minimal-footer",
+      "tag": "footer",
+      "top": 2561,
+      "height": 459,
+      "words": 31,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 21,
+      "textLeft": 16,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Katalog Undangan",
+      "size": 32,
+      "top": 96,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 213,
+      "n": 5
+     },
+     {
+      "x": 28,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 9,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #faf9f6, text #faf9f6).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "name-only-title",
+   "width": 1440,
+   "message": "The h1 is a bare name (\"Katalog Undangan\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 768,
+   "message": "The margins differ: 24px on the left, 52px on the right, at 768px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page.",
+   "alsoAt": [
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\catalog-static\\final\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\catalog-static\\final\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\catalog-static\\final\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\catalog-static\\final\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\catalog-static\\final\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\catalog-static\\final\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

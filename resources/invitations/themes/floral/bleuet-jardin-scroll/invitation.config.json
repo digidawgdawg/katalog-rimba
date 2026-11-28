@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "templateId": "bleuet-jardin-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Kepada yang kami sayangi",
+    "text": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk berbagi kebahagiaan pada hari pernikahan kami. Doa serta kehadiran Anda akan membuat hari ini terasa lengkap."
+  },
+  "closing": {
+    "heading": "Terima kasih atas cinta dan doa",
+    "text": "Terima kasih atas cinta dan doa yang menyertai perjalanan kami. Sampai berjumpa di awal kisah baru kami.",
+    "source": "#AlyaDanRaka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Maharani",
+      "parents": "Putri dari Bapak Arman dan Ibu Ratih",
+      "photo": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-bride-v1.webp",
+      "instagram": "@alya.contoh"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Adiputra",
+      "parents": "Putra dari Bapak Surya dan Ibu Dewi",
+      "photo": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-groom-v1.webp",
+      "instagram": "@raka.contoh"
+    },
+    "hashtag": "#AlyaDanRaka",
+    "quote": "Di antara banyak perjalanan, bersamamu selalu terasa seperti pulang."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "09:00 WIB",
+      "venue": "Taman Selaras",
+      "address": "Bandung, Jawa Barat. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-11-21T09:00:00+07:00",
+      "endISO": "2027-11-21T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "12:00 WIB",
+      "venue": "Taman Selaras",
+      "address": "Bandung, Jawa Barat. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-11-21T12:00:00+07:00",
+      "endISO": "2027-11-21T15:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-11-21T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-couple-v1.webp",
+      "alt": "Foto ilustratif Bleuet Jardin couple"
+    },
+    {
+      "src": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-bride-v1.webp",
+      "alt": "Foto ilustratif Bleuet Jardin bride"
+    },
+    {
+      "src": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-groom-v1.webp",
+      "alt": "Foto ilustratif Bleuet Jardin groom"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/bleuet-jardin-scroll/audio/bleuet-notes.wav",
+    "file": "",
+    "title": "Bleuet Notes",
+    "artist": "Rimba - Original demo"
+  },
+  "loveStory": [
+    {
+      "chapter": "Percakapan pertama",
+      "year": "2022",
+      "description": "Sebuah pertemuan sederhana membawa kami pada percakapan yang tidak ingin segera berakhir.",
+      "image": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-couple-v1.webp"
+    },
+    {
+      "chapter": "Tempat untuk pulang",
+      "year": "2025",
+      "description": "Dari banyak perjalanan kecil, kami menemukan cara untuk selalu saling memilih.",
+      "image": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-couple-v1.webp"
+    },
+    {
+      "chapter": "Satu cerita berikutnya",
+      "year": "2027",
+      "description": "Bersama keluarga dan sahabat, kami bersiap memulai lembar yang baru.",
+      "image": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-couple-v1.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Something blue",
+    "description": "Kenakan busana yang membuat Anda nyaman dengan sentuhan biru lembut, sage atau abu mutiara untuk merayakan hari bahagia bersama kami.",
+    "colors": [
+      {
+        "hex": "#B6C5C0",
+        "name": "Sage"
+      },
+      {
+        "hex": "#D8CFCC",
+        "name": "Rose"
+      },
+      {
+        "hex": "#E4E9EB",
+        "name": "Mutiara"
+      },
+      {
+        "hex": "#9AAABE",
+        "name": "Biru"
+      },
+      {
+        "hex": "#667780",
+        "name": "Slate"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "12.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12.30",
+        "title": "Jamuan dan perayaan"
+      },
+      {
+        "time": "15.00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Bapak Arman dan Ibu Ratih",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Bapak Surya dan Ibu Dewi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "rundown",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FAFAF7",
+      "surface": "#FFFFFF",
+      "surface2": "#E6EBF1",
+      "text": "#303A48",
+      "textMuted": "#566578",
+      "textDim": "#6B7787",
+      "accent": "#3F5876",
+      "gold": "#9DAFBD",
+      "goldLight": "#DFE8ED",
+      "goldDim": "#9CB1BA"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Georgia"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/bleuet-jardin-scroll/video/bleuet-film.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Alya dan Raka.",
+  "sectionPhotos": {
+    "video": [
+      {
+        "src": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-couple-v1.webp",
+        "alt": "Foto ilustratif Bleuet Jardin couple"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/bleuet-jardin-scroll/images/bleuet-couple-v1.webp",
+        "alt": "Foto ilustratif Bleuet Jardin couple"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-11-14",
+  "guestInfo": {
+    "transport": "Transportasi bersama tersedia dari titik kumpul. Informasi ini merupakan contoh tampilan.",
+    "accommodation": "Pilihan penginapan akan diinformasikan oleh keluarga.",
+    "note": "Hubungi keluarga untuk kebutuhan aksesibilitas atau informasi lainnya."
+  }
+}

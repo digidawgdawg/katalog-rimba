@@ -1,0 +1,60 @@
+{
+  "templateId": "bleu-vow-scroll",
+  "version": "2.0.0",
+  "direction": "Individual navy copperplate engravings for the Warisan garden stationery; magnolia, silk bow and swallow.",
+  "assets": [
+    {
+      "key": "magnolia",
+      "path": "public/images/bleu-magnolia-v2.webp",
+      "original": "assets/generated/bleu-magnolia-v2.png",
+      "width": 480,
+      "height": 613,
+      "alpha": true,
+      "bytes": 67542,
+      "sha256": "58d4a7d0666411d4353b828c153a7e0b27ac85b0ff196484ef2a1ea1c99fc361",
+      "originalSha256": "4838c71295074f00c9931b41bf221f557ffd6fa79d6f404bc690aa7d76780153",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "prompt": "Use case: illustration-story. Asset type: one transparent ornamental engraving for the Warisan tier of Bleu Vow, an elegant navy and ivory digital wedding invitation. A single AIRY MAGNOLIA BRANCH, curved slender woody stem, exactly two open magnolia blossoms, one bud and a few slender leaves. A loose tall crescent rising from lower left to upper right, complete branch fully visible with generous transparent padding. Refined nineteenth-century copperplate engraving and fine pen-and-ink, ONE monochrome dusty deep navy blue #294962, delicate varied thin lines and restrained crosshatching, small gaps and plenty of empty space. Match a Victorian garden pavilion engraved wedding stationery set. No background at all, real alpha transparency, no paper or white rectangle, no colored wash, no cast shadow. No birds, roses, people, lettering, frame, logo, watermark, border or extra sprigs. One separately usable branch only, crisp detailed cutout to animate gently at the page edge.",
+        "source": "exec-5dd770a9-eed6-4b7d-a3e7-72999d8bef33.png"
+      }
+    },
+    {
+      "key": "ribbon",
+      "path": "public/images/bleu-ribbon-v2.webp",
+      "original": "assets/generated/bleu-ribbon-v2.png",
+      "width": 275,
+      "height": 500,
+      "alpha": true,
+      "bytes": 36006,
+      "sha256": "242eccf1bd4e843b5a97d870ee7039c76527661f36ab47590d13e04328e58df3",
+      "originalSha256": "d8c063ced0dd487a3c89bd4c2d5bcc7956adadb10eaf21e13d1425a77bff4c7e",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "prompt": "Use case: illustration-story. Asset type: one transparent ribbon engraving for Bleu Vow, an elegant navy and ivory wedding invitation. ONE small delicately tied SILK BOW with two long gently curving downward tails and two asymmetrical loops, complete object fully in frame, elegant narrow ribbon width and fluid natural folds. Refined nineteenth-century copperplate engraving / fine navy-blue pen and ink #294962, subtle fine crosshatching, airy mostly transparent interior with thin contours; match a Victorian garden pavilion and botanical engraving wedding stationery set. The ribbon is illustrated in monochrome navy ink, no solid navy blocks and no photorealistic color. Centered tall composition with generous transparent margin. Actual transparent alpha background, no white or paper background, no soft opaque haze, no shadow, no garment, no person, no flowers, no words, no monogram, no frame, no border, no logo or watermark. One individual ribbon asset only, to use above an attire note.",
+        "editPrompt": "Edit this existing engraving. KEEP the exact illustrated ribbon shape, proportions, fine navy-blue pen-and-ink details, composition and light interior. REMOVE ALL the diffuse grey-blue HALO / GLOW surrounding the object. The background must be completely transparent alpha=0 right up to the crisp cutout silhouette. Also remove every haze between ribbon loops or between bird wing and tail. No smoke, no gradient shadow, no soft blurred aura, no colored matte, no background rectangle. Preserve actual ink strokes and the pale illustrated object interior. Do not add anything or change the object. Deliver one clean isolated cutout on a truly transparent background, suitable to composite onto warm ivory without a cloudy patch.",
+        "source": "exec-eb193ac9-1186-4b98-8355-ed3d1ef016b2.png"
+      }
+    },
+    {
+      "key": "swallow",
+      "path": "public/images/bleu-swallow-v2.webp",
+      "original": "assets/generated/bleu-swallow-v2.png",
+      "width": 348,
+      "height": 300,
+      "alpha": true,
+      "bytes": 27578,
+      "sha256": "aad99d94308fa4913616404f86c1dd937bd09b9f4026ec39796592f4296c3972",
+      "originalSha256": "dc2be855a62e75ed48e5bcbe168bd3376d6bc962c4c68e8de08c244e5984cd34",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "prompt": "Use case: illustration-story. Asset type: one transparent bird engraving for the Warisan tier of Bleu Vow, an elegant ivory and navy wedding invitation. ONE graceful SWALLOW in natural flight, slender forked tail, one wing gently lifted, side view flying toward upper right. Complete bird and all wing and tail tips visible, with generous transparent margin. Refined nineteenth-century copperplate engraving, fine navy-blue pen and ink #294962, delicate crosshatching, feathery fine line detail and mostly airy negative space. Match a Victorian garden pavilion and magnolia engraving on classic wedding stationery. One monochrome dusty deep navy ink only; elegant illustration, no solid dark silhouette, no colored fills. True transparent alpha background, no scenery or sky, no paper or white background, no cast shadow, no second bird, no flowers, no people, no text, no logo, no border or watermark. One individual cutout suitable for a restrained slow flight animation.",
+        "editPrompt": "Edit this existing engraving. KEEP the exact illustrated swallow shape, proportions, fine navy-blue pen-and-ink details, composition and light interior. REMOVE ALL the diffuse grey-blue HALO / GLOW surrounding the object. The background must be completely transparent alpha=0 right up to the crisp cutout silhouette. Also remove every haze between ribbon loops or between bird wing and tail. No smoke, no gradient shadow, no soft blurred aura, no colored matte, no background rectangle. Preserve actual ink strokes and the pale illustrated object interior. Do not add anything or change the object. Deliver one clean isolated cutout on a truly transparent background, suitable to composite onto warm ivory without a cloudy patch.",
+        "source": "exec-55bf4d32-fecb-420f-a3bc-864c68cbd14f.png"
+      }
+    }
+  ]
+}

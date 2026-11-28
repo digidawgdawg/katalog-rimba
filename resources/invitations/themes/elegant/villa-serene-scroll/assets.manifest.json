@@ -1,0 +1,123 @@
+{
+  "templateId": "villa-serene-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/villa-couple-v1.webp",
+      "sourcePath": "assets/generated/villa-couple-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 221128,
+      "sha256": "8815fb1b807878ead9f10eb8a4fd90fcd5127076576dd2cc8268076c2f4b5acc",
+      "sourceSha256": "2b9cf0c10687dd3932295d1e92dd8b3c73f14bb88159104051d644a8a44aaa50",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic luxury wedding editorial, vertical portrait 2:3. A fictional adult Indonesian bride and groom in their late twenties walking away hand in hand along a historic Italian lakeside stone terrace, Lake Como-style mountains and water, cypress and olive trees, warm ivory dusk. Groom in tailored pale taupe suit, bride in timeless ivory silk wedding gown with low back and flowing train, hair in elegant dark bun. Natural candid unposed moment, both full length in lower two thirds, warm cinematic film grain, muted champagne beige and sage, realistic fabric, subdued and intimate. Leave calm light sky in upper third for heading overlay. No text, no typography, no logos, no frame, no device. Production hero photograph asset for Villa Serene wedding invitation."
+    },
+    {
+      "path": "public/images/villa-detail-v1.webp",
+      "sourcePath": "assets/generated/villa-detail-v1.png",
+      "dimensions": {
+        "width": 900,
+        "height": 1125
+      },
+      "transparent": false,
+      "bytes": 111692,
+      "sha256": "be73285b81b67ab674568460d1074ba41eeca55dbde2cfea276207dd4f3f1ff0",
+      "sourceSha256": "5bfbaf824e936e3840c032bf7e4cdb8108b5f79ff65b1a48e0e40308ed644e7c",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic luxury wedding still life, vertical 4:5 photograph. Two simple gold wedding bands on a delicate ivory ceramic dish, pale folded natural linen, a small white baby's breath and olive sprig, unmarked cream cotton-paper invitation partly in background with absolutely no lettering, soft window light and realistic gentle shadows, calm warm beige champagne taupe palette, high-end fine-art editorial film photography, tactile detail, elegant quiet composition. No text, no logos, no watermark, no borders."
+    },
+    {
+      "path": "public/images/villa-venue-v1.webp",
+      "sourcePath": "assets/generated/villa-venue-v1.png",
+      "dimensions": {
+        "width": 900,
+        "height": 1125
+      },
+      "transparent": false,
+      "bytes": 205328,
+      "sha256": "b689a06a24edb4215f06e8bc1fa074c1b06ed5eee74557a35b6798fb27b88a11",
+      "sourceSha256": "4483d5d0d6566879051cb06bda455f6dd92411eb2007495358d613808231a447",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic wedding venue editorial photograph, portrait 4:5. Intimate outdoor reception beside a calm Italian lake with hazy mountains, old villa stone terrace, a long elegant dinner table with natural ivory linen, simple clear glassware, taper candles, white flowers and olive branches. Warm late-afternoon champagne and taupe palette, realistic soft film grain, empty chairs, no guests, no logos or lettering, refined quiet luxury, no UI or frame. Front portion of table lower half, lake and villa garden upper half."
+    },
+    {
+      "path": "public/images/villa-paper-v1.webp",
+      "sourcePath": "assets/generated/villa-paper-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 62386,
+      "sha256": "f31bbd2454378571715cc0d36dfe4bf4f04a930ec6a28da3e470d758befd6706",
+      "sourceSha256": "767412411d6815c6ba732cc300a833ac17cf071a065d71ab74927ecb54a75f70",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "A flat premium warm ivory handmade cotton-paper texture for a wedding invitation website. Entire square image is blank unmarked pale parchment #F2EBDF with subtle fine fibers and very soft natural mottling, almost uniform light warm beige, photographed straight-on, no folds, no objects, no shadow gradient, no lettering, no flowers, no border. A gentle seamless-looking production paper background, delicate low contrast suitable behind dark readable text."
+    },
+    {
+      "path": "public/images/villa-bride-v1.webp",
+      "sourcePath": "assets/generated/villa-bride-v1.png",
+      "dimensions": {
+        "width": 900,
+        "height": 600
+      },
+      "transparent": false,
+      "bytes": 101196,
+      "sha256": "ecc9d1bdcfded915ee263d14d4479476735da7c7e1cb56398079c8cb9584f0b3",
+      "sourceSha256": "ddf8b17c322682febdea3d024966ed2ecf99b1793b449f0924c6455fca11bb7e",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic portrait of a fictional Indonesian bride in her late twenties at an old lakeside villa terrace. Ivory silk wedding gown, elegant dark hair in a low bun, pearl earrings, gentle happy smile toward the camera, waist-up natural portrait with full head and breathing room. Warm golden late-afternoon side light, softly blurred lake, stonework and olive foliage background, muted champagne taupe and ivory palette, fine fashion editorial film grain, realistic features, no flowers in hands, no frame, no text or logos. Match the restrained Italian lakeside wedding mood of Villa Serene."
+    },
+    {
+      "path": "public/images/villa-groom-v1.webp",
+      "sourcePath": "assets/generated/villa-groom-v1.png",
+      "dimensions": {
+        "width": 900,
+        "height": 985
+      },
+      "transparent": false,
+      "bytes": 118492,
+      "sha256": "08ed757560f1436e4b9f97f779033d9e903adbb10ffe1cf6bcd2ac13b802258f",
+      "sourceSha256": "4fc2f5e37f8a091dd49247cface6e03ea072ff9142dd69e8dbd852453374287d",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original photorealistic portrait of a fictional Indonesian groom in his late twenties at an old lakeside villa terrace. Tailored pale taupe suit, ivory shirt, dark short neat hair, warm natural smile toward the camera, waist-up portrait with full head and breathing room. Warm golden late-afternoon side light, softly blurred lake, stonework and olive foliage background, muted champagne taupe and ivory palette, fine fashion editorial film grain, realistic features, no bride or other people, no frame, no text or logos. Match the restrained Italian lakeside wedding mood of Villa Serene."
+    },
+    {
+      "path": "public/audio/villa-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/villa-film.webm",
+      "bytes": 627456,
+      "sha256": "ec62fa300e67f0b3ba79e15d6a4f43dd426c88832ca1f1bbf9aaf6515f0f4396",
+      "licenseStatus": "original-generated",
+      "source": "Own generated villa-couple-v1.webp and villa-groom-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 197741,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "c62dda514d25629603a1d9f8fb53795291521d848231f618c0e22179a1fb54df",
+      "licenseStatus": "generated",
+      "source": "public/images/villa-couple-v1.webp",
+      "purpose": "Catalog photograph matching this master; real static cover is catalog-cover.html"
+    }
+  ]
+}

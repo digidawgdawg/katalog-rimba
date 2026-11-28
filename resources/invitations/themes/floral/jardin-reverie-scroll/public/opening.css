@@ -1,0 +1,76 @@
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-style=elegant]{--reverie-ease:cubic-bezier(.23,1,.32,1);--reverie-enter-time:3600ms;--reverie-door-time:1400ms;background:var(--opening-bg,#F5F0E5);color:var(--opening-ink,#304B3B);scrollbar-width:none}
+.rimba-opening[data-cover=jardin-reverie-scroll]::-webkit-scrollbar{display:none}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-style=elegant] .rimba-opening-layout{position:relative;isolation:isolate;display:block;min-height:100%;padding:0;overflow:hidden}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-style=elegant] .elegant-cover-visual{display:none}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-scene{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-garden{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform var(--reverie-door-time) var(--reverie-ease)}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-gate{position:absolute;z-index:1;width:148%;aspect-ratio:1/1;left:-24%;bottom:-4%;perspective:1000px;pointer-events:none}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-door{position:absolute;inset:0 auto 0 0;width:50%;transform-origin:0 50%;backface-visibility:hidden;transition:transform var(--reverie-door-time) var(--reverie-ease)}
+/* The artwork hinge at 8% and meeting edge at 93% map to the leaf bounds; both axes scale equally. */
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-door>img{position:absolute;display:block;width:117.6471%;height:117.6471%;left:-9.4118%;top:-8.82355%;object-fit:contain}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-door-right{left:auto;right:0;transform-origin:100% 50%}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-door-right>img{left:auto;right:-9.4118%;transform:scaleX(-1)}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-botanical{position:absolute;display:block;aspect-ratio:2/3;pointer-events:none;--reverie-delay:0ms;--reverie-duration:var(--reverie-enter-time);--reverie-sway:11800ms;--reverie-origin:50% 95%;--reverie-arrive-x:-24px;--reverie-arrive-y:38px;--reverie-arrive-rotate:-5deg}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-foliage{z-index:2;top:-4%;right:-10%;width:33%;transform:scaleX(-1);--reverie-origin:5% 5%;--reverie-sway:13200ms;--reverie-arrive-x:20px;--reverie-arrive-y:-40px;--reverie-arrive-rotate:5deg}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-climbing-rose{z-index:4;top:14%;right:-18%;width:43%;transform:scaleX(-1);--reverie-origin:5% 98%;--reverie-delay:360ms;--reverie-sway:15200ms;--reverie-arrive-x:36px;--reverie-arrive-y:20px;--reverie-arrive-rotate:6deg}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-hanging-blossom{z-index:3;top:-5%;left:-8%;width:47%;transform:scaleX(-1);--reverie-delay:180ms;--reverie-origin:98% 2%;--reverie-sway:11600ms;--reverie-arrive-x:-20px;--reverie-arrive-y:-42px}
+.rimba-opening[data-cover=jardin-reverie-scroll] :is(.reverie-opening-peony-left,.reverie-opening-peony-right){aspect-ratio:760/507;--reverie-origin:15% 95%}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-peony-left{z-index:6;bottom:-3%;left:-12%;width:70%;--reverie-delay:720ms;--reverie-sway:16400ms}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-peony-right{z-index:7;bottom:-4%;right:-16%;width:54%;transform:scaleX(-1);--reverie-delay:900ms;--reverie-sway:18700ms;--reverie-arrive-x:30px;--reverie-arrive-rotate:4deg}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-delphinium{z-index:5;bottom:-5%;right:-12%;width:38%;--reverie-origin:80% 98%;--reverie-delay:540ms;--reverie-sway:12200ms;--reverie-arrive-x:16px;--reverie-arrive-y:50px}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-arrival{display:block;width:100%;height:100%;transform-origin:var(--reverie-origin,50% 100%)}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-sway{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;transform-origin:var(--reverie-origin,50% 95%)}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-butterfly{position:absolute;z-index:8;top:23%;left:7%;width:52px;height:46px;--reverie-delay:1080ms;--reverie-duration:var(--reverie-enter-time);--reverie-arrive-x:-18px;--reverie-arrive-y:20px;--reverie-arrive-rotate:-8deg;pointer-events:none}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-butterfly-profile{z-index:9;top:64%;left:auto;right:3%;width:42px;height:42px;--reverie-delay:1260ms}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-flight{position:relative;display:block;width:100%;height:100%;transform:rotate(-18deg);perspective:140px}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-wing{position:absolute;top:50%;left:50%;width:50%;height:0;transform-origin:0 0;transform-style:preserve-3d}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-wing-left{transform:scaleX(-1)}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-wing>img{position:absolute;top:0;left:-8.5%;display:block;width:100%;height:auto;margin-top:-54%;transform-origin:8.5% 54%}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-butterfly-body{position:absolute;z-index:1;left:35%;top:50%;width:30%;height:auto;transform:translateY(-45%)}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-profile-art{display:block;width:100%;height:auto;transform-origin:45% 68%}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-style=elegant] .rimba-opening-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:100cqh;width:100%;max-width:470px;margin:0 auto;padding:clamp(88px,15cqh,130px) clamp(42px,11cqw,66px) max(90px,env(safe-area-inset-bottom));gap:28px;text-align:center}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-copy:before{content:"";position:absolute;z-index:-1;inset:8% -7%;pointer-events:none;background:radial-gradient(ellipse at center,var(--opening-bg,#F5F0E5) 0%,color-mix(in srgb,var(--opening-bg,#F5F0E5) 94%,transparent) 32%,transparent 70%)}
+.rimba-opening[data-cover=jardin-reverie-scroll] .elegant-cover-identity{width:100%;padding:0;background:transparent;animation:none;opacity:1;color:inherit}
+.rimba-opening[data-cover=jardin-reverie-scroll] .elegant-cover-identity>p:first-child{font:400 12px/1.8 Mazzard,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:inherit;margin:0}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-style=elegant] h1{font:400 clamp(39px,11cqw,54px)/1.1 var(--opening-heading,'Playfair Display SC',Georgia,serif);letter-spacing:-.04em;text-align:center;margin:23px auto;overflow-wrap:anywhere;text-wrap:balance;color:inherit}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-style=elegant] h1 em{display:block;font:italic 27px/1.3 Georgia,serif;margin:4px 0;color:inherit}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-date{font:400 14px/1.8 Mazzard,Arial,sans-serif;color:inherit;margin:0}
+.rimba-opening[data-cover=jardin-reverie-scroll] .elegant-cover-divider{display:none}
+.rimba-opening[data-cover=jardin-reverie-scroll] .elegant-cover-welcome{position:relative;width:100%;max-width:310px;padding:0;color:inherit;background:transparent;animation:none;opacity:1}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-guest{margin:0 0 20px;gap:6px;color:inherit}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-guest>span{font:400 13px/1.7 Mazzard,Arial,sans-serif;color:inherit}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-guest>strong{font:400 18px/1.5 Mazzard,Arial,sans-serif;color:inherit;overflow-wrap:anywhere}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-button{width:min(100%,240px);min-width:0;min-height:48px;padding:12px 19px;background:var(--opening-ink,#304B3B);color:var(--opening-bg,#F5F0E5);border:1px solid var(--opening-ink,#304B3B);border-radius:2px;font:400 14px/1.7 Mazzard,Arial,sans-serif;transition:opacity 160ms var(--reverie-ease);transform:none}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-button:focus-visible{outline:2px solid var(--opening-ink,#304B3B);outline-offset:5px}
+.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-note{font:400 12px/1.7 Mazzard,Arial,sans-serif!important;color:inherit;margin:16px 0 0}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-style=elegant] :is(.elegant-cover-identity,.elegant-cover-welcome){animation:none;transform:none;opacity:1}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=pending] .reverie-opening-scene[data-animated=true] .reverie-opening-arrival{opacity:0}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-arrival{animation:reverie-botanical-arrive var(--reverie-duration) var(--reverie-ease) var(--reverie-delay) backwards}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-sway{animation:reverie-botanical-sway var(--reverie-sway) cubic-bezier(.45,0,.55,1) var(--reverie-delay) infinite}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] :is(.reverie-opening-hanging-blossom,.reverie-opening-foliage) .reverie-opening-sway{animation-name:reverie-canopy-sway}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] :is(.reverie-opening-peony-left,.reverie-opening-peony-right) .reverie-opening-sway{animation-name:reverie-peony-sway}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-flight{animation:reverie-butterfly-flight 17400ms cubic-bezier(.45,0,.55,1) 2440ms infinite}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-wing>img{animation:reverie-butterfly-flap 2100ms cubic-bezier(.45,0,.55,1) 840ms infinite}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-butterfly-profile .reverie-opening-flight{animation:none;transform:rotate(-12deg)}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-profile-art{animation:reverie-butterfly-side-poise 3700ms cubic-bezier(.45,0,.55,1) 1180ms infinite}
+.rimba-opening[data-cover=jardin-reverie-scroll]:is([data-ambient=off],[data-ambient-hidden=true],[data-state=leaving]) .reverie-opening-scene *{animation-play-state:paused!important}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects{position:absolute;z-index:5;right:16px;bottom:16px;display:grid;place-items:center;width:44px;height:44px;min-width:44px;padding:0;border:1px solid color-mix(in srgb,var(--opening-ink,#304B3B) 30%,transparent);border-radius:50%;background:var(--opening-bg,#F5F0E5);color:var(--opening-ink,#304B3B);opacity:.86;transform:none}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects[aria-pressed=false]{opacity:.55}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving]{transform:none;opacity:0;transition:opacity 450ms var(--reverie-ease) 950ms}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] .reverie-opening-door-left{transform:rotateY(-105deg)}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] .reverie-opening-door-right{transform:rotateY(105deg)}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] .reverie-opening-garden{transform:scale(1.08)}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] :is(.rimba-opening-copy,.reverie-opening-effects){opacity:0;transform:translateY(-8px);transition:opacity 220ms var(--reverie-ease),transform 320ms var(--reverie-ease)}
+@keyframes reverie-botanical-arrive{from{transform:translate3d(var(--reverie-arrive-x,0px),var(--reverie-arrive-y,32px),0) rotate(var(--reverie-arrive-rotate,-5deg)) scale(.96);opacity:0}48%{opacity:1}to{transform:translate3d(0,0,0) rotate(0deg) scale(1);opacity:1}}
+@keyframes reverie-botanical-sway{0%,100%{transform:rotate(0deg)}28%{transform:rotate(-2.2deg)}72%{transform:rotate(1.8deg)}}
+@keyframes reverie-canopy-sway{0%,100%{transform:rotate(0deg) translateX(0)}30%{transform:rotate(2.6deg) translateX(2px)}72%{transform:rotate(-1.8deg) translateX(-2px)}}
+@keyframes reverie-peony-sway{0%,100%{transform:rotate(0deg) translateY(0)}38%{transform:rotate(-1.5deg) translateY(-3px)}76%{transform:rotate(1.3deg) translateY(1px)}}
+@keyframes reverie-butterfly-flight{0%,15%,100%{transform:translate3d(0,0,0) rotate(-18deg)}36%{transform:translate3d(12px,-20px,0) rotate(-5deg)}62%,78%{transform:translate3d(-8px,-8px,0) rotate(-24deg)}}
+@keyframes reverie-butterfly-flap{0%,22%,44%,68%,100%{transform:rotateY(8deg)}11%,33%,56%{transform:rotateY(66deg)}}
+@keyframes reverie-butterfly-side-poise{0%,35%,80%,100%{transform:scaleX(1) rotate(0deg)}18%,58%{transform:scaleX(.94) rotate(3deg)}}
+@media(hover:hover) and (pointer:fine){.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-button:not(:disabled):hover{opacity:.86;transform:none}}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-motion=reduced] .reverie-opening-scene *{animation:none!important}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-motion=reduced][data-state=leaving]{opacity:0;transition:opacity 160ms var(--reverie-ease)}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-motion=reduced][data-state=leaving] :is(.reverie-opening-door,.reverie-opening-garden,.rimba-opening-copy,.reverie-opening-effects){transform:none;transition:none}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=jardin-reverie-scroll] *{animation:none!important;transition:none!important}.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-arrival{opacity:1!important}.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects{display:none}.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving]{transform:none;transition:none}}

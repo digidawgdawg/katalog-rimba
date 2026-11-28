@@ -1,0 +1,125 @@
+{
+  "templateId": "aurea-vow-scroll",
+  "version": "1.0.0",
+  "reference": "Minimalist 1.jpg - user-provided reference",
+  "category": "Minimalis",
+  "generator": "Built-in image_gen",
+  "designDirection": {
+    "composition": "The name as a monument",
+    "seed": 666689260,
+    "idea": "Handwritten names lead the ivory stationery, with a quiet date and foliage at the corners.",
+    "referenceChoices": "Muted olive surround, warm ivory stationery, cream and champagne foliage, printed program and dress code swatches. Original generated imagery. User requested category Minimalis.",
+    "motion": "Visual leaves only: 3.2-3.4s type, 3.8s imagery and ornaments, 240ms maximum stagger; opening handoff, reduced motion and saved-preview support."
+  },
+  "assets": [
+    {
+      "path": "public/images/ivory-foliage.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "sourceSha256": "668c5947ad276c75db8e39e789a675084b577693233aecece9a804f5124c70fd",
+      "sha256": "426f2c9d9363bc82f9ad71df2afc7e7c2e28e8ed1aac1c6165a3ce747e660656",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": true,
+      "bytes": 216860
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "sourceSha256": "a40da62eaa6c1fee522cea8d58887bef668639224c11909f701dc6a935782296",
+      "sha256": "20575f7b8412c8a04c8253d09378430f38afad0ef08db088e9d8c130c495e2bc",
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": false,
+      "bytes": 146260
+    },
+    {
+      "path": "public/images/demo-hands.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "sourceSha256": "80abba0dbd80ca33884c07f99e2bd12ff4aefb5a85ad76eaad4e23f3d047660c",
+      "sha256": "743b4cdbba1086741765e7006bd951eb84cc5e68ee0ffcf6c7b89cc42c9b5f1a",
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": false,
+      "bytes": 115934
+    },
+    {
+      "path": "public/images/demo-portrait.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "af3920b26b6a3d04a1997f23b00c3ae668c52ead00d8b8fda69a3702068201aa",
+      "dimensions": {
+        "width": 720,
+        "height": 986
+      },
+      "bytes": 53154
+    },
+    {
+      "path": "public/images/demo-detail.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "d6fdcb3877b6fbd03bc37f107f9904290c40a475f7460461b98d89a9a9238141",
+      "dimensions": {
+        "width": 720,
+        "height": 520
+      },
+      "bytes": 54322
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "f99107c58321f0b029324940c7f94e6d306b8e3ee24a5598f117220bf7ec37d2",
+      "dimensions": {
+        "width": 450,
+        "height": 800
+      },
+      "bytes": 33234
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "636b1d9862d02d35bf545ee5668b88890c1b416da2bacda9319d264ca22548b7",
+      "dimensions": {
+        "width": 480,
+        "height": 800
+      },
+      "bytes": 32612
+    },
+    {
+      "path": "public/audio/aurea-nocturne.wav",
+      "source": "Original synthesized instrumental by Rimba",
+      "licenseStatus": "original-generated",
+      "sha256": "1627c3ce41792132fe0ffd1bb6c594fa0d03252784a0c8ceb5c29c847e528f99",
+      "bytes": 512044
+    },
+    {
+      "path": "public/video/aurea-memories.webm",
+      "source": "Finite photo film made from the original generated demo photographs",
+      "licenseStatus": "original-generated",
+      "sha256": "7ebef8183cd4895428a9743fdcc31b66cff0a068d38ceac8a6fd1d9386ef085f",
+      "bytes": 393740
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "source": "Authored SVG stationery composition using the preserved local foliage; reflects the refreshed cover hierarchy, not a browser capture",
+      "sha256": "9d2078adcb3f90e9a4879297975d7393b851924ab5c9eed749cc7aec701f882c",
+      "bytes": 60177,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false
+    }
+  ],
+  "visualRevision": 2
+}

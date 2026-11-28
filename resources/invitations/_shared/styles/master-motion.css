@@ -1,0 +1,34 @@
+/* Shared entrances own asset visibility; theme anchors, ambient sway and camera layers remain separate. */
+[data-master-contract] .snap-container [data-warm-reveal][data-warm-state]:not([data-warm-reveal="rundown-line"]):not([data-master-entrance="pending"]){opacity:1!important;transform:none!important;transition:none!important}
+[data-master-contract] .jr-master [data-jr-reveal][data-jr-state]:not([data-master-entrance="pending"]){animation:none!important;opacity:1!important;transform:none!important}
+[data-master-contract] .jr-master .jr-garden-edge .jr-ornament-entrance{animation:none!important;opacity:1!important;transform:none!important}
+[data-master-cover] .reverie-opening-arrival{animation:none!important;opacity:1!important;transform:none!important}
+[data-master-contract] [data-master-entrance="pending"]{opacity:0!important;pointer-events:none}
+[data-master-contract][data-master-reduced="true"] *,[data-master-contract][data-master-reduced="true"] *::before,[data-master-contract][data-master-reduced="true"] *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
+/* One normalized trace draws each ornament; the artwork keeps its original dashes and ring gap. */
+[data-motion-drawn-shape]{animation:none!important;transition:none!important;stroke-dashoffset:var(--rimba-line-offset,0)!important}
+[data-motion-draw-trace]{animation:none!important;transition:none!important}
+[data-master-contract]:not([data-master-motion]) [data-motion-draw-trace]{opacity:0!important}
+[data-motion-draw-trace][data-master-entrance="complete"]{stroke-linecap:round}
+[data-motion-rule]{animation:none!important;transition:none!important}
+[data-master-contract] :is([data-sr-reveal="rule"],[data-elegant-motion="line"],[data-warm-reveal="rundown-line"])[data-motion-rule],
+[data-master-contract] :is([data-sr-reveal="rule"],[data-elegant-motion="line"])>[data-motion-rule]{opacity:1!important;transform:none!important}
+[data-master-rule-before]::before,[data-master-rule-after]::after{animation:none!important;transition:none!important}
+[data-master-rule-before="pending"]::before,[data-master-rule-after="pending"]::after{visibility:hidden}
+[data-master-contract] [data-bv-rundown="drawing"] :is(.bv-agenda-marker,.bv-agenda-connector){animation-play-state:var(--bv-draw-play-state,running)!important}
+[data-master-contract] [data-vv-rundown="drawing"] :is(.vv-agenda-marker,.vv-agenda-connector){animation-play-state:var(--vv-draw-play-state,running)!important}
+[data-master-contract] [data-vs-rundown="drawing"] :is(.vs-program-dot,.vs-program-branch){animation-play-state:var(--vs-draw-play-state,running)!important}
+[data-master-contract] [data-pa-rundown="drawing"] :is(.pa-program-dot,.pa-program-branch){animation-play-state:var(--pa-draw-play-state,running)!important}
+[data-master-contract] [data-ps-rundown="drawing"] :is(.ps-program-dot,.ps-program-branch){animation-play-state:var(--ps-draw-play-state,running)!important}
+[data-master-contract] [data-sp-rundown="drawing"] :is(.sp-agenda-marker,.sp-agenda-branch){animation-play-state:var(--sp-draw-play-state,running)!important}
+[data-dress-swatch]{font:inherit;color:inherit;text-align:center;cursor:default;pointer-events:none;user-select:none;-webkit-user-select:none}
+[data-master-contract] [class*="swatch"],[data-master-contract] [class*="palette-list"],[data-master-contract] [class*="attire-palette"]{user-select:none;-webkit-user-select:none}
+.rimba-master-failure{position:fixed;inset:auto 12px 12px auto;z-index:10000;box-sizing:border-box;width:min(360px,calc(100% - 24px));max-height:65svh;overflow:auto;overscroll-behavior:contain;padding:20px;border:1px solid var(--gold,var(--accent,#746657));background:var(--bg,#fffdf8);color:var(--text,#292724);font-family:var(--font-body,Arial),sans-serif;font-size:14px;line-height:1.7;text-align:left;letter-spacing:normal;overflow-wrap:anywhere}
+.rimba-master-failure p{margin:0 0 12px}.rimba-master-failure p[role=status]{font-size:12px;margin-top:12px}.rimba-master-failure-actions{display:flex;flex-wrap:wrap;gap:8px}
+.rimba-master-failure :is(button,a){display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:inherit;font-size:12px;line-height:1.5;letter-spacing:normal;text-decoration:none;text-transform:none;cursor:pointer}
+.rimba-master-failure :is(button,a):hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+.rimba-master-failure details{margin:12px 0}.rimba-master-failure summary{min-height:36px;cursor:pointer}.rimba-master-failure label{display:block;margin:8px 0;font-size:12px}
+.rimba-master-failure textarea{display:block;box-sizing:border-box;width:100%;min-height:134px;max-height:260px;padding:10px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-size:12px;line-height:1.7;resize:vertical}
+.rimba-master-failure :is(button,a,summary,textarea):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.rimba-master-failed-page{min-height:100svh;display:grid;place-items:center;padding:24px;background:var(--bg,#fffdf8);color:var(--text,#292724)}
+.rimba-master-failed-page .rimba-master-failure{position:static;width:min(360px,100%);max-height:none}

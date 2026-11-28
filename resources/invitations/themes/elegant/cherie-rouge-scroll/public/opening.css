@@ -1,0 +1,70 @@
+﻿/* Closed stationery becomes the same ivory field as the invitation reader. */
+.rimba-opening[data-cover=cherie-rouge-scroll] { display:block; padding:32px 24px; overflow:auto; overscroll-behavior:contain; background:var(--opening-bg,#FBF7EC); color:var(--opening-ink,#38282A); text-align:center; isolation:isolate; }
+.rimba-opening[data-cover=cherie-rouge-scroll]::before,.rimba-opening[data-cover=cherie-rouge-scroll]::after { display:none; }
+.cr-opening-scene { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:26px; width:100%; max-width:370px; min-height:100%; margin:auto; font-family:Mazzard,Arial,sans-serif; }
+.cr-opening-heading { position:relative; z-index:7; display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; }
+.cr-opening-heading h1 { display:flex; flex-wrap:wrap; justify-content:center; align-items:baseline; column-gap:10px; row-gap:2px; width:100%; margin:0; color:var(--opening-accent,#791D29); font:400 clamp(30px,10cqw,42px)/1.12 var(--opening-heading,'Playfair Display SC',Georgia,serif); letter-spacing:-.025em; }
+.cr-opening-heading h1 span { max-width:100%; overflow-wrap:anywhere; text-wrap:balance; }
+.cr-opening-heading h1 em { font:italic .65em/1 Georgia,serif; }
+.cr-opening-heading p,.cr-opening-heading time { margin:0; font-size:13px; line-height:1.6; text-wrap:balance; }
+.cr-opening-welcome { position:relative; z-index:7; width:100%; max-width:32ch; }
+.cr-opening-welcome p { margin:0; font-size:14px; line-height:1.65; }
+.cr-opening-welcome strong { display:block; margin-top:4px; font-size:18px; font-weight:500; overflow-wrap:anywhere; }
+.cr-envelope-trigger { display:flex; flex-direction:column; align-items:center; gap:30px; width:100%; margin:0; padding:0; border:0; border-radius:0; background:transparent; color:inherit; font:inherit; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+.cr-envelope-trigger:disabled { cursor:wait; }
+.cr-envelope-trigger:focus { outline:none; }
+.cr-envelope-trigger:focus-visible .cr-opening-action { outline:2px solid var(--opening-accent,#791D29); outline-offset:5px; }
+.cr-opening-stationery { position:relative; display:block; flex:none; width:100%; aspect-ratio:1/.55; }
+.cr-opening-envelope-back,.cr-opening-envelope-front { position:absolute; left:0; bottom:0; display:block; width:100%; aspect-ratio:1/1.02; overflow:clip; pointer-events:none; user-select:none; }
+.cr-opening-envelope-back > img,.cr-opening-envelope-front > img { position:absolute; left:-18%; bottom:0; width:136%; max-width:none; height:auto; aspect-ratio:4/3; object-fit:contain; }
+.cr-opening-envelope-back { z-index:0; clip-path:inset(49% 0 0); }
+.cr-opening-envelope-front { z-index:4; clip-path:inset(60.5% 0 0); }
+/* Native folded planes use the existing envelope's paper texture, not a second artwork. */
+.cr-opening-flap { position:absolute; z-index:6; top:5%; left:0; width:100%; height:74%; transform-origin:50% 0; transform:perspective(900px) rotateX(0); transform-style:preserve-3d; pointer-events:none; }
+.cr-flap-face { position:absolute; inset:0; display:block; clip-path:polygon(0 0,100% 0,50% 100%); backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+.cr-flap-outer { background:#791D29 url('./images/rouge-envelope-v1.webp') center bottom/140% auto no-repeat; }
+.cr-flap-outer::after { content:""; position:absolute; inset:0; background:#38282A; opacity:.1; }
+.cr-flap-inner { background:#EDD0CD; clip-path:polygon(0 100%,100% 100%,50% 0); transform:rotateX(180deg); }
+.cr-opening-seal { position:absolute; z-index:8; top:66%; left:50%; display:grid; place-items:center; width:48px; height:48px; border-radius:50%; background:#EDD0CD; color:#791D29; transform:translateX(-50%); box-shadow:0 3px 6px #38282A24; pointer-events:none; }
+.cr-opening-seal svg { width:29px; height:29px; }
+.cr-opening-action { position:relative; z-index:7; display:inline-flex; align-items:center; justify-content:center; gap:14px; min-height:48px; min-width:194px; padding:12px 22px; border-radius:2px; background:var(--opening-accent,#791D29); color:#FFFDF7; font:15px/1.6 Mazzard,Arial,sans-serif; transition:scale 160ms ease,opacity 160ms ease; }
+.cr-opening-action svg { width:20px; height:20px; }
+.cr-envelope-trigger:disabled .cr-opening-action { opacity:.55; }
+.cr-envelope-trigger:not(:disabled):hover .cr-opening-action { scale:1.025; }
+.cr-envelope-trigger:not(:disabled):active .cr-opening-action { scale:.98; }
+.cr-opening-demo { position:relative; z-index:7; margin:0; max-width:30ch; font-size:12px; line-height:1.6; }
+.cr-opening-letter-viewport { position:absolute; z-index:2; inset:0; width:100%; height:100%; visibility:hidden; pointer-events:none; }
+.cr-opening-letter { position:absolute; top:0; left:12%; width:min(300px,76%); min-height:330px; padding:30px 22px; background:#FFFDF7; color:var(--opening-accent,#791D29); font-family:Mazzard,Arial,sans-serif; transform-origin:50% 50%; box-shadow:4px 12px 24px #38282A18; }
+.cr-opening-letter-copy { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:15px; }
+.cr-opening-letter-copy > p,.cr-opening-letter-copy > time { margin:0; font-size:13px; line-height:1.5; text-wrap:balance; }
+.cr-opening-letter-names { display:flex; flex-direction:column; align-items:center; gap:3px; width:100%; font:400 clamp(28px,10cqw,40px)/1.06 var(--opening-heading,'Playfair Display SC',Georgia,serif); letter-spacing:-.025em; }
+.cr-opening-letter-names span { max-width:100%; overflow-wrap:anywhere; text-wrap:balance; }
+.cr-opening-letter-names em { font:italic 23px/1.1 Georgia,serif; }
+.cr-opening-heart { width:92px; height:44px; flex:none; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving] { overflow:hidden; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] { transform:none; transition:none; animation:cr-cover-dissolve 3100ms linear both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] :is(.cr-opening-heading,.cr-opening-welcome,.cr-opening-action,.cr-opening-demo) { animation:cr-address-away 3100ms linear both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] .cr-opening-flap { animation:cr-unfold 920ms cubic-bezier(.42,0,.22,1) 100ms both,cr-envelope-away 1300ms cubic-bezier(.4,0,.2,1) 1000ms both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] .cr-opening-seal { animation:cr-unseal 360ms cubic-bezier(.4,0,.2,1) both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] :is(.cr-opening-envelope-back,.cr-opening-envelope-front) { animation:cr-envelope-away 1300ms cubic-bezier(.4,0,.2,1) 1000ms both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] .cr-opening-letter-viewport { visibility:visible; animation:cr-paper-window 3100ms linear both; }
+/* Extraction and approach overlap on separate transform properties, keeping momentum. */
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] .cr-opening-letter { animation:cr-letter-appear 280ms linear 480ms both,cr-letter-extract 1650ms cubic-bezier(.26,.8,.18,1) 480ms both,cr-letter-approach 1580ms cubic-bezier(.44,0,.2,1) 1380ms both,cr-paper-warm 650ms ease-in-out 1900ms both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] .cr-opening-letter-copy { animation:cr-ink-away 3100ms linear both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=full] .cr-opening-heart path { animation:cr-heart-write 3100ms linear both; }
+.rimba-opening[data-cover=cherie-rouge-scroll][data-state=leaving][data-opening-motion=reduced] { opacity:0; transform:none; transition:opacity 160ms linear; }
+@keyframes cr-unfold { from { transform:perspective(900px) rotateX(0); z-index:6; } to { transform:perspective(900px) rotateX(172deg); z-index:1; } }
+@keyframes cr-unseal { from { opacity:1; transform:translateX(-50%) scale(1); } to { opacity:0; transform:translate(-50%,8px) scale(.9) rotate(-6deg); } }
+@keyframes cr-address-away { 0% { opacity:1; translate:0 0; } 14%,100% { opacity:0; translate:0 -6px; } }
+@keyframes cr-envelope-away { from { opacity:1; translate:0 0; } to { opacity:0; translate:0 78px; } }
+@keyframes cr-paper-window { 0%,52% { z-index:2; clip-path:inset(0 0 var(--cr-paper-bottom-mask,0px)); } 64%,100% { z-index:10; clip-path:inset(0); } }
+@keyframes cr-letter-appear { from { opacity:0; } to { opacity:1; } }
+@keyframes cr-letter-extract { from { translate:0 16px; } to { translate:0 var(--cr-lift-y,0px); } }
+@keyframes cr-letter-approach { from { transform:translateY(0) scale(var(--cr-lift-scale,1)) rotate(1.4deg); } to { transform:translateY(var(--cr-approach-y,0px)) scale(var(--cr-fill-scale,3)) rotate(0); } }
+@keyframes cr-paper-warm { from { background:#FFFDF7; } to { background:var(--opening-bg,#FBF7EC); } }
+@keyframes cr-ink-away { 0%,43% { opacity:1; } 63%,100% { opacity:0; } }
+@keyframes cr-cover-dissolve { 0%,52% { opacity:1; animation-timing-function:cubic-bezier(.3,0,.2,1); } 100% { opacity:0; } }
+@keyframes cr-heart-write { 0%,18% { stroke-dasharray:1; stroke-dashoffset:1; } 44%,100% { stroke-dasharray:1; stroke-dashoffset:0; } }
+@container rimba-preview (max-width:350px) { .rimba-opening[data-cover=cherie-rouge-scroll] { padding-inline:20px; } .cr-opening-scene { gap:22px; } .cr-opening-letter { padding-inline:16px; } }
+@container rimba-preview (max-height:700px) { .rimba-opening[data-cover=cherie-rouge-scroll] { padding-block:24px; } .cr-opening-scene { gap:20px; } .cr-opening-heading h1 { font-size:32px; } .cr-opening-heading { gap:7px; } .cr-envelope-trigger { gap:24px; } .cr-opening-letter { min-height:300px; padding-block:24px; } .cr-opening-letter-names { font-size:32px; } .cr-opening-letter-copy { gap:12px; } }
+@media(prefers-reduced-motion:reduce) { .rimba-opening[data-cover=cherie-rouge-scroll] * { animation:none!important; transition:none!important; } }

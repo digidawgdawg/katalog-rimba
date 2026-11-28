@@ -1,0 +1,169 @@
+{
+  "templateId": "elan-noir",
+  "version": "1.0.0",
+  "category": "Minimalis",
+  "referenceImage": "minimalist 4.jpg",
+  "assets": [
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpg",
+      "bytes": 133776,
+      "sha256": "da61e133ed334b4532a428b2f4eaeaee3be1898cc0437f4014cb141b7a42df66",
+      "dimensions": {
+        "width": 780,
+        "height": 976
+      },
+      "transparent": false,
+      "source": "Browser capture of the actual Elan Noir cover"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpg",
+      "bytes": 109772,
+      "sha256": "4dae8114e6eed41652fb8f14205fed14d3af2558f408748d0649ee728b3540f8",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of the actual Elan Noir cover"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "source": "Existing original Rimba monogram"
+    },
+    {
+      "path": "public/opening.css",
+      "format": "css",
+      "bytes": 5486,
+      "sha256": "f8bce74f0991c9086ee08840f4ff108c97efe625a6e051859a677611c09368ad",
+      "source": "Authored Elan Noir opening stylesheet"
+    },
+    {
+      "path": "public/audio/elan-piano.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba illustrative piano composition"
+    },
+    {
+      "path": "public/images/elan-details.webp",
+      "format": "webp",
+      "bytes": 122212,
+      "sha256": "7a232ee10be9ad11c767be88f46d21037fd8d89733f4a61e6ec4ef532688e04b",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "Photorealistic monochrome fine art wedding still life: elegant pair of black formal leather shoes, a delicate pair of ivory bridal heels, two plain wedding rings on a small white ceramic dish, a fine lace veil draped loosely across a dark table. Gentle directional window light, rich black shadows, understated cinematic silver gelatin black-and-white photograph, natural textures, no people, no flowers, no text or logos. Landscape 3:2 composition, carefully arranged editorial wedding detail image."
+    },
+    {
+      "path": "public/images/elan-embrace.webp",
+      "format": "webp",
+      "bytes": 133150,
+      "sha256": "2495f063b8f4feedfb5c70367e4a7f0dd0b18eac2a5523294b749d1a2142c443",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "Create a new photorealistic black-and-white fine art wedding photo of the SAME fictional Indonesian couple in the reference, preserving faces, dark neat hair, low bridal bun, lace ivory wedding gown, fine veil and black tuxedo. They gently embrace in front of a tall softly lit window, bride rests her head near his shoulder, both smile quietly and look into each other. Full body portrait with the flowing dress and natural hands visible. Elegant backlit silver gelatin monochrome, rich black tones, luminous dress texture, intimate candid moment, realistic anatomy, portrait 2:3. No text, no logos, no monograms."
+    },
+    {
+      "path": "public/images/elan-hands.webp",
+      "format": "webp",
+      "bytes": 99628,
+      "sha256": "5c5855675b1beab79f377369762382dfb89c61d53f2f8789c468e7c09316de6c",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "A photorealistic black-and-white editorial wedding detail photograph consistent with the fictional couple in the reference: close-up of their naturally clasped hands, a simple polished wedding band on each ring finger, delicate ivory lace cuff and black tuxedo sleeve. Soft natural window light, deep shadows and exquisite realistic fabric detail, warm medium tan skin rendered in silver gelatin monochrome, correct human hand anatomy. Landscape 3:2 framing, no faces, text or logos."
+    },
+    {
+      "path": "public/images/elan-mens.webp",
+      "format": "webp",
+      "bytes": 42186,
+      "sha256": "87136ebce0fcedb758493537f8d87d28a45a1c4b39f1e775e222c386dade2a55",
+      "dimensions": {
+        "width": 900,
+        "height": 1200
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "Premium fashion styling moodboard flat lay on a pure clean white background, isolated separate garments and accessories arranged with generous whitespace in a neat three-column editorial composition. Four wedding guest looks for men: a light sage linen shirt with ivory tailored trousers, a cream linen suit over white shirt, a pale taupe blazer with beige trousers, a soft grey shirt with light stone trousers; add only a few white clean loafers and a brown leather belt. Realistic natural fabrics, elegant relaxed formal styling, neutral pastel palette, soft studio lighting. No people, no mannequins, no text, no brands or logos, no decorative objects or grid lines. Vertical 3:4 composition, complete full garments inside canvas, refined cutout-style fashion photography."
+    },
+    {
+      "path": "public/images/elan-portrait.webp",
+      "format": "webp",
+      "bytes": 78782,
+      "sha256": "00414ce6358f3ada64e81d0dea98b5faafc517b065f56f691cadd0d94dcad087",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "Photorealistic black-and-white fine art editorial wedding photograph of a fictional Indonesian couple in their late twenties. Bride has warm medium tan skin, elegant oval face, almond eyes and dark hair in a polished low bun, wears an ivory wedding gown with delicate lace texture and a thin flowing veil. Groom has warm tan skin, short neat dark hair, clean shaven, wears a black classic tuxedo and white shirt. They face each other close together with quiet happy smiles, hands naturally visible, framed from knees up. Dramatic soft window backlight, dark shadows, luminous bridal fabric, rich silver gelatin monochrome, authentic skin and anatomy, elegant timeless fashion photography. Portrait 2:3 with airy upper background for a title overlay. No text, no monograms, no logos."
+    },
+    {
+      "path": "public/images/elan-silk.webp",
+      "format": "webp",
+      "bytes": 19172,
+      "sha256": "d421c30ca75743a9ac0d65fa5c611a92fef411851e7703af0e09fcf6e2b9a728",
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "Photorealistic macro editorial photograph of flowing black silk satin fabric, sculptural gentle folds, very dark charcoal and black, subtle silver highlights near lower-left edge. Understated cinematic low-key light, refined organic texture for the background of a monochrome wedding invitation. Most of the upper and middle canvas should be almost uniform matte black so white text remains readable. Portrait composition. No objects, flowers, text, patterns, emblems or border."
+    },
+    {
+      "path": "public/images/elan-venue.webp",
+      "format": "webp",
+      "bytes": 145154,
+      "sha256": "bf27b604e563cbb744a001aada0f9888aa53c9cfff5a1e12adf7b0b064f28a92",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "Photorealistic black-and-white editorial photograph of a fictional modern intimate wedding venue in Bandung: minimalist white gallery architecture, tall arched windows, a few elegant round tables with white linen, understated white flowers and slim black chairs. Soft natural afternoon window light, clean lines, luxurious spacious atmosphere, silver gelatin monochrome photography, rich contrast, no people, no readable signage, no text or logos. Wide 3:2 composition. Do not depict any identifiable real venue."
+    },
+    {
+      "path": "public/images/elan-womens.webp",
+      "format": "webp",
+      "bytes": 53650,
+      "sha256": "269cdfb68e90f52d5d653b6516ef5e18c35d3083dde924385024ed6f598ac616",
+      "dimensions": {
+        "width": 900,
+        "height": 1200
+      },
+      "transparent": false,
+      "source": "Original AI-generated Elan Noir artwork, optimized to WebP",
+      "prompt": "Premium fashion styling moodboard flat lay photographed on a pure clean white background, isolated separate garments and accessories arranged with generous whitespace in a neat three-column editorial composition. Five wedding guest outfits for women: a pale sage midi dress, an ivory cream tailored trouser set, a soft powder blue blouse with taupe skirt, a pale blush flowing midi dress, and a muted beige linen suit; include only a few elegant neutral sandals and a small cream handbag. Realistic natural fabrics, tasteful modest and feminine styling, soft studio lighting, no people, no mannequins, no text, no logos, no decorative objects, no grid lines. Vertical 3:4 composition, complete full garments inside canvas, refined cutout-style fashion photography."
+    },
+    {
+      "path": "public/video/elan-memories.webm",
+      "format": "webm",
+      "bytes": 407988,
+      "sha256": "291f681e3029d2f80fe336f72bf895811a7faf0e6d170c5862257ba08218188f",
+      "source": "Original finite six-second motion sequence derived from the generated couple photographs"
+    }
+  ]
+}

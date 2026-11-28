@@ -1,0 +1,425 @@
+{
+  "templateId": "melayu",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/crest-main.webp",
+      "original": "assets/source/ChatGPT Image Nov 9, 2026, 11_44_01 AM-2.png",
+      "format": "webp",
+      "width": 2172,
+      "height": 724,
+      "alpha": true,
+      "bytes": 1253356,
+      "sha256": "0579045db7fd8908d18deea1de58cb4df10315345b883bc23bb59a577b92c085",
+      "originalSha256": "215b62324774dd9deeea2c950491090a70fbbff701e5259a3f1450ef9c9513d0",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/pucuk-rebung.webp",
+      "original": "assets/source/ChatGPT Image Nov 9, 2026, 11_44_02 AM-3.png",
+      "format": "webp",
+      "width": 2172,
+      "height": 724,
+      "alpha": true,
+      "bytes": 1114670,
+      "sha256": "ca4dd85de787c6676e4a420ec7a1e27d24db87685a94f8c5f1aed0416b9cf019",
+      "originalSha256": "bb3df626c114a16e6b8e213f7691ff17e79b03ad8bd4a028a2316f911888670a",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/songket-corners.webp",
+      "original": "assets/source/ChatGPT Image Nov 9, 2026, 11_44_03 AM-4.png",
+      "format": "webp",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 1226742,
+      "sha256": "8b9397af754f0a87092d28c0d1216c85779c7a5a3c38adb78d35af7624527707",
+      "originalSha256": "9b5c52c3e53bc9f77703573e3d84a2132e5fef1208c07d60d2ac082e36fa70e6",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/songket-sides.webp",
+      "original": "assets/source/ChatGPT Image Nov 9, 2026, 11_44_04 AM-5.png",
+      "format": "webp",
+      "width": 1086,
+      "height": 1448,
+      "alpha": true,
+      "bytes": 942750,
+      "sha256": "ba7f65470ee872989b111b0b17d92235cd2f730030eb213f8af99c44e207c2b6",
+      "originalSha256": "81b29a08842a23247bed40ea815572f835597b240657bdee340e93938f1c4128",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/hibiscus-bouquet.webp",
+      "original": "assets/source/ChatGPT Image Nov 9, 2026, 12_01_55 PM-1.png",
+      "format": "webp",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 1646942,
+      "sha256": "baaf3b4d75ecf129bc7229937903fb47eb6aa8e128783d6f89d650924e9107d3",
+      "originalSha256": "c7398956ada6d23747bb41ea7f2c9e32cf2978443e268829e2b6e301332532f9",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/hibiscus-spray.webp",
+      "original": "assets/source/ChatGPT Image Nov 9, 2026, 12_01_56 PM-2.png",
+      "format": "webp",
+      "width": 1086,
+      "height": 1448,
+      "alpha": true,
+      "bytes": 1235210,
+      "sha256": "0ed295e0ca0f74276d4e5baf7cf8d11d78f525b8b8640e32756f697149c9e41a",
+      "originalSha256": "014276a1e90c814eaf7bd06b98430493f5bc48693e2bf7f2e75459eabf500f70",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/hibiscus-canopy.webp",
+      "original": "assets/source/ChatGPT Image Nov 9, 2026, 12_01_57 PM-3.png",
+      "format": "webp",
+      "width": 2172,
+      "height": 724,
+      "alpha": true,
+      "bytes": 1562754,
+      "sha256": "7f94c8ed1b0a0a1fa98ff6a73e3f10a69bf19631d1b6cb65da7d01557bfe0313",
+      "originalSha256": "62efc8c5f2112515a3baeff8264866c04b2dd9d065ef3439d00b6433ebb2cf00",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/melayu-frame.webp",
+      "original": "assets/source/Ornate Floral Wedding Door.png",
+      "format": "webp",
+      "width": 1086,
+      "height": 1448,
+      "alpha": true,
+      "bytes": 2461352,
+      "sha256": "c15a417d4293c0f51300e891de14416f4cfad453196a0bf3265f93f79ffb9db4",
+      "originalSha256": "ddbee699b8903d945da023d25d36acd308b172381386f0d02cb4eacb3ad00800",
+      "source": "User supplied original; lossless WebP delivery variant",
+      "licenseStatus": "user-provided"
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "bytes": 58364,
+      "sha256": "dbef3af8bfacdef4ea1b99518da1adfb8c3838b60db60b38324528a28fb65011",
+      "source": "Existing approved illustrative Rimba render from Roseraie; unchanged",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "bytes": 62282,
+      "sha256": "979430d0f07c3cc076d3122745180f2b1d33899fc5b2579d71f3cd4c40f0fb8c",
+      "source": "Existing approved illustrative Rimba render from Roseraie; unchanged",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "bytes": 230516,
+      "sha256": "4adeeecb8dd4a74e97e0cb0a18bf76f59cab5753b04cb14655823e4b056f899a",
+      "source": "Existing approved illustrative Rimba render from Roseraie; unchanged",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/demo-walk.webp",
+      "bytes": 278734,
+      "sha256": "ca56a93dd5858edf013ba9815a4bdd8389506df6734d78a8e85eba01b0c1575e",
+      "source": "Existing approved illustrative Rimba render from Roseraie; unchanged",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/melayu-gallery-rings-v5.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 900,
+      "alpha": false,
+      "bytes": 125296,
+      "sha256": "5627ac7569434680bc8d9202dc4064cf37481f088fee3206a0f540358fa8d9e6",
+      "source": "Existing generated illustrative wedding image from Olive Vow, unchanged local copy for a self-contained Melayu master",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/melayu-gallery-garden-v5.webp",
+      "format": "webp",
+      "width": 960,
+      "height": 1200,
+      "alpha": false,
+      "bytes": 325162,
+      "sha256": "367ccbf7f1cb9df4549479651b9879c4c80c9f0a348c97f23933f5b9d6e8cb22",
+      "source": "Existing generated illustrative wedding image from Olive Vow, unchanged local copy for a self-contained Melayu master",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/melayu-jasmine-petal-v4.webp",
+      "original": "assets/source/melayu-jasmine-petal-v4.png",
+      "format": "webp",
+      "width": 256,
+      "height": 171,
+      "alpha": true,
+      "bytes": 6380,
+      "sha256": "62c7b9c7e4c5168cbc52efbecd6b3261b4f3c43ae7a2088d3731414421f969c8",
+      "originalSha256": "103fbc7b98f95307e3438d8b75a8976d58820f314f858193c106be2ceaeb6ac8",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: one small reusable falling jasmine petal for a lush Malay garden wedding invitation animation, TRUE transparent background with alpha. A SINGLE isolated ivory-white jasmine flower petal, gently cupped and slightly curled in a graceful falling pose. Fine-art botanical macro photography, soft natural side light, fine petal texture, warm cream shading and a subtly champagne-beige folded edge so its form is readable against ivory and emerald backgrounds. Natural organic oval petal, delicate thin translucent material, realistic tiny asymmetry. Entire petal centered and filling around 75 percent of canvas, generous transparent border, no cast shadow outside its silhouette, no atmospheric haze. ONE petal only, not a whole flower, not many petals, not a bouquet. No leaf, no stem, no background, no checkerboard baked in, no text, no logo, no glitter, no gold metal, no hard black outline, no cartoon, no plastic gloss. Intended to be downscaled to 18-30px and softly rotate while falling."
+      }
+    },
+    {
+      "path": "public/images/melayu-garden-v3.webp",
+      "original": "assets/source/melayu-garden-v3.png",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "alpha": false,
+      "bytes": 351540,
+      "sha256": "5fb4f1869fbff64e1e6db89904850b0f14210e3ee6d42eba6d6e3b0c5d9c7ad3",
+      "originalSha256": "4467ae36a1d8a76fa94e1f6b299b126b7549d1419b6c5a1bac634714b085438d",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: portrait 2:3 FULL SCENE background photograph for a Malay garden wedding invitation website. A lush real tropical Malay wedding garden with abundant ivory jasmine, cream hibiscus and white orchids, layered deep emerald leaves, ferns, soft frangipani foliage. A small traditional Malay timber wedding pavilion / pelamin, delicate carved wooden details and a narrow emerald songket textile, is glimpsed in the distant upper background; it is part of the garden, NOT a border around the image. Natural floral beds grow from the ground at the lower sides; trailing jasmine hangs organically from a real branch in the upper left. Warm filtered daylight, fine-art wedding editorial photography, atmospheric natural depth, realistic flowers, cohesive soft ivory / forest emerald / muted gold palette, gently defocused distant garden. Composition: generous richly planted outer sides, center is a pale sunlit stone garden path and softly lit warm ivory distance that can hold live dark HTML type. The central 55% stays low contrast, no foreground flowers over the center. Beautiful immersive garden, not a blank paper sheet with stickers. No people, no text, no logo, no writing, no UI, no huge gold frames, no columns forming a rectangle, no metallic scrollwork, no watercolor paper, no obvious vignette, no CGI look."
+      }
+    },
+    {
+      "path": "public/images/melayu-flowerbed-v3.webp",
+      "original": "assets/source/melayu-flowerbed-v3.png",
+      "format": "webp",
+      "width": 1400,
+      "height": 933,
+      "alpha": true,
+      "bytes": 345510,
+      "sha256": "fa7bbeba3006b2de327d9d862b0ce93989bcf7480da12b273be7492f4d453dfb",
+      "originalSha256": "74c4a373d5dd5d3889c46aab7a42591217d457ee7fd3384ee668901c88c151bf",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: a single isolated botanical foreground layer for a richly decorated Malay garden wedding website, wide landscape canvas 3:2, TRUE transparent alpha background. A naturally growing low flower bed, not a bouquet and not a branch sticker. Abundant ivory jasmine, white orchids and softly cream hibiscus nestled among deep forest-emerald tropical leaves, tiny ferns, a few frangipani flowers. The plants have a believable growing direction: dense foliage and stems originate along the lower left edge, flower heads arc upwards at the left and taper gently toward the right, so the whole layer sits naturally on the ground of a garden. Fine-art editorial botanical photographic realism with very soft diffused natural daylight, detailed soft petals, no harsh cast shadow and no artificial glow or blur around the silhouette. All background pixels truly transparent, with clean fine leaf edges. Composition fits completely inside image, no cut-off flowers. A low, generous garden bed, irregular and organic, not a symmetrical crest or rectangular frame. No soil slab, pot, floating stems, tied bouquet, ribbons, text, numbers, logo, gold metal, decorative border or paper background."
+      }
+    },
+    {
+      "path": "public/images/melayu-canopy-v3.webp",
+      "original": "assets/source/melayu-canopy-v3.png",
+      "format": "webp",
+      "width": 1400,
+      "height": 933,
+      "alpha": true,
+      "bytes": 330442,
+      "sha256": "73b97f8f95c5aef83c4ee7f18f83bab516db94299a7f17b0b10d49c5963fb256",
+      "originalSha256": "dcb368a15ab68ee37113b0ad394272b3e1a72c73d7976fc7ca740fe5eff11bd9",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: a hanging garden canopy layer for a Malay wedding invitation website, landscape canvas, TRUE transparent background. A loose naturally draping bower of tropical foliage, ivory jasmine and white orchids hanging down from an organic slender branch along the TOP LEFT corner. Lush emerald leaves, small ferns and delicate jasmine strands; a few fuller ivory hibiscus blossoms near the upper-left corner. Plants are dense at top-left and become lighter toward the right and the bottom, leaving the central and lower-right parts transparent. Fine-art botanical editorial photographic realism, soft warm daylight, subtle natural depth, beautiful detailed petals and leaves without harsh shadows. Believable garden growth and gravity, hanging plants rather than a floating diagonal bouquet. The full isolated composition remains inside the canvas, real alpha gaps between leaves, no opaque haze, no checkerboard baked in. No pot, no full arch, no rectangular frame, no thick gold ornaments, no huge roses, no paper background, no title, no logo, no UI."
+      }
+    },
+    {
+      "path": "public/images/melayu-pelamin-v2.webp",
+      "original": "assets/source/melayu-pelamin-v2.png",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "alpha": false,
+      "bytes": 203884,
+      "sha256": "b286022e32c47227b461a5be9eb5899a9f0d077d86324a06916d492b63248c5f",
+      "originalSha256": "4fd43c20d2973533d6fb83984b793da9967a86cd0283fdfbaed47600da3c6e62",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: production background illustration for an elegant Malay wedding invitation website, portrait 2:3 canvas. Create an airy painterly watercolor Malay pelamin wedding garden in warm ivory parchment, subdued forest emerald, soft antique gold. In the far background, an understated traditional carved timber pelamin canopy with delicately scalloped upper beam and very slender songket-wrapped columns at the extreme left and right; tiny woven pucuk rebung accents, sparse white jasmine and pale cream hibiscus with graceful tropical leaves. A little emerald fabric draping at the outer edges only. Hand-painted editorial watercolor, translucent botanical pigment, fine paper grain, authentic craft feeling, organic irregularity, quiet warm afternoon light. Composition crucial: the central 65 percent of the width and central 75 percent of the height must be very pale ivory almost empty and completely uncluttered for live HTML names and dates. Decoration mostly at top corners and bottom outer corners. Bottom plants fade naturally into ivory paper, no hard scene edge. No people, no text, no lettering, no logo, no UI, no rendered invitation mockup. Avoid massive gold frames, 3D plastic gilding, heavy baroque ornaments, mosque domes, arches made of thick gold, symmetrical dense bouquets, generic roses, hard rectangular borders, high-contrast center, glossy gradients. The image must work as an atmospheric watercolor background rather than a frame that has to be stretched."
+      }
+    },
+    {
+      "path": "public/images/melayu-botanicals-v2.webp",
+      "original": "assets/source/melayu-botanicals-v2.png",
+      "format": "webp",
+      "width": 1400,
+      "height": 933,
+      "alpha": true,
+      "bytes": 323318,
+      "sha256": "195adcc22b7e3eba2149c017575b1ffbe11257dc693a0ff071bb9a9744e71fe5",
+      "originalSha256": "1709cd0d175b7d0b8d29ebd074aea961ad986bdbaeddc85fcebb553e1759827c",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: a single transparent-background botanical cutout for an editorial Malay wedding invitation website. Create one asymmetrical, loose, elegantly flowing botanical spray, not a bouquet tied in a ball. Hand-painted fine watercolor on real transparent background. A branch of soft ivory hibiscus and tiny white jasmine flowers, a few creamy buds, fine arching green stems, long muted emerald and sage tropical leaves, one subtle dried palm frond. Branch flows from lower LEFT to upper RIGHT like a graceful diagonal S, widest near the lower-left and very airy towards the upper-right. Natural delicate variation, restrained antique ochre in stems, softly translucent edges, lots of open gaps between leaves so live text can breathe. Realistic botanical proportions, refined Malay garden wedding stationery palette. Entire composition fits within canvas with generous transparent padding. No background paper, no border, no frame, no text, no lettering, no logo, no ribbons, no gold metal swirls, no plastic 3D rendering, no roses, no repeated symmetrical shapes. Only one botanical spray as a clean reusable asset with actual alpha."
+      }
+    },
+    {
+      "path": "public/images/melayu-songket-v2.webp",
+      "original": "assets/source/melayu-songket-v2.png",
+      "format": "webp",
+      "width": 1400,
+      "height": 467,
+      "alpha": true,
+      "bytes": 119782,
+      "sha256": "b7441d3eddb38513cd226c2cd1facd1945298db7aecc929d42b13e520f7cd5b7",
+      "originalSha256": "00b8fbea38f135832d14c5e203298570c62db80785b616d04288dade675ad9df",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: a single thin horizontal decorative textile trim, landscape 3:1 canvas, actual transparent background, for an elegant Malay wedding invitation. Illustrate a handcrafted Malay songket ribbon with very fine antique gold threads and muted forest-emerald weaving. A rhythmic row of seven small pucuk rebung triangular woven motifs, finely embroidered diamond and tiny flower thread details. The ribbon must be delicate and flat like woven silk embroidery, not metallic jewelry. Composition: one continuous horizontal trim, width about 85% of canvas, trim height only 20% of canvas, centered, airy transparent padding above and below, complete uncut ends. Hand-painted watercolor with visible textile-thread precision and subtly irregular human craft. Soft old-gold and subdued emerald, no bright yellow. No full frame, no vertical pillars, no massive crest, no large flowers, no background, no text, no lettering, no logo, no glossy 3D gold, no thick shadows. This is a quiet divider to complement ivory paper, not a dominant ornament."
+      }
+    },
+    {
+      "path": "public/images/melayu-gallery-frame-v5.webp",
+      "original": "assets/source/melayu-gallery-frame-v5.png",
+      "format": "webp",
+      "width": 1000,
+      "height": 1000,
+      "alpha": true,
+      "bytes": 164926,
+      "sha256": "5ab1e4c148a9adecd70bda8d7fba6594276501a39b26b9784f09536b3c2f73fe",
+      "originalSha256": "31f91b017066085900e34219efb16e0f35be536ddc17026a52952101309f13aa",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: transparent ornamental border texture for the photo gallery of an elegant Malay wedding invitation. Square 1:1. Create ONE delicately embroidered Malay songket photo frame, straight-on view, slim and refined. Fine antique-gold thread, forest emerald textile, graceful tiny pucuk rebung triangular corner details and a few minute ivory jasmine buds, botanical arabesque embroidered threads. All four corners slightly embellished, the connecting straight edges extremely narrow. Keep the central 76 percent of the canvas completely genuinely TRANSPARENT and empty for a real photo, with no background tint. True transparent alpha outside the frame as well. The entire frame stays inside the square with complete uncut corners. Flat luxurious woven silk embroidery with realistic gold thread glints, very fine handcraft, restrained soft gold, emerald and warm ivory matching a lush photoreal Malay garden invitation. Balanced, airy, sophisticated. No large flowers, no bouquets covering the photo, no giant crest, no baroque scrollwork, no bevelled metal, no cast shadow, no text or numbers, no logo, no watermark, no phone mockup. Production ready square decorative frame asset, desired 1200x1200."
+      }
+    },
+    {
+      "path": "public/images/melayu-gallery-garland-v5.webp",
+      "original": "assets/source/melayu-gallery-garland-v5.png",
+      "format": "webp",
+      "width": 1400,
+      "height": 467,
+      "alpha": true,
+      "bytes": 186180,
+      "sha256": "309b74a8f6ad3125d4765b0fa1cdc32d35b7de878f04439f2d5d9001af2fcf37",
+      "originalSha256": "880807243899b59098041cb12ca95c19a949412f1fa652a0ca8d11afe644f529",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: stylized-concept. Asset type: transparent horizontal decorative garland for the heading of a Malay wedding photo gallery. Wide 3:1 canvas. One natural low flowing garland of delicate white jasmine, a few cream hibiscus blossoms and fine white orchids, soft deep emerald leaves, delicate golden botanical stems. A very slender muted emerald songket ribbon with tiny embroidered antique-gold pucuk rebung triangles threads naturally behind the flowers. Photoreal botanical editorial invitation artistry, softly lit realistic petals and detailed matte leaf texture, refined and airy, consistent with warm ivory, forest emerald and antique gold. Symmetrical overall balance with organic botanical variation, complete uncut ends, most density at both outer ends with an elegant light arching connection at centre. Actual transparent background with clean gaps between leaves; no white or ivory sheet, no dark ground. Small decorative heading flourish, not a full arch or whole scene. No people, no typography, no numerals, no logo, no watermark, no phone, no mockup, no thick gold metal frame. Desired 1500x500."
+      }
+    },
+    {
+      "path": "public/images/melayu-gallery-bouquet-v5.webp",
+      "original": "assets/source/melayu-gallery-bouquet-v5.png",
+      "format": "webp",
+      "width": 1100,
+      "height": 825,
+      "alpha": false,
+      "bytes": 212262,
+      "sha256": "26f7fdb82bc746402c1101cb581a87ea50041a29bd2afde614ce00b39cffb5a2",
+      "originalSha256": "9574a884fbada96f66ecc22f6472689f88e09ba813c9fe9ea24ca91ec03f5efe",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: photorealistic-natural. Asset type: illustrative gallery photo for an elegant Malay garden wedding invitation, landscape 4:3. Fine art editorial close-up still life of a lush bridal bouquet of ivory jasmine, white orchids and cream hibiscus with fresh soft dark emerald leaves resting on a folded deep emerald Malay songket textile with tiny antique gold pucuk rebung woven motifs. A narrow silk ivory ribbon lies naturally to one side. Soft diffuse garden daylight, lush softly defocused tropical foliage behind, realistic flower texture, sophisticated warm ivory/emerald/antique-gold palette, generous atmospheric depth, natural refined photography, no artificial glow. No people, faces, hands, writing, labels, logos, watermark or UI. An original plausible wedding detail photograph, not a stock-image collage or illustration. Full bleed image edge to edge."
+      }
+    },
+    {
+      "path": "public/images/melayu-gallery-pelamin-v5.webp",
+      "original": "assets/source/melayu-gallery-pelamin-v5.png",
+      "format": "webp",
+      "width": 1086,
+      "height": 1448,
+      "alpha": false,
+      "bytes": 428998,
+      "sha256": "969a78b031b2bcd861bc008761ffaae907d7bb8171f79cb2f00f97fb7f1d1ace",
+      "originalSha256": "219e484f5bb1d4d06f585d01171df0ae2296918266b34a9d6407a5b32e8dc130",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Use case: photorealistic-natural. Asset type: illustrative wedding gallery photograph for a Malay garden invitation, portrait 3:4. A beautiful intimate Malay garden pelamin wedding setting with restrained carved timber backdrop, a narrow forest emerald songket runner with fine antique-gold threads, abundant natural ivory jasmine and white orchids at the sides, small cream hibiscus blossoms, ferns, a softly curving pale stone garden path in front. Warm filtered tropical daylight, lush emerald foliage creates realistic depth and bokeh, fine art editorial wedding photography, harmonious ivory/emerald/gold, dignified welcoming atmosphere. No people, faces, words, letters, numbers, logos, watermark, UI, phones, giant metallic arches or mosque domes. Original illustration photo of a setting, no claim to depict a real booked venue. Full bleed image edge to edge."
+      }
+    },
+    {
+      "path": "public/images/melayu-jasmine-corner-v6.webp",
+      "original": "assets/source/melayu-jasmine-corner-v6.png",
+      "format": "webp",
+      "width": 800,
+      "height": 800,
+      "alpha": true,
+      "bytes": 153068,
+      "sha256": "8adca2a1800f4fc3fbe962263318e9f0d6f06ba04981d65ef0dfcd4b74175dc8",
+      "originalSha256": "502c5a18692b5ae6f4b3a7ea7611a1c59f980e7aaac26c2fe2f2a54ce0791fcb",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Create a single production-quality botanical CUTOUT asset for a refined Indonesian Malay wedding invitation website, art direction Taman Melayu. Photorealistic botanical still life, soft warm morning light, natural graceful spray of ivory white jasmine blossoms and buds, one small white hibiscus with delicate cream stamens, glossy deep emerald heart-shaped betel leaves, a few fine ferns. Restrained honey gold highlights, real organic stems. Arrange one asymmetrical low L-shaped cluster, flourishing from lower left toward upper right, ample empty transparent negative space to the right and above. This will sit beside a wedding portrait, never enclose the portrait, no frame or rectangle. Every petal and fine stem cleanly isolated on a genuinely transparent alpha background, no shadow rectangle, no floor, no backdrop. Elegant lifelike garden photography, not watercolor, not illustration, no lettering, no logo, no people. Render as a high-resolution square PNG; the plant occupies the lower-left two-thirds of the square, with all stems and petals inside canvas, useful as a decorative portrait corner on a cream and forest-green interface."
+      }
+    },
+    {
+      "path": "public/images/melayu-tepak-sirih-v6.webp",
+      "original": "assets/source/melayu-tepak-sirih-v6.png",
+      "format": "webp",
+      "width": 800,
+      "height": 410,
+      "alpha": true,
+      "bytes": 80638,
+      "sha256": "70ce12b95f2283d81df0b75c6a85dbf9db52f9527ff3c29955ac4bc742da9640",
+      "originalSha256": "07b317ffe89a76df024fd107aab5025f1b62851faf122a436a531bc69f96b798",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Render a single elegant Malay wedding tepak sirih still-life cutout for an Indonesian Taman Melayu digital wedding invitation. A low antique warm-brass ceremonial betel-leaf tray/box, delicately engraved with restrained vegetal scrollwork, natural glossy emerald sirih leaves folded and arranged in the tray, small white jasmine flowers and a few cream buds resting beside it. Modest handcraft detail, heirloom brass patina, authentic natural materials, softly lit realistic garden photography. Horizontal low composition, isolated on GENUINELY TRANSPARENT alpha background, all objects fully inside frame, no opaque scenery, no white paper background, no human, no text, no calligraphy, no logo. Keep the silhouette graceful and open, not a massive ornate palace or crown. Warm ivory-white flowers and muted antique gold balanced with forest green. Suitable as a small illustrative accent between sections, high-resolution landscape PNG."
+      }
+    },
+    {
+      "path": "public/images/melayu-pelamin-panorama-v6.webp",
+      "original": "assets/source/melayu-pelamin-panorama-v6.png",
+      "format": "webp",
+      "width": 1100,
+      "height": 619,
+      "alpha": false,
+      "bytes": 246332,
+      "sha256": "615d2805be10faf352985f4d8a98a3cf73202a6e0bb59738ce179cdcb6bd9a1d",
+      "originalSha256": "2e29522ba7fe23bb793c32acb6e0631d1c71a05f3452aca75f5e3226ca08335e",
+      "source": "OpenAI built-in image_gen; original PNG preserved, WebP delivery variant",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Create a photorealistic landscape scene to illustrate a refined Malay wedding celebration garden, matching a cream, antique gold and emerald Taman Melayu wedding invitation. A low traditional Malay timber garden pavilion with delicately carved warm wood, an elegant intimate pelamin dais for two with ivory sheer fabric, a draped deep emerald songket textile with restrained small gold triangular pucuk rebung embroidery, lush natural ferns, fragrant white jasmine garlands, white orchids and a little white hibiscus around the edges. Brass floral vessels, filtered morning sunlight, believable organic planting, tactile wood and woven textiles. Composition: wide horizontal landscape, pavilion and seating occupy center-right, garden path and softly lit planting left, calm breathing space upper-left. Nothing resembling a grand European castle, no domes, no cartoon, no people, no signs or words, no logos, no excessive symmetrical golden frame. Looks like a real beautiful tropical garden wedding, editorial architectural photography with natural colors and gentle depth, no harsh HDR. This is an illustrative decorative scene, not the customer's actual venue. High-resolution landscape image."
+      }
+    },
+    {
+      "path": "public/images/melayu-leaf-v4.webp",
+      "format": "webp",
+      "width": 128,
+      "height": 85,
+      "alpha": true,
+      "bytes": 2066,
+      "sha256": "cf5489c000a2f93bf217affcf975eefdfdbfbff2d0646d06e89e6f57c5444a3e",
+      "source": "Existing approved leaf-sage.webp from Roseraie; unchanged local copy for self-contained Melayu deployment",
+      "licenseStatus": "generated"
+    }
+  ],
+  "referenceSheet": "assets/source/Elegant Malay Green-Gold Invitation Elements.png",
+  "visualRevision": 6
+}

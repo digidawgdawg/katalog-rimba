@@ -1,0 +1,7 @@
+import type {ReactNode} from 'react';
+import {asset} from '../lib/presentation.mjs';
+export function Botanical({position='top'}:{position?:'top'|'bottom'}){return <img className={'bj-botanical bj-botanical-'+position} src={asset(position==='top'?'bleuet-canopy-v1':'bleuet-swag-v1')} width={position==='top'?1200:1100} height={position==='top'?900:600} alt="" aria-hidden="true" loading="lazy" decoding="async"/>;}
+export function FloralDivider(){return <img className="bj-floral-divider" src={asset('bleuet-swag-v1')} width="1100" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>;}
+export function Heading({children,kicker}:{children:ReactNode;kicker?:string}){return <header className="bj-heading" data-bj-reveal="type">{kicker&&<p className="bj-kicker">{kicker}</p>}<h2>{children}</h2><span className="bj-rule" aria-hidden="true"><i/></span></header>;}
+export function ColorSwatch({color}:{color:string}){return <span className="bj-color-swatch" style={{background:color}} aria-hidden="true"/>;}
+export function GuestIcon({kind}:{kind:'transport'|'accommodation'|'note'}){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" aria-hidden="true"><path d={kind==='transport'?'M3 15v-5l3-6h12l3 6v5ZM3 10h18M5 15v4m14-4v4M6 12h2m8 0h2':kind==='accommodation'?'M2 20V5m0 10h20v5m-20-9h20v4M5 8h5v3m3-3h7v3':'M4 3h16v18H4Zm4 5h8M8 12h8m-8 4h5'}/></svg>;}

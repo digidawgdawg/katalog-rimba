@@ -1,0 +1,283 @@
+{
+  "templateId": "fleur-de-givre",
+  "version": "1.0.0",
+  "category": "Floral",
+  "referenceImage": "floral 3.jpg",
+  "assets": [
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpg",
+      "bytes": 131403,
+      "sha256": "a08915c80e9e084e736d4e62885fcf7b1e70cbd55c32c6e7175daa4780873773",
+      "dimensions": {
+        "width": 780,
+        "height": 976
+      },
+      "transparent": false,
+      "source": "Browser capture of the actual Fleur de Givre cover"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpg",
+      "bytes": 101586,
+      "sha256": "63f12163694b4d5dc830578476e8cb7e56fb9603a8a86e8833b3c544a377972f",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of the actual Fleur de Givre cover"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "source": "Existing original Rimba monogram"
+    },
+    {
+      "path": "public/opening.css",
+      "format": "css",
+      "bytes": 4298,
+      "sha256": "2e0f3619a39158e70a8830f36876030846b1d7f8ee5e088e096e6195af919c0a",
+      "source": "Authored scoped native cover; fuller original orchid canopy and garden, finite 4.6s flower arrival, editable identity and Reduced Motion"
+    },
+    {
+      "path": "public/audio/givre-piano.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba illustrative piano composition"
+    },
+    {
+      "path": "public/images/givre-bouquet.webp",
+      "format": "webp",
+      "bytes": 324580,
+      "sha256": "62604771bd5041e98bcfcc003940c241ffca249cbeafaad7abb34450394e03ab",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": true,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "Transparent-background cutout watercolor botanical wedding illustration, wide asymmetrical arrangement of delicate ivory white phalaenopsis orchids, frosted blue-grey pine needles, small natural warm brown pinecones, dusty dark blue juniper berries and fine bare twigs. Winter floral stationery in pale ice-blue and soft slate, naturalistic fine watercolor pigment, graceful wispy needle details, premium delicate hand painted illustration, no text, no border, no shadow, genuine alpha transparent surrounding branches. Arrangement extends lower-left to upper-right with flowers near right middle, designed as an ornamental corner for an elegant wedding invitation, keep all tips inside canvas."
+    },
+    {
+      "path": "public/images/givre-curve.svg",
+      "format": "svg",
+      "bytes": 191,
+      "sha256": "7babafc0aae7bd067b02e07d4711d088b0e94caffa534029ddd9740ad1588950",
+      "dimensions": {
+        "width": 200,
+        "height": 100
+      },
+      "transparent": true,
+      "source": "Authored curved itinerary connector"
+    },
+    {
+      "path": "public/images/givre-hands.webp",
+      "format": "webp",
+      "bytes": 95820,
+      "sha256": "2293bfc1195531a9a6c7f2a797df52a80ac15e9d6a0d9a042982875663e082c4",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "A photorealistic intimate close-up wedding photograph from the same fictional couple in the reference: naturally clasped hands resting gently together, ivory satin long sleeve on her wrist and slate blue suit sleeve on his, simple plain wedding rings. Out-of-focus delicate ivory orchids, silvery evergreen foliage and fine icy-blue linen in the background. Soft misty morning window light, realistic warm tan skin texture, anatomically correct hands and fingers, elegant fine art photography, landscape 3:2 framing. No text or logos. Reference gives wardrobe and color consistency; no faces should appear in this detail photograph."
+    },
+    {
+      "path": "public/images/givre-portrait.webp",
+      "format": "webp",
+      "bytes": 131042,
+      "sha256": "19d81a4d23b8cd153394d5eefd4a9215f404a37837216cbfb67ef02fea683ccf",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "Photorealistic editorial pre-wedding portrait of a fictional Indonesian couple in their late twenties in a serene highland pine garden on a cool misty morning. Bride has natural warm tan skin, gentle oval face, dark eyes and black hair in a soft elegant low bun, wears a refined long-sleeved ivory satin wedding dress with a small delicate veil. Groom has warm tan skin, short neat black hair, clean shaven, wears a slate blue suit with white shirt. They look at each other with soft happy smiles, her hand on his arm, waist-up portrait with hands naturally visible. Ivory orchids and silvery pine wedding flowers nearby, soft flattering daylight, analog fine art wedding photography, muted pale ice blue atmosphere, realistic skin and anatomy, no text, no logos, portrait 2:3 orientation."
+    },
+    {
+      "path": "public/images/givre-posy.webp",
+      "format": "webp",
+      "bytes": 565482,
+      "sha256": "b71e77c6b24ef744aeace725a9dd082204b7d696ed0c666a65b4d7b59550f0f9",
+      "dimensions": {
+        "width": 1200,
+        "height": 1097
+      },
+      "transparent": true,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "Transparent-background small round winter wedding bouquet watercolor illustration: three creamy ivory orchids, two brown pinecones, dusty blue juniper berries, silver eucalyptus, delicate frosted evergreen twigs radiating loosely around the flowers. Airy fine hand painted botanical art, cool muted icy blue foliage, warm ivory petals, realistic elegant watercolor, no text, no container, no ribbons, no background or shadow. Isolated complete bouquet inside the canvas, true transparent alpha."
+    },
+    {
+      "path": "public/images/givre-sprig.webp",
+      "format": "webp",
+      "bytes": 202510,
+      "sha256": "98dbd1593dc64b96a4b22ca23806e0720088f959d3e11bf9887128bd06aa17c1",
+      "dimensions": {
+        "width": 1200,
+        "height": 400
+      },
+      "transparent": true,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "Transparent-background cutout botanical watercolor illustration of a single graceful frosted blue-grey evergreen pine bough with tiny silvery berries, slender curved stem, understated wintry wedding stationery illustration. No flowers, no pinecones, no text, no background, no border, no drop shadow. Soft ice-blue muted slate-green needles, beautifully fine translucent natural watercolor, elongated horizontal branch reaching toward the right, spacious clean transparent alpha canvas."
+    },
+    {
+      "path": "public/images/givre-venue.webp",
+      "format": "webp",
+      "bytes": 302352,
+      "sha256": "7032f351642169f4763b308e8bd59e32f926f4be3b7dca85b3dfaff81889325e",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "Original detailed watercolor architectural illustration of an intimate glass garden pavilion among tall blue-grey pine trees in a misty Indonesian highland garden, dressed for a wedding with ivory orchids, pale blue linen tablecloths, warm candlelight and brown wooden chairs. Refined airy watercolor on light ice-blue white paper, cool grey-blue foliage, warm subtle ivory florals. Wide horizontal composition, premium invitation stationery artwork, no people, no words, no labels or borders. The venue is fictional, do not depict any identifiable real location."
+    },
+    {
+      "path": "public/images/givre-walk.webp",
+      "format": "webp",
+      "bytes": 231248,
+      "sha256": "aa14243c13501ef5b5a2aaa36b8ee5c0eced066d16b4c16658a5aec4490aa48f",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "Create another photorealistic wedding photograph of the SAME fictional Indonesian couple as the reference image. Preserve their faces, hairstyles, ivory satin long sleeve dress, veil and slate blue suit exactly. Full-length candid portrait of them walking hand in hand along a pine garden path, smiling and looking at each other, serene cool misty highland morning. Small ivory orchid and frosted blue-grey foliage bouquet in her other hand. Soft natural light, elegant muted icy blue fine art wedding photography, realistic anatomy, no words or logos. Portrait 2:3 composition with both people fully in frame. Reference is identity and wardrobe guidance only, generate a new pose and scene."
+    },
+    {
+      "path": "public/images/givre-wash.webp",
+      "format": "webp",
+      "bytes": 17786,
+      "sha256": "0b39b07ba80bd966e9b9c431c6aa57bf9991e45792cb1be9726d134c166ae625",
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Original AI-generated Fleur de Givre artwork, optimized to WebP",
+      "prompt": "A flat scan of a very pale icy blue watercolor wash on fine white cotton paper. Dreamy translucent cloud-like pools of powder blue and faint soft white, predominantly luminous off-white (#F5F9FC), low contrast, delicate natural watercolor blooms and paper grain. This is a seamless-looking stationery background for black text, absolutely no flowers, no objects, no snowflakes, no borders, no text, no vignette, no dark blue regions. Portrait orientation, uniformly light enough to read dark text anywhere."
+    },
+    {
+      "path": "public/video/givre-memories.webm",
+      "format": "webm",
+      "bytes": 605280,
+      "sha256": "58063a735c6abfa7799fe476b348b7b16702bfca05a46485fd20e3dae0f8a41d",
+      "source": "Original finite six-second motion sequence derived from the generated couple photographs"
+    },
+    {
+      "path": "public/images/givre-orchid-canopy-v2.webp",
+      "original": "assets/source/givre-orchid-canopy-v2.png",
+      "format": "webp",
+      "bytes": 296368,
+      "sha256": "9005b2d5831996e16fe3a0edbd66721c2692287a8d9cd316320c8e4dd5fc2104",
+      "originalSha256": "676b0b854f02e613d510eda51246406f760686e1b4dcf219a69769b4739d814b",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Production transparent botanical cutout for Fleur de Givre, a premium ice-blue and ivory watercolor wedding invitation. Create a lush airy hanging floral canopy, graceful asymmetrical L composition dense along TOP LEFT and top edge and tapering down the left; the lower right and central space stay genuinely transparent for live wedding names. Many delicate ivory-white phalaenopsis orchids, soft white garden roses, a few tiny pale ice-blue hydrangea clusters, elegant frosted silvery blue-grey pine needles and eucalyptus, sparse deep slate juniper berries, just one small natural pinecone tucked behind blooms. Hand-painted naturalistic fine watercolor botanical illustration, tactile pigment and feathered detail, gentle cool morning palette with warm creamy orchid throats. Fuller flowers than greenery, sophisticated light layered petals, no dense opaque dark mass. Organic stems and gravity, varied bloom sizes, believable graceful growth, not a tied bridal bouquet. Landscape 3:2 canvas, full uncut botanical silhouette with breathing room, TRUE TRANSPARENT ALPHA background and open gaps between branches. No white paper rectangle, no watercolor wash behind cutout, no floor, no vase, no wedding ring frame, no text, monogram, logo, glitter, metallic gold or tropical saturated colors. Complete isolated canopy asset designed to be scaled to 400px on a phone invitation and gently sway from its stem."
+    },
+    {
+      "path": "public/images/givre-orchid-garden-v2.webp",
+      "original": "assets/source/givre-orchid-garden-v2.png",
+      "format": "webp",
+      "bytes": 269182,
+      "sha256": "36856ee729dd875883b6f6e3ee1ca0e0a18d6fb42c867ab2527deab0e6e19398",
+      "originalSha256": "56912aeda9f26c42580aa2c9464ab0a35444e62e86ce4c294cf835ec1f997e58",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Production cutout for a rich winter floral digital wedding invitation called Fleur de Givre, matching ivory white orchids and ice-blue watercolor stationery. A naturally growing low garden arrangement anchored at LOWER RIGHT, flowers arching gently up the right and tapering across the lower edge toward the left, leaving upper left and the centre broadly genuinely transparent for live text. Abundant refined ivory-white phalaenopsis orchids and loose white garden roses, a few delicate pale blue hydrangea heads, soft frost-grey eucalyptus, slender silver-blue pine sprigs, a few subtle deep slate juniper berries and two tiny warm brown pinecones recessed in foliage. Finely painted naturalistic botanical watercolor, realistic petals with delicate pigment granulation and clean elegant fine edges, luminous cream white flowers, restrained blue-grey greens, no harsh cast shadow or artificial glow. Richer and floral, naturally asymmetrical, branching stems and layered depth, airy gaps, not an enclosed frame or dense round bridal bouquet. Wide 3:2 landscape canvas, true clean transparent alpha, every plant inside the image, no opaque scenery or white paper backing. No lettering, numbers, logo, border, phone mockup, vase, people, glitter, metal, saturated tropical flowers or neon colors. This is a low foreground flowerbed layer suitable for an elegant gently animated cover at 360px width."
+    },
+    {
+      "path": "public/images/givre-ivory-posy-v3.webp",
+      "original": "assets/source/givre-ivory-posy-v3.png",
+      "format": "webp",
+      "bytes": 190422,
+      "sha256": "78c8153208f2c34d553ca21d4b42d0af616877652a4342806f7cc3a2ad5ae428",
+      "originalSha256": "5902070d10e2ebb953518d5636f8ccf43e7f48cfa7432e92095c3c3f8f1299d2",
+      "dimensions": {
+        "width": 700,
+        "height": 700
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: isolated transparent watercolor flower posy for Fleur de Givre, a premium ice-blue and ivory wedding invitation. A small lush asymmetrical posy of three creamy ivory phalaenopsis orchid blooms, one soft white garden rose, tiny pale ice-blue hydrangea flowers, a few fine silvery blue eucalyptus sprigs and frosted pine needles. Delicate naturalistic hand-painted watercolor, light tactile paper pigment INSIDE petals, translucent feathered edges and real botanical detail, not a photograph or clipart. Airy layered organic flowers, warm pale orchid throats, very restrained cool blue and ivory palette. Square canvas, complete uncut silhouette with generous transparent padding, posy occupies central 75%, stems loosely curving down left. TRUE TRANSPARENT ALPHA background and transparent gaps between stems. No vase, no ribbon, no opaque paper backing, no ground, no shadow cloud, no frame, no monogram, no lettering, no glitter or metallic gold. A quiet refined companion to existing white orchids, pale blue hydrangea and winter pine stationery. This will be scaled to 170px as a floral accent above a wedding closing and after a dresscode section."
+    },
+    {
+      "path": "public/images/givre-floral-garland-v3.webp",
+      "original": "assets/source/givre-floral-garland-v3.png",
+      "format": "webp",
+      "bytes": 180258,
+      "sha256": "312b668a1f8654144ba7ce2e6a2820adece14003819b65f0737f80931f16e193",
+      "originalSha256": "19e32706ed35ebdf54cfc843c957415d939645d3e4b9d8796f04ded9d53bde43",
+      "dimensions": {
+        "width": 1200,
+        "height": 400
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: horizontal transparent botanical garland for the winter floral wedding invitation Fleur de Givre. Original delicate naturalistic watercolor illustration, ivory-white orchids and small white garden roses mingled with tiny ice-blue hydrangea clusters, slender silver-blue eucalyptus and frosted pine needles. A low gracefully curved crescent garland flowing from a fuller left-hand flower cluster toward a long thin airy trailing right end, as if freshly growing from a garden edge. Pale blue, ivory, silver sage palette, rich visible watercolor petal layering with fine translucent botanical detail. Landscape canvas about 3:1. Garland fills lower central half, top and centre remain genuinely transparent, complete uncut ends with breathing room. No tied bouquet, no vase, no rectangle of paper, no background wash or dark shadow, no full circular wedding arch, no glitter, no lettering, no monogram or logo. TRUE TRANSPARENT ALPHA with open gaps among foliage. Small-scale readable flowers designed as a quiet 300px floral separator below greeting or above the couple portraits. Match fine watercolor ivory phalaenopsis orchids in a premium ice-blue invitation; flower heads should be varied and naturally oriented."
+    },
+    {
+      "path": "public/images/givre-ivory-petal-v3.webp",
+      "original": "assets/source/givre-ivory-petal-v3.png",
+      "format": "webp",
+      "bytes": 4242,
+      "sha256": "6f1efea995f0fd852dd7b23e6f5031648ce27b8cf2a531754b7043337d3e0631",
+      "originalSha256": "530e268c522390b8754c8cff8584b0ac5ebafa40123ffafc7fc9a31d54b008ee",
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: one isolated flower PETAL sprite for a gentle falling-petal animation in an ivory and ice-blue wedding invitation. Exactly ONE detached creamy ivory orchid petal, asymmetrical teardrop shape with a softly curled tip, a delicate fine pale blue-grey vein and subtle ivory watercolor texture. The side edges gently bend toward the viewer, believable thin translucent flower tissue, soft diffuse light rendered as finely painted naturalistic watercolor. Single petal centred on square canvas, occupying about 65 percent of the canvas so the full silhouette is uncut, generous genuinely transparent padding all around. TRUE TRANSPARENT ALPHA background, no other petals, no whole flower, no stem, no leaves, no ground, no cast shadow or background mist, no text or logo, no glitter. Clean readable silhouette that remains elegant at 14-24px on a phone. Natural pale warm ivory with cool pearl-blue shading, not an opaque white square or a flat geometric icon."
+    },
+    {
+      "path": "public/images/givre-blue-petal-v3.webp",
+      "original": "assets/source/givre-blue-petal-v3.png",
+      "format": "webp",
+      "bytes": 4070,
+      "sha256": "1170ed14c8a70417f159510f0c120c493fb286321c150dd739a91dfb2f31415a",
+      "originalSha256": "9dacd22e6a9a447d1c08f1ed27289f6db7d55a85d035bdd4843013dc20b503bc",
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      },
+      "transparent": true,
+      "source": "OpenAI built-in image_gen; original PNG preserved, optimized local WebP delivery",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: one isolated powder-blue hydrangea PETAL sprite for a slow falling-flower animation in Fleur de Givre wedding stationery. Exactly ONE detached small pale ice-blue hydrangea petal, organic softly rounded oval heart-like shape with a slightly curled narrow base, tiny very fine blue veins, natural asymmetry, delicate translucent thin tissue. Fine hand-painted naturalistic watercolor with cool blue-grey and ivory highlights, very subtle three-dimensional fold, restrained soft morning light. Square canvas, single whole petal centered occupying about 65 percent of the image with generous transparent padding and full uncut edges. TRUE TRANSPARENT ALPHA background. No whole hydrangea blossom, no collection of petals, no stem, no green leaf, no backdrop wash or rectangle, no ground or shadow cloud, no writing, no logo or glitter. It must look like an actual painted detached petal when rendered at 12-20px, not a blue circle or snowflake. Complement creamy white orchid petals and silver eucalyptus on ice-blue ivory invitation paper."
+    }
+  ],
+  "visualRevision": 3,
+  "designDirection": {
+    "idea": "Ice-blue watercolor stationery framed by generous ivory orchids and white roses; live names and date remain clear in the centre.",
+    "motion": "Independent visual leaves: 3.2-3.8s type/photos, 4.6s floral arrival, visible-only 16s Warisan flower breeze, 12 restrained real petal sprites at 15-22s, 4.8s continuous SVG itinerary drawing. Ambient motion has an explicit pause control and viewport/bridge guards. Opening handoff, media/dialog/tab pauses and Reduced Motion respected.",
+    "dresscode": "Two-column arched fabric references, full edited labels and all customer colours; invalid colour references retain their label without loading CSS URLs."
+  }
+}

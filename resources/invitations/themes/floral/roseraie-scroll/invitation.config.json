@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "templateId": "roseraie-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Dengan penuh cinta",
+    "text": "Bersama keluarga tercinta, kami mengundang Anda untuk merayakan hari ketika dua kisah menjadi satu."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa",
+    "text": "Kehadiran dan doa Anda melengkapi kebahagiaan kami.",
+    "source": "#DalamTamanCerita"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Putri",
+      "parents": "Putri Bapak & Ibu mempelai wanita",
+      "photo": "/assets/renderers/roseraie-scroll/images/demo-bride.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Pratama",
+      "parents": "Putra Bapak & Ibu mempelai pria",
+      "photo": "/assets/renderers/roseraie-scroll/images/demo-groom.webp",
+      "instagram": ""
+    },
+    "hashtag": "#DalamTamanCerita",
+    "quote": "Di antara hal-hal sederhana, kita menemukan rumah."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "16:30 WIB",
+      "venue": "Taman Cemara",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T16:30:00+07:00",
+      "endISO": "2027-06-20T17:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Rumah Kaca Lestari",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T18:00:00+07:00",
+      "endISO": "2027-06-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/roseraie-scroll/images/demo-couple.webp",
+      "alt": "Pasangan ilustratif dalam taman mawar"
+    },
+    {
+      "src": "/assets/renderers/roseraie-scroll/images/demo-walk.webp",
+      "alt": "Kenangan ilustratif di taman"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/roseraie-scroll/audio/roseraie-reverie.wav",
+    "file": "",
+    "title": "Roseraie Reverie",
+    "artist": "Rimba - komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama berjumpa",
+      "year": "2022",
+      "description": "Percakapan kecil yang tumbuh menjadi tempat paling nyaman untuk pulang.",
+      "image": "/assets/renderers/roseraie-scroll/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kami memilih melanjutkan setiap cerita berikutnya bersama.",
+      "image": "/assets/renderers/roseraie-scroll/images/demo-walk.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Garden celebration",
+    "description": "Pilih busana yang nyaman dalam warna lembut untuk merayakan hari kami.",
+    "colors": [
+      {
+        "hex": "#EBE6D6",
+        "name": "Ivory"
+      },
+      {
+        "hex": "#C4CCB8",
+        "name": "Sage"
+      },
+      {
+        "hex": "#9CA88F",
+        "name": "Eucalyptus"
+      },
+      {
+        "hex": "#9B8C77",
+        "name": "Taupe"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "16:30",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:15",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Resepsi dan jamuan makan"
+      },
+      {
+        "time": "19:00",
+        "title": "Cerita dari keluarga"
+      },
+      {
+        "time": "20:00",
+        "title": "Musik dan perayaan"
+      },
+      {
+        "time": "21:00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "akad",
+      "resepsi",
+      "extras",
+      "lovestory",
+      "gallery",
+      "dresscode",
+      "gift",
+      "video",
+      "rsvp",
+      "guestinfo",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FBF8F1",
+      "surface": "#F1EDE3",
+      "surface2": "#DDDCCF",
+      "text": "#293B38",
+      "textMuted": "#5E6A61",
+      "gold": "#546955",
+      "goldLight": "#B5BCA0",
+      "goldDim": "#C1AE83",
+      "accent": "#546955"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Playfair Display SC"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/roseraie-scroll/video/roseraie-memories.webm",
+  "guestInfo": {
+    "transport": "Contoh: informasi akses kendaraan menuju taman akan diberikan oleh pasangan.",
+    "accommodation": "Contoh: silakan hubungi pasangan untuk pilihan penginapan terdekat.",
+    "note": "Contoh: acara berlangsung di taman. Kami menyarankan alas kaki yang nyaman."
+  },
+  "rsvpDeadline": "2027-06-10",
+  "shareMessage": "Dengan bahagia kami mengundang Anda untuk hadir di hari pernikahan kami."
+}

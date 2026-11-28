@@ -1,0 +1,62 @@
+{
+  "templateId": "warm-narrative",
+  "version": "2.0.0",
+  "generationMode": "Built-in ImageGen",
+  "direction": "Contemporary ivory courtyard, honey teak and fine copper details with restrained blush sakura.",
+  "visualReferences": [
+    "https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsav-alila-villas-uluwatu/weddings",
+    "https://www.kempinski.com/en/the-apurva-kempinski-bali/weddings/venues/ocean-front-apurva-chapel"
+  ],
+  "assets": [
+    {
+      "path": "public/images/refresh/warm-portal-v2.webp",
+      "source": "Original fictional contemporary courtyard artwork generated with ImageGen, optimized to WebP",
+      "prompt": "Original premium contemporary wedding invitation architectural illustration, portrait 2:3. A serene modern Indonesian courtyard gateway made of warm ivory limewashed stone, understated honey teak slats and a very thin brushed copper detail. Refined rectangular open portal with subtly rounded inner corners, elegant soft natural daylight, pale warm cream garden haze beyond. A small pale blush sakura branch appears only at the extreme upper corners; low muted sage foliage at the bottom edges. Architectural watercolor and fine gouache painting with beautiful soft paper texture, clean tasteful luxury rather than ornate fantasy. The central 55% of the image from top quarter to bottom quarter must be luminous almost blank ivory parchment for live invitation text. Keep structure at the far sides and top; no building or strong perspective lines behind the center text. No carved antique temple gates, no pagodas, no heavy dark wood, no florid gold, no people, no words or logos. This is an original fictional courtyard, not an identifiable real hotel.",
+      "format": "webp",
+      "bytes": 117194,
+      "sha256": "7acf21647eec4f402961fbf405304a05565fe0461d4d68c35356bd76d8550305",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/refresh/warm-sakura-v2.webp",
+      "source": "Original transparent botanical artwork generated with ImageGen, optimized to WebP",
+      "prompt": "Transparent-background cutout original fine watercolor botanical illustration for a contemporary warm ivory wedding invitation: airy branch of pale peach-blush sakura flowers, a few ivory buds, very delicate muted olive leaves and warm fine brown stems. Small asymmetrical diagonal spray, elegant natural negative space between blossoms, premium botanical stationery, soft realistic watercolor texture, restrained romantic palette, no pink fog, no white backdrop, no shadow, no text or framing, all tips inside canvas. Genuine transparent alpha background.",
+      "format": "webp",
+      "bytes": 97982,
+      "sha256": "83053c37c2bfe5aac261b86caf6dbbffeedf913fa79c1ffc4ab4594c2091db1a",
+      "dimensions": {
+        "width": 800,
+        "height": 533
+      },
+      "transparent": true
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "source": "Browser capture of the actual refreshed Warm Narrative cover",
+      "format": "jpeg",
+      "bytes": 212716,
+      "sha256": "94f667be44039fcc0a5970cd6ac4ea39eee97da308981fd5616c73a491031e2b",
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "source": "Four-to-five catalog crop of the actual refreshed Warm Narrative cover",
+      "format": "jpeg",
+      "bytes": 66189,
+      "sha256": "833ac1b1ee89af774f28d06e71c50866e424dcfbce1bcf7730a78a3fa8a9fb5c",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false
+    }
+  ]
+}

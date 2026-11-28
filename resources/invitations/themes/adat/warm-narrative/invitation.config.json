@@ -1,0 +1,200 @@
+{
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya.",
+    "source": "QS. Ar-Rum: 21"
+  },
+  "couple": {
+    "groom": {
+      "name": "Aryan",
+      "fullName": "Aryan Budi Santoso",
+      "parents": "Putra Bapak Drs. Hendra Santoso & Ibu Wulandari",
+      "photo": "https://assets-themes.rimba.io/adat/kenangan/warm-narrative/DemoMempelaiPria.webp",
+      "instagram": "@aryan.budi"
+    },
+    "bride": {
+      "name": "Sekar",
+      "fullName": "Sekar Ayu Pradipta",
+      "parents": "Putri Bapak H. Pradipta Utama & Ibu Siti Aminah",
+      "photo": "https://assets-themes.rimba.io/adat/kenangan/warm-narrative/DemoMempelaiWanita.webp",
+      "instagram": "@sekar.ayu"
+    },
+    "hashtag": "#AryanSekarForever",
+    "quote": "Cintaku padamu seperti lembaran kisah — tiap halamannya bercerita tentang kamu."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Selasa",
+      "date": "21 Juli 2026",
+      "time": "08.00 – 10.00 WIB",
+      "venue": "Masjid Agung Al-Ikhlas",
+      "address": "Jl. Pahlawan No. 5, Yogyakarta",
+      "mapsUrl": "https://maps.google.com/?q=-7.7956,110.3695",
+      "embedUrl": "https://maps.google.com/maps?q=-7.7956,110.3695&z=16&output=embed",
+      "startISO": "20260721T010000Z",
+      "endISO": "20260721T030000Z"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Selasa",
+      "date": "21 Juli 2026",
+      "time": "11.00 – 15.00 WIB",
+      "venue": "The Grand Puri Ballroom",
+      "address": "Jl. Malioboro No. 123, Yogyakarta",
+      "mapsUrl": "https://maps.google.com/?q=-7.7929,110.3665",
+      "embedUrl": "https://maps.google.com/maps?q=-7.7929,110.3665&z=16&output=embed",
+      "startISO": "20260721T040000Z",
+      "endISO": "20260721T080000Z"
+    }
+  },
+  "weddingDate": "2026-07-21T08:00:00",
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80",
+      "alt": "Momen bersama"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80",
+      "alt": "Senyum bahagia"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80",
+      "alt": "Kasih sayang"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=600&q=80",
+      "alt": "Perjalanan cinta"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80",
+      "alt": "Kenangan indah"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1520854221256-17451cc35953?auto=format&fit=crop&w=600&q=80",
+      "alt": "Bersama selamanya"
+    }
+  ],
+  "bankAccounts": [
+    {
+      "bank": "BCA",
+      "name": "Aryan Budi Santoso",
+      "number": "1234 5678 9012"
+    },
+    {
+      "bank": "BRI",
+      "name": "Sekar Ayu Pradipta",
+      "number": "0098 7654 3210"
+    }
+  ],
+  "loveStory": [
+    {
+      "chapter": "Pertemuan Pertama",
+      "year": "2021",
+      "description": "Sebuah sore di sebuah kelas seni. Ia duduk dua baris di depanku, dan tiba-tiba dunia terasa lebih berwarna.",
+      "image": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "chapter": "Persahabatan",
+      "year": "2022",
+      "description": "Dari teman biasa menjadi teman hati. Tiap percakapan menambah satu bab baru dalam kisah kita.",
+      "image": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "chapter": "Jatuh Cinta",
+      "year": "2023",
+      "description": "Perasaan itu tak bisa lagi disembunyikan. Seperti tinta yang meresap ke lembaran kertas — dalam dan tak bisa dihapus.",
+      "image": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "chapter": "Lamaran",
+      "year": "2025",
+      "description": "Di bawah sinar senja Prambanan, dengan gemetar dan penuh harap, aku membuka bab terindah dalam kisah kita.",
+      "image": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "dressCode": {
+    "theme": "Warm Earth Tones",
+    "description": "Kami mengundang Anda hadir dengan nuansa hangat dan elegan. Kenakan busana bernuansa tanah, krem, dan emas yang mencerminkan kehangatan hari istimewa ini.",
+    "colors": [
+      {
+        "hex": "#FAF7F2",
+        "name": "Parchment"
+      },
+      {
+        "hex": "#C07830",
+        "name": "Copper Gold"
+      },
+      {
+        "hex": "#D4A056",
+        "name": "Warm Amber"
+      },
+      {
+        "hex": "#6B5E4E",
+        "name": "Warm Brown"
+      },
+      {
+        "hex": "#E8E0D4",
+        "name": "Linen"
+      },
+      {
+        "hex": "#2A2218",
+        "name": "Dark Walnut"
+      }
+    ],
+    "avoid": [
+      "Putih murni",
+      "Hitam pekat",
+      "Merah terang"
+    ]
+  },
+  "theme": {
+    "colors": {
+      "bg": "#FAF7F2",
+      "surface": "#F2EDE4",
+      "surface2": "#E8E0D4",
+      "gold": "#C07830",
+      "goldLight": "#D4A056",
+      "goldDim": "#A0917E",
+      "text": "#2A2218",
+      "textMuted": "#6B5E4E",
+      "textDim": "#A0917E"
+    },
+    "typography": {
+      "displayFont": "Playfair Display",
+      "bodyFont": "Source Serif 4"
+    }
+  },
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "gallery",
+      "rsvp",
+      "gift",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": false,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "rsvp": true,
+      "gift": true,
+      "closing": true
+    }
+  },
+  "greeting": {
+    "heading": "Dalam Rahmat dan Ridha-Nya",
+    "text": "Assalamu'alaikum Wr. Wb.\n\nDengan penuh syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada pernikahan kami."
+  }
+}

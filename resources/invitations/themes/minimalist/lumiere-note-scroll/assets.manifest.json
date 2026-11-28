@@ -1,0 +1,151 @@
+{
+  "templateId": "lumiere-note-scroll",
+  "version": "1.0.0",
+  "category": "Minimalis",
+  "reference": "Minimalist 3.jpg - user-provided visual reference",
+  "generator": "Built-in image_gen",
+  "designDirection": {
+    "composition": "The page is the object",
+    "idea": "An editorial monochrome wedding letter with sculpted photographs, a stacked date and a hand-drawn joined heart.",
+    "motion": "1600ms content, 2000ms photographs, 65ms stagger capped at 260ms. Opening 1100ms; reduced-motion fallback. Decorative loops require Warisan.",
+    "seed": 1237809153
+  },
+  "assets": [
+    {
+      "path": "public/audio/lumiere-nocturne.wav",
+      "source": "Original local procedural audio or photo film",
+      "licenseStatus": "original",
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "bytes": 512044
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "source": "Crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "50c90076e143420c718ebfa3f13f03f4eb72ba01dbdef8d54becf06e7d0d5154",
+      "bytes": 19302,
+      "dimensions": {
+        "width": 540,
+        "height": 950
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Create a fine-art BLACK AND WHITE wedding editorial photograph, entirely fictional adult Indonesian bride and groom in their late twenties, standing together inside a grand minimal stone gallery beside a tall arched window. Bride wearing a simple long-sleeve ivory silk wedding gown with a very long soft veil, groom in a black tailored tuxedo. Bride on the RIGHT and groom on the LEFT, full heads visible, faces naturally turned toward each other with gentle smiles, both framed from knees upward. Dramatic soft window light, rich blacks, luminous dress, delicate film grain. Understated modern fashion wedding, no flowers, no lettering, no border, no logo, no watermark. Portrait 2:3 crop with breathing room above their heads. This is one real photographic scene, no collage. The image will be displayed as a monochrome wedding invitation photograph.",
+      "sha256": "06d569e91feffb9d99d0960f2ef53ee05b986c706915079c793cd25a41d9e189",
+      "bytes": 63516,
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-detail.webp",
+      "source": "Crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "a961c5872ba809ca7b057913966f3ec1bd3ac3161ff5e8e86a2b014b7f15c5f5",
+      "bytes": 35118,
+      "dimensions": {
+        "width": 850,
+        "height": 613
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "source": "Crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "2479368c1d9c85fb8a90a515443479d8d04a8663b1583fc05e007148f184a688",
+      "bytes": 19718,
+      "dimensions": {
+        "width": 460,
+        "height": 960
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-hands.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "One fine-art black and white wedding detail photograph, portrait 2:3. Entirely fictional adult Indonesian bride and groom gently holding hands at waist level, two natural relaxed hands with simple wedding rings, one hand emerging from a black tuxedo sleeve and one from an ivory satin gown. Waist-level crop only, no heads or faces, soft folds of satin and black tailored jacket create abstract light and dark areas. Subtle movement of fabric, precise natural anatomy, editorial analog photography, luminous white highlights and deep charcoal blacks, fine film grain, soft directional daylight. Quiet elegant intimate composition, no flowers, no ornaments, no text, no logo, no watermark, no border. Designed as an atmospheric monochrome wedding website detail image.",
+      "sha256": "e09d51ef113612b321a45b8cd71d010787e1f02a3b49242ab1e25fb729a85d03",
+      "bytes": 115226,
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-portrait.webp",
+      "source": "Crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "9239f7170ae3c3544b5f7d12cb1a629dd6b19399217274e65c05b8a832de9535",
+      "bytes": 32792,
+      "dimensions": {
+        "width": 850,
+        "height": 944
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-venue.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Photorealistic monochrome editorial wedding venue photograph for a fictional sample invitation. A sophisticated intimate reception room in a restored contemporary Bandung heritage villa, high cream plaster walls, tall rectangular windows, long white linen tables, clear glass candle cylinders, simple glassware, elegant black bentwood chairs, no guests, no people. Composition from the entrance looking diagonally into the room, lovely soft morning window light, rich soft black and white photography, subtle analog grain, architectural detail. Minimal clean styling, no floral canopy, no excessive decorations, no signs, no lettering, no logo, no watermark, no border. Landscape 4:3 composition. The venue is fictional and should not reproduce any identifiable real business.",
+      "sha256": "3bc30337963661a2efa41cd6ba78b74dd3ceab0606a5791ffb2352ba01bc4b48",
+      "bytes": 81876,
+      "dimensions": {
+        "width": 1000,
+        "height": 750
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/video/lumiere-memories.webm",
+      "source": "Original local procedural audio or photo film",
+      "licenseStatus": "original",
+      "sha256": "f0149b9a5293a39e277bc1683637d3d90fa449706d3e2d037a645bff1ec50f78",
+      "bytes": 192812
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "source": "Actual Lumiere Note catalog cover rendered in Edge at 390 x 844, device scale 2",
+      "licenseStatus": "original",
+      "bytes": 135590,
+      "sha256": "651007b75a92a244158be3655d13e8817a36d890c6247f3dcfd7ec6448c697b2",
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      }
+    },
+    {
+      "path": "public/icon.png",
+      "source": "Authorized Rimba brand silhouette, optimized for the favicon and self-contained exported footer",
+      "licenseStatus": "project-brand",
+      "bytes": 5087,
+      "sha256": "c3563a1041b553687d045cca952b8ad2a57a78248c5f27a5beb764d5f42eed26",
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      },
+      "transparent": true
+    },
+    {
+      "path": "public/images/rimba-brand.png",
+      "source": "Authorized Rimba brand silhouette, optimized for the favicon and self-contained exported footer",
+      "licenseStatus": "project-brand",
+      "bytes": 5087,
+      "sha256": "c3563a1041b553687d045cca952b8ad2a57a78248c5f27a5beb764d5f42eed26",
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      },
+      "transparent": true
+    }
+  ]
+}

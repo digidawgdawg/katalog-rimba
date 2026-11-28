@@ -1,0 +1,37 @@
+/* Photo-led opening: names occupy the photograph's headroom, guests sit below the faces. */
+.rimba-opening[data-opening-style=minimalist][data-cover=clair-obscur-scroll]{--co-cover-paper:#FCFCFA;--co-cover-ink:#1D1D1B;--co-opening-ease:cubic-bezier(.22,.61,.36,1);background:var(--co-cover-ink);color:var(--co-cover-paper);scrollbar-width:none}
+.rimba-opening[data-cover=clair-obscur-scroll]::-webkit-scrollbar{display:none}
+.rimba-opening[data-opening-style=minimalist][data-cover=clair-obscur-scroll] .rimba-opening-layout{display:block;position:relative;isolation:isolate;min-height:100%;padding:0}
+.rimba-opening[data-cover=clair-obscur-scroll] .minimalist-cover-visual{position:absolute;inset:0;width:100%;height:100%;z-index:-2;overflow:hidden}
+.rimba-opening[data-cover=clair-obscur-scroll] .minimalist-cover-visual::after,
+.invitation-preview-screen .rimba-opening[data-cover=clair-obscur-scroll][data-cover-design=cinematic] .minimalist-cover-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000000B3 0%,#000000A3 38%,#0000001F 55%,#000000A6 72%,#000000EB 100%);z-index:1}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;filter:grayscale(1)}
+.rimba-opening[data-opening-style=minimalist][data-cover=clair-obscur-scroll] .rimba-opening-copy{position:relative;z-index:2;width:100%;max-width:none;min-height:100cqh;margin:0;padding:clamp(44px,7cqh,68px) clamp(24px,7cqw,38px) max(30px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:clamp(96px,20cqh,180px);text-align:center;background:transparent;color:inherit}
+.rimba-opening[data-cover=clair-obscur-scroll] .minimalist-cover-identity{width:100%;max-width:420px;margin:0 auto;padding:0;background:transparent;animation:none;transform:none;opacity:1;color:inherit;text-shadow:0 1px 8px #00000070}
+.rimba-opening[data-cover=clair-obscur-scroll] .minimalist-cover-welcome{display:block;width:100%;max-width:380px;margin:0 auto;padding:0;background:transparent;color:inherit;animation:none;transform:none;opacity:1;text-shadow:0 1px 8px #00000070}
+.rimba-opening[data-opening-style=minimalist][data-cover=clair-obscur-scroll] h1{display:flex;flex-direction:column;gap:4px;font:400 clamp(40px,11cqw,56px)/1.1 var(--opening-heading,'Playfair Display SC',Georgia,serif);letter-spacing:-.035em;overflow-wrap:anywhere;text-wrap:balance;color:inherit;margin:18px auto 20px}
+.rimba-opening[data-cover=clair-obscur-scroll] h1 em{font:italic 29px/1.1 Georgia,serif;color:inherit;margin:0 auto}
+.rimba-opening[data-cover=clair-obscur-scroll] .minimalist-cover-identity>p:first-child{font:400 13px/1.7 Mazzard,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:inherit}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-date{font:400 14px/1.8 Mazzard,Arial,sans-serif;letter-spacing:.05em;color:inherit}
+.rimba-opening[data-cover=clair-obscur-scroll] .minimalist-cover-divider{display:none}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-guest{margin:0 0 20px;gap:6px;color:inherit}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-guest>span{font:400 13px/1.7 Mazzard,Arial,sans-serif;color:inherit}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-guest>strong{font:400 19px/1.6 Mazzard,Arial,sans-serif;color:inherit;overflow-wrap:anywhere}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-button{width:min(100%,240px);min-width:0;min-height:48px;padding:12px 22px;border:1px solid var(--co-cover-paper);border-radius:0;background:var(--co-cover-paper);color:var(--co-cover-ink);font:400 14px/1.7 Mazzard,Arial,sans-serif;text-shadow:none;transition:background-color 160ms var(--co-opening-ease),border-color 160ms var(--co-opening-ease)}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-button:focus-visible{outline:2px solid currentColor;outline-offset:5px;outline-color:var(--co-cover-paper)}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-button:active{background:#DADAD5;border-color:#DADAD5}
+.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-note{font:400 13px/1.8 Mazzard,Arial,sans-serif!important;color:inherit;margin-top:12px}
+.rimba-opening[data-cover=clair-obscur-scroll][data-opening-motion=user] .minimalist-cover-identity{animation:co-opening-name 3800ms var(--co-opening-ease) backwards}
+.rimba-opening[data-cover=clair-obscur-scroll][data-opening-motion=user] .rimba-opening-art{animation:co-opening-photo 4400ms var(--co-opening-ease) backwards}
+.rimba-opening[data-cover=clair-obscur-scroll]:is([data-ambient-hidden=true],[data-state=leaving]) :is(.minimalist-cover-identity,.rimba-opening-art){animation-play-state:paused}
+.rimba-opening[data-opening-style=minimalist][data-cover=clair-obscur-scroll][data-cover-has-art=false]{background:var(--opening-bg,#FCFCFA);color:var(--opening-ink,#20201E)}
+.rimba-opening[data-cover=clair-obscur-scroll][data-cover-has-art=false] .minimalist-cover-visual{display:none}
+.rimba-opening[data-cover=clair-obscur-scroll][data-cover-has-art=false] :is(.minimalist-cover-identity,.minimalist-cover-welcome){text-shadow:none}
+.rimba-opening[data-cover=clair-obscur-scroll][data-cover-has-art=false] .rimba-opening-copy{justify-content:center;gap:48px}
+.rimba-opening[data-cover=clair-obscur-scroll][data-cover-has-art=false] .rimba-opening-button{background:var(--opening-ink,#20201E);border-color:var(--opening-ink,#20201E);color:var(--opening-bg,#FCFCFA)}
+.rimba-opening[data-cover=clair-obscur-scroll][data-cover-has-art=false] .rimba-opening-button:focus-visible{outline-color:var(--opening-ink,#20201E)}
+@keyframes co-opening-name{0%{opacity:1;transform:translateY(16px)}100%{transform:none}}
+@keyframes co-opening-photo{0%{opacity:.7;transform:scale(1.035)}32%{opacity:1}100%{transform:none}}
+@media(max-height:650px){.rimba-opening[data-opening-style=minimalist][data-cover=clair-obscur-scroll] .rimba-opening-copy{gap:96px;padding-top:32px}.rimba-opening[data-opening-style=minimalist][data-cover=clair-obscur-scroll] h1{font-size:40px;margin-block:15px}}
+@media(hover:hover) and (pointer:fine){.rimba-opening[data-cover=clair-obscur-scroll] .rimba-opening-button:not(:disabled):hover{background:#E9E9E5;border-color:#E9E9E5}}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=clair-obscur-scroll]{transition:none}.rimba-opening[data-cover=clair-obscur-scroll] :is(.minimalist-cover-identity,.rimba-opening-art){animation:none!important;transform:none!important}.rimba-opening[data-cover=clair-obscur-scroll][data-state=leaving]{transform:none}}

@@ -1,0 +1,11 @@
+{
+  "name": "rimba-forma-vow-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs forma-vow-scroll",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/forma-vow-renderer.test.mjs",
+    "build:demo-media": "node scripts/build-demo-media.mjs"
+  }
+}

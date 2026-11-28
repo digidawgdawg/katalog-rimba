@@ -1,0 +1,1204 @@
+{
+ "url": "http://127.0.0.1:8000/preview/vellum-vow-scroll",
+ "at": "2026-11-12T04:57:02.154Z",
+ "allow": [
+  "eyebrow",
+  "few-pictures",
+  "covered-text",
+  "still-page"
+ ],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 0,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 900,
+     "screens": 1,
+     "words": 34,
+     "img": 2,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "ivory-envelope.webp",
+      "invitation-phone-burgundy.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Damar",
+     "words": 1,
+     "chars": 5,
+     "lines": 1,
+     "size": 88,
+     "vw": 6.1,
+     "font": "Mrs Saint Delafield",
+     "weight": 400,
+     "tracking": -0.03,
+     "leading": 1.04,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.22,
+     "top": 317,
+     "tag": "span",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Nara & Damar",
+     "words": 3,
+     "lines": 3,
+     "size": 88,
+     "font": "Mrs Saint Delafield"
+    },
+    "headings": [
+     {
+      "text": "Nara",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Mrs Saint Delafield",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.16,
+      "top": 177,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Damar",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Mrs Saint Delafield",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.22,
+      "top": 317,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 2,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 2,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.54,
+       "mono": false
+      },
+      {
+       "family": "Mazzard",
+       "share": 0.41,
+       "mono": false
+      },
+      {
+       "family": "Mrs Saint Delafield",
+       "share": 0.04,
+       "mono": false
+      },
+      {
+       "family": "Georgia",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      12,
+      13,
+      14,
+      16,
+      27,
+      88
+     ],
+     "sizeCount": 6,
+     "notLoaded": [
+      "Jost",
+      "Mrs Saint Delafield"
+     ],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 88,
+      "vw": 6.1,
+      "font": "Mrs Saint Delafield",
+      "text": "Nara"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.087,
+     "microSamples": [
+      "Wedding invitation"
+     ],
+     "upperShare": 0.22,
+     "centerShare": 0.59,
+     "smallText": 3
+    },
+    "eyebrows": [
+     {
+      "text": "Wedding invitation",
+      "above": "Nara",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 131
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f7f7f2",
+       "top": 68,
+       "hsl": {
+        "h": 60,
+        "s": 0.24,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#353631",
+       "share": 0.59
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.31
+      },
+      {
+       "color": "#26332a",
+       "share": 0.1
+      }
+     ],
+     "button": {
+      "bg": "#faf9f6",
+      "hsl": {
+       "h": 45,
+       "s": 0.29,
+       "l": 0.97
+      },
+      "fg": "#26332a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 50,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to main content"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 15,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.26
+     },
+     {
+      "type": "iframe",
+      "ratio": 0.22
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 68,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 900,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Nara & Damar",
+      "size": 88,
+      "top": 177,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [],
+    "leftBlocks": 0,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.29,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 480,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 0,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 1024,
+     "screens": 1,
+     "words": 34,
+     "img": 2,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "ivory-envelope.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Damar",
+     "words": 1,
+     "chars": 5,
+     "lines": 1,
+     "size": 88,
+     "vw": 11.5,
+     "font": "Mrs Saint Delafield",
+     "weight": 400,
+     "tracking": -0.03,
+     "leading": 1.04,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.41,
+     "top": 353,
+     "tag": "span",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Nara & Damar",
+     "words": 3,
+     "lines": 3,
+     "size": 88,
+     "font": "Mrs Saint Delafield"
+    },
+    "headings": [
+     {
+      "text": "Nara",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 88,
+      "vw": 11.5,
+      "font": "Mrs Saint Delafield",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.29,
+      "top": 213,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Damar",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 88,
+      "vw": 11.5,
+      "font": "Mrs Saint Delafield",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.41,
+      "top": 353,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 2,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 2,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.54,
+       "mono": false
+      },
+      {
+       "family": "Mazzard",
+       "share": 0.41,
+       "mono": false
+      },
+      {
+       "family": "Mrs Saint Delafield",
+       "share": 0.04,
+       "mono": false
+      },
+      {
+       "family": "Georgia",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      12,
+      13,
+      14,
+      16,
+      27,
+      88
+     ],
+     "sizeCount": 6,
+     "notLoaded": [
+      "Jost",
+      "Mrs Saint Delafield"
+     ],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 88,
+      "vw": 11.5,
+      "font": "Mrs Saint Delafield",
+      "text": "Nara"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.087,
+     "microSamples": [
+      "Wedding invitation"
+     ],
+     "upperShare": 0.22,
+     "centerShare": 0.59,
+     "smallText": 3
+    },
+    "eyebrows": [
+     {
+      "text": "Wedding invitation",
+      "above": "Nara",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 168
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f7f7f2",
+       "top": 68,
+       "hsl": {
+        "h": 60,
+        "s": 0.24,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#353631",
+       "share": 0.59
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.31
+      },
+      {
+       "color": "#26332a",
+       "share": 0.1
+      }
+     ],
+     "button": {
+      "bg": "#faf9f6",
+      "hsl": {
+       "h": 45,
+       "s": 0.29,
+       "l": 0.97
+      },
+      "fg": "#26332a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 50,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to main content"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "iframe",
+      "ratio": 0.93
+     },
+     {
+      "type": "img",
+      "ratio": 0.13
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 68,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 1024,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "div.invitation-desktop-layout",
+      "tag": "div",
+      "top": 68,
+      "height": 956,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.rimba-opening",
+      "tag": "section",
+      "top": 68,
+      "height": 956,
+      "words": 18,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Nara",
+       "size": 88,
+       "tag": "h1"
+      },
+      "left": 189,
+      "right": 189,
+      "textLeft": 227,
+      "textRight": 227,
+      "fullBleed": false,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Nara & Damar",
+      "size": 88,
+      "top": 213,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [],
+    "leftBlocks": 0,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 0,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 844,
+     "screens": 1,
+     "words": 29,
+     "img": 2,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "ivory-envelope.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Damar",
+     "words": 1,
+     "chars": 5,
+     "lines": 1,
+     "size": 70.2,
+     "vw": 18,
+     "font": "Mrs Saint Delafield",
+     "weight": 400,
+     "tracking": -0.03,
+     "leading": 1.04,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.64,
+     "top": 275,
+     "tag": "span",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Nara & Damar",
+     "words": 3,
+     "lines": 3,
+     "size": 70.2,
+     "font": "Mrs Saint Delafield"
+    },
+    "headings": [
+     {
+      "text": "Nara",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 70.2,
+      "vw": 18,
+      "font": "Mrs Saint Delafield",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.46,
+      "top": 154,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Damar",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 70.2,
+      "vw": 18,
+      "font": "Mrs Saint Delafield",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.64,
+      "top": 275,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 2,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 2,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.63,
+       "mono": false
+      },
+      {
+       "family": "Mazzard",
+       "share": 0.31,
+       "mono": false
+      },
+      {
+       "family": "Mrs Saint Delafield",
+       "share": 0.05,
+       "mono": false
+      },
+      {
+       "family": "Georgia",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 4,
+     "sizes": [
+      12,
+      13,
+      16,
+      27,
+      70
+     ],
+     "sizeCount": 5,
+     "notLoaded": [
+      "Jost",
+      "Mrs Saint Delafield"
+     ],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 70.2,
+      "vw": 18,
+      "font": "Mrs Saint Delafield",
+      "text": "Nara"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.101,
+     "microSamples": [
+      "Wedding invitation"
+     ],
+     "upperShare": 0.26,
+     "centerShare": 0.69,
+     "smallText": 3
+    },
+    "eyebrows": [
+     {
+      "text": "Wedding invitation",
+      "above": "Nara",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 109
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f7f7f2",
+       "top": 60,
+       "hsl": {
+        "h": 60,
+        "s": 0.24,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#353631",
+       "share": 0.69
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.2
+      },
+      {
+       "color": "#26332a",
+       "share": 0.11
+      }
+     ],
+     "button": {
+      "bg": "#faf9f6",
+      "hsl": {
+       "h": 45,
+       "s": 0.29,
+       "l": 0.97
+      },
+      "fg": "#26332a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 50,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to main content"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "iframe",
+      "ratio": 0.93
+     },
+     {
+      "type": "img",
+      "ratio": 0.24
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 60,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 844,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "div.invitation-desktop-layout",
+      "tag": "div",
+      "top": 60,
+      "height": 784,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.rimba-opening",
+      "tag": "section",
+      "top": 60,
+      "height": 784,
+      "words": 18,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Nara",
+       "size": 70,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 70,
+      "textRight": 70,
+      "fullBleed": false,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Nara & Damar",
+      "size": 70,
+      "top": 154,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [],
+    "leftBlocks": 0,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "1 tiny uppercase letter-spaced label(s): \"Wedding invitation\"",
+   "fix": "Prefer sentence case at body size.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #faf9f6, section #f7f7f2, button #faf9f6).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-count",
+   "width": 1440,
+   "message": "3 typefaces in use (Jost, Mazzard, Mrs Saint Delafield).",
+   "fix": "Two at most.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-fallback",
+   "width": 1440,
+   "message": "Typeface(s) declared but not loaded, so a fallback is rendering: Jost, Mrs Saint Delafield",
+   "fix": "Fix the font URL / family name, or the screenshots you are judging are not the design.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "small-text",
+   "width": 1440,
+   "message": "3 text block(s) under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "name-only-title",
+   "width": 1440,
+   "message": "The h1 is a bare name (\"Nara & Damar\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "hero-void",
+   "width": 1440,
+   "message": "29% of the first screen is one empty block (480×780px at 0,120).",
+   "fix": "Place the void on purpose or fill it: move the picture, the film or one fact into it, grow the headline to meet it, or shrink the screen to its content. A void reads as placed only when something closes it on the far side and it is the screen's one rest."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\vellum-vow\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\vellum-vow\\inspect\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\vellum-vow\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\vellum-vow\\inspect\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\vellum-vow\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\vellum-vow\\inspect\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

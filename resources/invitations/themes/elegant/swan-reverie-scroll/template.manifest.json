@@ -1,0 +1,89 @@
+{
+  "templateId": "swan-reverie-scroll",
+  "name": "Swan Reverie",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "preset": "olive-swan-garden",
+  "navigation": {
+    "axis": "vertical",
+    "durationMs": 2400
+  },
+  "supportedFeatures": [
+    "portraits",
+    "gallery",
+    "rsvp",
+    "wishes",
+    "music",
+    "gift",
+    "story",
+    "video",
+    "rundown",
+    "inviting",
+    "palette",
+    "font",
+    "locale"
+  ],
+  "assets": {
+    "localKit": "public",
+    "status": "generated-local-assets"
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam"
+    },
+    {
+      "id": "couple",
+      "title": "Mempelai"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah Kami"
+    },
+    {
+      "id": "akad",
+      "title": "Akad Nikah"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "dresscode",
+      "title": "Dresscode"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri"
+    },
+    {
+      "id": "video",
+      "title": "Film Kami"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & Ucapan"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda Kasih"
+    },
+    {
+      "id": "rundown",
+      "title": "Susunan Acara"
+    },
+    {
+      "id": "turut",
+      "title": "Turut Mengundang"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ]
+}

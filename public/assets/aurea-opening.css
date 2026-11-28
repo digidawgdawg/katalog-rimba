@@ -1,0 +1,29 @@
+.rimba-opening[data-cover-design=aurea]{background:var(--opening-bg,#F7F4EA);color:var(--opening-ink,#33382D);isolation:isolate;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;container-type:inline-size}
+.rimba-opening[data-cover-design=aurea] .rimba-opening-layout{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;min-height:100%;padding:64px 28px 52px;background:transparent}
+.rimba-opening[data-cover-design=aurea] .rimba-opening-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:400px;padding:0;min-height:0;gap:30px;background:transparent;text-align:center}
+.rimba-opening[data-cover-design=aurea] .minimalist-cover-identity{display:flex;flex-direction:column;align-items:center;width:100%;gap:20px}
+.rimba-opening[data-cover-design=aurea] .minimalist-cover-welcome{position:relative;width:100%;max-width:320px;display:flex;flex-direction:column;align-items:center;gap:18px;padding-top:28px;text-align:center}
+.rimba-opening[data-cover-design=aurea] .minimalist-cover-welcome::before{content:"";position:absolute;inset:0 0 auto;margin:auto;width:48px;height:1px;background:color-mix(in srgb,var(--opening-accent,#A08C62) 45%,var(--opening-bg,#F7F4EA))}
+.rimba-opening[data-cover-design=aurea] .rimba-opening-copy .rimba-opening-note{max-width:29ch;font:12px/1.7 Jost,Arial,sans-serif;letter-spacing:0;text-transform:none;opacity:.8}
+.rimba-opening[data-cover-design=aurea] .rimba-opening-copy>p,.rimba-opening[data-cover-design=aurea] .minimalist-cover-identity>p{max-width:29ch;font:12px/1.7 Jost,Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+.rimba-opening[data-cover-design=aurea] h1{display:flex;flex-direction:column;align-items:center;gap:4px;font:clamp(64px,18cqi,92px)/1.05 var(--opening-heading,'Mrs Saint Delafield');letter-spacing:-.025em;margin:6px 0;max-width:100%;text-transform:none;overflow-wrap:anywhere}
+.rimba-opening[data-cover-design=aurea] h1>span{max-width:100%}
+.rimba-opening[data-cover-design=aurea] h1>em{font:italic 30px/1.3 'Cormorant Garamond',Georgia,serif;color:var(--opening-accent,#9E8B64);margin:2px 0}
+.rimba-opening[data-cover-design=aurea] .rimba-opening-date{font:17px/1.7 'Cormorant Garamond',Georgia,serif!important;letter-spacing:.025em!important;text-transform:none!important;margin-top:4px}
+.rimba-opening[data-cover-design=aurea] .rimba-opening-guest{font:13px/1.8 Jost,Arial,sans-serif;max-width:30ch;padding:0;margin:0;background:transparent;color:inherit}
+.rimba-opening[data-cover-design=aurea] .rimba-opening-guest strong{display:block;max-width:100%;margin-top:8px;font-family:Jost,Arial,sans-serif;font-size:16px;font-weight:400;color:inherit;overflow-wrap:anywhere}
+.rimba-opening[data-cover-design=aurea] [data-opening-button]{min-height:48px;min-width:180px;width:auto;padding:12px 25px;border:1px solid var(--opening-accent,#A08C62);border-radius:2px;background:transparent;color:inherit;font:14px/1.5 Jost,Arial,sans-serif;transition:transform 160ms cubic-bezier(.23,1,.32,1),opacity 160ms linear}
+.rimba-opening[data-cover-design=aurea] [data-opening-button]:active{transform:scale(.98)}
+.rimba-opening[data-cover-design=aurea] [data-opening-button]:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+.aurea-opening-foliage{position:absolute;z-index:1;right:-116px;top:-112px;width:min(78%,300px);height:auto;pointer-events:none;transform:rotate(18deg);opacity:.7}
+.aurea-opening-foliage-bottom{top:auto;right:auto;left:-120px;bottom:-130px;transform:rotate(195deg);width:min(72%,280px);opacity:.55}
+.aurea-opening-stamp{display:none}
+.rimba-opening[data-cover-design=aurea][data-opening-motion=user] .minimalist-cover-identity>p{animation:aurea-paper-arrive 1200ms cubic-bezier(.22,.68,.3,1) backwards}
+.rimba-opening[data-cover-design=aurea][data-opening-motion=user] h1{animation:aurea-paper-arrive 1600ms cubic-bezier(.22,.68,.3,1) 100ms backwards}
+.rimba-opening[data-cover-design=aurea][data-state=leaving]{animation:aurea-opening-leave 850ms cubic-bezier(.22,1,.36,1) both}
+.rimba-opening[data-cover-design=aurea][data-opening-motion=reduced][data-state=leaving]{animation-duration:160ms;transform:none}
+@keyframes aurea-paper-arrive{from{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:none}}
+@keyframes aurea-opening-leave{to{opacity:0;transform:translateY(-12px)}}
+@media(max-width:350px){.rimba-opening[data-cover-design=aurea] .rimba-opening-layout{padding-inline:24px}.rimba-opening[data-cover-design=aurea] h1{font-size:64px}}
+@media(max-height:650px){.rimba-opening[data-cover-design=aurea] .rimba-opening-layout{padding-block:40px}.rimba-opening[data-cover-design=aurea] .rimba-opening-copy{gap:22px}.rimba-opening[data-cover-design=aurea] .minimalist-cover-identity{gap:14px}}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover-design=aurea] h1,.rimba-opening[data-cover-design=aurea] .minimalist-cover-identity>p{animation:none!important;transform:none!important}.rimba-opening[data-cover-design=aurea][data-state=leaving]{animation:aurea-opening-leave 160ms linear both;transform:none}.rimba-opening[data-cover-design=aurea] [data-opening-button]:active{transform:none}}

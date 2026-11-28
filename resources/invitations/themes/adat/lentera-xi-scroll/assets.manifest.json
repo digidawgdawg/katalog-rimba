@@ -1,0 +1,174 @@
+{
+  "templateId": "lentera-xi-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 257152,
+      "sha256": "8154929ed5b2fde0a78d59407f3307f34edc2e433863fc2fbdef262ed90796a7",
+      "source": "Original built-in imagegen asset for Lentera Xi",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/demo-garden.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 269658,
+      "sha256": "f8b24d08023eca8898393f45307b93174ff2a3a67c9d0ffabac9701c8bd05def",
+      "source": "Original built-in imagegen asset for Lentera Xi",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/plum-blossom.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 500,
+        "height": 750
+      },
+      "transparent": true,
+      "bytes": 59344,
+      "sha256": "b7e68221427fb2db078ed00a0dfa4be8d1f1a241d219e5919ad078e7e85d4d99",
+      "source": "Original built-in imagegen asset for Lentera Xi",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/lantern.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 320,
+        "height": 640
+      },
+      "transparent": true,
+      "bytes": 37618,
+      "sha256": "a2db37d4a92ac92049d4c2ba34eeef972a08dcd8ed31bd2ad58426f6e5509033",
+      "source": "Original built-in imagegen asset for Lentera Xi",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/paper-grain.svg",
+      "format": "svg",
+      "bytes": 324,
+      "sha256": "c0eb104b183a0b32437a5fe42f039d7b48b62ec00016560029ffcf1f644c9253",
+      "source": "Original Rimba code-native artwork/layout",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/images/lattice.svg",
+      "format": "svg",
+      "bytes": 260,
+      "sha256": "c802222f504f38cae4df91665010e4340602199236d4c63baac56358d8c0a09e",
+      "source": "Original Rimba code-native artwork/layout",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/audio/lantern-serenade.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "9705dbf5f80809659b1ea5d4d2cab866b1f3bfd4e8cb2f4634331be047ae0205",
+      "source": "Original synthesized Rimba phrase",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/video/moon-garden.webm",
+      "format": "webm",
+      "bytes": 1142904,
+      "sha256": "78c66b8b32e9e782009a8bad06cb8fa16c6cec980a504d6c2f6f9743287448d9",
+      "source": "Locally encoded film from Lentera Xi demo photos",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "src/components/Ornaments.tsx",
+      "format": "tsx",
+      "bytes": 3157,
+      "sha256": "b04b82abeb5d4646b9cd4249b6430c4afdd01eb9f950cf21036d2dc6d183c0b7",
+      "source": "Existing Rimba line-icon kit and new paired geometric seal composition",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "src/app/globals.css",
+      "format": "css",
+      "bytes": 21302,
+      "sha256": "aa0114e9acf7f0e9390fa962ede32e5667cdab14a97c1736bda2a0eb9039e11c",
+      "source": "Original Rimba code-native artwork/layout",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/images/imperial-canopy.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 400,
+      "transparent": true,
+      "bytes": 150706,
+      "sha256": "f764a77ee9e4b1049c66f2d59bc0a3fa5683681f47a081684cd364a5f5d81fb5",
+      "source": "Artwork provided in the Lentera Xi workspace, optimized to WebP",
+      "sourceFile": "assets/source/ChatGPT Image Nov 9, 2026, 01_23_38 PM.png",
+      "licenseStatus": "provided",
+      "purpose": "Peony and gold canopy for the hero and closing",
+      "fallback": "Decorative artwork; content remains legible without it."
+    },
+    {
+      "path": "public/images/imperial-frame.webp",
+      "format": "webp",
+      "width": 900,
+      "height": 1200,
+      "transparent": true,
+      "bytes": 304986,
+      "sha256": "8e0b749d7849b98f05c53d63a8be7fd9c7defe557454ff7730896421ccf72488",
+      "source": "Artwork provided in the Lentera Xi workspace, optimized to WebP",
+      "sourceFile": "assets/source/ChatGPT Image Nov 9, 2026, 01_23_48 PM.png",
+      "licenseStatus": "provided",
+      "purpose": "Transparent Chinese red and gold frame for hero, story, gallery and closing photos",
+      "fallback": "Decorative artwork; content remains legible without it."
+    },
+    {
+      "path": "public/images/plum-lantern-header-v2.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 400,
+      "transparent": true,
+      "bytes": 59920,
+      "sha256": "4e959d6479e7b6f8877f8cf561de8ea11652798a00eff559a01dee82095bd983",
+      "source": "Built-in image_gen, original transparent artwork for the Lentera Xi digital invitation",
+      "sourceFile": "exec-2ce7adaa-77b2-45c4-9c7d-af0936c6a479.png",
+      "licenseStatus": "generated",
+      "purpose": "Airy plum blossom branch and small lantern for hero and closing",
+      "prompt": "Use case: stylized-concept. Asset type: transparent botanical header decoration for Lentera Xi, a refined Chinese red digital wedding invitation viewed on a phone. Create a very airy wide horizontal ornament, approximately 3:1 landscape, actual transparent alpha background. A slim naturally curved plum blossom branch enters from the upper left and follows the top edge, with only five small crimson and blush plum blossoms, a few red buds and restrained antique gold ink leaves. On the far upper right, one small delicate red silk paper lantern with a very fine gold hanging thread and a short elegant tassel balances the branch. Keep the central two thirds and the entire lower half empty transparent for readable wedding typography. Flat hand-painted botanical watercolor with refined gold ink accents; soft matte pigment, understated Chinese wedding stationery, warm ivory/crimson/antique gold palette. Fine and legible at a rendered width of 390 pixels. Nothing must be cropped at the canvas edges. No arch, gate, pillars, solid background, texture rectangle, text, characters, border, 3D bevels, heavy gold scrollwork, large flowers or dense bouquet. This is a light website overlay asset, not a poster or framed invitation.",
+      "fallback": "Optional decoration; the photograph and text remain visible."
+    },
+    {
+      "path": "public/images/plum-photo-corner-v2.webp",
+      "format": "webp",
+      "width": 480,
+      "height": 480,
+      "transparent": true,
+      "bytes": 29272,
+      "sha256": "fae29621af8f0195bbabf5d32a1b5c4e38de06da8fe59debe5437dd2dba7077f",
+      "source": "Built-in image_gen, original transparent artwork for the Lentera Xi digital invitation",
+      "sourceFile": "exec-2f7bff6b-adc6-446c-a654-0521bbb1783e.png",
+      "licenseStatus": "generated",
+      "purpose": "Small floral corner accent on a thin code-native photo frame",
+      "prompt": "Use case: stylized-concept. Asset type: a single transparent floral corner accent for the bottom-right of a wedding photograph on a mobile digital invitation called Lentera Xi. Square canvas with genuine alpha transparency. One graceful thin plum branch curves along the bottom-right corner in a sparse L composition. Exactly three modest flowers, one soft ivory plum blossom, two muted crimson plum blossoms, four tiny red buds, two small muted olive leaves with delicate antique gold ink veins. The floral artwork occupies only the bottom-right quarter to third of the canvas, with the top-left three quarters left fully empty transparent. Keep generous transparent margin so all petals and twigs are complete. Chinese botanical watercolor, airy soft matte hand painting and restrained gold ink linework, elegant editorial wedding stationery, not glossy clipart. Fine and clear when the accent is displayed at 100 pixels wide over a phone photograph. Do not draw any rectangular border, full frame, arch, fan, cloud, medallion, text, lettering, tassel, solid background, 3D metal or thick raised ornament.",
+      "fallback": "Optional decoration; the photograph and text remain visible."
+    }
+  ],
+  "platformFonts": [
+    {
+      "url": "/assets/fonts/PlayfairDisplaySC-Regular.ttf",
+      "source": "Existing Rimba font; include accompanying license when distributing"
+    },
+    {
+      "url": "/assets/fonts/MazzardM-Regular.otf",
+      "source": "User-provided Rimba font; commercial license not independently verified"
+    }
+  ]
+}

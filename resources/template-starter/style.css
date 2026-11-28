@@ -1,0 +1,30 @@
+.invitation {
+    background: #faf9f6;
+    color: #26332a;
+}
+.external-cover {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100svh;
+    background: #faf9f6;
+    color: #23472b;
+}
+.external-cover-photo { min-height: 600px; }
+.external-cover-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.external-cover-copy { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 64px 32px; text-align: center; }
+.external-kicker { font: 400 14px/1.5 var(--sans); margin-bottom: 24px; }
+.external-cover h1 { font: 400 clamp(40px, 5vw, 72px)/1.2 var(--serif); margin: 0; }
+.external-cover h1 span { display: block; margin: 8px 0; font-size: 28px; }
+.external-date { margin-top: 24px; font: 400 16px/1.6 var(--sans); }
+.external-guest { margin: 48px 0 24px; }
+.external-guest p { font: 400 13px/1.6 var(--sans); margin-bottom: 8px; }
+.external-guest strong { font: 500 18px/1.6 var(--sans); }
+.invitation-section { padding-top: 64px; padding-bottom: 64px; }
+.imported-countdown { padding: 20px; text-align: center; font: 400 16px/1.6 var(--sans); }
+@media (max-width: 767px) {
+    .external-cover { grid-template-columns: 1fr; }
+    .external-cover-photo { min-height: 0; height: 38svh; }
+    .external-cover-copy { padding: 32px 24px 48px; }
+    .external-cover h1 { font-size: 40px; }
+    .external-guest { margin-top: 24px; }
+}

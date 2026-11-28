@@ -1,0 +1,12 @@
+import type {ReactNode} from 'react';
+import {asset} from '../lib/presentation.mjs';
+import Photo from './Photo';
+export function PortraitFrame({src,alt,fallback='',ornament=true,priority=false}:{src?:string;alt:string;fallback?:string;ornament?:boolean;priority?:boolean}){
+  return <div className="pa-portrait-frame" data-pa-portrait-frame><div className="pa-portrait-window"><Photo src={src} alt={alt} fallback={fallback} priority={priority}/></div><span className="pa-portrait-ring" aria-hidden="true"/>{ornament&&<Botanical position="bottom"/>}</div>;
+}
+export function Botanical({position='top'}:{position?:'top'|'bottom'}){return <img className={'pa-botanical pa-botanical-'+position} src={asset('perle-botanical-v1')} width="800" height="731" alt="" aria-hidden="true" loading="lazy" decoding="async"/>;}
+export function PearlDivider(){return <svg className="pa-heart-divider" viewBox="0 0 180 45" fill="none" aria-hidden="true"><path d="M0 23h53m74 0h53M79 20c-9-12 2-17 11-7 9-10 20-5 11 7L90 32Z" stroke="currentColor" strokeWidth=".8"/></svg>;}
+export function Heading({children,kicker}:{children:ReactNode;kicker?:string}){return <header className="pa-heading" data-pa-reveal="type">{kicker&&<p className="pa-kicker">{kicker}</p>}<h2>{children}</h2><span className="pa-rule" aria-hidden="true"><i/></span></header>;}
+export function ColorSwatch({color}:{color:string}){return <span className="pa-color-swatch" style={{background:color}} aria-hidden="true"/>;}
+export function TimelineMark({index}:{index:number}){const paths=['M5 2h5l1 8a4 4 0 0 1-8 0Zm2 12v7m-3 0h6m5-19h5l1 8a4 4 0 0 1-8 0Zm2 12v7m-3 0h6','M13 12a5 5 0 1 1-1-3m-1 3a5 5 0 1 1 1 3M9 8l2-3 2 3','M4 2v8m3-8v8m-6-8v8h9m-5 0v12m13-20c-6 0-6 11 0 11Zm0 11v9','M12 2v20M2 12h20M5 5l14 14M5 19 19 5M7 3l10 18M3 7l18 10M3 17 21 7M7 21 17 3','M12 1v6m0 10v6M1 12h6m10 0h6M4 4l4 4m8 8 4 4M4 20l4-4M16 8l4-4'];return <svg className="pa-timeline-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth=".9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={paths[index%paths.length]}/></svg>;}
+export function GuestIcon({kind}:{kind:'transport'|'accommodation'|'note'}){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" aria-hidden="true"><path d={kind==='transport'?'M3 15v-5l3-6h12l3 6v5ZM3 10h18M5 15v4m14-4v4M6 12h2m8 0h2':kind==='accommodation'?'M2 20V5m0 10h20v5m-20-9h20v4M5 8h5v3m3-3h7v3':'M4 3h16v18H4Zm4 5h8M8 12h8m-8 4h5'}/></svg>;}

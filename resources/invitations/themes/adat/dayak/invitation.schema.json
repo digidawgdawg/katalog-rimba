@@ -1,0 +1,699 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dayak invitation",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "templateId",
+    "templateVersion",
+    "locale",
+    "coverTitle",
+    "weddingDate",
+    "greeting",
+    "closing",
+    "couple",
+    "events",
+    "gallery",
+    "music",
+    "loveStory",
+    "dressCode",
+    "bankAccounts",
+    "rundown",
+    "turutMengundang",
+    "sections",
+    "rsvp",
+    "entitlements",
+    "timeZone",
+    "shareUrl",
+    "giftShipping"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "templateId": {
+      "const": "dayak"
+    },
+    "templateVersion": {
+      "const": "1.0.0"
+    },
+    "locale": {
+      "enum": [
+        "id",
+        "en"
+      ]
+    },
+    "coverTitle": {
+      "type": "string"
+    },
+    "weddingDate": {
+      "type": "string"
+    },
+    "greeting": {
+      "type": "object",
+      "required": [
+        "heading",
+        "text"
+      ],
+      "properties": {
+        "heading": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "closing": {
+      "type": "object",
+      "required": [
+        "heading",
+        "text",
+        "source"
+      ],
+      "properties": {
+        "heading": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+    "couple": {
+      "type": "object",
+      "required": [
+        "bride",
+        "groom",
+        "hashtag",
+        "quote"
+      ],
+      "properties": {
+        "bride": {
+          "type": "object",
+          "required": [
+            "name",
+            "fullName",
+            "parents",
+            "photo",
+            "instagram"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "fullName": {
+              "type": "string"
+            },
+            "parents": {
+              "type": "string"
+            },
+            "photo": {
+              "type": "string"
+            },
+            "instagram": {
+              "type": "string"
+            }
+          }
+        },
+        "groom": {
+          "type": "object",
+          "required": [
+            "name",
+            "fullName",
+            "parents",
+            "photo",
+            "instagram"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "fullName": {
+              "type": "string"
+            },
+            "parents": {
+              "type": "string"
+            },
+            "photo": {
+              "type": "string"
+            },
+            "instagram": {
+              "type": "string"
+            }
+          }
+        },
+        "hashtag": {
+          "type": "string"
+        },
+        "quote": {
+          "type": "string"
+        }
+      }
+    },
+    "events": {
+      "type": "object",
+      "required": [
+        "akad",
+        "resepsi"
+      ],
+      "properties": {
+        "akad": {
+          "type": "object",
+          "required": [
+            "title",
+            "day",
+            "date",
+            "time",
+            "venue",
+            "address",
+            "mapsUrl",
+            "startISO",
+            "endISO"
+          ],
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "day": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "time": {
+              "type": "string"
+            },
+            "venue": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "mapsUrl": {
+              "type": "string"
+            },
+            "startISO": {
+              "type": "string"
+            },
+            "endISO": {
+              "type": "string"
+            }
+          }
+        },
+        "resepsi": {
+          "type": "object",
+          "required": [
+            "title",
+            "day",
+            "date",
+            "time",
+            "venue",
+            "address",
+            "mapsUrl",
+            "startISO",
+            "endISO"
+          ],
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "day": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "time": {
+              "type": "string"
+            },
+            "venue": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "mapsUrl": {
+              "type": "string"
+            },
+            "startISO": {
+              "type": "string"
+            },
+            "endISO": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "gallery": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "src",
+          "alt"
+        ],
+        "properties": {
+          "src": {
+            "type": "string"
+          },
+          "alt": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "src",
+        "file"
+      ],
+      "properties": {
+        "src": {
+          "type": "string"
+        },
+        "file": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "artist": {
+          "type": "string"
+        }
+      }
+    },
+    "loveStory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "chapter",
+          "year",
+          "description",
+          "image"
+        ],
+        "properties": {
+          "chapter": {
+            "type": "string"
+          },
+          "year": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "dressCode": {
+      "type": "object",
+      "required": [
+        "theme",
+        "description",
+        "colors",
+        "avoid"
+      ],
+      "properties": {
+        "theme": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "colors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "hex",
+              "name"
+            ],
+            "properties": {
+              "hex": {
+                "type": "string",
+                "pattern": "^#[a-fA-F0-9]{6}$"
+              },
+              "name": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "avoid": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "bankAccounts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "bank",
+          "name",
+          "number"
+        ],
+        "properties": {
+          "bank": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "number": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rundown": {
+      "type": "object",
+      "required": [
+        "akad",
+        "resepsi"
+      ],
+      "properties": {
+        "akad": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "time",
+              "title"
+            ],
+            "properties": {
+              "time": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "resepsi": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "time",
+              "title"
+            ],
+            "properties": {
+              "time": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "turutMengundang": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "note"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "sections": {
+      "type": "object",
+      "required": [
+        "order",
+        "enabled"
+      ],
+      "properties": {
+        "order": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "cover",
+              "greeting",
+              "couple",
+              "lovestory",
+              "akad",
+              "resepsi",
+              "dresscode",
+              "gallery",
+              "video",
+              "rsvp",
+              "gift",
+              "rundown",
+              "turut",
+              "closing"
+            ]
+          }
+        },
+        "enabled": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "boolean"
+          },
+          "properties": {
+            "cover": {
+              "type": "boolean"
+            },
+            "greeting": {
+              "type": "boolean"
+            },
+            "couple": {
+              "type": "boolean"
+            },
+            "lovestory": {
+              "type": "boolean"
+            },
+            "akad": {
+              "type": "boolean"
+            },
+            "resepsi": {
+              "type": "boolean"
+            },
+            "dresscode": {
+              "type": "boolean"
+            },
+            "gallery": {
+              "type": "boolean"
+            },
+            "video": {
+              "type": "boolean"
+            },
+            "rsvp": {
+              "type": "boolean"
+            },
+            "gift": {
+              "type": "boolean"
+            },
+            "rundown": {
+              "type": "boolean"
+            },
+            "turut": {
+              "type": "boolean"
+            },
+            "closing": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "rsvp": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "slug"
+          ],
+          "properties": {
+            "slug": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "theme": {
+      "type": "object",
+      "required": [
+        "colors",
+        "typography"
+      ],
+      "properties": {
+        "colors": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[a-fA-F0-9]{6}$"
+          }
+        },
+        "typography": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "entitlements": {
+      "type": "object",
+      "required": [
+        "photos",
+        "story",
+        "video",
+        "customMusic",
+        "customStyle",
+        "shipping"
+      ],
+      "properties": {
+        "photos": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "story": {
+          "type": "boolean"
+        },
+        "video": {
+          "type": "boolean"
+        },
+        "customMusic": {
+          "type": "boolean"
+        },
+        "customStyle": {
+          "type": "boolean"
+        },
+        "shipping": {
+          "type": "boolean"
+        }
+      }
+    },
+    "timeZone": {
+      "type": "string"
+    },
+    "shareUrl": {
+      "type": "string"
+    },
+    "giftShipping": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "recipient",
+            "address",
+            "notes"
+          ],
+          "properties": {
+            "recipient": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "x-editorFields": {
+    "coverTitle": "title",
+    "couple.bride.name": "bride",
+    "couple.groom.name": "groom",
+    "couple.bride.fullName": "bride_full_name",
+    "couple.groom.fullName": "groom_full_name",
+    "couple.bride.parents": "bride_parents",
+    "couple.groom.parents": "groom_parents",
+    "couple.bride.photo": "bride_photo",
+    "couple.groom.photo": "groom_photo",
+    "couple.bride.instagram": "bride_instagram",
+    "couple.groom.instagram": "groom_instagram",
+    "gallery": "photos",
+    "weddingDate": "date + time",
+    "events.akad": "date + time + venue + map_url",
+    "events.resepsi": "reception_time + reception_venue + reception_map_url",
+    "greeting.*": "greeting_heading + greeting_text",
+    "closing.*": "closing_heading + closing_text + closing_source",
+    "couple.hashtag": "hashtag",
+    "couple.quote": "couple_quote",
+    "loveStory": "story",
+    "dressCode": "dresscode",
+    "bankAccounts": "bank_name + bank_holder + bank_number",
+    "rundown": "rundown",
+    "turutMengundang": "inviting",
+    "locale": "language",
+    "music": "music_track_id or audio upload",
+    "giftShipping": "gift_recipient + gift_address + gift_notes",
+    "dressCode.colors": "dresscode_colors[*][hex/name]",
+    "guestInfo.transport": "guest_transport",
+    "guestInfo.accommodation": "guest_accommodation",
+    "rsvpDeadline": "rsvp_deadline",
+    "guestInfo.note": "guest_notes",
+    "events.akad.title": "ceremony_label",
+    "events.resepsi.title": "reception_label",
+    "shareMessage": "share_message"
+  },
+  "x-serverFeatureGuards": {
+    "lovestory": "order.plan_snapshot.limits.story",
+    "resepsi": "order.plan_snapshot.limits.story",
+    "dresscode": "order.plan_snapshot.limits.story",
+    "extras": "order.plan_snapshot.limits.custom_style",
+    "video": "order.plan_snapshot.limits.video",
+    "palette": "order.plan_snapshot.limits.custom_style",
+    "font": "order.plan_snapshot.limits.custom_style",
+    "animation": "order.plan_snapshot.limits.custom_style",
+    "gallery": "order.plan_snapshot.limits.photos",
+    "customAudio": "order.plan_snapshot.limits.custom_music",
+    "shipping": "order.plan_snapshot.limits.custom_style",
+    "guestInfo": "order.plan_snapshot.limits.custom_style",
+    "rsvpDeadline": "order.plan_snapshot.limits.custom_style",
+    "receptionMap": "order.plan_snapshot.limits.story",
+    "shareMessage": "order.plan_snapshot.limits.custom_style"
+  },
+  "x-navigation": {
+    "kind": "continuous-scroll",
+    "fragmentPrefix": "lx-",
+    "container": "[data-lx-scroll]"
+  },
+  "x-displayGrouping": {
+    "greeting": "Welcome and editable couple profiles",
+    "akad": "Event details and countdown",
+    "extras": "Itinerary and inviting families",
+    "guestinfo": "Optional transport, accommodation and photo hashtag"
+  },
+  "$id": "https://rimba.local/themes/dayak/schema"
+}

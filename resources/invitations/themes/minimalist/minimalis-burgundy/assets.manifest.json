@@ -1,0 +1,134 @@
+{
+  "templateId": "minimalis-burgundy",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/burgundy-botanical.webp",
+      "purpose": "Transparent botanical corner for envelope and paper frames",
+      "dimensions": {
+        "width": 650,
+        "height": 898
+      },
+      "format": "webp",
+      "transparent": true,
+      "bytes": 127558,
+      "source": "Original imagegen output, 5 November 2026",
+      "licenseStatus": "generated",
+      "sha256": "debe7186b9ee61035ad722dacd5b753f53a2b3ccfa86978b4e10c4157e8cd763"
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "purpose": "Illustrative catalog photo; never merged into customer content",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "format": "webp",
+      "transparent": false,
+      "bytes": 121974,
+      "source": "Existing original generated Rimba demo asset, 4 November 2026",
+      "licenseStatus": "generated",
+      "sha256": "1c25aac4abd53ecff7432350912a4ab7c03617a7ec1400dd8744d3055bfe5e88"
+    },
+    {
+      "path": "public/images/demo-rings.webp",
+      "purpose": "Illustrative catalog photo; never merged into customer content",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "format": "webp",
+      "transparent": false,
+      "bytes": 71820,
+      "source": "Existing original generated Rimba demo asset, 4 November 2026",
+      "licenseStatus": "generated",
+      "sha256": "52af57a0b11f3668407041b740031c238a8f737de4e41c3d53ce358557d41dde"
+    },
+    {
+      "path": "public/images/rose-backdrop.webp",
+      "purpose": "Desktop atmosphere only",
+      "dimensions": {
+        "width": 960,
+        "height": 1440
+      },
+      "format": "webp",
+      "transparent": false,
+      "bytes": 93312,
+      "source": "Existing original generated Rimba demo asset, 4 November 2026",
+      "licenseStatus": "generated",
+      "sha256": "4adc901eb9b5b9f1050315317470a4e0e3a060f634dfb09c98cef2fa74e892e0"
+    },
+    {
+      "path": "public/audio/ivory-waltz.wav",
+      "purpose": "Original synthesized demo audio",
+      "format": "wav",
+      "durationSeconds": 16,
+      "sampleRate": 16000,
+      "channels": 1,
+      "bytes": 512044,
+      "source": "Reproducible original build: scripts/build-demo-media.mjs",
+      "licenseStatus": "generated",
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "purpose": "Original VP8 photo montage",
+      "format": "webm",
+      "durationSeconds": 6,
+      "dimensions": {
+        "width": 480,
+        "height": 600
+      },
+      "frames": 24,
+      "bytes": 429516,
+      "source": "Reproducible original build: scripts/build-demo-media.mjs",
+      "licenseStatus": "generated",
+      "sha256": "58fd941f641f882c4684b4cc0447738100a40fb6dee0371abc10a6f42a4abbb2"
+    },
+    {
+      "path": "src/components/Stationery.tsx",
+      "purpose": "Minimal burgundy editorial typography, cinematic media and readable section surfaces",
+      "format": "inline-svg/tsx",
+      "source": "Original source written for Minimalis Burgundy; no artwork from Noir Vow",
+      "licenseStatus": "owned",
+      "bytes": 1506,
+      "sha256": "926fedf6fc2d8540ca986540438b0d245a8ed9293b4b3fc323ac8a49dcd3bb92"
+    },
+    {
+      "path": "src/app/globals.css",
+      "purpose": "Minimal burgundy editorial typography, cinematic media and readable section surfaces",
+      "format": "css",
+      "source": "Original source written for Minimalis Burgundy; no artwork from Noir Vow",
+      "licenseStatus": "owned",
+      "bytes": 16500,
+      "sha256": "3e0be4c1797e09c59503094dbbc9a70499a5410cdef4db0a9202f7c6ca1671df"
+    },
+    {
+      "path": "src/components/CinematicBackdrop.tsx",
+      "purpose": "Silent customer video backdrop with opening, reduced-motion and foreground playback guards",
+      "format": "tsx",
+      "source": "Original Rimba implementation",
+      "licenseStatus": "owned",
+      "bytes": 2390,
+      "sha256": "072aef98911101d901409dffdcef919e51bd22eb4db3d4ee6d3091ba21897178"
+    },
+    {
+      "path": "public/video/couple-film.mp4",
+      "purpose": "Default silent looping backdrop; separate from the editable story video",
+      "format": "mp4",
+      "source": "User supplied Wedding _ Free Stock Footage - No Copyright videos.mp4; copied byte-for-byte",
+      "licenseStatus": "user-provided",
+      "bytes": 871828,
+      "sha256": "817b36619cdafe75b78c5c115598c0035d2677776317f4e34405179bf0788ef2"
+    },
+    {
+      "path": "public/icon.png",
+      "purpose": "Original Rimba branding on the white closing footer, shared with Noir Vow",
+      "format": "png",
+      "source": "Existing Rimba brand asset from Noir Vow, unchanged",
+      "licenseStatus": "existing-brand-asset",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a"
+    }
+  ]
+}

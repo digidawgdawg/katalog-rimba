@@ -1,0 +1,130 @@
+{
+  "templateId": "roseraie-scroll",
+  "version": "2.0.0",
+  "direction": "Garden atelier: separate stems, asymmetrical planting and ivory/sage scalloped double doors",
+  "references": [
+    "https://paperlust.co/blog/wedding-invitation-trends-2026/",
+    "https://www.poppyflowers.com/post/2026-trend-of-the-year"
+  ],
+  "assets": [
+    {
+      "key": "door",
+      "path": "public/images/roseraie-door-v2.webp",
+      "original": "assets/source/imported/roseraie-door-v2.png",
+      "width": 1000,
+      "height": 1500,
+      "alpha": true,
+      "bytes": 149756,
+      "sha256": "4605d2c075a1ec5c52844eb33adbbb392f74467ee4f788afdca36a4b31e5cfda",
+      "originalSha256": "bbc9e7a4e419c9400246bc0c6372380b365acf10f3af425178d91277a3bb24e4",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "Create ONE production-ready wedding invitation asset: a CLOSED PAIR OF SYMMETRICAL FRENCH GARDEN DOUBLE DOORS viewed perfectly straight-on, elevation view, centered vertical meeting seam exactly in middle. Rounded full arch at top, warm ivory painted panels with delicate muted sage-green recessed fluting and extremely fine antique champagne brass beading, curved scalloped inner molding, understated contemporary French garden atelier aesthetic, elegant tactile gouache and fine watercolor architectural rendering with subtle realistic material relief. Both leaves fully closed, blank raised panel surfaces, small matched brass handles near central seam. Entire doorway, both leaves, side jambs and arched top contained fully in image with a little transparent margin. True transparent alpha outside the door silhouette. Solid opaque painted door panels, no glass transparency through panels. Portrait canvas. Restrained clean modern romance. NO flowers, NO foliage, NO bouquets, NO lettering, NO logos, NO monogram, NO people, NO floor, NO steps, NO visible garden, NO wall or scenery, NO background wash, no excessive gold baroque ornaments. This image will be split vertically at its exact central seam in CSS and the left/right door leaves animated open independently, so the composition must be flat symmetrical and the two leaves must meet accurately. Crisp isolated silhouette with clean alpha."
+      }
+    },
+    {
+      "key": "rose",
+      "path": "public/images/roseraie-rose-v2.webp",
+      "original": "assets/source/imported/roseraie-rose-v2.png",
+      "width": 620,
+      "height": 930,
+      "alpha": true,
+      "bytes": 192202,
+      "sha256": "b7355be1e9c2f55a8978e522cd55dc60e0740694c298ad9d2d30e34d1b9e1d35",
+      "originalSha256": "60c186c5b50df86e7aaf87c16f0efabf3214063f9b9821182c3a747c668948df",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated botanical asset for a luxury French Roseraie digital wedding invitation, true transparent background. A single airy CLIMBING GARDEN ROSE BRANCH growing upward in an asymmetrical gentle curve from a slender visible stem at bottom left: THREE detailed reflexed garden roses in dusty blush and warm creamy ivory, two small buds, restrained muted sage leaves, a graceful long tip. Fine-art watercolor and gouache with realistic velvety petals, soft directional light, exquisite painterly detail, muted vintage colors, clean cutout alpha and lots of air between leaves. Branch only, entire stem and every petal fully visible, vertical portrait composition, ample transparent margin. This is ONE separately animated rose branch, NOT an arrangement sheet. No vase, no pot, no arch, no border, no lettering, no ribbon, no hands, no setting, no paper-colored background, no rectangle, no opaque wash or cast shadow."
+      }
+    },
+    {
+      "key": "hydrangea",
+      "path": "public/images/roseraie-hydrangea-v2.webp",
+      "original": "assets/source/imported/roseraie-hydrangea-v2.png",
+      "width": 480,
+      "height": 720,
+      "alpha": true,
+      "bytes": 52392,
+      "sha256": "416394dbcd3e9688993c66010118b384b6ee4d1b8e733b47ee535367c66f0578",
+      "originalSha256": "29630c0c5fbd010681b08fa334a36457eef42741761e77f012edecfe4c0533d7",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated HYDRANGEA STEM for a contemporary romantic Roseraie wedding invitation, true transparent alpha background. One softly rounded cloud-like antique ivory and pale butter-cream hydrangea flower head, with delicate individual florets, two small sage leaves and a long slim graceful green stem, gentle lean toward the left. Fine-art watercolor and gouache botanical rendering with realistic soft petal material, same muted dusty rose / ivory / sage wedding palette, airy natural sculptural silhouette. Entire flower and stem visible, generous clear transparent margin, portrait canvas. A single independently animated botanical asset, not an arrangement or collage. NO other species, no vase, no pot, no soil, no lettering, no logo, no ribbon, no scenery, no paper background, no opaque haze, no cast shadow, no border."
+      }
+    },
+    {
+      "key": "amaranthus",
+      "path": "public/images/roseraie-amaranthus-v2.webp",
+      "original": "assets/source/imported/roseraie-amaranthus-v2.png",
+      "width": 300,
+      "height": 450,
+      "alpha": true,
+      "bytes": 29066,
+      "sha256": "476bf9816c2c3760e9c8300fc0ebcad56989c44480dc14f3d58d5654bf80c395",
+      "originalSha256": "a044445094712d808cf6b319f3e67dd102cbf4f29d27bcf95a2b7a6759bd20d9",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated hanging AMARANTHUS STEM botanical cutout, true transparent alpha background, for a fine-art Roseraie wedding invitation. One graceful antique sage-green amaranthus branch with three slender cascading tassels, subtle muted dusty-rose accents at the tiny florets, two small delicate leaves and a clear thin stem at the TOP from which it hangs. Long airy vertical silhouette, elegant natural downward movement, realistic delicate botanical detail in watercolor and gouache, muted romantic palette matching ivory and blush garden roses. Fully visible and unclipped with generous transparent margin, portrait canvas. One plant stem only for its own independent pendulum animation. NO roses or mixed bouquet, no vase, no pot, no wall, no paper background, no opaque watercolor wash, no glow, no cast shadow, no text, no ribbons, no border, no asset sheet."
+      }
+    },
+    {
+      "key": "calla",
+      "path": "public/images/roseraie-calla-v2.webp",
+      "original": "assets/source/imported/roseraie-calla-v2.png",
+      "width": 400,
+      "height": 600,
+      "alpha": true,
+      "bytes": 26034,
+      "sha256": "1df3659cc570fd1b7b4adaff684b9353bd8882d615f464047f5b4597be11b8f6",
+      "originalSha256": "267b1c048645e643c0c25a2a8b7ed3fcbcf716ded4c82abe6f406966a7981c85",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated sculptural IVORY CALLA LILY STEM, true transparent alpha background. A single elegant creamy calla lily with a soft pale butter-yellow spadix, gently curved slender sage-green stem and one subtle long folded leaf near its base. Flower facing three-quarter left, complete tall airy stem visible. Contemporary French garden wedding botanical, fine-art watercolor and gouache with realistic silky petal relief, refined pale ivory / muted sage tones, extremely clean cutout silhouette, no dark outlines. Portrait canvas, generous transparent margin. This single stem is a separate web animation asset. No additional flowers, no vase, no pot, no bouquet, no text, no logo, no scenery, no paper-colored background, no opaque mist or shadow, no border, no asset sheet."
+      }
+    },
+    {
+      "key": "sweetpea",
+      "path": "public/images/roseraie-sweetpea-v2.webp",
+      "original": "assets/source/imported/roseraie-sweetpea-v2.png",
+      "width": 460,
+      "height": 690,
+      "alpha": true,
+      "bytes": 51064,
+      "sha256": "4c81e4c5fe6b8d7e877555755c83f8f188273cf8d2d11b34e71808f459c53de4",
+      "originalSha256": "f813010bd7ae2540fc817a6b04990fb1bb56261778424d5c01ae17ca06635eba",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated airy SWEET PEA flowering stem for a romantic Roseraie wedding invitation. True transparent alpha background. A single wispy branching stem with three small ruffled sweet pea blossoms in dusty blush and pale shell-pink, tiny sage-green tendrils and two subtle narrow leaves, gracefully bending diagonally up to the right, whole long stem visible. Exquisite fine-art watercolor and gouache with realistic translucent ruffled petals, fine crisp botanical details, gentle painterly material, muted ivory / blush / sage palette. Portrait canvas, plenty of empty transparent space around silhouette. This is ONE separately animated sprig, not a bouquet or a collage. No vase, no ribbon, no paper, no wash behind the flower, no cast shadow or glow, no scenery, no people, no text, no border, no asset sheet."
+      }
+    },
+    {
+      "key": "blossom",
+      "path": "public/images/roseraie-blossom-v2.webp",
+      "original": "assets/source/imported/roseraie-blossom-v2.png",
+      "width": 440,
+      "height": 440,
+      "alpha": true,
+      "bytes": 40330,
+      "sha256": "c8e827c20c4c1a555e4dd4d41e5943f5de1d55649c1be9ddd090f6d0fecab9e8",
+      "originalSha256": "134e1abfd4bbee090a8343ce38d241fda784492d6a8658e8d61c73a5470239ca",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated open GARDEN ROSE BLOSSOM, true transparent alpha background, no stem composition. A single exquisite reflexed dusty-blush rose with velvety many-layered petals, a very small short curved stem and TWO tiny muted sage leaves behind, seen at a three-quarter angle. Sophisticated romantic French Roseraie wedding botanical, fine watercolor and gouache with convincing petal material and gentle painterly detail, soft shell-pink and warm ivory highlights, no saturated candy pink. Compact airy organic silhouette, square canvas, generous empty transparent margin, every outer petal entirely visible. Intended as an independently animated accent at a photo or cinema frame corner. ONE bloom only, no arrangement or sheet. No vase, no ribbon, no background, no scenery, no paper wash, no glow, no cast shadow, no border, no text or logo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "templateId": "modern-editorial-slideshow",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "file": "public/images/demo-couple.webp",
+      "bytes": 121974,
+      "sha256": "1c25aac4abd53ecff7432350912a4ab7c03617a7ec1400dd8744d3055bfe5e88"
+    },
+    {
+      "file": "public/images/demo-rings.webp",
+      "bytes": 71820,
+      "sha256": "52af57a0b11f3668407041b740031c238a8f737de4e41c3d53ce358557d41dde"
+    },
+    {
+      "file": "public/images/rose-backdrop.webp",
+      "bytes": 93312,
+      "sha256": "4adc901eb9b5b9f1050315317470a4e0e3a060f634dfb09c98cef2fa74e892e0"
+    },
+    {
+      "file": "src/components/Stationery.tsx",
+      "bytes": 1823,
+      "sha256": "43f1b6df62ff237d720b276300b9d310434fcfc3411d191415025a542a2474e6"
+    },
+    {
+      "file": "src/app/globals.css",
+      "bytes": 18356,
+      "sha256": "eb113c8543825304cb297a592a443e7e3245aeaccff4ffc69fc260851e92a2e5"
+    }
+  ],
+  "build": [
+    {
+      "file": "public/assets/renderers/modern-editorial-slideshow/renderer.js",
+      "bytes": 228985,
+      "sha256": "626728755f14d64cb80594cc62f3ccdb925aeb5e5ebc1b6824c404268761ace5"
+    },
+    {
+      "file": "public/assets/renderers/modern-editorial-slideshow/renderer.css",
+      "bytes": 23656,
+      "sha256": "2e8e09fbea38be041c8900f0636964863085416e8f621c5c5f65d5e2df4b10f8"
+    },
+    {
+      "file": "public/assets/renderers/modern-editorial-slideshow/catalog-cover.html",
+      "bytes": 3559,
+      "sha256": "7cb09537bd207f39acea55430d13301cde75aecbedb969186fe6373e44f74cac"
+    }
+  ]
+}

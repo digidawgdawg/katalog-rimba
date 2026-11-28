@@ -1,0 +1,116 @@
+{
+  "templateId": "emerald-bloom-scroll",
+  "name": "Emerald Bloom",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "renderer": "continuous-scroll",
+  "navigation": {
+    "kind": "scroll",
+    "axis": "vertical"
+  },
+  "preview": {
+    "width": 390,
+    "height": 844,
+    "package": "warisan"
+  },
+  "locales": [
+    "id",
+    "en"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam & mempelai"
+    },
+    {
+      "id": "couple",
+      "title": "Kedua Mempelai"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah kami"
+    },
+    {
+      "id": "akad",
+      "title": "Hari bahagia"
+    },
+    {
+      "id": "extras",
+      "title": "Susunan acara"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "gallery",
+      "title": "Kenangan"
+    },
+    {
+      "id": "video",
+      "title": "Film kami"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda kasih"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & ucapan"
+    },
+    {
+      "id": "guestinfo",
+      "title": "Informasi tamu"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "assetsManifest": "./assets.manifest.json",
+  "capabilities": [
+    "continuous-scroll",
+    "rsvp",
+    "wedding-wish",
+    "countdown",
+    "calendar",
+    "maps",
+    "photo-lightbox",
+    "music-player",
+    "video",
+    "love-story",
+    "dresscode",
+    "digital-envelope",
+    "gift-shipping",
+    "itinerary",
+    "inviting-families",
+    "guest-information",
+    "locale-id-en",
+    "custom-palette-font",
+    "reduced-motion",
+    "editable-ceremony-label",
+    "share-whatsapp-link"
+  ],
+  "entitlementSource": "Laravel order.plan_snapshot.limits",
+  "motion": {
+    "entrances": "once-per-element",
+    "durationsMs": {
+      "copy": 1800,
+      "heading": 2100,
+      "photo": 2400,
+      "detail": 2300,
+      "doors": 1700
+    },
+    "decorations": "independent stems; pause offscreen, in hidden tabs, behind dialogs, and on request",
+    "accessibility": "reduced motion, animation off, keyboard and focus bypass"
+  }
+}

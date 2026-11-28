@@ -1,0 +1,11 @@
+{
+  "name": "rimba-aurea-vow-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs aurea-vow-scroll",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/aurea-vow-renderer.test.mjs",
+    "build:demo-media": "node scripts/build-demo-media.mjs"
+  }
+}

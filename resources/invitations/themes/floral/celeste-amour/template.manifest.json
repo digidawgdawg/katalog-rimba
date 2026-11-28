@@ -1,0 +1,100 @@
+{
+  "templateId": "celeste-amour",
+  "name": "Celeste Amour",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "renderer": "continuous-scroll",
+  "navigation": {
+    "kind": "scroll",
+    "axis": "vertical",
+    "durationMs": 2200
+  },
+  "preview": {
+    "width": 390,
+    "height": 844,
+    "package": "warisan"
+  },
+  "locales": [
+    "id",
+    "en"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam hangat"
+    },
+    {
+      "id": "couple",
+      "title": "Kedua mempelai"
+    },
+    {
+      "id": "akad",
+      "title": "Akad nikah"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "extras",
+      "title": "Rangkaian perayaan"
+    },
+    {
+      "id": "location",
+      "title": "Tempat perayaan"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda kasih"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah kami"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri kenangan"
+    },
+    {
+      "id": "video",
+      "title": "Cerita dalam gerak"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & ucapan"
+    },
+    {
+      "id": "guestinfo",
+      "title": "Informasi tamu"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "assetsManifest": "./assets.manifest.json",
+  "motion": {
+    "entrances": "once-per-element, after envelope handoff",
+    "durationsMs": {
+      "letter": 2100,
+      "signature": 2400,
+      "photograph": 2800,
+      "embroidery": 3000,
+      "rundown": 2800,
+      "envelopeFold": 1400,
+      "envelopeHandoff": 900,
+      "envelopeHidden": 1600
+    },
+    "decorations": "independent stems, floating butterfly and cherub; pause when offscreen, hidden, behind dialogs or on request",
+    "accessibility": "reduced motion, animation off, keyboard and focus bypass"
+  }
+}

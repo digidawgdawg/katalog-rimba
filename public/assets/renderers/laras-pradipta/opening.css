@@ -1,0 +1,40 @@
+
+/* Laras Pradipta: an invitation card suspended over a layered Javanese garden. */
+.rimba-opening[data-cover="laras-pradipta"]{isolation:isolate;color:var(--opening-ink);background:var(--opening-bg);overflow-y:auto;overflow-x:hidden}
+.rimba-opening[data-cover="laras-pradipta"]::before,.rimba-opening[data-cover="laras-pradipta"]::after,.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-art{display:none}
+.laras-heritage-opening{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;max-width:520px;margin-inline:auto}
+.laras-scene-garden{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.8}
+.laras-scene-joglo{position:absolute;width:108%;max-width:none;height:auto;left:-4%;bottom:2%;z-index:1}
+.laras-scene-gunungan{position:absolute;width:28%;height:auto;bottom:2%;z-index:2}
+.laras-scene-gunungan-left{left:-12%;transform:rotate(-10deg)}.laras-scene-gunungan-right{right:-12%;transform:scaleX(-1) rotate(-10deg)}
+.laras-scene-blooms{position:absolute;width:47%;height:38%;bottom:-3%;pointer-events:none;z-index:3}
+.laras-scene-blooms-left{left:-12%}.laras-scene-blooms-right{right:-12%;transform:scaleX(-1);--laras-side-phase:-1.7s}
+.laras-stem-slot{position:absolute;bottom:0;width:82%;height:100%;transform-origin:50% 100%}
+.laras-stem-slot[data-flower=janur]{left:0;transform:rotate(-24deg);--laras-duration:12s;--laras-phase:0s}
+.laras-stem-slot[data-flower=jasmine]{left:15%;bottom:-8%;transform:rotate(16deg);height:90%;--laras-duration:15s;--laras-phase:-2.3s}
+.laras-stem-slot[data-flower=champaca]{left:-10%;bottom:-4%;transform:rotate(-8deg);height:86%;--laras-duration:18s;--laras-phase:-4.6s}
+.laras-stem-slot[data-flower=dahlia]{left:8%;bottom:-15%;width:70%;transform:rotate(10deg);height:72%;--laras-duration:21s;--laras-phase:-6.9s}
+.laras-stem-slot>img{width:100%;height:100%;object-fit:contain;object-position:bottom;transform-origin:50% 98%;animation:laras-stem-sway var(--laras-duration,15s) ease-in-out calc(var(--laras-phase,0s) + var(--laras-side-phase,0s)) infinite alternate paused}
+.rimba-opening[data-cover="laras-pradipta"][data-ambient=on]:not([data-ambient-hidden=true]) .laras-stem-slot>img{animation-play-state:running}
+@keyframes laras-stem-sway{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
+.rimba-opening[data-cover="laras-pradipta"][data-react-opening] .rimba-opening-layout{position:relative;min-height:max(100%,790px);display:flex;align-items:flex-start;justify-content:center;padding:54px 32px 210px;background:transparent;z-index:3}
+.rimba-opening[data-cover="laras-pradipta"][data-react-opening] .rimba-opening-copy{position:relative;width:100%;max-width:310px;display:grid;justify-items:center;text-align:center;gap:18px;padding:26px 22px;border:1px solid color-mix(in srgb,var(--opening-accent) 45%,var(--opening-bg));outline:1px solid color-mix(in srgb,var(--opening-accent) 20%,var(--opening-bg));outline-offset:5px;background:color-mix(in srgb,var(--opening-bg) 97%,transparent);color:inherit;box-shadow:0 12px 36px #4c1a2509;animation:none}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-copy::before,.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-copy::after{content:"";position:absolute;width:48px;height:48px;background:url('/assets/renderers/laras-pradipta/images/refresh-v2/corner.webp') center/contain no-repeat;pointer-events:none}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-copy::before{top:-7px;left:-7px}.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-copy::after{bottom:-7px;right:-7px;transform:rotate(180deg)}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-copy>p:first-child{font-size:11px;line-height:1.8;text-transform:uppercase;letter-spacing:.13em;color:inherit}
+.rimba-opening[data-cover="laras-pradipta"] h1{display:flex;flex-direction:column;align-items:center;gap:3px;max-width:100%;margin:0;font:italic 400 clamp(46px,14cqw,60px)/1.02 var(--opening-heading,Georgia),serif;overflow-wrap:anywhere;color:var(--opening-ink);text-shadow:none}
+.rimba-opening[data-cover="laras-pradipta"] h1 em{font-size:.46em;color:var(--opening-accent)}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-date{color:inherit;font-size:13px;letter-spacing:.035em}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-guest{color:inherit;width:100%;margin:4px 0 0;gap:6px;padding:16px 0 0;background:transparent;border-top:1px solid color-mix(in srgb,var(--opening-accent) 25%,var(--opening-bg));border-radius:0}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-guest>span{font-size:12px;line-height:1.7}.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-guest>strong{color:inherit;font-size:19px;line-height:1.5;overflow-wrap:anywhere}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-button{background:var(--opening-ink);color:var(--opening-bg);min-height:48px;border-radius:28px;border:1px solid var(--opening-ink);font-size:14px;padding:12px 24px;max-width:100%}
+.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-note{color:inherit;font-size:11px;line-height:1.8}
+.rimba-opening[data-cover="laras-pradipta"] .laras-opening-effects{left:auto;right:14px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid color-mix(in srgb,var(--opening-accent) 45%,var(--opening-bg));background:var(--opening-bg);color:var(--opening-ink)}
+.rimba-opening[data-cover="laras-pradipta"][data-state=leaving]{transform:none}
+.rimba-opening[data-cover="laras-pradipta"][data-state=leaving] .rimba-opening-copy{opacity:0;transform:translateY(-12px);transition:opacity 400ms cubic-bezier(.23,1,.32,1),transform 600ms cubic-bezier(.23,1,.32,1)}
+.rimba-opening[data-cover="laras-pradipta"][data-opening-motion=reduced] .laras-stem-slot>img{animation:none}
+.rimba-opening[data-cover="laras-pradipta"][data-opening-motion=reduced],.rimba-opening[data-cover="laras-pradipta"][data-opening-motion=reduced] .rimba-opening-copy{transition:none;transform:none}
+.invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-panel{background:#4c1a25;color:#fff8e9;isolation:isolate;overflow:hidden}
+.invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-panel::before{content:"";position:absolute;inset:0;background:url('/assets/renderers/laras-pradipta/images/refresh-v2/garden.webp') center/cover;opacity:.25;z-index:-1}
+.invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-panel-content{color:inherit}.invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-guest{background:transparent;border-block:1px solid #e5c98c66}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover="laras-pradipta"] .laras-stem-slot>img{animation:none!important}.rimba-opening[data-cover="laras-pradipta"] .laras-opening-effects{display:none}.rimba-opening[data-cover="laras-pradipta"][data-state=leaving] .rimba-opening-copy{transform:none;transition:none}}

@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "templateId": "sienna-tapestry",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Bersama, dalam satu kisah",
+    "text": "Dengan penuh syukur dan bahagia, kami mengundang Anda untuk merayakan hari ketika dua perjalanan menjadi satu. Kehadiran Anda adalah bagian terindah dari kisah kami."
+  },
+  "closing": {
+    "heading": "Kami menanti Anda",
+    "text": "Di antara hangatnya doa dan pelukan orang-orang tercinta, kami akan memulai bab baru. Terima kasih telah menjadi bagian dari hari yang akan selalu kami kenang.",
+    "source": "#TerajutBersama"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nadira",
+      "fullName": "Nadira Larasati",
+      "parents": "Putri dari Bapak Arif & Ibu Ratna",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Arga",
+      "fullName": "Arga Mahendra",
+      "parents": "Putra dari Bapak Adi & Ibu Laras",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#TerajutBersama",
+    "quote": "Seperti benang yang bertemu, kita merajut kisah yang tak lekang oleh waktu."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "8 Agustus 2027",
+      "time": "16:00 WIB",
+      "venue": "Lembah Senja",
+      "address": "Jl. Bukit Bahagia No. 8, Bandung ? Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-08T16:00:00+07:00",
+      "endISO": "2027-08-08T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "8 Agustus 2027",
+      "time": "18:00 WIB",
+      "venue": "Lembah Senja",
+      "address": "Jl. Bukit Bahagia No. 8, Bandung ? Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-08T18:00:00+07:00",
+      "endISO": "2027-08-08T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-08-08T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/sienna-tapestry/images/sienna-portrait.webp",
+      "alt": "Awal kisah Nadira dan Arga"
+    },
+    {
+      "src": "/assets/renderers/sienna-tapestry/images/sienna-lakeside.webp",
+      "alt": "Bergandengan di tepian danau"
+    },
+    {
+      "src": "/assets/renderers/sienna-tapestry/images/sienna-embrace.webp",
+      "alt": "Memandang hari esok bersama"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/sienna-tapestry/audio/sienna-piano.wav",
+    "file": "/assets/renderers/sienna-tapestry/audio/sienna-piano.wav",
+    "title": "Threads at Dusk",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan yang tak disengaja",
+      "year": "2022",
+      "description": "Kami bertemu dalam perjalanan singkat. Percakapan sederhana ternyata menjadi awal dari cerita panjang.",
+      "image": ""
+    },
+    {
+      "chapter": "Merajut hari-hari",
+      "year": "2025",
+      "description": "Dari banyak perjalanan dan hari yang biasa, kami belajar bahwa rumah adalah ketika kami bersama.",
+      "image": ""
+    },
+    {
+      "chapter": "Satu janji, selamanya",
+      "year": "2027",
+      "description": "Kini kami memilih untuk terus berjalan beriringan, dengan doa dan orang-orang terkasih sebagai saksi.",
+      "image": ""
+    }
+  ],
+  "dressCode": {
+    "theme": "Earth & linen",
+    "description": "Kenakan warna bumi dan bahan yang nyaman untuk perayaan di alam terbuka. Mari melengkapi hangatnya suasana senja.",
+    "colors": [
+      {
+        "name": "Espresso",
+        "hex": "#4A3B2F"
+      },
+      {
+        "name": "Olive",
+        "hex": "#86866C"
+      },
+      {
+        "name": "Dusty blue",
+        "hex": "#8A9A9D"
+      },
+      {
+        "name": "Terracotta",
+        "hex": "#A86E51"
+      },
+      {
+        "name": "Linen",
+        "hex": "#DCD0B7"
+      },
+      {
+        "name": "Honey",
+        "hex": "#C8A46B"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "15:30",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:00",
+        "title": "Doa & foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Jamuan & perayaan"
+      },
+      {
+        "time": "20:30",
+        "title": "Salam hangat & penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "extras",
+      "dresscode",
+      "gift",
+      "location",
+      "lovestory",
+      "gallery",
+      "video",
+      "rsvp",
+      "guestinfo",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "location": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "extras": true,
+      "closing": true,
+      "guestinfo": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#38291F",
+      "surface": "#443226",
+      "surface2": "#513C2D",
+      "text": "#F5EAD6",
+      "textMuted": "#DBCAAE",
+      "textDim": "#C5AF8B",
+      "accent": "#E2C596",
+      "gold": "#E2C596",
+      "goldLight": "#F5EAD6",
+      "goldDim": "#947957"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Georgia",
+      "scriptFont": "Georgia"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/sienna-tapestry/video/sienna-memories.webm",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-portrait.webp",
+        "alt": "Awal kisah Nadira dan Arga"
+      }
+    ],
+    "location": [
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-lakeside.webp",
+        "alt": "Bergandengan di tepian danau"
+      }
+    ],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-embrace.webp",
+        "alt": "Memandang hari esok bersama"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-portrait.webp",
+        "alt": "Awal kisah Nadira dan Arga"
+      },
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-lakeside.webp",
+        "alt": "Bergandengan di tepian danau"
+      },
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-embrace.webp",
+        "alt": "Memandang hari esok bersama"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-portrait.webp",
+        "alt": "Awal kisah Nadira dan Arga"
+      }
+    ],
+    "rsvp": [
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-lakeside.webp",
+        "alt": "Bergandengan di tepian danau"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/sienna-tapestry/images/sienna-embrace.webp",
+        "alt": "Memandang hari esok bersama"
+      }
+    ]
+  },
+  "shareMessage": "Dengan sukacita, kami mengundang Anda untuk hadir di hari pernikahan kami.",
+  "guestInfo": {
+    "transport": "Akses menuju lokasi dapat ditempuh dengan kendaraan pribadi. Area parkir tersedia di dekat pintu masuk.",
+    "accommodation": "Silakan menginap di area Bandung Utara agar perjalanan menuju perayaan lebih nyaman.",
+    "note": "Perayaan berlangsung di taman. Kami menyarankan alas kaki yang nyaman untuk berjalan di atas rumput."
+  },
+  "rsvpDeadline": "2027-07-25"
+}

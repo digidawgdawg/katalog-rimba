@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "templateId": "lentera-xi-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Bersama keluarga tercinta",
+    "text": "Dengan penuh syukur dan sukacita, kami mengundang Anda untuk merayakan awal perjalanan kami sebagai keluarga."
+  },
+  "closing": {
+    "heading": "Dengan penuh kasih",
+    "text": "Terima kasih telah menjadi bagian dari hari bahagia kami. Sampai berjumpa dalam perayaan ini.",
+    "source": "#MeilinDanAdrian"
+  },
+  "couple": {
+    "bride": {
+      "name": "Meilin",
+      "fullName": "Meilin Wijaya",
+      "parents": "Putri dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Adrian",
+      "fullName": "Adrian Hartono",
+      "parents": "Putra dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#MeilinDanAdrian",
+    "quote": "Dua keluarga, satu kisah yang tumbuh bersama."
+  },
+  "events": {
+    "akad": {
+      "title": "Upacara Pernikahan",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "16:30 WIB",
+      "venue": "Paviliun Taman Harmoni",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T16:30:00+07:00",
+      "endISO": "2027-06-20T17:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Keluarga",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Balairung Harmoni",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T18:00:00+07:00",
+      "endISO": "2027-06-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/lentera-xi-scroll/images/demo-couple.webp",
+      "alt": "Pasangan fiktif di gerbang bulan dengan payung merah"
+    },
+    {
+      "src": "/assets/renderers/lentera-xi-scroll/images/demo-garden.webp",
+      "alt": "Pasangan fiktif di taman dengan lampion"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/lentera-xi-scroll/audio/lantern-serenade.wav",
+    "file": "",
+    "title": "Lantern Serenade",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama berjumpa",
+      "year": "2022",
+      "description": "Percakapan kecil yang tumbuh menjadi tempat paling nyaman untuk pulang.",
+      "image": "/assets/renderers/lentera-xi-scroll/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kami memilih melanjutkan setiap cerita berikutnya bersama.",
+      "image": "/assets/renderers/lentera-xi-scroll/images/demo-garden.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Formal dengan sentuhan merah",
+    "description": "Kenakan busana formal yang nyaman. Sentuhan warna perayaan berikut dapat menjadi inspirasi Anda.",
+    "colors": [
+      {
+        "name": "Vermilion",
+        "hex": "#9A1C1D"
+      },
+      {
+        "name": "Gold",
+        "hex": "#BB8B32"
+      },
+      {
+        "name": "Jade",
+        "hex": "#317455"
+      },
+      {
+        "name": "Navy",
+        "hex": "#172A40"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#F9EFDF"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Upacara teh keluarga"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto bersama keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "akad",
+      "resepsi",
+      "extras",
+      "dresscode",
+      "lovestory",
+      "gallery",
+      "video",
+      "gift",
+      "rsvp",
+      "guestinfo",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FFF5E9",
+      "surface": "#FFFAF2",
+      "surface2": "#EAD7BD",
+      "text": "#3A211D",
+      "textMuted": "#70544C",
+      "textDim": "#70544C",
+      "accent": "#8B1619",
+      "gold": "#946A24",
+      "goldLight": "#D8B675",
+      "goldDim": "#CDA963"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Palatino Linotype"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/lentera-xi-scroll/video/moon-garden.webm",
+  "guestInfo": {
+    "transport": "Contoh: akses menuju lokasi akan diinformasikan oleh pasangan.",
+    "accommodation": "Contoh: hubungi keluarga untuk rekomendasi penginapan.",
+    "note": "Contoh: bila memiliki kebutuhan khusus, sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2027-06-10",
+  "shareMessage": "Dengan sukacita, kami mengundang Anda merayakan hari bahagia Meilin dan Adrian. Kehadiran dan doa Anda sangat berarti bagi kami."
+}

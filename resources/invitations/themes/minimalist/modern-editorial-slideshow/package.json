@@ -1,0 +1,10 @@
+{
+  "name": "rimba-modern-editorial-slideshow",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "typecheck": "node typecheck.mjs",
+    "build": "node ../../../../js/build-renderers.mjs modern-editorial-slideshow",
+    "test": "node --test ../../../../../tests/modern-editorial-renderer.test.mjs"
+  }
+}

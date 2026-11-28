@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import '../../public/assets/rimba.css';
+@import '../invitations/_shared/styles/master-motion.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Mazzard', sans-serif;
+    --font-serif: 'Playfair Display SC', Georgia, serif;
+    --color-forest: #346739;
+    --color-cream: #FAF9F6;
+    --color-paper: #FAF9F6;
+    --color-deep-forest: #23472B;
+    --color-sage: #A9BDA8;
+    --color-gold: #C6B28B;
+    --color-charcoal: #26332A;
+    --color-mist: #E4E9E1;
+}

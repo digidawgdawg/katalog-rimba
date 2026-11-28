@@ -1,0 +1,466 @@
+{
+  "t16f1ad1da4d7e62d": {
+    "original": "Terima Kasih",
+    "section": "closing"
+  },
+  "t93eed27138018082": {
+    "original": "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya.",
+    "section": "closing"
+  },
+  "tf8108ac3bc5366a1": {
+    "original": "Penutup undangan",
+    "section": "closing"
+  },
+  "t290c981f90ad70d2": {
+    "original": "couple-title",
+    "section": "couple"
+  },
+  "td092791aa320a65e": {
+    "original": "Kedua Mempelai",
+    "section": "couple"
+  },
+  "t50a0b299052884fd": {
+    "original": "Mempelai Pria",
+    "section": "couple"
+  },
+  "t393729611d8710e9": {
+    "original": "Mempelai Wanita",
+    "section": "couple"
+  },
+  "t5fc4809c41ecc77b": {
+    "original": "Hari",
+    "section": "cover"
+  },
+  "t69023ec476beb208": {
+    "original": "Jam",
+    "section": "cover"
+  },
+  "taac64545278e3655": {
+    "original": "Menit",
+    "section": "cover"
+  },
+  "t31126b77f7f812a7": {
+    "original": "Detik",
+    "section": "cover"
+  },
+  "tcde803d83b9fc830": {
+    "original": "0 1px 3px rgba(250,247,242,0.98), 0 2px 14px rgba(250,247,242,1), 0 0 7px rgba(250,247,242,0.9)",
+    "section": "cover"
+  },
+  "td2cf63c704ae8eec": {
+    "original": "uppercase",
+    "section": "cover"
+  },
+  "t2c37e049375c2c83": {
+    "original": "Undangan Pernikahan",
+    "section": "cover"
+  },
+  "tf179a509d32bd92c": {
+    "original": "center",
+    "section": "cover"
+  },
+  "td33a0c36b808091e": {
+    "original": "Gulir",
+    "section": "cover"
+  },
+  "t6f8f0925cadafe51": {
+    "original": "dresscode-title",
+    "section": "dresscode"
+  },
+  "t3a7c35b1b6a32a63": {
+    "original": "Selaras dalam perayaan",
+    "section": "dresscode"
+  },
+  "t1f4cd4a36a93b77b": {
+    "original": "Dress Code",
+    "section": "dresscode"
+  },
+  "t8eabf79e8a935b49": {
+    "original": "Pilihan warna busana",
+    "section": "dresscode"
+  },
+  "t8f0f68f286299d19": {
+    "original": "Warna busana",
+    "section": "dresscode"
+  },
+  "t7ccf26b5668df200": {
+    "original": "Mohon hindari",
+    "section": "dresscode"
+  },
+  "tbd898931ad432613": {
+    "original": "Pilih warna yang nyaman untuk Anda. Kehadiran Anda adalah bagian terindah dari perayaan ini.",
+    "section": "dresscode"
+  },
+  "t2e561ff2355c0648": {
+    "original": "II",
+    "section": "event"
+  },
+  "te087067dfe6c3012": {
+    "original": "Akad Nikah",
+    "section": "event"
+  },
+  "td682ed660603a287": {
+    "original": "Resepsi",
+    "section": "event"
+  },
+  "t904b30a19286fcd7": {
+    "original": "0 1px 5px rgba(250,247,242,0.95), 0 0 10px rgba(250,247,242,0.85)",
+    "section": "event"
+  },
+  "tccd90b8f582cf314": {
+    "original": "Aktifkan peta interaktif",
+    "section": "event"
+  },
+  "t11bc005230fa9bde": {
+    "original": "Ketuk untuk menggeser",
+    "section": "event"
+  },
+  "tfee5c98985a57d26": {
+    "original": "Selesai",
+    "section": "event"
+  },
+  "t119e66d117ae8f0c": {
+    "original": "Maps",
+    "section": "event"
+  },
+  "t36f1504f51182fee": {
+    "original": "Kalender",
+    "section": "event"
+  },
+  "t7ddf023538bbcc11": {
+    "original": "gallery-title",
+    "section": "gallery"
+  },
+  "t4cce35ccb6753aaa": {
+    "original": "Lembar yang kami simpan",
+    "section": "gallery"
+  },
+  "tc325d1737923f22f": {
+    "original": "Kenangan Kami",
+    "section": "gallery"
+  },
+  "t76ca951b6d10c674": {
+    "original": "Potongan kecil dari perjalanan yang berarti besar bagi kami.",
+    "section": "gallery"
+  },
+  "t302d3df774314288": {
+    "original": " kenangan · Geser dan sentuh foto untuk melihat lebih dekat.",
+    "section": "gallery"
+  },
+  "t58b34bf67b17ac47": {
+    "original": "Foto kenangan akan segera hadir.",
+    "section": "gallery"
+  },
+  "t6316a91dd95b9cdf": {
+    "original": "Hadiah",
+    "section": "gift"
+  },
+  "td745f91fa7e2baec": {
+    "original": "Amplop Digital",
+    "section": "gift"
+  },
+  "tf4e3258b94e9b15f": {
+    "original": "Doa dan kehadiran Anda adalah hadiah terbesar bagi kami.",
+    "section": "gift"
+  },
+  "t875306dd5e543266": {
+    "original": "Namun jika Anda ingin memberikan hadiah, berikut rekening kami.",
+    "section": "gift"
+  },
+  "t6995fbb9fe7455c5": {
+    "original": "a.n. ",
+    "section": "gift"
+  },
+  "t360f84035942243c": {
+    "original": "left",
+    "section": "greeting"
+  },
+  "t3d6735c6b0bb905c": {
+    "original": "Kepada Yth.",
+    "section": "greeting"
+  },
+  "t218ea9d177ed850f": {
+    "original": "Tamu Undangan",
+    "section": "greeting"
+  },
+  "tc7a5efc216318a2f": {
+    "original": "Hormat kami,",
+    "section": "greeting"
+  },
+  "tab7428dc7a60ef58": {
+    "original": "warm-story-title",
+    "section": "story"
+  },
+  "t2988285e4a49b0aa": {
+    "original": "Kisah Kami",
+    "section": "story"
+  },
+  "tbbe42192d4139ce2": {
+    "original": "0 1px 8px var(--bg)",
+    "section": "copy"
+  },
+  "tad46834129a37db8": {
+    "original": "Cerita dalam Gerak",
+    "section": "copy"
+  },
+  "t5bbbd9f764218de4": {
+    "original": "Kisah yang hidup",
+    "section": "copy"
+  },
+  "ta0dfb22123190b69": {
+    "original": "Video kenangan pasangan",
+    "section": "copy"
+  },
+  "t12ee0a1b3b488db3": {
+    "original": "Momen yang ingin kami putar kembali.",
+    "section": "copy"
+  },
+  "tae52bc06debe858c": {
+    "original": "Susunan Acara",
+    "section": "copy"
+  },
+  "t3fe887e351998389": {
+    "original": "Turut Mengundang",
+    "section": "copy"
+  },
+  "tf8e2d8b84eb62d92": {
+    "original": "warm-rsvp-title",
+    "section": "rsvp"
+  },
+  "t1dfe8a8e0cb2d1da": {
+    "original": "RSVP",
+    "section": "rsvp"
+  },
+  "t50e71b97ab884e89": {
+    "original": "Konfirmasi Kehadiran",
+    "section": "rsvp"
+  },
+  "t7aec25dc907993a2": {
+    "original": "Simulasi berhasil",
+    "section": "rsvp"
+  },
+  "tb61c3bc597899e4a": {
+    "original": "Ini hanya simulasi. Respons tidak disimpan atau dikirim kepada pasangan.",
+    "section": "rsvp"
+  },
+  "ta11292bafa59668b": {
+    "original": "Terima kasih telah mengabarkan bahwa Anda belum dapat hadir. Doa dan ucapan Anda tetap berarti bagi kami.",
+    "section": "rsvp"
+  },
+  "td8e7f18ea70dddea": {
+    "original": "Isi konfirmasi kehadiran",
+    "section": "rsvp"
+  },
+  "t78d1ab9f954e7a89": {
+    "original": "Nama Tamu",
+    "section": "rsvp"
+  },
+  "tcf193eb5e0d9dab1": {
+    "original": "Kehadiran",
+    "section": "rsvp"
+  },
+  "t65d277fa7b5ddcc8": {
+    "original": "Hadir",
+    "section": "rsvp"
+  },
+  "tfd7359e17e63578a": {
+    "original": "Tidak Hadir",
+    "section": "rsvp"
+  },
+  "te46a40baccfac493": {
+    "original": "Jumlah Tamu (termasuk Anda)",
+    "section": "rsvp"
+  },
+  "t05cdcd3802d600a7": {
+    "original": " tamu",
+    "section": "rsvp"
+  },
+  "t8aa8c9e287360269": {
+    "original": "Ucapan ",
+    "section": "rsvp"
+  },
+  "t5e7875c98eecdd9f": {
+    "original": "(opsional)",
+    "section": "rsvp"
+  },
+  "tf41b5b2a56ec3889": {
+    "original": "Mengirim...",
+    "section": "rsvp"
+  },
+  "ta3e975e4a9729e3d": {
+    "original": "Coba Konfirmasi",
+    "section": "rsvp"
+  },
+  "t8b9dd8ade97336c1": {
+    "original": "Kirim Konfirmasi",
+    "section": "rsvp"
+  },
+  "tac8716593e9e5229": {
+    "original": "Ketuk untuk membuka undangan",
+    "section": "copy"
+  },
+  "t95a23ce5e966b376": {
+    "original": "Ketuk untuk membuka",
+    "section": "copy"
+  },
+  "tee6e67607276da0e": {
+    "original": "Salin laporan",
+    "section": "copy"
+  },
+  "t8f6b888c48d06f31": {
+    "original": "Laporkan via WhatsApp",
+    "section": "copy"
+  },
+  "te7eeb84061f57e6b": {
+    "original": "Laporan disalin. Anda dapat meneruskannya ke developer.",
+    "section": "copy"
+  },
+  "t4ddcfb0e4eaa4781": {
+    "original": "Salin teks laporan di bawah secara manual.",
+    "section": "copy"
+  },
+  "t4e1d6b567f7533d6": {
+    "original": "Jika kendala berulang, sertakan laporan ini saat menghubungi developer.",
+    "section": "copy"
+  },
+  "t069b9fff27cfa492": {
+    "original": "Detail laporan",
+    "section": "copy"
+  },
+  "t34a16379e53470f9": {
+    "original": "Laporan untuk developer",
+    "section": "copy"
+  },
+  "t404eefe21b9145bc": {
+    "original": "Undangan gagal ditampilkan",
+    "section": "copy"
+  },
+  "t63c73b76afc54997": {
+    "original": "Silakan coba lagi. Jika masih gagal, salin laporan untuk developer.",
+    "section": "copy"
+  },
+  "te87c4533e7a0cdf1": {
+    "original": "Coba lagi",
+    "section": "copy"
+  },
+  "tb59c03fa3b6f807a": {
+    "original": "I Love You 3000",
+    "section": "copy"
+  },
+  "t28c7e33aa9984efd": {
+    "original": "Pause music",
+    "section": "copy"
+  },
+  "ta8d3be414362f911": {
+    "original": "Play music",
+    "section": "copy"
+  },
+  "t5f27aa012b890b56": {
+    "original": "Kendala media",
+    "section": "copy"
+  },
+  "td14f96861d6ca1aa": {
+    "original": "Video gagal dimuat.",
+    "section": "copy"
+  },
+  "t8a9f563e989cecbe": {
+    "original": "Sebagian foto gagal dimuat.",
+    "section": "copy"
+  },
+  "tca4de134cd2ff904": {
+    "original": " Informasi undangan tetap dapat dibaca. Periksa koneksi lalu muat ulang untuk mencoba lagi.",
+    "section": "copy"
+  },
+  "t0131bd992c2d7477": {
+    "original": "Tutup pemberitahuan",
+    "section": "copy"
+  },
+  "t1c40d16552ca1058": {
+    "original": "--text",
+    "section": "copy"
+  },
+  "t3ef883400f324902": {
+    "original": "--text-muted",
+    "section": "copy"
+  },
+  "t8c622db5ed8344a7": {
+    "original": "--text-dim",
+    "section": "copy"
+  },
+  "t3411a76548c311e7": {
+    "original": "Swipe photo gallery",
+    "section": "gallery"
+  },
+  "tc7006483e30444d5": {
+    "original": "Galeri foto yang dapat digeser",
+    "section": "gallery"
+  },
+  "t2f55863e032e37f9": {
+    "original": "Previous photo",
+    "section": "gallery"
+  },
+  "t62df4b395fa07b9a": {
+    "original": "Foto sebelumnya",
+    "section": "gallery"
+  },
+  "t894bb2b7ac07d55d": {
+    "original": "Next photo",
+    "section": "gallery"
+  },
+  "t0cf770cb3b3f9ffa": {
+    "original": "Foto berikutnya",
+    "section": "gallery"
+  },
+  "t267fb1d4af1b1fcb": {
+    "original": "Swipe left or right. Tap a photo to enlarge it.",
+    "section": "gallery"
+  },
+  "t378c20eca1b6e873": {
+    "original": "Geser kiri atau kanan. Ketuk foto untuk memperbesar.",
+    "section": "gallery"
+  },
+  "tce4a45043213f33e": {
+    "original": "Photos will appear here.",
+    "section": "gallery"
+  },
+  "t3aada6a133b8a59a": {
+    "original": "Foto akan ditampilkan di sini.",
+    "section": "gallery"
+  },
+  "t83185eb0307470f6": {
+    "original": "Photo gallery",
+    "section": "gallery"
+  },
+  "t2ca1266116cb33e9": {
+    "original": "Galeri foto",
+    "section": "gallery"
+  },
+  "t69e9e2930ad049fa": {
+    "original": "Close gallery",
+    "section": "gallery"
+  },
+  "tfcb7092c6c9abf2e": {
+    "original": "Tutup galeri",
+    "section": "gallery"
+  },
+  "t82850d3ba28f51bd": {
+    "original": "Play prewedding video",
+    "section": "video"
+  },
+  "t066a66c29e2d63c5": {
+    "original": "Putar video prewedding",
+    "section": "video"
+  },
+  "t818cd7480430ffb4": {
+    "original": "Watch on YouTube",
+    "section": "video"
+  },
+  "t510bf990d2a6f32d": {
+    "original": "Tonton di YouTube",
+    "section": "video"
+  },
+  "t944969efb294d464": {
+    "original": "underline",
+    "section": "video"
+  }
+}

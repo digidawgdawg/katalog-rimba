@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "templateId": "melayu",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Dengan penuh rasa syukur",
+    "text": "Bersama keluarga tercinta, kami mengundang Bapak, Ibu, dan Saudara untuk merayakan pernikahan kami. Kehadiran serta doa restu Anda menjadi bagian terindah dalam hari bahagia ini."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Semoga pertemuan ini menjadi kenangan yang indah. Kami menantikan kehadiran serta doa restu Anda.",
+    "source": "#AisyahDanZafran"
+  },
+  "couple": {
+    "bride": {
+      "name": "Aisyah",
+      "fullName": "Aisyah Humaira",
+      "parents": "Putri dari Bapak dan Ibu tercinta",
+      "photo": "/assets/renderers/melayu/images/demo-bride.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Zafran",
+      "fullName": "Zafran Hakim",
+      "parents": "Putra dari Bapak dan Ibu tercinta",
+      "photo": "/assets/renderers/melayu/images/demo-groom.webp",
+      "instagram": ""
+    },
+    "hashtag": "#AisyahDanZafran",
+    "quote": "Dua hati, satu niat. Bersama merajut hari dan menjaga cinta."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "16:30 WIB",
+      "venue": "Balai Melayu · Contoh",
+      "address": "Kota Pekanbaru, Riau — lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pekanbaru",
+      "embedUrl": "",
+      "startISO": "2027-06-20T16:30:00+07:00",
+      "endISO": "2027-06-20T17:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Balai Melayu · Contoh",
+      "address": "Kota Pekanbaru, Riau — lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pekanbaru",
+      "embedUrl": "",
+      "startISO": "2027-06-20T18:00:00+07:00",
+      "endISO": "2027-06-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/melayu/images/demo-couple.webp",
+      "alt": "Momen kebersamaan pasangan"
+    },
+    {
+      "src": "/assets/renderers/melayu/images/demo-walk.webp",
+      "alt": "Pasangan berjalan bersama di taman"
+    },
+    {
+      "src": "/assets/renderers/melayu/images/demo-bride.webp",
+      "alt": "Potret ilustratif mempelai perempuan"
+    },
+    {
+      "src": "/assets/renderers/melayu/images/melayu-gallery-bouquet-v5.webp",
+      "alt": "Rangkaian melati dan anggrek di atas songket"
+    },
+    {
+      "src": "/assets/renderers/melayu/images/demo-groom.webp",
+      "alt": "Potret ilustratif mempelai laki-laki"
+    },
+    {
+      "src": "/assets/renderers/melayu/images/melayu-gallery-pelamin-v5.webp",
+      "alt": "Ilustrasi pelamin taman bernuansa Melayu"
+    },
+    {
+      "src": "/assets/renderers/melayu/images/melayu-gallery-rings-v5.webp",
+      "alt": "Detail cincin dan bunga pernikahan"
+    },
+    {
+      "src": "/assets/renderers/melayu/images/melayu-gallery-garden-v5.webp",
+      "alt": "Momen perayaan di taman"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/melayu/audio/melayu-demo.wav",
+    "file": "",
+    "title": "Senandung Kasih",
+    "artist": "Musik ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Awal sebuah cerita",
+      "year": "2022",
+      "description": "Dari sapaan sederhana, kami menemukan teman berbagi cerita dan mimpi.",
+      "image": "/assets/renderers/melayu/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Melangkah bersama",
+      "year": "2027",
+      "description": "Dengan restu kedua keluarga, kami memilih mengarungi perjalanan berikutnya bersama.",
+      "image": "/assets/renderers/melayu/images/demo-walk.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Sentuhan Melayu",
+    "description": "Kami mengundang Anda mengenakan busana yang nyaman dengan sentuhan warna berikut.",
+    "colors": [
+      {
+        "hex": "#18513F",
+        "name": "Zamrud"
+      },
+      {
+        "hex": "#F7F1E3",
+        "name": "Gading"
+      },
+      {
+        "hex": "#B69854",
+        "name": "Emas"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "16:30",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:15",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Resepsi dan jamuan makan"
+      },
+      {
+        "time": "19:00",
+        "title": "Cerita dari keluarga"
+      },
+      {
+        "time": "20:00",
+        "title": "Musik dan perayaan"
+      },
+      {
+        "time": "21:00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "rundown",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F7F1E3",
+      "surface": "#FFFCF5",
+      "surface2": "#E5DFCE",
+      "text": "#183E33",
+      "textMuted": "#526454",
+      "textDim": "#526454",
+      "accent": "#18513F",
+      "gold": "#886522",
+      "goldLight": "#D7BE7D",
+      "goldDim": "#B69854"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Playfair Display SC"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/melayu/video/melayu-demo.webm"
+}

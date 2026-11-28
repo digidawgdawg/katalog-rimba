@@ -1,0 +1,107 @@
+﻿/* One continuous paper panel carries Rimba's three practical benefits. */
+#benefit.text-benefit.benefit-stats .benefit-stats-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, .8fr);
+    align-items: end;
+    gap: 32px 64px;
+    width: 100%;
+    max-width: none;
+    margin-inline: 0;
+    margin-bottom: 48px;
+    text-align: left;
+}
+#benefit.text-benefit.benefit-stats .benefit-stats-heading h2 {
+    max-width: 22ch;
+    margin: 0;
+    font-size: clamp(36px, 3.8vw, 54px);
+    line-height: 1.13;
+    letter-spacing: -.025em;
+    text-wrap: balance;
+}
+#benefit.text-benefit.benefit-stats .benefit-stats-heading > p {
+    max-width: 31ch;
+    justify-self: end;
+    margin: 0 0 4px;
+    color: var(--color-ivory);
+    font: 400 17px/1.75 var(--font-sans);
+    text-wrap: pretty;
+}
+#benefit.text-benefit.benefit-stats .benefit-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    max-width: none;
+    padding: 0;
+    border: 0;
+    border-radius: 2px;
+    background: var(--color-ivory);
+}
+#benefit.text-benefit.benefit-stats .benefit-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    min-width: 0;
+    padding: 38px 34px 40px;
+    border: 0;
+    border-radius: 0;
+    background: var(--color-ivory);
+    color: var(--color-deep-forest);
+    box-shadow: none;
+}
+#benefit.text-benefit.benefit-stats .benefit-stat + .benefit-stat {
+    border-inline-start: 1px solid #23472b26;
+}
+.benefit-stat-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0;
+    border: 0;
+    color: #426346;
+    font: 500 12px/1.5 var(--font-sans);
+    letter-spacing: .04em;
+}
+.benefit-stat-badge svg { flex-shrink: 0; }
+#benefit.text-benefit.benefit-stats .benefit-stat-value {
+    margin: 32px 0 28px;
+    color: var(--color-deep-forest);
+    font: 400 clamp(38px, 3.7vw, 52px)/1.12 var(--font-serif);
+    letter-spacing: -.025em;
+    overflow-wrap: normal;
+}
+#benefit.text-benefit.benefit-stats .benefit-stat-caption h3 {
+    margin: 0;
+    color: var(--color-deep-forest);
+    font: 500 19px/1.45 var(--font-sans);
+    text-wrap: pretty;
+    overflow-wrap: anywhere;
+}
+#benefit.text-benefit.benefit-stats .benefit-stat-description {
+    margin: 16px 0 0;
+    color: #475b49;
+    font: 400 15px/1.8 var(--font-sans);
+    text-wrap: pretty;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    #benefit.text-benefit.benefit-stats .benefit-stats-heading { gap: 32px; }
+    #benefit.text-benefit.benefit-stats .benefit-stat { padding: 28px 22px 30px; }
+    #benefit.text-benefit.benefit-stats .benefit-stat-value { font-size: 34px; }
+}
+@media (max-width: 767px) {
+    #benefit.text-benefit.benefit-stats .benefit-stats-heading { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-bottom: 32px; }
+    #benefit.text-benefit.benefit-stats .benefit-stats-heading h2 { font-size: clamp(32px, 8.3vw, 40px); max-width: 19ch; }
+    #benefit.text-benefit.benefit-stats .benefit-stats-heading > p { font-size: 16px; max-width: 32ch; justify-self: start; }
+    #benefit.text-benefit.benefit-stats .benefit-stats-grid { grid-template-columns: minmax(0, 1fr); }
+    #benefit.text-benefit.benefit-stats .benefit-stat { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 16px; padding: 28px 24px; }
+    #benefit.text-benefit.benefit-stats .benefit-stat + .benefit-stat { border-inline-start: 0; border-block-start: 1px solid #23472b26; }
+    .benefit-stat-label { grid-column: 1; grid-row: 1; }
+    #benefit.text-benefit.benefit-stats .benefit-stat-value { grid-column: 2; grid-row: 1; margin: 0; font-size: clamp(26px, 7.5vw, 34px); }
+    .benefit-stat-caption { grid-column: 1 / -1; margin-top: 24px; }
+    #benefit.text-benefit.benefit-stats .benefit-stat-caption h3 { font-size: 18px; }
+    #benefit.text-benefit.benefit-stats .benefit-stat-description { grid-column: 1 / -1; margin-top: 12px; }
+}
+@media (max-width: 359px) {
+    #benefit.text-benefit.benefit-stats .benefit-stat { padding-inline: 20px; column-gap: 12px; }
+    .benefit-stat-badge { font-size: 11px; gap: 7px; }
+}

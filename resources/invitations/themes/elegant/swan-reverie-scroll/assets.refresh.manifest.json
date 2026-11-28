@@ -1,0 +1,97 @@
+{
+  "theme": "swan-reverie-scroll",
+  "mode": "builtin-imagegen",
+  "assets": [
+    {
+      "file": "images/refresh/swan-lake-v2.webp",
+      "source": "exec-4c284e5b-bc1a-4201-809e-9e423588b8a4.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": false,
+      "bytes": 137732,
+      "sha256": "e1a55316806c4058964e788690ac6f280f9779e05e9816362371f22a86df8bd9",
+      "mode": "builtin-imagegen-edit",
+      "prompt": "Edit this original Swan Reverie oil-painted invitation scene into an animation-ready background plate. Preserve the premium delicate classical oil-painting brush texture, warm ivory and muted sage/olive palette, calm dawn lake, distant Italian-style garden pavilion on the far right and soft distant hills. Remove BOTH white swans completely and restore uninterrupted lake water in their place. Remove the large close foreground tree trunk and upper overhanging foreground branches entirely; restore pale luminous ivory sky behind them. Remove foreground roses, water lilies and close leaves along the bottom and sides; restore open lake water. The result is a quiet scenic background with unobstructed pale sky and mist covering the central upper 60 percent for live invitation names; fine distant landscape architecture only low at the right, calm water in the lower 35 percent. No animals, people, text, decorative border, logos or watermark. Do not add any new objects. Portrait 2:3. All foreground elements and swans will be added as separate animated layers by code.",
+      "sourcePath": "assets/generated/refresh/swan-lake-v2.png",
+      "sourceSha256": "d227868f288fd314c0f3a088c8e7fd7fe7a5260448d28ef3159de0cc6a2d3a31"
+    },
+    {
+      "file": "images/refresh/swan-left-v2.webp",
+      "source": "exec-d9fca592-4bfd-4279-a67a-0362f9de81d5.png",
+      "width": 600,
+      "height": 340,
+      "alpha": true,
+      "bytes": 43216,
+      "sha256": "91119ffd8b98fa6d020e811bc8d099afe98987c70e73f8f575127f8bb5a5f9a8",
+      "mode": "builtin-imagegen-generate",
+      "prompt": "One single elegant white mute swan swimming calmly, isolated as an animation cutout on genuinely transparent background. Body in graceful side view with its head and orange-and-black beak facing RIGHT, long neck softly curving forward and down, relaxed folded wings, natural realistic swan proportions and fine layered ivory feathers. Entire silhouette visible within generous transparent margins, feet concealed below the body waterline. Premium delicate classical oil-painting and fine gouache style with restrained visible paper/brush texture, warm ivory highlights, muted sage-grey shadows matching a misty Italian garden lake at dawn. Wide 3:2 composition. No second bird, no background, no frame, no cast shadow, no halo, no water rectangle or water landscape, no typography or watermark. A quiet natural swimming pose, not a flying or heraldic pose. This will float as a separate layer over the original Swan Reverie lake illustration.",
+      "sourcePath": "assets/generated/refresh/swan-left-v2.png",
+      "sourceSha256": "1b954d35e38ee34750bcf490bc351010cc703f81ec26b74cbf5158cc6b35e664"
+    },
+    {
+      "file": "images/refresh/swan-right-v2.webp",
+      "source": "exec-bd5f0119-c684-42f8-ba09-dc1930e8fe42.png",
+      "width": 600,
+      "height": 318,
+      "alpha": true,
+      "bytes": 45280,
+      "sha256": "a969b01163aeade848d320883ae179409449ff4b9d44ae8d95de68f6e1eaad02",
+      "mode": "builtin-imagegen-generate",
+      "prompt": "Create a new matching companion bird for a premium Swan Reverie wedding invitation: one single graceful white mute swan swimming calmly, isolated on genuine transparent alpha background. It faces LEFT, with head gently bowed toward the water, neck forming a soft open S, slightly more compact and lower than its companion, relaxed folded wings, natural realistic ivory feather anatomy, subtle orange beak and black mask. Entire bird inside generous transparent margins, feet concealed below the body waterline. Delicate classical oil-painting and fine gouache illustration with warm ivory highlights and muted sage-grey shadows, softly visible painted paper texture matching a misty Italian garden lake at dawn. Wide 3:2 composition. No other animal, no scene, no water rectangle or reflection, no frame, no halo, no background wash, no cast shadow, no words, no watermark. This is an independent second swimming bird with a distinct natural pose, not a mirrored or duplicate copy.",
+      "sourcePath": "assets/generated/refresh/swan-right-v2.png",
+      "sourceSha256": "c84117731cb5dfc51506bc1d0e4e5262072958e8a8913ae5b1a5cc26ea1fd09e"
+    },
+    {
+      "file": "images/refresh/olive-crown-v2.webp",
+      "source": "exec-f0802aa1-db56-4151-b1e4-970164165eba.png",
+      "width": 900,
+      "height": 540,
+      "alpha": true,
+      "bytes": 152850,
+      "sha256": "fecca1c78f17a0027a38520598c41a7be46572a972268a663566fbe93451380f",
+      "mode": "builtin-imagegen-generate",
+      "prompt": "Original delicate classical oil-painted botanical cutout for a Swan Reverie wedding invitation. One airy curved olive-tree bough entering from the upper left corner and extending across the upper edge then lightly down the left side, with slender warm grey-brown stems, muted sage and soft olive leaves, a few tiny ivory buds, no trunk. Genuine transparent alpha background with generous transparent negative space below and to the right, all fine leaf tips fully inside canvas. Wide 3:2 composition. Elegant restrained Italian garden atmosphere, dawn ivory light, fine visible painted paper texture matching a misty romantic garden lake illustration. Natural leaf anatomy and layered directional growth, sparse enough that live names at center remain unobstructed. No opaque background wash, no mist, no glow, no shadow, no frame, no text or logos. This branch will gently sway as a separate foreground animation layer.",
+      "sourcePath": "assets/generated/refresh/olive-crown-v2.png",
+      "sourceSha256": "2af2cb5a74f5e77a76a91f60dd6ef6a26f6e0550890558cd0e46f632773b6404"
+    },
+    {
+      "file": "images/refresh/lilies-v2.webp",
+      "source": "exec-e1ce331b-3b1d-466c-b0e4-90375fc41df6.png",
+      "width": 900,
+      "height": 576,
+      "alpha": true,
+      "bytes": 104016,
+      "sha256": "08fb143088d04406f4ecd1acfc3aba3ad7e3ff3ee8a23cd112f95b81da2f5149",
+      "mode": "builtin-imagegen-generate",
+      "prompt": "An original separate foreground water-lily cluster for a premium Swan Reverie wedding illustration, fine classical oil painting and gouache on genuinely transparent alpha background. Two small graceful ivory white water-lily blooms, broad muted sage-olive lily pads seen from a low oblique view at a calm water surface, one tiny unopened bud and a few long slender reeds at the far left. A loose natural low horizontal grouping, with most leaves along the lower edge and flowers only at the left third; generous transparent open space above and to the right. Wide 3:2 composition, all petals and leaves fully inside canvas. Restrained ivory, warm grey-green, olive palette, subtle painted texture matching a misty Italian garden lake at dawn. No water rectangle, no large scene, no swans, no cast shadow, no glow, no opaque background wash, no words, no border or logos. Keep it delicate and airy rather than a dense bouquet.",
+      "sourcePath": "assets/generated/refresh/lilies-v2.png",
+      "sourceSha256": "46a18c58184ebb5346bdb63f22b85b6bc37df36ab0bed7e5c7bf9033357587cc"
+    },
+    {
+      "file": "catalog-preview.jpg",
+      "path": "public/catalog-preview.jpg",
+      "bytes": 270491,
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      },
+      "sha256": "e140361a3d0b97cb09043c7cb61ba057ced77af4cf296ddd53da634dcc8c0e44",
+      "licenseStatus": "generated",
+      "source": "Static rendering of CoverSection.tsx with independently generated Swan Reverie layers and the existing sample portrait",
+      "purpose": "390 x 844 cover rendered at 2x"
+    },
+    {
+      "file": "catalog-thumbnail.jpg",
+      "path": "public/catalog-thumbnail.jpg",
+      "bytes": 123479,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "6ef81b1ea38b125d41c350de965e7703036a836f748bb103edaa26e020e79180",
+      "licenseStatus": "generated",
+      "source": "Static rendering of CoverSection.tsx with independently generated Swan Reverie layers and the existing sample portrait",
+      "purpose": "1080 x 1350 catalog crop of the refreshed hero"
+    }
+  ]
+}

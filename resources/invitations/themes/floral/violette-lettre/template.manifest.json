@@ -1,0 +1,85 @@
+{
+  "templateId": "violette-lettre",
+  "name": "Violette Lettre",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "renderer": "continuous-scroll",
+  "navigation": {
+    "kind": "scroll",
+    "axis": "vertical",
+    "durationMs": 2400
+  },
+  "preview": {
+    "width": 390,
+    "height": 844,
+    "package": "warisan"
+  },
+  "locales": [
+    "id",
+    "en"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam hangat"
+    },
+    {
+      "id": "couple",
+      "title": "Kedua mempelai"
+    },
+    {
+      "id": "location",
+      "title": "Tempat perayaan"
+    },
+    {
+      "id": "akad",
+      "title": "Akad nikah"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "extras",
+      "title": "Rangkaian perayaan"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda kasih"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah kami"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri kenangan"
+    },
+    {
+      "id": "video",
+      "title": "Cerita dalam gerak"
+    },
+    {
+      "id": "guestinfo",
+      "title": "Informasi tamu"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & ucapan"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "assetsManifest": "./assets.manifest.json"
+}

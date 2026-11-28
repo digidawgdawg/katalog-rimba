@@ -1,0 +1,131 @@
+{
+  "templateId": "nusa-pranaya",
+  "version": "1.0.0",
+  "reference": "https://web.menujuacara.id/spesial-nusantara/#cover",
+  "generator": "Built-in imagegen; original code-native SVG textile and paper edge",
+  "designDirection": {
+    "composition": "Full photograph opening, torn paper photographs, geometric woven borders and etched palms on sand paper.",
+    "palette": "Sand, cocoa, charcoal and olive",
+    "culturalDirection": "Original Nusantara inspired ikat weaving and botanical naturalist engraving",
+    "motion": "1800ms narrative, 2000ms headings, 2400ms photos, 2600ms ornaments, capped 120ms stagger. Native scroll, keyboard bypass, reduced-motion and explicit animation control."
+  },
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 385830,
+      "sha256": "a26aebcf555bf98f7cf85b790892b01d7c95bfae9a5ae8e55a3385eca3dc2bd6",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original natural editorial wedding portrait, vertical 2:3 full body. An entirely fictional adult Indonesian couple about 28 stand on a sunlit pine forest trail with long gentle morning rays, dark green ferns and tall trees. They look naturally toward each other with a warm relaxed smile. Woman wears a dark cocoa hijab, flowing black dress with a beautiful handwoven brown, ivory and muted charcoal ikat textile draped as an elegant outer layer. Man wears dark charcoal linen with a brown and ivory handwoven ikat outer garment and a simple matching woven headcloth. Understated respectful Indonesian Nusantara heritage styling, no specific sacred symbols. Natural skin texture, real forest light, muted rich greens and warm earth colors. Upper third has trees and sunlight; couple occupies central and lower portions, leave lower edge for later cover text. Sophisticated intimate documentary photography, no text, no watermark, no logos, no real identifiable people or celebrities."
+    },
+    {
+      "path": "public/images/palm-engraving.webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 667
+      },
+      "transparent": true,
+      "bytes": 275858,
+      "sha256": "394006057ed27ffd6d874295a054c723e829815e95e3758853970bbfe2d5794a",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original botanical engraving illustration cutout for an Indonesian heritage wedding invitation. A refined asymmetrical cluster of coconut palm and banana leaves, ferns and small wild grasses; tallest slender palm toward right side, lower fern leaves sweep gently to the left along the bottom edge. Vintage nineteenth-century naturalist etching with very fine ink lines and muted olive, moss and graphite washes, restrained and airy, absolutely no flowers, no buildings, no people, no letters or logos. Entire plant cluster isolated on a genuinely transparent alpha background, no colored halo, no ground shadow, no paper backdrop. Wide 3:2 composition, suitable as an understated ornament on warm sand paper."
+    },
+    {
+      "path": "public/images/forest-light.webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 353158,
+      "sha256": "2d80f4d422ad302504bafda65a46ed3aab509c928361b7f31629d09104e02505",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original photorealistic quiet Indonesian pine forest landscape at early morning, vertical 2:3. Tall slender dark trees, lush tropical ferns and long soft sunlight rays through mist, warm olive and dark charcoal palette, peaceful natural trail leading into the woods. Entirely unoccupied, no people, no text, no signage. Refined cinematic natural photography with real texture and gentle deep shadows, suitable for a heritage wedding invitation backdrop. Lower quarter is dark enough for later white type. No graphics or borders."
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 186890,
+      "sha256": "275310d599b3a8393740500e9cec455ae2951c87affd9a90133da8cfb22e054f",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Make an individual editorial waist-up portrait of ONLY the same entirely fictional adult Indonesian woman from this original image. Preserve her face, cocoa hijab, black dress and brown and ivory handwoven ikat outer garment, morning light and green pine forest setting. She stands alone centered, smiling naturally toward camera, no man, no other people, no text, no logos. Vertical 2:3."
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 180990,
+      "sha256": "c1cf9c3e32737df476a628fe62787045ce22fdb77c7f4b5c908cad3417d10a75",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Make an individual editorial waist-up portrait of ONLY the same entirely fictional adult Indonesian man from this original image. Preserve his face, charcoal linen, brown and ivory handwoven ikat outer garment and woven headcloth, morning light and green pine forest setting. He stands alone centered, smiling naturally toward camera, no woman, no other people, no text, no logos. Vertical 2:3."
+    },
+    {
+      "path": "public/audio/ivory-waltz.wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "bytes": 429516,
+      "sha256": "58fd941f641f882c4684b4cc0447738100a40fb6dee0371abc10a6f42a4abbb2",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/images/paper-edge.svg",
+      "bytes": 481,
+      "sha256": "01bbab1c9df6959cbdb64d7d2f42539ef218bcc19d3fab643488ef42944c210f",
+      "source": "Original code-native SVG",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/images/tenun-border.svg",
+      "bytes": 618,
+      "sha256": "8efd2e098e204df981ffe7b834ba73eec77c15cb7e1a8c22ea426d52ba6a2f00",
+      "source": "Original code-native SVG",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "bytes": 312533,
+      "sha256": "5bb4b7fb637fa63f484c4fed61243502bbe99d477a5933f8ddbda8bb1f168616",
+      "source": "Original master rendered with local Chrome",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing original Rimba monogram",
+      "licenseStatus": "project-original"
+    }
+  ]
+}

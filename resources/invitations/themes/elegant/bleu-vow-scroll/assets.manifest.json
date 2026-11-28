@@ -1,0 +1,125 @@
+{
+  "templateId": "bleu-vow-scroll",
+  "version": "1.0.0",
+  "reference": "elegant 3.jpg - user-provided visual reference",
+  "generator": "built-in image_gen; no CLI fallback",
+  "designDirection": {
+    "composition": "page-is-the-object",
+    "idea": "The engraved pavilion becomes the motif of a navy ink invitation on a long ivory sheet.",
+    "referenceChoices": "Fine sketch frames, handwritten names, printed date calendar, alternating story photographs and restrained ink ornaments follow the supplied reference.",
+    "motion": "1400ms content, 1800ms photographs; native scroll; reduced motion fallback."
+  },
+  "assets": [
+    {
+      "path": "public/images/ink-pavilion.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "transparent": true,
+      "bytes": 352592,
+      "sha256": "799c1cc2839c58084eb29c5314b2d66f528140bf574d1784b945b18f8d548173",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: illustration-story. Asset type: transparent architectural engraving for an elegant digital wedding invitation. Draw a single beautiful octagonal Victorian garden gazebo/pavilion, open sides, slender carved wooden posts and a tiered hipped roof with finial, a few steps, slight climbing foliage, in a refined 19th-century copperplate engraving / hand-drawn fine pen-and-ink style. Front three-quarter view, centered entire pavilion with small grounding grasses; no surrounding landscape. One monochrome ink color dusty deep navy blue #294962, delicate varied thin lines, fine crosshatching, airy negative space, graceful classic wedding stationery. Square transparent canvas, illustration occupies central 80%, clear silhouette. No solid white/paper background, no wash, no filled dark silhouette, no border, no lettering, no logo, no watermark, no people. Output must have real transparency so it sits on warm ivory paper."
+    },
+    {
+      "path": "public/images/ink-tree.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "transparent": true,
+      "bytes": 462480,
+      "sha256": "c238531722edc03a136a86caf1c5be5885946bf29aad9166dea056331f3d8d21",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: illustration-story. Asset type: transparent marginal tree engraving for an elegant ivory and blue wedding invitation. A single graceful old garden tree with broad airy leafy canopy, detailed slender branching trunk, a few small ground plants. The trunk stands on the LEFT of the image and its canopy arcs up and right, creating a beautifully irregular silhouette appropriate to crop at a web page margin; entire tree visible. Refined nineteenth-century copperplate engraving, hand-drawn blue pen and ink, delicate crosshatching and fine leaves, one monochrome dusty deep navy #294962 with lighter fine hatching. Square transparent canvas. Plenty of small gaps between leaf clusters; not a solid silhouette. No scene or horizon, no people, no buildings, no white or paper background, no text, no frame, no watermark. Crisp transparent cutout matching a classic engraved garden pavilion illustration."
+    },
+    {
+      "path": "public/images/ink-botanical.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "transparent": true,
+      "bytes": 219786,
+      "sha256": "69c30933b03c4e22296cd6f3066993bd5ec48fcf77c2027a6975fb3bc7b257b4",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: illustration-story. Asset type: transparent botanical engraving ornament for a classic blue and ivory wedding invitation. A delicate branch of magnolia blossoms with a small songbird perched on a curved twig, a few slender leaves and buds. A loose diagonal composition rising from bottom right toward upper left; one airy arrangement only, plenty of negative space. Refined nineteenth-century copperplate engraving, hand-drawn fine navy-blue pen and ink #294962, subtle crosshatching with crisp elegant contours. Square transparent canvas, entire sprig and bird fully in frame. No roses, no photoreal colored flowers, no dark solid blocks, no solid white/paper background, no text, no picture frame, no logo or watermark. The ornament will sit near the edges of an ivory wedding stationery page and be visible at 120px."
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 114456,
+      "sha256": "1984f76875d0c487e0eccab3e74bb38fe55e9798cabad4691cde7110a15c5462",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait wedding photo for an illustrative digital invitation demo called Bleu Vow. A fictional Indonesian bride and groom in their late twenties, groom on LEFT wearing a beautifully tailored dark navy formal suit and white shirt, bride on RIGHT wearing an elegant ivory satin gown with a modest neckline and flowing veil, small white bouquet. Quiet affectionate candid moment standing beside a pale stone balustrade on a coastal terrace overlooking a calm blue-gray sea and hazy sky. Natural warm skin, realistic hands and anatomy, refined high-fashion wedding editorial photography, soft overcast late-afternoon light, fine subtle film grain, restrained desaturated dusty blue, ivory and stone palette. Full-length/three-quarter vertical composition with good air above heads and both faces visible in profile or three-quarter, relaxed affectionate posture. Exactly two people. No text, no logo, no watermark, no collage, no decorative frame, no fake building signs."
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing Rimba brand asset",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/audio/pavilion-nocturne.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "9a66c3873394fb08ade0b30e0d5f263945a9326ec62948064f6c120d0b4e25e4",
+      "source": "Original synthesized demo composition",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/images/demo-rings.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 71820,
+      "sha256": "52af57a0b11f3668407041b740031c238a8f737de4e41c3d53ce358557d41dde",
+      "source": "Existing Rimba project asset, reused from minimalis-burgundy",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/images/paper-grain.svg",
+      "format": "svg",
+      "dimensions": {
+        "width": 160,
+        "height": 160
+      },
+      "transparent": true,
+      "bytes": 324,
+      "sha256": "c0eb104b183a0b32437a5fe42f039d7b48b62ec00016560029ffcf1f644c9253",
+      "source": "Code-native paper texture",
+      "licenseStatus": "project-asset"
+    },
+    {
+      "path": "public/video/pavilion-memories.webm",
+      "format": "webm",
+      "bytes": 267198,
+      "sha256": "79b1e9f336061f47d1bd1d6e16f2b6698deb83794802d8355f2dbe2ef8225f2d",
+      "source": "Original demo film made from project images",
+      "licenseStatus": "project-asset"
+    }
+  ]
+}

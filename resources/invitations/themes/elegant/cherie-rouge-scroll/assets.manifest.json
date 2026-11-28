@@ -1,0 +1,133 @@
+{
+  "templateId": "cherie-rouge-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "id": "rouge-envelope-v1",
+      "source": "assets/generated/rouge-envelope-v1.png",
+      "path": "public/images/rouge-envelope-v1.webp",
+      "width": 1000,
+      "height": 750,
+      "alpha": true,
+      "bytes": 97936,
+      "sha256": "e1e6a9db539e2a8e47a754da63b8ae8db9f28b042f19a9b45bc5b5c933449469",
+      "generator": "image_gen built-in",
+      "prompt": "Create ONE original production website asset for Cherie Rouge, an editorial wedding invitation. A richly tactile burgundy-red (#791D29) handmade cotton-paper envelope, OPEN, photographed directly from the front with a slight overhead angle, centered, fully isolated on a genuinely transparent background. Upper triangular flap already upright behind the pocket, delicate pale blush pink inner lining, broad lower front pocket and crisp natural paper folds, subtly worn deckled outer edges, elegant and understated. The envelope occupies most of a landscape 4:3 canvas with 8% transparent safe margin on every side. No card, no letter sticking out: website will place its own HTML invitation card behind the front pocket. No words, no letters, no typography, no symbols, no seals, no flowers, no people, no frame, no scene, no table, no backdrop, no cast shadow outside the silhouette. Realistic fine paper material, soft diffuse studio light, clean alpha and no white halo. Front pocket should be visually readable even at 250px wide. A single envelope, not a collage or a mockup sheet.",
+      "usage": "Original decorative artwork"
+    },
+    {
+      "id": "rouge-vinyl-v1",
+      "source": "assets/generated/rouge-vinyl-v1.png",
+      "path": "public/images/rouge-vinyl-v1.webp",
+      "width": 640,
+      "height": 640,
+      "alpha": true,
+      "bytes": 44454,
+      "sha256": "5cc0fed7fa5983127a4499d98def5c5b5a22880590aa250f6b6fac3b67dde61e",
+      "generator": "image_gen built-in",
+      "prompt": "ONE original production website asset: a beautiful black 12-inch vinyl record viewed perfectly from overhead, a precise circular silhouette, photoreal fine concentric grooves with restrained natural specular highlights, pale dusty blush pink center label with tiny center hole. Absolutely no printed text, no numbers, no logos or writing, no sleeve, no hand, no scene, no turntable. Rich black record and soft blush #EDD0CD label for a burgundy/ivory wedding stationery collection. Whole disc visible, centered, 10% transparent margin all sides. Genuinely transparent alpha outside the disc. High quality clean isolated cutout, square canvas. No cast shadow outside the object.",
+      "usage": "Original decorative artwork"
+    },
+    {
+      "id": "rouge-ribbon-v1",
+      "source": "assets/generated/rouge-ribbon-v1.png",
+      "path": "public/images/rouge-ribbon-v1.webp",
+      "width": 800,
+      "height": 1200,
+      "alpha": true,
+      "bytes": 69178,
+      "sha256": "b15c9c5db612bb9191f5248c4b07554bf5646c8f8c37d2938aeeb47d09c21792",
+      "generator": "image_gen built-in",
+      "prompt": "ONE original production website ornament for a tactile burgundy and ivory wedding invitation: a delicate narrow deep wine red #791D29 silk satin ribbon tied into a relaxed elegant bow, thin long flowing asymmetrical tails falling down, small gently sculpted loops, natural soft studio light, photoreal material, very restrained sheen, front view. Whole ribbon including both tips visible with 12% safe transparent margin on all sides. Genuinely transparent alpha background, no white or colored backdrop, no checkerboard, no text, no hands, no flowers, no other object, no cast shadow outside silhouette. Vertical composition, a single bow, its knot near upper third and long ribbons below.",
+      "usage": "Original decorative artwork"
+    },
+    {
+      "id": "rouge-bride-v1",
+      "source": "assets/generated/rouge-bride-v1.png",
+      "path": "public/images/rouge-bride-v1.webp",
+      "width": 800,
+      "height": 1200,
+      "alpha": true,
+      "bytes": 73630,
+      "sha256": "529d8431054cf532d1c8e4fa7625029144dd3190de0afa6603c589a158612b22",
+      "generator": "image_gen built-in",
+      "prompt": "ONE original full-body photographic cutout of a fictional Indonesian bride in her late twenties for an editorial wedding invitation collage. She is standing naturally, gentle three-quarter profile facing slightly LEFT, smiling warmly toward her future husband, medium warm skin tone, dark hair in a loose elegant low bun, simple pearl earrings, minimalist ivory silk wedding dress with a natural full skirt and slim straps, holding a small simple ivory rose bouquet near waist. Both feet and entire dress visible. Tasteful contemporary elegant editorial photography, soft diffuse natural light and warm analog film colors, not a fashion advertisement. Genuinely transparent alpha outside the person, single isolated figure with 12% empty transparent safe margin, no floor, no background, no typography, no frame, no additional people, no shadow outside the silhouette. Vertical canvas.",
+      "usage": "Fictional generated demo people; catalog only or uploaded customer media"
+    },
+    {
+      "id": "rouge-groom-v1",
+      "source": "assets/generated/rouge-groom-v1.png",
+      "path": "public/images/rouge-groom-v1.webp",
+      "width": 800,
+      "height": 1200,
+      "alpha": true,
+      "bytes": 54360,
+      "sha256": "22ed4960e73775fd7463c9692d023a2e1d8247245e8cd1936a0c29f428ce1e82",
+      "generator": "image_gen built-in",
+      "prompt": "ONE original full-body photographic cutout of a fictional Indonesian groom in his late twenties for a burgundy/ivory wedding invitation collage. He is standing naturally in gentle three-quarter profile facing slightly RIGHT, smiling warmly toward his future bride, warm medium skin tone, neat black hair, elegant dark charcoal tuxedo with white shirt and black bow tie, dark formal shoes, relaxed hands naturally at front, no prop. Both feet and entire body visible. Contemporary elegant editorial wedding photography, soft diffuse natural light, warm analog film colors, clean realistic anatomy. Genuinely transparent alpha outside this single isolated person, 12% empty transparent safe margin all sides, vertical canvas. No floor, no room, no scenery, no text, no frame, no flowers, no additional people, no cast shadow outside silhouette.",
+      "usage": "Fictional generated demo people; catalog only or uploaded customer media"
+    },
+    {
+      "id": "rouge-demo-couple-v1",
+      "source": "assets/generated/rouge-demo-couple-v1.png",
+      "path": "public/images/rouge-demo-couple-v1.webp",
+      "width": 1000,
+      "height": 667,
+      "alpha": false,
+      "bytes": 109932,
+      "sha256": "d1aa48f6eb4b5965c3c3cecf89e471fb0f17cd9a01bb906a791b66f6a0120347",
+      "generator": "image_gen built-in",
+      "prompt": "Original editorial wedding photograph of the SAME fictional adult Indonesian bride and groom shown in the two reference images, retaining their faces and wedding outfits. They are in a wildflower meadow in golden late-afternoon light, waist-up embrace, bride on right looking at groom on left, joyful candid connection, soft muted natural green and warm ivory palette, no burgundy artificial filter, gentle analog film aesthetic. Landscape 3:2 framing with both heads comfortably inside the center 65% of the composition for portrait-safe cropping. Bouquet of ivory roses. High quality real photographic finish, natural hands and faces. This is a finished photo, full-bleed opaque photographic background, not a cutout, no frame, no lettering or logos.",
+      "usage": "Fictional generated demo people; catalog only or uploaded customer media"
+    },
+    {
+      "id": "rouge-demo-walk-v1",
+      "source": "assets/generated/rouge-demo-walk-v1.png",
+      "path": "public/images/rouge-demo-walk-v1.webp",
+      "width": 900,
+      "height": 1200,
+      "alpha": false,
+      "bytes": 155868,
+      "sha256": "645fb91859bfd70e48157d6eeb6f73dc3421a87519c51c6637a782c5f2b8baaa",
+      "generator": "image_gen built-in",
+      "prompt": "A new original wedding photograph of the SAME fictional adult Indonesian bride and groom in the two reference images, same faces, tuxedo and ivory dress. A romantic candid full-body moment walking hand in hand through a soft sunlit garden, smiling back toward each other, bride's silk skirt moving very gently, ivory bouquet in other hand, natural photographic anatomy, airy muted greens, warm sunlight, editorial analog film feel. Portrait 3:4 composition, ample headroom and full bodies, lush but understated blurred garden background. A finished full-bleed opaque photo, not a cutout, no typography, no frames, no logos.",
+      "usage": "Fictional generated demo people; catalog only or uploaded customer media"
+    },
+    {
+      "id": "rouge-demo-bouquet-v1",
+      "path": "public/images/rouge-demo-bouquet-v1.webp",
+      "source": "rouge-demo-couple-v1",
+      "width": 400,
+      "height": 266,
+      "bytes": 21992,
+      "sha256": "df430f8313c0dd3ea005c2686c3a680649ab126b7dfd6c8e3e8f297dc8a2edde",
+      "usage": "Detail crop of generated demo photograph"
+    },
+    {
+      "id": "rouge-demo-hands-v1",
+      "path": "public/images/rouge-demo-hands-v1.webp",
+      "source": "rouge-demo-couple-v1",
+      "width": 420,
+      "height": 166,
+      "bytes": 12390,
+      "sha256": "87bb42b16f14d69f056b6846ac1bd2267e74b809fc7bc15956528206245d2f5a",
+      "usage": "Detail crop of generated demo photograph"
+    },
+    {
+      "id": "rouge-nocturne",
+      "path": "public/audio/rouge-nocturne.wav",
+      "source": "scripts/build-demo-media.mjs",
+      "bytes": 512044,
+      "sha256": "44ae4488cb49ea6cde2a0dd88a2c865a4aa23c21d8563ec6469a14305499cfc1",
+      "usage": "Original synthesized instrumental or photo film, catalog demonstration only"
+    },
+    {
+      "id": "rouge-memories",
+      "path": "public/video/rouge-memories.webm",
+      "source": "scripts/build-demo-media.mjs",
+      "bytes": 546768,
+      "sha256": "08b545020ffbd2f81aaa16fc3020e4d5f324ed230c35253e17d8ded89cbf9572",
+      "usage": "Original synthesized instrumental or photo film, catalog demonstration only"
+    }
+  ]
+}

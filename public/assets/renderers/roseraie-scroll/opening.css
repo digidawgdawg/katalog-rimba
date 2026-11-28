@@ -1,0 +1,25 @@
+.roseraie-opening-scene{position:absolute;inset:0;overflow:hidden;pointer-events:none;isolation:isolate}
+.roseraie-opening-gate,.roseraie-door-still{position:absolute;top:4px;bottom:0;left:50%;width:min(calc(100% + 18px),600px);height:calc(100% - 4px);transform:translateX(-50%);perspective:1400px}
+.roseraie-door-leaf{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;transition:transform 920ms cubic-bezier(.22,1,.36,1),opacity 900ms ease}
+.roseraie-door-left{left:0;transform-origin:left center}
+.roseraie-door-right{right:0;transform-origin:right center}
+.roseraie-door-leaf img{display:block;position:absolute;top:0;width:200%;max-width:none;height:100%;object-fit:fill}
+.roseraie-door-left img{left:0}
+.roseraie-door-right img{right:0}
+.roseraie-door-still{object-fit:fill}
+.roseraie-opening-flower{position:absolute;display:block;height:auto;max-width:none;pointer-events:none;user-select:none}
+.roseraie-opening-rose{left:-28px;top:25%;width:145px;rotate:8deg}
+.roseraie-opening-hydrangea{right:-45px;bottom:-100px;width:195px;rotate:-15deg}
+.roseraie-opening-amaranthus{right:-10px;top:-22px;width:110px;rotate:-10deg}
+.roseraie-opening-calla{left:-22px;bottom:-55px;width:120px;rotate:15deg}
+.roseraie-opening-sweetpea{left:-28px;top:-45px;width:142px;rotate:20deg}
+.rimba-opening[data-cover=roseraie-scroll] .rimba-opening-art{opacity:.18;mask-image:linear-gradient(#000,transparent)}
+.rimba-opening[data-cover=roseraie-scroll] .rimba-opening-identity,.rimba-opening[data-cover=roseraie-scroll] .rimba-opening-welcome{background:none}
+.rimba-opening[data-cover=roseraie-scroll][data-opening-scene=floral-gate] .rimba-opening-layout{justify-content:space-between;height:100%;padding:clamp(78px,12cqh,116px) 28px calc(74px + env(safe-area-inset-bottom));gap:clamp(44px,9cqh,100px)}
+.rimba-opening[data-cover=roseraie-scroll] .rimba-opening-identity{padding-inline:10px}
+.rimba-opening[data-cover=roseraie-scroll] .rimba-opening-welcome{padding:20px 10px;max-width:310px}
+.rimba-opening[data-cover=roseraie-scroll][data-state=leaving] .roseraie-door-left{transform:rotateY(-100deg);opacity:.2}
+.rimba-opening[data-cover=roseraie-scroll][data-state=leaving] .roseraie-door-right{transform:rotateY(100deg);opacity:.2}
+.rimba-opening[data-cover=roseraie-scroll][data-state=leaving] .roseraie-opening-flower{opacity:0;transition:opacity 750ms ease}
+.rimba-opening[data-cover=roseraie-scroll][data-opening-motion=reduced] .roseraie-door-leaf{transition:opacity 150ms ease;transform:none}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=roseraie-scroll] .roseraie-door-leaf{transition:opacity 150ms ease;transform:none!important}}

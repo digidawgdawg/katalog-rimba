@@ -1,0 +1,26 @@
+/* A first reading unfolds slowly; buttons, input and media controls keep their own short feedback. */
+.st-master{--st-scene-ease:cubic-bezier(.22,.68,.3,1)}
+.st-reader [data-sienna-motion][data-reveal=pending]{opacity:0;transform:translate3d(0,18px,0)}
+.st-reader [data-sienna-motion=photograph][data-reveal=pending]{transform:scale(1.035)}
+.st-reader [data-sienna-motion=album][data-reveal=pending]{transform:translate3d(0,20px,0) scale(.975)}
+.st-reader [data-sienna-motion][data-reveal=shown]{animation:st-page-settle 3200ms var(--st-scene-ease) var(--st-stagger,0ms) backwards}
+.st-reader [data-sienna-motion=heading][data-reveal=shown]{animation-name:st-heading-settle;animation-duration:3400ms}
+.st-reader [data-sienna-motion=signature][data-reveal=shown]{animation-name:st-heading-settle;animation-duration:3800ms}
+.st-reader [data-sienna-motion=photograph][data-reveal=shown]{animation-name:st-photo-develop;animation-duration:3800ms}
+.st-reader [data-sienna-motion=chapter][data-reveal=shown]{animation-name:st-chapter-read;animation-duration:3400ms}
+.st-reader [data-sienna-motion=album][data-reveal=shown]{animation-name:st-album-place;animation-duration:3800ms}
+.st-reader [data-sienna-motion=fabric][data-reveal=shown]{animation-name:st-fabric-settle;animation-duration:2800ms}
+.st-reader [data-sienna-motion=embroidery][data-reveal=shown]{animation-name:st-thread-unfold;animation-duration:4000ms}
+.st-reader[data-sienna-motion-state=paused] [data-reveal=shown]{animation-play-state:paused}
+.st-reader [data-sienna-motion][data-reveal=instant]{opacity:1;transform:none;animation:none}
+.st-story article:nth-of-type(even)>:is(time,h3,p){--st-direction:-1}
+.st-photo-grid button:nth-child(even)>img{--st-direction:-1}
+@keyframes st-page-settle{from{opacity:0;transform:translate3d(0,18px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes st-heading-settle{from{opacity:0;transform:translate3d(0,24px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes st-photo-develop{from{opacity:0;transform:scale(1.035)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes st-chapter-read{from{opacity:0;transform:translate3d(calc(var(--st-direction,1)*-12px),10px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes st-album-place{from{opacity:0;transform:translate3d(calc(var(--st-direction,1)*8px),20px,0) scale(.975)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes st-fabric-settle{from{opacity:0;transform:translate3d(0,12px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes st-thread-unfold{from{opacity:0;transform:translate3d(0,10px,0) scale(.97)}40%{opacity:1}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.st-reader [data-sienna-motion]{opacity:1!important;transform:none!important;animation:none!important}}
+.st-master[data-animation=off] [data-sienna-motion]{opacity:1!important;transform:none!important;animation:none!important}

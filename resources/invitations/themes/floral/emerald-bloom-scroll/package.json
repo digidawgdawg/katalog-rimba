@@ -1,0 +1,11 @@
+{
+  "name": "rimba-emerald-bloom-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs emerald-bloom-scroll",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/emerald-bloom-renderer.test.mjs",
+    "build:demo-media": "node scripts/build-demo-media.mjs"
+  }
+}

@@ -1,0 +1,2 @@
+import BotanicalSpray from "./BotanicalSpray";
+export default function SideVines({sides=["left","right"],height="min(70vh,540px)",opacity=.6,zIndex=2}:{sides?:("left"|"right")[];file?:string;height?:string;opacity?:number;zIndex?:number}) {return <>{sides.map(s=><div key={s} aria-hidden="true" data-enter={s} className={`pavilion-side-spray pavilion-side-${s}`} style={{height,opacity,zIndex}}><BotanicalSpray/></div>)}</>;}

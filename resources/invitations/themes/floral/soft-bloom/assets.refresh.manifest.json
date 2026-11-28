@@ -1,0 +1,97 @@
+{
+  "templateId": "soft-bloom",
+  "generationMode": "Built-in ImageGen",
+  "visualReferences": [
+    "https://ameliasflowertruck.com/blogs/amelias-flowers/2026-wedding-flower-trends",
+    "https://www.etherealcreators.com/blog/wedding-flower-trends-2026"
+  ],
+  "assets": [
+    {
+      "name": "door",
+      "prompt": "Original premium wedding stationery watercolor and fine gouache illustration, portrait 2:3. A contemporary garden double door seen perfectly front-on, centered and bilaterally symmetric, two closed leaves meet exactly at vertical center. The door is a single tall round-top arch, very pale muted sage painted timber with smooth broad recessed panels and thin understated champagne bronze trim, tiny paired brass handles at the center seam, elegant contemporary European garden pavilion aesthetic, refined simple millwork, no ornate scrolling ironwork, no temple architecture, no antique carvings, no grilles. Frame and door together occupy 86 percent of canvas width, from 5 percent to 96 percent of canvas height. A thin warm ivory plaster arch surround. Delicate watercolor paper texture, softly diffused daylight, slight dimensional detail, calming light palette. The entire silhouette isolated on genuine transparent background, no floor and no scenery outside the silhouette. Crucially no flowers, plants, words, letters, signs, monograms or logos, since independent flower layers and live text will be added in the website.",
+      "path": "public/images/refresh/soft-door-v2.webp",
+      "format": "webp",
+      "bytes": 158524,
+      "sha256": "a3237d1e6365b050c20af8b75707c14a1c1dba98b73b240ccd2310fa099eda98",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": true
+    },
+    {
+      "name": "delphinium",
+      "prompt": "One single airy botanical stem of lilac delphinium, watercolor and fine gouache wedding stationery illustration, isolated on genuine transparent background. A slender gently curved sage-green stalk with small lavender and pale powder-blue blossoms distributed loosely up the upper two thirds, a few small leaves at base, elegant natural asymmetry and negative space. Entire plant visible including the cut end of the stem at the bottom, plenty of transparent margin. Composition vertical 2:3, the stem grows from bottom center and curves slightly left, delicate paper texture on petals only. Muted pastel palette, refined realistic botanical anatomy, no bouquet, no other species, no vase, no background wash, no mist, no shadow, no frame, no text or logo. Made as a separate flower layer to pivot subtly from its bottom stem in a Soft Bloom wedding invitation.",
+      "path": "public/images/refresh/soft-delphinium-v2.webp",
+      "format": "webp",
+      "bytes": 85490,
+      "sha256": "7d8d5a4988226f37ca902e7733054a2006abbfb3693af7ca3fdb262ec8f3d18f",
+      "dimensions": {
+        "width": 540,
+        "height": 810
+      },
+      "transparent": true
+    },
+    {
+      "name": "cosmos",
+      "prompt": "A single slender stem of pale butter-yellow cosmos with one open flower and one tiny bud, original fine watercolor and gouache botanical wedding stationery illustration isolated on genuine transparent alpha background. Full long flexible muted sage stem visible all the way to its cut end at bottom center, a few very delicate feathery leaves. Open flower tilts slightly to the right near the top, beautiful eight soft creamy butter petals and ochre center, graceful asymmetric natural silhouette. Portrait 2:3, generous transparent margins, premium muted pastel palette matching a Soft Bloom lilac and ivory invitation. No bunch, no other plants, no background wash or paper rectangle, no glow, no shadow, no vase, no framing, no words or logos. An individual cutout layer for an independently swaying flower animation.",
+      "path": "public/images/refresh/soft-cosmos-v2.webp",
+      "format": "webp",
+      "bytes": 53820,
+      "sha256": "0a39b4838808e25e2f1898780572193694dafa0e6d889d5452cc7253b5ad6323",
+      "dimensions": {
+        "width": 540,
+        "height": 810
+      },
+      "transparent": true
+    },
+    {
+      "name": "sweetpea",
+      "prompt": "Original fine watercolor and gouache botanical cutout illustration, a single long curved stem of powder-blue sweet pea with two to three delicate ruffled blossoms near the top, one tiny tendril and two small muted sage leaves. Full stem visible from bottom center upward, stem curves gently right, graceful airy asymmetric silhouette. Genuine transparent alpha background everywhere outside the plant, no blue fog or glow. Portrait 2:3 composition with generous transparent margin. Very refined premium wedding stationery art, pale desaturated powder-blue petals with a subtle lilac undertone, fine olive stem, realistic botanical anatomy and delicate paper texture only in painted plant. No bouquet, no other species, no pot or vase, no backdrop, no cast shadow, no border, no text or watermark. A separate swaying stem layer for a Soft Bloom pastel wedding invitation.",
+      "path": "public/images/refresh/soft-sweetpea-v2.webp",
+      "format": "webp",
+      "bytes": 58082,
+      "sha256": "7761ff1e15ba5158ab9125fee25e76e6d94e19959da5990b60caaf75ab78f480",
+      "dimensions": {
+        "width": 540,
+        "height": 810
+      },
+      "transparent": true
+    },
+    {
+      "name": "ranunculus",
+      "prompt": "A single graceful long stem of ivory-white garden ranunculus with one full softly layered bloom near the top and one small unopened bud on a slim side branch, two small muted sage leaves, original high-end fine watercolor botanical wedding stationery illustration. Full naturally curved stem visible from the cut end at bottom center, open bloom leaning slightly left, entire plant inside generous transparent margins. Genuine transparent alpha background with no halo or paper rectangle outside the plant. Portrait 2:3 composition. Soft warm ivory petals with very subtle creamy butter heart, fine olive stem, precise petal texture and botanical anatomy, delicate watercolor paper grain only within painted flower. No bouquet, no other flower species, no vase, no background wash, no glow, no shadow, no frame, no words or logos. Separate cutout layer for independently animated Soft Bloom wedding florals.",
+      "path": "public/images/refresh/soft-ranunculus-v2.webp",
+      "format": "webp",
+      "bytes": 84254,
+      "sha256": "ac59d4c6333578627b312d4b913af05dde7eb4dc490e8c2634929341ea947c5a",
+      "dimensions": {
+        "width": 540,
+        "height": 810
+      },
+      "transparent": true
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "source": "Browser capture of the refreshed Soft Bloom master cover",
+      "format": "jpeg",
+      "bytes": 232016,
+      "sha256": "05a3b9298b9eeca8fe519e79dfa3fa90d0fe7ce266430a52811b536537802771",
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      }
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "source": "Browser capture of the refreshed Soft Bloom master cover",
+      "format": "jpeg",
+      "bytes": 102880,
+      "sha256": "f86cfddca842661b14d78f5f2eb0bf675acd8e12b714e0d973be7fdf2d04b769",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}

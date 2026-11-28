@@ -1,0 +1,60 @@
+/* Narrative entrances are slower than controls: this is a first-reading wedding scene. */
+.ml-master{
+  --ml-ease-out:cubic-bezier(.2,.65,.3,1);
+  --ml-ease-scene:cubic-bezier(.77,0,.175,1);
+}
+.ml-garden-arrival,.ml-garden-art{display:block;width:100%;height:auto}
+.ml-garden-canopy .ml-garden-art{transform-origin:26% 3%}
+.ml-garden-flowerbed .ml-garden-art{transform-origin:30% 96%}
+.ml-master[data-ml-motion=full] [data-ml-reveal-state=pending]{opacity:0;transform:translate3d(0,20px,0)}
+.ml-master[data-ml-motion=full] [data-ml-reveal=heading][data-ml-reveal-state=pending]{transform:translate3d(0,24px,0)}
+.ml-master[data-ml-motion=full] [data-ml-reveal=photo][data-ml-reveal-state=pending]{transform:translate3d(0,28px,0) scale(.96)}
+.ml-master[data-ml-motion=full] [data-ml-reveal=portrait][data-ml-reveal-state=pending]{transform:translate3d(0,28px,0) scale(.955) rotate(-.8deg)}
+.ml-master[data-ml-motion=full] [data-ml-reveal=story][data-ml-reveal-state=pending]{transform:translate3d(var(--ml-story-x,-22px),18px,0) scale(.98)}
+.ml-master[data-ml-motion=full] [data-ml-reveal=ornament][data-ml-reveal-state=pending]{transform:translate3d(0,18px,0) rotate(-1.5deg)}
+.ml-master[data-ml-motion=full] [data-ml-reveal=canopy][data-ml-reveal-state=pending]{transform:translate3d(-30px,0,0) rotate(-1.5deg)}
+.ml-master[data-ml-motion=full] [data-ml-reveal=flowerbed][data-ml-reveal-state=pending]{transform:translate3d(30px,0,0) rotate(1.5deg)}
+.ml-master[data-ml-motion=full] [data-ml-reveal-state=shown]{opacity:1;transform:none;animation:ml-copy-enter 3200ms var(--ml-ease-out) var(--ml-delay,0ms) backwards}
+.ml-master[data-ml-motion=full] [data-ml-reveal=heading][data-ml-reveal-state=shown]{animation-name:ml-heading-enter;animation-duration:3400ms}
+.ml-master[data-ml-motion=full] [data-ml-reveal=photo][data-ml-reveal-state=shown]{animation-name:ml-photo-enter;animation-duration:3800ms}
+.ml-master[data-ml-motion=full] [data-ml-reveal=portrait][data-ml-reveal-state=shown]{animation-name:ml-portrait-enter;animation-duration:4000ms}
+.ml-master[data-ml-motion=full] [data-ml-reveal=story][data-ml-reveal-state=shown]{animation-name:ml-story-enter;animation-duration:3800ms}
+.ml-master[data-ml-motion=full] [data-ml-reveal=ornament][data-ml-reveal-state=shown]{animation-name:ml-ornament-enter;animation-duration:3600ms}
+.ml-master[data-ml-motion=full] [data-ml-reveal=swatch][data-ml-reveal-state=shown]{animation-duration:2800ms}
+.ml-master[data-ml-motion=full] [data-ml-reveal=canopy][data-ml-reveal-state=shown]{animation-name:ml-canopy-enter;animation-duration:4000ms}
+.ml-master[data-ml-motion=full] [data-ml-reveal=flowerbed][data-ml-reveal-state=shown]{animation-name:ml-flowerbed-enter;animation-duration:3800ms}
+.ml-master[data-ml-motion=reduced] [data-ml-reveal-state=pending]{opacity:0;transform:none}
+.ml-master[data-ml-motion=reduced] [data-ml-reveal-state=shown]{opacity:1;transform:none;animation:ml-fade-enter 180ms var(--ml-ease-out) backwards}
+.ml-master[data-ml-paused=true] [data-ml-reveal-state=shown]{animation-play-state:paused}
+.ml-master[data-ml-motion=off] [data-ml-reveal]{opacity:1;transform:none;animation:none}
+.ml-master [data-ml-reveal][data-ml-focus=instant]{opacity:1!important;transform:none!important;animation:none!important}
+.ml-master[data-ml-motion=full][data-ml-rich=true] .ml-garden-art{animation:ml-garden-breathe 12s var(--ml-ease-scene) infinite alternate;animation-play-state:paused}
+.ml-master[data-ml-motion=full][data-ml-rich=true] .ml-cover-art{animation:ml-cover-depth 20s var(--ml-ease-scene) infinite alternate;animation-play-state:paused}
+.ml-master[data-ml-motion=full][data-ml-rich=true] .ml-garden-flowerbed .ml-garden-art{animation-duration:14s;animation-delay:-4s}
+.ml-master[data-ml-ambient=running] [data-ml-scene-active=true] .ml-garden-art{animation-play-state:running}
+.ml-master[data-ml-ambient=running] [data-ml-scene-active=true] .ml-cover-art{animation-play-state:running}
+.ml-particles{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none;user-select:none;visibility:hidden;contain:paint}
+.ml-master[data-ml-motion=full][data-ml-ambient=running] .ml-particles{visibility:visible}
+.ml-particle{position:absolute;top:-12%;width:var(--ml-fall-size,22px);height:calc(var(--ml-fall-size,22px) * 1.2);background:center/contain no-repeat;opacity:0;animation:ml-garden-fall var(--ml-fall-duration,18s) linear var(--ml-fall-delay,0s) infinite;animation-play-state:paused}
+.ml-master[data-ml-motion=full][data-ml-ambient=running] .ml-particle{animation-play-state:running}
+.ml-particle-leaf{height:calc(var(--ml-fall-size,22px) * 1.4)}
+.ml-button,.ml-master .mb-button{transition:transform 140ms var(--ml-ease-out)}
+.ml-master[data-ml-motion=full] :is(.ml-button,.mb-button):active{transform:scale(.97)}
+.ml-master:not([data-ml-motion=full]) :is(.ml-button,.mb-button):active{opacity:.8}
+@media(hover:hover) and (pointer:fine){
+  .ml-master[data-ml-motion=full] .ml-portrait>img{transition:transform 160ms var(--ml-ease-out)}
+  .ml-master[data-ml-motion=full] .ml-portrait:hover>img{transform:scale(1.025)}
+}
+@media(max-width:767px){.ml-particle:nth-child(n+9){display:none}}
+@keyframes ml-copy-enter{from{opacity:0;transform:translate3d(0,20px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-heading-enter{from{opacity:0;transform:translate3d(0,24px,0)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-photo-enter{from{opacity:0;transform:translate3d(0,28px,0) scale(.96)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-portrait-enter{from{opacity:0;transform:translate3d(0,28px,0) scale(.955) rotate(-.8deg)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-story-enter{from{opacity:0;transform:translate3d(var(--ml-story-x,-22px),18px,0) scale(.98)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-ornament-enter{from{opacity:0;transform:translate3d(0,18px,0) rotate(-1.5deg)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-canopy-enter{from{opacity:0;transform:translate3d(-30px,0,0) rotate(-1.5deg)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-flowerbed-enter{from{opacity:0;transform:translate3d(30px,0,0) rotate(1.5deg)}40%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ml-fade-enter{from{opacity:0}to{opacity:1}}
+@keyframes ml-garden-breathe{from{transform:translate3d(-2px,0,0) rotate(-.8deg)}to{transform:translate3d(2px,-3px,0) rotate(.8deg)}}
+@keyframes ml-cover-depth{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.04) translate3d(-3px,-3px,0)}}
+@keyframes ml-garden-fall{0%{transform:translate3d(0,-6svh,0) rotate(0);opacity:0}10%{opacity:.7}55%{transform:translate3d(calc(var(--ml-fall-drift,42px) * -.4),54svh,0) rotate(150deg);opacity:.65}90%{opacity:.6}100%{transform:translate3d(var(--ml-fall-drift,42px),120svh,0) rotate(300deg);opacity:0}}

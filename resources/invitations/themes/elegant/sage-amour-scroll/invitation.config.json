@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "templateId": "sage-amour-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Dengan penuh cinta",
+    "text": "Bersama keluarga tercinta, kami mengundang Anda untuk merayakan hari ketika dua kisah menjadi satu."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa",
+    "text": "Kehadiran dan doa Anda melengkapi kebahagiaan kami.",
+    "source": "#RaniaDanJovan"
+  },
+  "couple": {
+    "bride": {
+      "name": "Rania",
+      "fullName": "Rania Ayuningtyas",
+      "parents": "Putri dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Jovan",
+      "fullName": "Jovan Adiputra",
+      "parents": "Putra dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#RaniaDanJovan",
+    "quote": "Dalam setiap musim, cinta menjadi rumah bagi kita."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "16:30 WIB",
+      "venue": "Taman Cemara",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T16:30:00+07:00",
+      "endISO": "2027-06-20T17:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Rumah Kaca Lestari",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T18:00:00+07:00",
+      "endISO": "2027-06-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/sage-amour-scroll/images/demo-couple.webp",
+      "alt": "Pasangan fiktif duduk bersama di taman"
+    },
+    {
+      "src": "/assets/renderers/sage-amour-scroll/images/demo-walk.webp",
+      "alt": "Pasangan fiktif di bawah gerbang taman"
+    },
+    {
+      "src": "/assets/renderers/sage-amour-scroll/images/demo-rings-bouquet.webp",
+      "alt": "Ilustrasi cincin pernikahan dan buket ivory di taman"
+    },
+    {
+      "src": "/assets/renderers/sage-amour-scroll/images/demo-garden-celebration.webp",
+      "alt": "Ilustrasi pasangan berjalan bergandengan di taman perayaan"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/sage-amour-scroll/audio/sage-letter.wav",
+    "file": "",
+    "title": "Sage Letter",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama berjumpa",
+      "year": "2022",
+      "description": "Percakapan kecil yang tumbuh menjadi tempat paling nyaman untuk pulang.",
+      "image": "/assets/renderers/sage-amour-scroll/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kami memilih melanjutkan setiap cerita berikutnya bersama.",
+      "image": "/assets/renderers/sage-amour-scroll/images/demo-walk.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Garden celebration",
+    "description": "Pilih busana yang nyaman dalam warna lembut untuk merayakan hari kami.",
+    "colors": [
+      {
+        "hex": "#EBE6D6",
+        "name": "Ivory"
+      },
+      {
+        "hex": "#C4CCB8",
+        "name": "Sage"
+      },
+      {
+        "hex": "#9CA88F",
+        "name": "Eucalyptus"
+      },
+      {
+        "hex": "#9B8C77",
+        "name": "Taupe"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "16:30",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:15",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Resepsi dan jamuan makan"
+      },
+      {
+        "time": "19:00",
+        "title": "Cerita dari keluarga"
+      },
+      {
+        "time": "20:00",
+        "title": "Musik dan perayaan"
+      },
+      {
+        "time": "21:00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "akad",
+      "resepsi",
+      "extras",
+      "lovestory",
+      "gallery",
+      "dresscode",
+      "gift",
+      "video",
+      "rsvp",
+      "guestinfo",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F5F1E6",
+      "surface": "#FFFCF4",
+      "surface2": "#D9DCCE",
+      "text": "#303B2A",
+      "textMuted": "#5D6555",
+      "textDim": "#5D6555",
+      "accent": "#3E4E35",
+      "gold": "#777B57",
+      "goldLight": "#B8BA9C",
+      "goldDim": "#BCBDA4"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Palatino Linotype"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/sage-amour-scroll/video/garden-moments.webm",
+  "guestInfo": {
+    "transport": "Contoh: informasi akses kendaraan menuju taman akan diberikan oleh pasangan.",
+    "accommodation": "Contoh: silakan hubungi pasangan untuk pilihan penginapan terdekat.",
+    "note": "Contoh: acara berlangsung di taman. Kami menyarankan alas kaki yang nyaman."
+  },
+  "rsvpDeadline": "2027-06-10"
+}

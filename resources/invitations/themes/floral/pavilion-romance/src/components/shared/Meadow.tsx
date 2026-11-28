@@ -1,0 +1,2 @@
+import {FlowerStem,flowers} from "./BotanicalSpray";
+export default function Meadow({sprigs=7,zIndex=1}:{sprigs?:number;zIndex?:number}) {const count=Math.max(0,Math.min(12,Math.floor(sprigs)));return <div className="pavilion-meadow" data-enter="bottom" aria-hidden="true" style={{zIndex}}>{Array.from({length:count},(_,i)=><FlowerStem key={i} flower={flowers[i%flowers.length]} index={i%5} style={{left:count===1?"40%":`${i/(count-1)*90-5}%`,width:76+i%3*13,height:140+i%3*20,bottom:-14}}/>)}</div>;}

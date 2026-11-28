@@ -1,0 +1,91 @@
+{
+  "templateId": "pavilion-romance",
+  "version": "2.0.0",
+  "direction": "Painterly ivory and sage gatefold, independently articulated garden rose, sweet pea, delphinium and eucalyptus stems.",
+  "trendReference": "https://www.paperlesspost.com/blog/wedding-invitation-design-trends/",
+  "assets": [
+    {
+      "path": "public/images/refresh-v2/gate.webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 272504,
+      "sha256": "07ad7ad20ea2e3b9ea5279190f16368a8e9cf8575879680ed6115944e29049b1",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Original premium wedding invitation gatefold artwork, straight-on orthographic FRONT VIEW, portrait 2:3 ratio. Two fully CLOSED symmetrical French garden pavilion doors side by side, a perfectly straight VERTICAL CENTER SEAM at exactly 50% image width. Full image filled edge to edge with the door facade, NO surrounding garden, NO pillars or foreground, NO flowers. Painted warm ivory timber, soft sage recessed panels, graceful arched inset upper panels, restrained thin champagne brass detailing and two small symmetrical brass ring handles close to center seam at 60% height. Upper door panels have very subtle pale blue botanical toile line drawings, delicate and spacious, no real writing. Hand-painted luxury venue illustration with soft gouache texture on cotton paper, luminous matte finish, calm romantic country estate mood, modern considered restraint. Absolutely no text, no names, no letters, no logos, no watermark. Doors must remain closed and centered for splitting into left and right animated leaves."
+    },
+    {
+      "path": "public/images/refresh-v2/rose-ivory.webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 35020,
+      "sha256": "99a5ecfe1c09fe5709583af73ed81ca1127a14f27220f41c9ede48cd8143d319",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "ONE individual ivory garden rose on a long slender gently curved sage green stem with 3 small natural leaves, complete stem visible from bottom cut end to open bloom, isolated botanical cutout. Bloom sits in upper third, slightly facing upper left. Refined hand painted gouache and watercolor with fine botanical detail, soft warm ivory petals, muted sage greens, matte cotton-paper texture only WITHIN the plant. Genuine fully transparent exterior alpha, NO halo, NO background, NO ground, NO shadow, NO text, no border. Vertical 2:3 composition, generous transparent margin, single stem only, intended for independently animated wedding invitation floral layers."
+    },
+    {
+      "path": "public/images/refresh-v2/rose-blush.webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 42900,
+      "sha256": "d4e51ac4ab91c38f270e2ad5cab3b357b6f0ff2ba7d34066941ec6e6484a16d4",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "ONE individual soft blush pink garden rose on its own long slender gently curved sage stem with 2 natural small leaves, full stem from bottom cut end to open bloom. Flower faces slightly toward viewer, gentle asymmetrical petals. Original refined botanical gouache and watercolor painting, restrained dusty rose and ivory with muted sage leaves. Genuine fully transparent background, no colored haze or glow, no ground shadow, no frame, no text. Vertical 2:3 with transparent margins. One stem only for independent motion in a romantic garden invitation."
+    },
+    {
+      "path": "public/images/refresh-v2/sweet-pea.webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 40638,
+      "sha256": "e5b9e638c48554b21495a5f5363b11788b483723d40f1e64a013d07458c34343",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "ONE individual airy pale lavender sweet-pea flowering stem, three delicate little blossoms spaced on ONE long gently curved green stem with two fine leaves and a tiny tendril. Full stem from bottom to tip, slender vertical silhouette. Original sophisticated botanical gouache and watercolor, powder lavender, a touch of blush, desaturated sage foliage, refined fine details. Genuine alpha transparent background, no halo or paper behind plant, no shadow, no text, no frame. Vertical 2:3 composition with generous margins, single independent cutout for a romantic wedding invitation."
+    },
+    {
+      "path": "public/images/refresh-v2/delphinium.webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 54270,
+      "sha256": "e96aff4bf0b8e0bfebde78d3566f6c06a5f032cf5d6323d2e8959e64e22c2cc6",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "ONE individual dusty powder-blue delphinium flower stem, several small delicate blue florets along a single long upright slightly curving stalk, small sage leaves near base. Whole plant from cut stem bottom to flower tip, slender elegant silhouette. Original hand painted vintage botanical gouache and watercolor, delicate airy soft blue, cool ivory highlights, muted sage greens. Genuine fully transparent exterior background, absolutely no colored halo, no shadow, no surface, no frame, no text. Tall portrait 2:3 canvas with transparent margins; one stem for independent gentle swaying."
+    },
+    {
+      "path": "public/images/refresh-v2/eucalyptus.webp",
+      "dimensions": {
+        "width": 440,
+        "height": 660
+      },
+      "transparent": true,
+      "bytes": 80210,
+      "sha256": "ea04f53eefce97ee2b0dc3c7be389392c632720b74765c91f5921334b808fdc7",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "ONE individual graceful eucalyptus sprig with one slender arching stem and 8 to 10 small rounded sage grey-green leaves, full stem from cut bottom end to tip, airy branching natural silhouette, no flowers. Original refined botanical gouache and watercolor painting, muted sage and pale olive, elegant fine grain. Genuine fully transparent background, no halo, no haze, no shadow, no surface, no text, no border. Vertical 2:3 canvas with wide transparent margins; one isolated branch for independent movement in a premium garden wedding invitation."
+    }
+  ],
+  "preview": {
+    "path": "public/catalog-preview.jpg",
+    "bytes": 281652,
+    "sha256": "45f314745929684874655310b66223f63ef4ba0575c1760bc03cc9c204eb6f07"
+  }
+}

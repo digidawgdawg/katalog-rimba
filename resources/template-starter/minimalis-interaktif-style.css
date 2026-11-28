@@ -1,0 +1,105 @@
+/* Adapted from the supplied undangan-minimalis.zip; dynamic features use Rimba. */
+.invitation {
+    --invite-bg: #fafaf8;
+    --invite-color: #1f1f1d;
+    --minimalis-line: #e7e5e0;
+    --minimalis-muted: #64625e;
+    max-width: 480px;
+    margin: 0 auto;
+    background: var(--invite-bg);
+    color: var(--invite-color);
+    font-family: var(--sans);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+.minimalis-cover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100svh - 80px);
+    padding: 64px 28px;
+    text-align: center;
+}
+.minimalis-cover-content { width: 100%; }
+.minimalis-intro { margin: 0 0 20px; font: 400 14px/1.6 var(--sans); }
+.minimalis-names {
+    margin: 0;
+    color: var(--invite-color);
+    font-family: var(--serif);
+    font-size: clamp(38px, 9vw, 56px);
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: -.025em;
+}
+.minimalis-names > span { color: var(--minimalis-muted); font-style: italic; }
+.minimalis-date { margin-top: 20px; color: var(--minimalis-muted); font: 400 14px/1.7 var(--sans); }
+.minimalis-guest { margin: 44px 0 28px; }
+.minimalis-guest p { margin: 0 0 8px; color: var(--minimalis-muted); font: 400 14px/1.6 var(--sans); }
+.minimalis-guest strong { font: 400 24px/1.4 var(--serif); }
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    max-width: 100%;
+    border: 1px solid var(--invite-color);
+    border-radius: 0;
+    padding: 12px 24px;
+    background: var(--invite-color);
+    color: var(--invite-bg);
+    font: 400 14px/1.5 var(--sans);
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity .2s ease-out;
+}
+.button:hover { opacity: .85; }
+.button-outline { background: transparent; color: var(--invite-color); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--invite-color); outline-offset: 4px; }
+.demo-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; padding: 8px 20px; background: var(--invite-bg); color: var(--invite-color); border-bottom: 1px solid var(--minimalis-line); }
+.demo-bar a { display: inline-flex; align-items: center; min-height: 44px; font: 400 12px/1.5 var(--sans); }
+.demo-bar > span { color: var(--minimalis-muted); font: 400 12px/1.5 var(--sans); }
+#invitation-content { scroll-margin-top: 24px; }
+.invitation-section {
+    padding: 72px 28px;
+    border-top: 1px solid var(--minimalis-line);
+    text-align: center;
+}
+.invitation-section h2 { margin: 0 0 24px; color: var(--invite-color); font: 400 34px/1.25 var(--serif); letter-spacing: -.015em; }
+.invitation-section > p { max-width: 340px; margin-inline: auto; font-size: 16px; line-height: 1.75; }
+.couple-names { display: grid; gap: 14px; margin-top: 34px; }
+.couple-names h3 { margin: 0; font: 400 30px/1.4 var(--serif); }
+.couple-names > span { font: italic 28px/1.4 var(--serif); color: var(--minimalis-muted); }
+.event-date { margin-bottom: 8px; font-family: var(--serif); font-size: 22px; }
+.event-venue { margin: 24px 0; font: 400 20px/1.5 var(--serif); white-space: pre-line; }
+.preserve-lines { white-space: pre-line; }
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.photo-grid img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+.invitation-video { display: block; width: 100%; max-width: 100%; margin-top: 20px; }
+.invitation-audio { position: sticky; bottom: 0; z-index: 2; padding: 8px; background: var(--invite-bg); border-top: 1px solid var(--minimalis-line); }
+.invitation-audio audio { display: block; width: 100%; max-width: 100%; height: 36px; }
+.imported-countdown { margin: 0; padding: 24px 20px; border-top: 1px solid var(--minimalis-line); text-align: center; font: 400 18px/1.6 var(--serif); font-variant-numeric: tabular-nums; }
+.form-stack { display: grid; gap: 20px; max-width: 100%; margin: 28px 0 0; text-align: left; }
+.form-stack label { display: grid; gap: 8px; color: var(--invite-color); font: 400 14px/1.6 var(--sans); }
+.form-stack input, .form-stack select, .form-stack textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid var(--minimalis-line);
+    border-radius: 0;
+    background: #fff;
+    color: var(--invite-color);
+    font: 400 16px/1.5 var(--sans);
+}
+.form-stack textarea { min-height: 112px; resize: vertical; }
+.centered { padding: 24px 28px; }
+.closing h2 { margin-top: 24px; }
+.invitation-credit { margin-top: 24px; color: var(--minimalis-muted); font: 400 13px/1.6 var(--sans); }
+@media (max-width: 359px) {
+    .minimalis-cover { padding: 48px 20px; }
+    .minimalis-names { font-size: 36px; }
+    .invitation-section { padding: 56px 20px; }
+    .invitation-section h2 { font-size: 30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .button { transition: none; }
+}

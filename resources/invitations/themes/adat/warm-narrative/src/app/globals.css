@@ -1,0 +1,588 @@
+/* Fonts di-serve self-hosted via next/font (layout.tsx) — tanpa @import
+   Google Fonts yang render-blocking. Font families tersedia sebagai CSS vars:
+   --font-playfair, --font-source-serif, --font-inter. */
+@import "tailwindcss" source(none);
+@source "../";
+@source not "../**/*.test.mjs";
+
+@font-face { font-family: "Playfair Display SC"; src: url("/fonts/PlayfairDisplaySC-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Playfair Display SC"; src: url("/fonts/PlayfairDisplaySC-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mazzard"; src: url("/fonts/MazzardM-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mazzard"; src: url("/fonts/MazzardM-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Mazzard"; src: url("/fonts/MazzardM-SemiBold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: swap; }
+
+/* ─── Design Tokens — Warm Narrative ────────────────────────────────────────── */
+:root {
+  --bg:          #FAF7F2;
+  --surface:     #F2EDE4;
+  --surface-2:   #E8E0D4;
+  --gold:        #99511A;
+  --gold-light:  #C0823A;
+  --gold-dim:    #6B4E28;
+  --text:        #261E14;
+  --text-muted:  #574A39;
+  --text-dim:    #6B4E28;
+  --border:      rgba(153, 81, 26, 0.28);
+
+  /* Tambahan khusus warm-narrative */
+  /* Copper pekat untuk teks kecil di atas floral ramai. Sengaja BUKAN --gold:
+     --gold ditimpa theme vars runtime (buildCssVars) menjadi copper terang
+     #C07830 yang tenggelam di bunga pink. Nama baru = tidak ikut tertimpa. */
+  --gold-deep: #8A4A16;
+  --paper-texture: rgba(192, 120, 48, 0.04);
+  --shadow-warm:   0 4px 24px rgba(42, 34, 24, 0.08);
+  --shadow-card:   0 2px 16px rgba(42, 34, 24, 0.06);
+}
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-source-serif, var(--font-body, Georgia)), Georgia, serif;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  height: 100%;
+}
+
+/* ─── Typography helpers ─────────────────────────────────────────────────────── */
+.font-display  { font-family: var(--font-playfair, var(--font-display, Georgia)), Georgia, serif; }
+.font-body     { font-family: var(--font-source-serif, var(--font-body, Georgia)), Georgia, serif; }
+/* .font-garamond dihapus — peran italic accent dialihkan ke Playfair Display italic */
+.font-label    { font-family: var(--font-inter), sans-serif; }
+
+/* ─── Scroll Container ──────────────────────────────────────────────────────── */
+.snap-container {
+  --warm-type-duration: 2800ms;
+  --warm-opacity-duration: 2600ms;
+  --warm-photo-duration: 3400ms;
+  --warm-ornament-duration: 3600ms;
+  --warm-line-duration: 2800ms;
+  --warm-ease: cubic-bezier(.23,1,.32,1);
+  container-type: inline-size;
+  overflow-wrap: anywhere;
+  width: 100%;
+  height: 100svh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: none;
+  position: relative; /* framer-motion useScroll needs a non-static positioning context */
+  /* Satu gradient lembut & konsisten — sama di setiap layar saat scroll.
+     Ini warna "kertas" yang terlihat di seam antar section (band fade
+     ParallaxScene larut ke sini). Sengaja BUKAN --bg/--surface: token itu
+     terlalu pucat/putih dibanding lukisan peach-pink, jadi seam-nya kentara.
+     Nada parchment hangat ini diambil dari tepi lukisan background. */
+  background: linear-gradient(180deg, #f8eedf 0%, #ffeed6 100%);
+}
+
+::-webkit-scrollbar { display: none; }
+.snap-container { scrollbar-width: none; }
+
+.snap-section {
+  min-height: 100svh;
+  width: 100%;
+  position: relative;
+  /* Keep vertical botanical seams while clipping art at the reader's side edges. */
+  overflow-x: clip;
+  overflow-y: visible;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-top: env(safe-area-inset-top);
+}
+
+/* ─── Paper texture overlay ──────────────────────────────────────────────────── */
+/* Tekstur kertas asli (cotton-rag) untuk kesan tactile, di-multiply di atas bg */
+.paper-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://assets-themes.rimba.io/adat/kenangan/warm-narrative/TeksturKertas.webp');
+  background-size: 360px;
+  background-repeat: repeat;
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ─── Accent gradient text ───────────────────────────────────────────────────── */
+.text-copper-gradient {
+  color: var(--gold);
+  -webkit-text-fill-color: var(--gold);
+}
+
+/* ─── Dividers ───────────────────────────────────────────────────────────────── */
+.copper-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--rimba-frame, var(--gold)), transparent);
+}
+
+.copper-divider-full {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--rimba-frame, var(--gold)), transparent);
+  opacity: 0.4;
+}
+
+/* Divider dengan motif titik (khas warm-narrative) */
+.dot-divider {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.dot-divider::before,
+.dot-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-dim));
+  opacity: 0.5;
+}
+.dot-divider::before {
+  background: linear-gradient(90deg, transparent, var(--gold-dim));
+}
+.dot-divider::after {
+  background: linear-gradient(90deg, var(--gold-dim), transparent);
+}
+
+/* ─── Art Nouveau frame ──────────────────────────────────────────────────────── */
+.art-nouveau-frame {
+  position: relative;
+  border: 1px solid var(--border);
+  padding: 2px;
+}
+
+.art-nouveau-frame::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid var(--border);
+  pointer-events: none;
+}
+
+/* Corner ornamen — diterapkan via pseudo-element di sudut */
+.corner-ornament {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-color: var(--gold-dim);
+  border-style: solid;
+  opacity: 0.6;
+}
+.corner-ornament.tl { top: 8px; left: 8px;  border-width: 1px 0 0 1px; }
+.corner-ornament.tr { top: 8px; right: 8px; border-width: 1px 1px 0 0; }
+.corner-ornament.bl { bottom: 8px; left: 8px;  border-width: 0 0 1px 1px; }
+.corner-ornament.br { bottom: 8px; right: 8px; border-width: 0 1px 1px 0; }
+
+/* ─── Animations ─────────────────────────────────────────────────────────────── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-6px); }
+}
+
+/* Gentle ambient sway for pressed botanicals (sprigs, arch) */
+@keyframes sway {
+  0%, 100% { transform: rotate(-2.2deg); }
+  50%      { transform: rotate(2.2deg); }
+}
+
+@keyframes sway-soft {
+  0%, 100% { transform: rotate(-1deg); }
+  50%      { transform: rotate(1deg); }
+}
+
+@keyframes vinyl-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Ambient wind — ornaments settle into a gentle wind-blown loop after their
+   entrance instead of freezing. Rotate sways from the piece's anchor edge
+   (transform-origin set per-piece) while drifting a few px, like a pressed
+   branch caught in a soft breeze. 0/50/100% are neutral so the hand-off from
+   the framer entrance (which ends neutral) is seamless. All parameters are fed
+   per-piece via CSS vars from ParallaxScene. */
+@keyframes wind-sway {
+  0%, 50%, 100% {
+    transform: rotate(0deg) translate3d(0, 0, 0);
+  }
+  25% {
+    transform: rotate(var(--wind-amp, 1deg))
+      translate3d(var(--wind-drift, 3px), calc(var(--wind-drift, 3px) * -0.4), 0);
+  }
+  75% {
+    transform: rotate(calc(var(--wind-amp, 1deg) * -1))
+      translate3d(calc(var(--wind-drift, 3px) * -1), calc(var(--wind-drift, 3px) * 0.4), 0);
+  }
+}
+
+.ambient-wind {
+  transform-origin: var(--wind-origin, center);
+  animation: wind-sway var(--wind-dur, 8s) ease-in-out var(--wind-delay, 0s) infinite;
+}
+
+/* Vertical-only bob for full-width drapes/banners, where a rotating sway would
+   swing the far edge and read as a wobble. Neutral at 0/50/100% for a seamless
+   hand-off from the entrance. */
+@keyframes wind-float {
+  0%, 50%, 100% { transform: translate3d(0, 0, 0); }
+  25%  { transform: translate3d(0, calc(var(--wind-drift, 4px) * -1), 0); }
+  75%  { transform: translate3d(0, var(--wind-drift, 4px), 0); }
+}
+
+.ambient-float {
+  animation: wind-float var(--wind-dur, 8s) ease-in-out var(--wind-delay, 0s) infinite;
+}
+
+/* Hemat main thread & baterai: ParallaxScene menempelkan .scene-paused saat
+   scene-nya di luar viewport, membekukan semua loop wind di dalamnya. Tanpa
+   ini, di akhir scroll ada puluhan animasi infinite berjalan bersamaan dari
+   section-section yang sudah lewat. */
+.scene-paused .ambient-wind,
+.scene-paused .ambient-float {
+  animation-play-state: paused;
+}
+
+/* petalFall keyframes generated per-petal inline by FallingFlowers.tsx */
+
+/* .petal-fall styles moved inline to FallingFlowers.tsx */
+
+/* ─── Form elements ──────────────────────────────────────────────────────────── */
+.input-warm {
+  width: 100%;
+  /* Plate lembut, bukan transparent: input RSVP duduk di atas scene floral,
+     tanpa plate teks & placeholder-nya bocor tertimpa bunga. */
+  background: rgba(250, 247, 242, 0.72);
+  border: none;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 8px;
+  font-family: var(--font-source-serif), serif;
+  font-size: 16px;
+  font-weight: 300;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+/* Warna tetap, BUKAN var(--text-dim): token itu ditimpa theme vars runtime
+   menjadi #A0917E yang nyaris tak terbaca di plate krem. */
+.input-warm::placeholder { color: rgba(87, 74, 57, 0.9); font-style: italic; }
+.input-warm:focus { border-bottom-color: var(--gold); }
+
+textarea.input-warm { resize: none; line-height: 1.7; }
+
+/* ─── Button ─────────────────────────────────────────────────────────────────── */
+.btn-warm {
+  position: relative;
+  padding: 12px 40px;
+  /* Plate, not transparent: the button sits in the seam-garland zone and the
+     florals otherwise bleed through the label. */
+  background: rgba(250, 247, 242, 0.78);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-family: var(--font-inter), sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.btn-warm::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+.btn-warm:hover::before { transform: scaleX(1); }
+.btn-warm:hover { color: var(--bg); }
+
+/* ─── RSVP scrollable area ───────────────────────────────────────────────────── */
+.overflow-y-auto::-webkit-scrollbar { display: none; }
+.overflow-y-auto { -ms-overflow-style: none; scrollbar-width: none; }
+.event-action-link:hover {
+  color: var(--gold) !important;
+}
+
+/* ─── Reduced motion ─────────────────────────────────────────────────────────── */
+/* Hormati preferensi pengguna: matikan animasi ambient (petal jatuh, float, sway). */
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-invitation-motion="full"]) *,
+  html:not([data-invitation-motion="full"]) *::before,
+  html:not([data-invitation-motion="full"]) *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html[data-invitation-motion="reduced"] *,
+html[data-invitation-motion="reduced"] *::before,
+html[data-invitation-motion="reduced"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* ─── Layout shell ──────────────────────────────────────────────────────────── */
+/* Pembungkus DesktopCover + kolom undangan. Di HP: kolom penuh, panel hilang. */
+.app-shell { width: 100%; }
+html[data-invitation-palette] .snap-container,
+html[data-invitation-palette] .desktop-cover { background: var(--bg); }
+html[data-invitation-palette] .paper-overlay { background-color: var(--bg); opacity: .5; }
+.desktop-cover { display: none; }
+
+/* ─── Tablet & desktop: panel cover kiri + kolom undangan kanan ─────────────── */
+@media (min-width: 768px) {
+  body { background-color: #D9D2C8; }
+
+  .app-shell {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .desktop-cover {
+    display: block;
+    position: relative;
+    flex: 1 1 auto;
+    height: 100svh;
+    overflow: hidden;
+    background: linear-gradient(180deg, #f8eedf 0%, #ffeed6 100%);
+    border-right: 1px solid var(--border);
+  }
+
+  /* Kolom mengecil di tablet portrait (48vw @768 ≈ 368px) supaya panel kiri
+     tetap kebagian ± setengah layar; di layar lebar mentok 400px. */
+  .snap-container {
+    flex: 0 0 clamp(360px, 48vw, 400px);
+    max-width: 400px;
+    border-right: 1px solid var(--border);
+    box-shadow: -24px 0 48px rgba(42, 34, 24, 0.10);
+  }
+}
+
+
+/* Warm Narrative album and readable guest information. */
+.warm-section-content,.warm-gallery-content{position:relative;z-index:10;width:100%;max-width:400px;margin-inline:auto;padding:clamp(80px,12svh,112px) 28px;text-align:center;overflow-wrap:anywhere}
+.warm-section-title{font-size:clamp(28px,8cqw,38px);font-weight:400;line-height:1.3;color:var(--gold-deep);text-wrap:balance;margin:0 0 36px;text-shadow:0 1px 8px var(--bg)}
+.warm-couple,.warm-dresscode,.warm-gallery{min-height:auto;background:transparent}
+.warm-person{display:flex;flex-direction:column;align-items:center;min-width:0;width:100%}
+.warm-person+.warm-person{margin-top:24px}
+.warm-portrait{position:relative;width:min(68%,216px);aspect-ratio:3/4;margin:0 auto 20px}
+.warm-portrait-window{position:absolute;inset:6.5%;overflow:hidden;background:var(--surface);outline:1px solid var(--border);outline-offset:4px}
+.warm-portrait-window>img{display:block;width:100%;height:100%;object-fit:cover}
+.warm-portrait-window>span{display:grid;place-items:center;width:100%;height:100%;font-size:56px;color:var(--gold)}
+.warm-portrait-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.warm-person-role{font-size:11px;letter-spacing:.12em;color:var(--gold-deep);text-transform:uppercase;margin:0 0 8px}
+.warm-person h3{font-size:clamp(23px,6.7cqw,30px);line-height:1.35;font-weight:400;color:var(--text);margin:0;max-width:100%;text-wrap:balance;text-shadow:0 1px 8px var(--bg)}
+.warm-person-parents{max-width:30ch;font-size:15px;line-height:1.85;color:var(--text-muted);white-space:pre-line;margin-top:12px;text-shadow:0 1px 8px var(--bg)}
+.warm-instagram{display:inline-flex;align-items:center;min-height:44px;font-size:13px;color:var(--gold-deep);text-decoration:underline;text-underline-offset:4px;max-width:100%;overflow-wrap:anywhere}
+.warm-instagram:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.warm-couple-and{font-size:34px;color:var(--gold);line-height:1;margin-bottom:24px}
+.warm-couple-quote{margin:36px auto 0;max-width:28ch;font-size:17px;line-height:1.85;color:var(--text-muted);text-wrap:balance}
+.warm-dresscode .warm-section-title{margin-bottom:20px}
+.warm-dresscode-theme{font-size:23px;line-height:1.4;color:var(--text);margin:0 0 16px}
+.warm-dresscode-description{font-size:15px;line-height:1.85;color:var(--text-muted);white-space:pre-line;margin:0 auto;max-width:32ch}
+.warm-dresscode-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:24px 16px;list-style:none;padding:0;margin:32px 0 0}
+.warm-dresscode-swatches li{display:flex;flex-direction:column;align-items:center;gap:12px;width:calc((100% - 32px)/3);min-width:60px;max-width:100px;font-size:12px;line-height:1.6;color:var(--text);overflow-wrap:anywhere}
+.warm-fabric-swatch{display:block;width:clamp(48px,15cqw,64px);aspect-ratio:1;border-radius:50%;border:1px solid var(--border)}
+.warm-dresscode-avoid{margin-top:32px;color:var(--text-muted);font-size:14px;line-height:1.8}
+.warm-dresscode-avoid>p{margin:0 0 8px}.warm-dresscode-avoid ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;font-size:13px}
+.warm-gallery-content{padding-inline:24px}
+.warm-rundown-group{text-align:left}.warm-rundown-group+.warm-rundown-group{margin-top:32px}
+.warm-rundown-group h3{font-size:23px;line-height:1.4;font-weight:400;color:var(--gold-deep);margin:0 0 12px}
+.warm-rundown-group ol{list-style:none;padding:0;margin:0}
+.warm-rundown-group li{position:relative;display:grid;grid-template-columns:minmax(64px,88px) minmax(0,1fr);gap:14px;padding:20px 0;text-shadow:0 1px 8px var(--bg)}
+.warm-rundown-line{position:absolute;top:0;left:0;width:100%;height:1px;background:var(--border);transform-origin:left center}
+.warm-rundown-group li[data-with-time="false"]{grid-template-columns:minmax(0,1fr)}
+.warm-rundown-group time{font-size:13px;color:var(--gold-deep);line-height:1.8;white-space:normal;overflow-wrap:anywhere}
+.warm-rundown-group li p{font-size:15px;line-height:1.8;color:var(--text);white-space:pre-line;margin:0;min-width:0}
+.warm-closing{background:transparent;min-height:100svh;justify-content:flex-start}
+.warm-closing-content{padding-bottom:48px}
+.warm-closing .warm-section-title{margin-bottom:28px}
+.warm-closing-names{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:clamp(38px,12cqw,58px);line-height:1.22;color:var(--gold-deep);margin:0;text-shadow:0 1px 8px var(--bg)}
+.warm-closing-names>span{max-width:100%;overflow-wrap:anywhere;text-wrap:balance}.warm-closing-names>em{font-size:26px;font-weight:400}
+.warm-closing-message{font-size:15px;line-height:1.9;color:var(--text-muted);white-space:pre-line;margin:28px 0 0;text-shadow:0 1px 8px var(--bg)}
+.warm-closing-source,.warm-closing-hashtag{font-size:13px;line-height:1.8;color:var(--gold-deep);margin:16px 0 0;overflow-wrap:anywhere}
+.warm-invitation-footer{position:relative;z-index:10;width:100%;margin-top:auto;padding:28px 24px calc(40px + env(safe-area-inset-bottom));text-align:center;background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.warm-invitation-footer p{margin:0;font-size:12px;line-height:1.8;color:var(--text)}.warm-invitation-footer p:first-child{letter-spacing:.14em}.warm-invitation-footer p+p{margin-top:8px;color:var(--text-muted)}
+
+
+/* Narrative entrances start only after the outer opening hands over the reader.
+   These rare editorial reveals use 2600-3600ms; interactive controls keep their own timing. */
+.snap-container [data-warm-reveal][data-warm-state]{transition:transform var(--warm-enter-duration,var(--warm-type-duration)) var(--warm-ease),opacity var(--warm-opacity-duration) var(--warm-ease);transition-delay:var(--warm-delay,0ms)}
+.snap-container [data-warm-step="1"][data-warm-state]{--warm-delay:70ms}
+.snap-container [data-warm-step="2"][data-warm-state]{--warm-delay:140ms}
+.snap-container [data-warm-reveal][data-warm-state="pending"]{opacity:0!important;transform:translate3d(0,24px,0)}
+.snap-container [data-warm-reveal="left"][data-warm-state="pending"]{transform:translate3d(-32px,6px,0)}
+.snap-container [data-warm-reveal="right"][data-warm-state="pending"]{transform:translate3d(32px,6px,0)}
+.snap-container [data-warm-reveal="portrait-left"][data-warm-state="pending"]{transform:translate3d(-36px,14px,0) rotate(-3deg) scale(.97)}
+.snap-container [data-warm-reveal="portrait-right"][data-warm-state="pending"]{transform:translate3d(36px,14px,0) rotate(3deg) scale(.97)}
+.snap-container [data-warm-reveal="letter"][data-warm-state="pending"]{transform:translate3d(0,30px,0) rotate(-2.5deg) scale(.98)}
+ .snap-container [data-warm-reveal="photo"][data-warm-state]{transition-duration:var(--warm-photo-duration),3000ms}
+.snap-container [data-warm-reveal="photo"][data-warm-state="pending"]{transform:translate3d(0,18px,0) scale(.97)}
+.snap-container [data-warm-reveal="swatch"][data-warm-state="pending"]{transform:translate3d(0,18px,0) rotate(-5deg) scale(.94)}
+.snap-container [data-warm-reveal="row"][data-warm-state="pending"]{transform:translate3d(-22px,0,0)}
+.snap-container [data-warm-reveal="card"][data-warm-state="pending"]{transform:translate3d(0,16px,0) scale(.985)}
+.snap-container [data-warm-reveal="ornament-left"][data-warm-state="pending"]{transform:translate3d(-42px,16px,0) rotate(-4deg) scale(.97)}
+.snap-container [data-warm-reveal="ornament-right"][data-warm-state="pending"]{transform:translate3d(42px,16px,0) rotate(4deg) scale(.97)}
+.snap-container [data-warm-reveal^="ornament-"]{--warm-enter-duration:var(--warm-ornament-duration)}
+.snap-container [data-warm-reveal^="ornament-"][data-warm-state]{transition-duration:var(--warm-enter-duration),3200ms}
+.snap-container [data-warm-reveal="backdrop"][data-warm-state="pending"]{opacity:.35!important;transform:scale(1.025)}
+.snap-container [data-warm-reveal="rundown-line"][data-warm-state]{transition-duration:var(--warm-line-duration),var(--warm-opacity-duration)}
+.snap-container [data-warm-reveal="rundown-line"][data-warm-state="pending"]{opacity:1!important;transform:scaleX(0)}
+.snap-container [data-warm-state="shown"]{transform:translate3d(0,0,0)}
+.snap-container [data-warm-state="instant"]{opacity:1!important;transform:none!important;transition:none!important}
+.snap-container [data-warm-reveal]:focus-within{opacity:1!important;transform:none!important;transition:none!important}
+.snap-container[data-warm-running="false"] *{animation-play-state:paused!important}
+.warm-person-portrait{width:100%}
+.warm-botanical{position:absolute;width:clamp(112px,34cqw,164px);pointer-events:none;z-index:4;opacity:.82}
+.warm-botanical-left{left:-8%;top:12svh}.warm-botanical-right{right:-8%;bottom:-4svh}
+.warm-botanical img{display:block;width:100%;height:auto}
+.warm-botanical-breeze{display:block;--wind-origin:left center;--wind-amp:1.2deg;--wind-drift:3px;transform-origin:var(--wind-origin);animation:wind-sway 9s ease-in-out calc(var(--warm-ornament-duration) + var(--warm-delay,0ms)) infinite}
+.warm-botanical-right .warm-botanical-breeze{--wind-origin:right center}
+[data-warm-ambient][data-warm-active="false"],html[data-rimba-decorations="off"] [data-warm-ambient]{animation-play-state:paused!important}
+.warm-seam-botanical{position:absolute;bottom:-42px;left:0;width:100%;height:100px;object-fit:contain;pointer-events:none;z-index:5;opacity:.8}
+.warm-seam-botanical img{display:block;width:100%;height:100%;object-fit:contain}
+@media(prefers-reduced-motion:reduce){
+ html:not([data-invitation-motion="full"]) .snap-container [data-warm-state]{opacity:1!important;transform:none!important;transition:opacity 180ms linear!important}
+}
+html[data-invitation-motion="reduced"] .snap-container [data-warm-state]{opacity:1!important;transform:none!important;transition:opacity 180ms linear!important}
+
+/* The wireframe's two rows share a fixed height, with complementary W/N/N/W tiles. */
+.warm-filmstrip{--film-height:clamp(116px,31cqw,154px);--film-gap:16px;--film-paper:var(--bg);--film-outline:var(--gold-dim);width:calc(100% + 48px);margin-inline:-24px}
+.warm-filmstrip-rows{display:grid;gap:var(--film-gap);width:100%;overflow:hidden;padding-block:10px}
+.warm-filmstrip-row{width:100%;overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;overscroll-behavior-x:contain;touch-action:pan-x pan-y pinch-zoom;scrollbar-width:none}
+.warm-filmstrip-row:focus-visible{outline:2px solid var(--gold-deep);outline-offset:-2px}
+.warm-filmstrip-track{position:relative;display:flex;width:max-content;padding:6px 0 6px 24px}
+.warm-filmstrip-group{display:flex;gap:var(--film-gap);flex:none;padding-right:var(--film-gap);padding-left:0;box-sizing:border-box}
+.warm-filmstrip-group[hidden]{display:none}
+.warm-filmstrip-photo{position:relative;flex:none;display:block;height:var(--film-height);padding:5px;border:1px solid var(--film-outline);background:var(--film-paper);box-shadow:0 3px 9px rgba(91,62,35,.1);cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:pan-x pan-y pinch-zoom}
+.warm-filmstrip-photo.is-wide{width:calc(var(--film-height) * 1.45)}
+.warm-filmstrip-photo.is-narrow{width:calc(var(--film-height) * .725)}
+.warm-filmstrip-photo:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px;z-index:2}
+.warm-filmstrip-photo:active{opacity:.85}
+.warm-filmstrip-image{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.warm-filmstrip-flower{position:absolute;width:55%;height:auto;max-width:110px;pointer-events:none;z-index:1}
+.warm-filmstrip-flower.flower-bottom{bottom:-5px;right:-5px}
+.warm-filmstrip-flower.flower-top{top:-5px;left:-5px;transform:rotate(180deg)}
+.warm-invitation-footer.closing-brand-footer{position:relative;z-index:12;display:flex;align-items:center;justify-content:center;gap:8px;min-height:calc(54px + env(safe-area-inset-bottom));padding:8px 18px calc(8px + env(safe-area-inset-bottom));background:var(--gold-deep);color:var(--bg)}
+.warm-invitation-footer.closing-brand-footer span{font-family:var(--font-display),Georgia,serif;font-size:clamp(20px,5.6cqw,28px);font-weight:600;line-height:1;letter-spacing:0;white-space:nowrap}
+.warm-invitation-footer.closing-brand-footer img{display:block;flex-shrink:0;width:32px;max-width:100%;height:32px;object-fit:contain;filter:brightness(0) invert(1)}
+
+.warm-filmstrip-row::-webkit-scrollbar{display:none}
+
+/* Sakura corners live outside the media surface, on the paper margin. */
+.warm-botanical-corners{position:absolute;inset:0;pointer-events:none;z-index:2}
+.warm-botanical-corners img{position:absolute;width:64px;height:auto;pointer-events:none}
+.warm-botanical-corners .corner-first{left:-40px;top:-35px;transform:rotate(180deg)}
+.warm-botanical-corners .corner-last{right:-40px;bottom:-35px}
+.warm-cinema-mat{position:relative;width:100%;padding:24px;background:var(--bg);border:1px solid var(--gold-dim);outline:1px solid var(--border);outline-offset:5px;box-shadow:var(--shadow-warm);margin:12px auto 18px}
+.warm-cinema-mat video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:58svh;object-fit:contain;background:var(--surface-2);border:1px solid var(--border)}
+.warm-video .warm-cinema-mat::before{content:"";position:absolute;inset:8px;border:1px solid var(--border);pointer-events:none}
+.warm-story{min-height:auto;justify-content:flex-start;background:transparent}
+.warm-story-content{position:relative;z-index:10;width:100%;max-width:400px;margin-inline:auto;padding:clamp(64px,10svh,96px) 28px;overflow-wrap:anywhere}
+.warm-story-heading{text-align:center;margin-bottom:44px}
+.warm-story-heading h2{font-size:clamp(30px,9cqw,42px);font-weight:400;font-style:italic;line-height:1.2;color:var(--gold-deep);margin:0 0 20px;text-shadow:0 1px 8px var(--bg)}
+.warm-story-heading .copper-divider{display:block;margin-inline:auto}
+.warm-story-chapters{list-style:none;padding:0;margin:0}
+.warm-story-chapters>li{position:relative;min-width:0;padding-bottom:64px}
+.warm-story-chapters>li:last-child{padding-bottom:0}
+.warm-story-chapters>li:not(:last-child)::after{content:"";position:absolute;bottom:12px;left:50%;width:1px;height:32px;background:linear-gradient(var(--gold-dim),transparent)}
+.warm-story-chapter{min-width:0}
+.warm-story-dateline{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:22px;color:var(--gold-deep)}
+.warm-story-number{display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--border);border-radius:50%;font-size:10px;letter-spacing:.08em}
+.warm-story-year{font-size:12px;letter-spacing:.16em;margin:0}
+.warm-story-photo{width:100%;max-width:310px;margin:0 0 28px}
+.chapter-right .warm-story-photo{margin-left:auto}
+.warm-story-print{position:relative;margin:0;padding:24px;background:var(--bg);border:1px solid var(--gold-dim);box-shadow:var(--shadow-warm);transform:rotate(-1deg)}
+.chapter-right .warm-story-print{transform:rotate(1deg)}
+.warm-story-image{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:var(--surface-2)}
+.warm-story-copy{position:relative;max-width:30ch;margin-inline:auto;text-align:left}
+.warm-story-copy h3{font-size:clamp(25px,7cqw,32px);font-weight:400;line-height:1.3;color:var(--gold-deep);margin:0 0 14px;text-wrap:balance}
+.warm-story-copy p{font-size:15px;line-height:1.95;color:var(--text-muted);white-space:pre-line;margin:0;text-shadow:0 1px 8px var(--bg)}
+
+/* One reply card serves both local preview and published invitations. */
+.warm-rsvp{background:transparent;min-height:auto}
+.warm-rsvp-content{--reply-paper:var(--bg);--reply-ink:var(--text);--reply-accent:var(--gold-deep);position:relative;z-index:10;width:100%;max-width:400px;margin-inline:auto;padding:clamp(72px,12svh,104px) 28px;overflow-wrap:anywhere}
+.warm-rsvp-heading{text-align:center;margin-bottom:32px}
+.warm-rsvp-heading>p{margin:0 0 10px;font-size:11px;letter-spacing:.24em;color:var(--reply-accent)}
+.warm-rsvp-heading h2{font-size:clamp(28px,8cqw,36px);font-weight:400;font-style:italic;line-height:1.25;margin:0;color:var(--reply-accent);text-wrap:balance}
+.warm-rsvp-paper{position:relative;padding:24px;background:var(--reply-paper);border:1px solid var(--gold-dim);outline:1px solid var(--border);outline-offset:5px}
+.warm-rsvp-paper::before{content:"";position:absolute;inset:8px;border:1px solid var(--border);pointer-events:none}
+.warm-rsvp-form,.warm-rsvp-success{position:relative;z-index:3;min-width:0}
+.warm-rsvp-fields{display:grid;gap:22px;min-width:0;padding:0;margin:0;border:0}
+.warm-rsvp-field{display:grid;gap:8px;min-width:0}
+.warm-rsvp-field>label,.warm-rsvp-attendance legend{font-family:var(--font-inter),sans-serif;font-size:14px;font-weight:500;line-height:1.5;color:var(--reply-ink)}
+.warm-rsvp-field>label>span{font-weight:400;color:var(--text-muted)}
+.warm-rsvp-field :is(input,select,textarea){display:block;box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:12px;border:1px solid var(--gold-dim);border-radius:0;background:var(--reply-paper);color:var(--reply-ink);font-family:var(--font-inter),sans-serif;font-size:16px;line-height:1.5}
+.warm-rsvp-field textarea{resize:vertical;min-height:112px;max-height:320px}
+.warm-rsvp-attendance{min-width:0;border:0;padding:0;margin:0}
+.warm-rsvp-attendance legend{padding:0;margin-bottom:10px}
+.warm-rsvp-choices{display:grid;gap:10px}
+.warm-rsvp-choice{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 12px;border:1px solid var(--border);font-family:var(--font-inter),sans-serif;font-size:14px;line-height:1.4;color:var(--reply-ink);cursor:pointer;touch-action:manipulation}
+.warm-rsvp-choice:has(input:checked){border-color:var(--reply-accent);background:color-mix(in srgb,var(--reply-accent) 6%,var(--reply-paper))}
+.warm-rsvp-choice input{width:18px;height:18px;flex:none;margin:0;accent-color:var(--reply-accent)}
+.warm-rsvp :is(input,select,textarea,button):focus-visible{outline:2px solid var(--reply-accent);outline-offset:3px}
+.warm-rsvp [aria-invalid="true"]{border-color:var(--reply-accent);outline:1px solid var(--reply-accent)}
+.warm-rsvp-demo{margin:0 0 24px;font-size:13px;line-height:1.7;color:var(--text-muted)}
+.warm-rsvp-error{margin:0 0 22px;padding-bottom:14px;border-bottom:1px solid var(--border);font-size:14px;line-height:1.7;color:var(--reply-accent)}
+.warm-rsvp-field-error{font-family:var(--font-inter),sans-serif;font-size:13px;line-height:1.6;color:var(--reply-accent);margin:0}
+.warm-rsvp-attendance>.warm-rsvp-field-error{margin-top:8px}
+.warm-rsvp-submit{display:block;width:100%;min-height:48px;padding:12px 16px;border:1px solid var(--reply-accent);background:var(--reply-accent);color:var(--reply-paper);font-family:var(--font-inter),sans-serif;font-size:14px;font-weight:500;line-height:1.5;cursor:pointer;touch-action:manipulation}
+.warm-rsvp-submit:disabled{opacity:.7;cursor:wait}
+.warm-failure-report{margin:16px 0 24px;text-align:left;font-size:12px;line-height:1.7;color:var(--text);overflow-wrap:anywhere}
+.warm-failure-actions{display:flex;flex-wrap:wrap;gap:8px}
+.warm-failure-actions :is(button,a),.warm-failure-dismiss{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid var(--gold-dim);background:var(--bg);color:var(--gold-deep);font:inherit;text-decoration:none;cursor:pointer}
+.warm-failure-report p{margin:8px 0}.warm-failure-report summary{cursor:pointer;min-height:32px;padding-block:6px}
+.warm-failure-report label{display:block;margin:8px 0}
+.warm-failure-report textarea{display:block;width:100%;min-height:130px;padding:12px;background:var(--bg);color:var(--text);border:1px solid var(--gold-dim);font:inherit;resize:vertical}
+.warm-failure-report :is(button,a,summary,textarea):focus-visible,.warm-failure-dismiss:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px}
+.warm-media-failure{position:fixed;z-index:60;right:12px;bottom:12px;max-width:360px;width:calc(100% - 24px);max-height:60svh;overflow:auto;overscroll-behavior:contain;padding:20px;background:var(--bg);color:var(--text);border:1px solid var(--gold-dim);box-shadow:var(--shadow-warm);font-size:14px;line-height:1.7}
+.warm-media-failure>p{margin:0}.warm-media-failure .warm-failure-report{margin-bottom:12px}
+.warm-invitation-failure{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;background:var(--bg);color:var(--text);text-align:center}
+.warm-invitation-failure h1{font-size:28px;line-height:1.4}.warm-invitation-failure>p{max-width:38ch;margin:20px 0}.warm-invitation-failure .warm-failure-report{max-width:360px;width:100%}
+.warm-rsvp-success{text-align:center;padding:12px 0}
+.warm-rsvp-success h3{font-size:28px;font-weight:400;font-style:italic;line-height:1.3;color:var(--reply-accent);margin:0 0 18px}
+.warm-rsvp-success p{font-size:15px;line-height:1.9;color:var(--text-muted);margin:0}
+.warm-rsvp-feedback{opacity:1;transition:opacity 180ms cubic-bezier(.23,1,.32,1)}
+@starting-style{.warm-rsvp-feedback{opacity:0}}
+
+/* Contemporary paper compositions for the album, film and attire palette. */
+.warm-modern-cover{min-height:100svh}.warm-modern-cover .paper-overlay{opacity:.12}
+.warm-gallery-eyebrow,.warm-dresscode-eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 13px}.warm-gallery .warm-section-title{font-style:italic;font-size:clamp(33px,9cqw,43px);margin-bottom:18px}.warm-gallery-intro{max-width:29ch;margin:0 auto 34px;font-size:15px;line-height:1.9;color:var(--text-muted)}.warm-gallery-note{max-width:34ch;margin:28px auto 0;font-size:11px;line-height:1.9;letter-spacing:.02em;color:var(--text-muted)}
+.warm-filmstrip{--film-height:clamp(136px,36cqw,180px);--film-gap:18px;--film-paper:#FFFCF6;--film-outline:color-mix(in srgb,var(--gold) 40%,transparent)}.warm-filmstrip-photo{padding:8px;box-shadow:0 8px 22px #5B3E230B;border-radius:3px}.warm-filmstrip-photo::after{content:"";position:absolute;inset:4px;border:1px solid color-mix(in srgb,var(--gold) 16%,transparent);pointer-events:none}.warm-filmstrip-image{border-radius:1px}.warm-filmstrip-flower{width:44px;max-width:none;opacity:.9}.warm-filmstrip-flower.flower-bottom{bottom:-3px;right:-3px}.warm-filmstrip-rows{padding-block:18px}
+.warm-video .warm-cinema-mat{padding:15px;background:linear-gradient(150deg,#FFFCF7,var(--bg));border:1px solid var(--gold-dim);outline-offset:6px;box-shadow:0 15px 36px #68452C12}.warm-video .warm-cinema-mat::before{inset:6px;border-color:color-mix(in srgb,var(--gold) 18%,transparent)}.warm-cinema-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 3px 16px;color:var(--gold-deep)}.warm-cinema-heading>span:first-child{font-size:9px;letter-spacing:.16em;text-transform:uppercase}.warm-cinema-mark{width:30px;height:10px;border-block:1px solid var(--gold-dim)}.warm-cinema-caption{font-size:13px;line-height:1.8;margin:16px 8px 3px;color:var(--text-muted);font-style:italic}.warm-video .warm-cinema-mat video{background:#302A25;border:0;max-height:62svh}.warm-video .warm-botanical-corners img{width:48px}.warm-video .warm-botanical-corners .corner-first{top:-20px;left:-18px}.warm-video .warm-botanical-corners .corner-last{bottom:-18px;right:-18px}
+.warm-dresscode .warm-section-title{font-size:clamp(34px,9cqw,44px);margin-bottom:30px;font-style:italic}.warm-dresscode-paper{position:relative;padding:30px 22px 26px;border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);border-radius:90px 90px 8px 8px;background:color-mix(in srgb,var(--bg) 96%,#fff);box-shadow:0 12px 32px #68452C08}.warm-dresscode-theme{margin-top:12px;font-size:25px;font-style:italic}.warm-dresscode-description{font-size:15px;line-height:1.9}.warm-dresscode-swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:22px 12px;margin:30px 0}.warm-dresscode-swatches li{width:auto;min-width:0;max-width:none;gap:8px}.warm-fabric-swatch{width:64px;border-radius:40% 40% 44% 44%;border:1px solid #8D6A4938;box-shadow:inset 0 0 0 5px #FFFFFF45,0 5px 12px #563B2008}.warm-swatch-name{font-size:11px;color:var(--text);line-height:1.7}.warm-swatch-code{font-size:9px;letter-spacing:.04em;color:var(--text-muted)}.warm-dresscode-avoid{padding-top:22px;border-top:1px solid var(--border);margin-top:25px}.warm-dresscode-avoid>p{font-size:14px;font-style:italic}.warm-dresscode-avoid ul{font-size:12px}.warm-dresscode-note{max-width:29ch;margin:22px auto 0;font-size:12px;line-height:1.9;color:var(--text-muted)}
+@media(max-width:359px){.warm-dresscode-content{padding-inline:24px}.warm-dresscode-paper{padding-inline:17px}.warm-dresscode-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}}

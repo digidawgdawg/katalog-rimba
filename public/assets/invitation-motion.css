@@ -1,0 +1,11 @@
+.rimba-falling{position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none;z-index:30;contain:paint}
+.rimba-particle{position:absolute;top:-12%;width:var(--fall-size,24px);height:var(--fall-size,24px);background:center/contain no-repeat;animation:rimba-petal-fall var(--fall-duration,17s) linear var(--fall-delay,0s) infinite;pointer-events:none}
+.rimba-particle-petal{background-image:url('/assets/renderers/roseraie-scroll/images/petal-blush.webp')}
+.rimba-particle-leaf{background-image:url('/assets/renderers/roseraie-scroll/images/leaf-sage.webp')}
+@keyframes rimba-petal-fall{0%{transform:translate3d(0,-6vh,0) rotate(0);opacity:0}10%{opacity:.85}50%{transform:translate3d(calc(var(--fall-drift,60px) * -.35),55vh,0) rotate(155deg);opacity:.7}90%{opacity:.8}100%{transform:translate3d(var(--fall-drift,60px),118vh,0) rotate(330deg);opacity:0}}
+html[data-rimba-opening=closed] body *{animation-play-state:paused!important}
+html[data-rimba-opening=open]:not([data-rimba-opening-motion=off]) body{animation:rimba-reader-open 650ms cubic-bezier(.23,1,.32,1) both}
+@keyframes rimba-reader-open{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:767px){.rimba-particle:nth-child(n+13){display:none}}
+@media(prefers-reduced-motion:reduce){.rimba-falling{display:none}html[data-rimba-opening=open]:not([data-rimba-opening-motion=off]) body{animation:none}.rs-master[data-motion=full] .rimba-falling,html[data-rimba-motion=full] .rimba-falling,.rimba-opening[data-motion=full]>.rimba-falling{display:block}}
+html[data-rimba-ambient=off] .rimba-falling,html[data-rimba-hidden=true] .rimba-falling,[data-ambient=off]>.rimba-falling,[data-ambient-hidden=true]>.rimba-falling{display:none!important}

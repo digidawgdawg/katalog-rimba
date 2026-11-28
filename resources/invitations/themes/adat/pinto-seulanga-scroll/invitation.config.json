@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "templateId": "pinto-seulanga-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Assalamu'alaikum Wr. Wb.",
+    "text": "Dengan memohon rahmat Allah SWT, kami mengundang keluarga dan sahabat untuk berbagi kebahagiaan di hari pernikahan kami. Kehadiran dan doa Anda akan menjadi bagian berharga dari awal perjalanan ini."
+  },
+  "closing": {
+    "heading": "Terima kasih atas doa dan kehadiran Anda",
+    "text": "Terima kasih atas cinta dan doa yang menyertai perjalanan kami. Sampai berjumpa di awal kisah baru kami.",
+    "source": "#AlyaDanRaka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Maharani",
+      "parents": "Putri dari Bapak Arman dan Ibu Ratih",
+      "photo": "/assets/renderers/pinto-seulanga-scroll/images/pinto-bride-v1.webp",
+      "instagram": "@alya.contoh"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Adiputra",
+      "parents": "Putra dari Bapak Surya dan Ibu Dewi",
+      "photo": "/assets/renderers/pinto-seulanga-scroll/images/pinto-groom-v1.webp",
+      "instagram": "@raka.contoh"
+    },
+    "hashtag": "#AlyaDanRaka",
+    "quote": "Semoga rumah yang kami bangun menjadi tempat kasih, ketenteraman dan kebaikan bertumbuh."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "09:00 WIB",
+      "venue": "Rumoh Seulanga",
+      "address": "Banda Aceh. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Banda+Aceh",
+      "startISO": "2027-11-21T09:00:00+07:00",
+      "endISO": "2027-11-21T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "12:00 WIB",
+      "venue": "Rumoh Seulanga",
+      "address": "Banda Aceh. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Banda+Aceh",
+      "startISO": "2027-11-21T12:00:00+07:00",
+      "endISO": "2027-11-21T15:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-11-21T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-couple-v1.webp",
+      "alt": "Foto ilustratif Pinto Seulanga couple"
+    },
+    {
+      "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-scene-v1.webp",
+      "alt": "Ilustrasi taman dan Rumoh Aceh"
+    },
+    {
+      "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-bride-v1.webp",
+      "alt": "Foto ilustratif Pinto Seulanga bride"
+    },
+    {
+      "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-groom-v1.webp",
+      "alt": "Foto ilustratif Pinto Seulanga groom"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/pinto-seulanga-scroll/audio/pinto-notes.wav",
+    "file": "",
+    "title": "Seulanga Notes",
+    "artist": "Rimba - Original demo"
+  },
+  "loveStory": [
+    {
+      "chapter": "Percakapan pertama",
+      "year": "2022",
+      "description": "Sebuah pertemuan sederhana membawa kami pada percakapan yang tidak ingin segera berakhir.",
+      "image": "/assets/renderers/pinto-seulanga-scroll/images/pinto-couple-v1.webp"
+    },
+    {
+      "chapter": "Tempat untuk pulang",
+      "year": "2025",
+      "description": "Dari banyak perjalanan kecil, kami menemukan cara untuk selalu saling memilih.",
+      "image": "/assets/renderers/pinto-seulanga-scroll/images/pinto-scene-v1.webp"
+    },
+    {
+      "chapter": "Satu cerita berikutnya",
+      "year": "2027",
+      "description": "Bersama keluarga dan sahabat, kami bersiap memulai lembar yang baru.",
+      "image": "/assets/renderers/pinto-seulanga-scroll/images/pinto-couple-v1.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Hangat dalam kebersamaan",
+    "description": "Kenakan busana yang nyaman dan sopan dalam nuansa marun, emas lembut atau netral hangat.",
+    "colors": [
+      {
+        "hex": "#612C39",
+        "name": "Marun"
+      },
+      {
+        "hex": "#C2A162",
+        "name": "Emas"
+      },
+      {
+        "hex": "#CFC3A8",
+        "name": "Linen"
+      },
+      {
+        "hex": "#34352E",
+        "name": "Gelap"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "12.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12.30",
+        "title": "Jamuan dan perayaan"
+      },
+      {
+        "time": "15.00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Bapak Arman dan Ibu Ratih",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Bapak Surya dan Ibu Dewi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "rundown",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F5EFE3",
+      "surface": "#FBF7EE",
+      "surface2": "#E5D8BD",
+      "text": "#342D27",
+      "textMuted": "#6C5D4E",
+      "textDim": "#817361",
+      "accent": "#612C39",
+      "gold": "#9A7338",
+      "goldLight": "#E8D5A8",
+      "goldDim": "#B89C69"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Georgia"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/pinto-seulanga-scroll/video/pinto-film.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Alya dan Raka.",
+  "sectionPhotos": {
+    "video": [
+      {
+        "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-couple-v1.webp",
+        "alt": "Foto ilustratif Pinto Seulanga couple"
+      }
+    ],
+    "cover": [
+      {
+        "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-couple-v1.webp",
+        "alt": "Foto ilustratif Pinto Seulanga couple"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-couple-v1.webp",
+        "alt": "Foto ilustratif Pinto Seulanga couple"
+      }
+    ],
+    "event": [
+      {
+        "src": "/assets/renderers/pinto-seulanga-scroll/images/pinto-scene-v1.webp",
+        "alt": "Ilustrasi taman dan Rumoh Aceh"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-11-14",
+  "guestInfo": {
+    "transport": "Transportasi bersama tersedia dari titik kumpul. Informasi ini merupakan contoh tampilan.",
+    "accommodation": "Pilihan penginapan akan diinformasikan oleh keluarga.",
+    "note": "Hubungi keluarga untuk kebutuhan aksesibilitas atau informasi lainnya."
+  }
+}

@@ -1,0 +1,30 @@
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa]{background:var(--opening-bg);color:var(--opening-ink)}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-layout{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-height:100%;padding:38px 28px 27px}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .elegant-cover-visual{position:relative;inset:auto;flex:none;width:min(75%,270px);height:auto;aspect-ratio:4/5;max-width:none;padding:0;margin:0 auto 25px;overflow:visible;z-index:0;pointer-events:none}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .elegant-cover-visual::before{content:"";position:absolute;inset:6px -6px -6px 6px;border:1px solid color-mix(in srgb,var(--opening-accent) 30%,var(--opening-bg));border-radius:50% 50% 2px 2px;background:none;transform:none;z-index:-1}
+.rimba-opening[data-elegant-variant=villa] .elegant-cover-visual::after{content:none}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .elegant-cover-portrait{position:absolute;inset:0;aspect-ratio:auto;border:1px solid color-mix(in srgb,var(--opening-accent) 30%,var(--opening-bg));padding:7px;border-radius:50% 50% 2px 2px;background:var(--opening-bg);overflow:hidden;box-shadow:none}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-art{position:relative;inset:auto;width:100%;height:100%;object-fit:cover;object-position:center 68%;border-radius:inherit;opacity:1;filter:none;mix-blend-mode:normal}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-copy{position:relative;z-index:2;flex:none;display:block;width:100%;max-width:none;padding:0;background:transparent;color:var(--opening-ink);border:0;border-radius:0;align-self:center}
+.rimba-opening[data-elegant-variant=villa] .rimba-opening-copy::before{content:none}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] h1{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px 12px;font-size:clamp(29px,9cqw,43px);line-height:1.3;color:inherit;margin:15px 0 13px}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] h1 em{font-size:.65em;margin:0;font-style:italic}
+.rimba-opening[data-elegant-variant=villa] .elegant-cover-identity>p:first-of-type{font-size:11px;line-height:1.8;letter-spacing:.08em;text-transform:uppercase}
+.rimba-opening[data-elegant-variant=villa] .elegant-cover-divider{display:none}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-date{font-size:14px;line-height:1.8;margin:0}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-guest{max-width:290px;width:100%;gap:6px;margin:19px auto;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--opening-accent) 28%,var(--opening-bg))}
+.rimba-opening[data-elegant-variant=villa] .rimba-opening-guest>span{font-size:12px;line-height:1.7}
+.rimba-opening[data-elegant-variant=villa] .rimba-opening-guest>strong{font-size:18px;line-height:1.6}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-button{background:var(--opening-accent);color:var(--opening-bg);border:1px solid var(--opening-accent);border-radius:1px;width:min(100%,270px);min-height:48px;padding:11px 20px;font-size:13px}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-note{font-size:11px;line-height:1.7;color:var(--opening-ink);opacity:.8;margin-top:13px}
+.villa-opening-olive{position:absolute;left:-38px;bottom:-14px;width:105px;pointer-events:none;transform-origin:12% 92%}
+.villa-opening-olive img{display:block;width:100%;height:auto}
+.rimba-opening[data-elegant-variant=villa][data-ambient=on] .villa-opening-olive{animation:villa-opening-olive 19s ease-in-out infinite alternate}
+.villa-opening-cameo{display:block;width:155px;height:auto;margin:0 auto 28px;pointer-events:none}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa][data-cover-has-art=false] .elegant-cover-visual{display:none}
+.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa][data-cover-has-art=false] .rimba-opening-copy{min-height:0}
+@container rimba-preview (max-width:350px){.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-layout{padding:34px 24px 26px}.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .elegant-cover-visual{width:71%;margin-bottom:23px}.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] h1{font-size:30px}.villa-opening-olive{width:87px;left:-29px}}
+@media(max-height:740px){.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .elegant-cover-visual{width:min(57%,210px)}.rimba-opening[data-opening-style=elegant][data-elegant-variant=villa] .rimba-opening-layout{padding-block:26px}}
+.rimba-opening[data-elegant-variant=villa][data-opening-motion=reduced] .villa-opening-olive{animation:none!important}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-elegant-variant=villa] *{animation:none!important;transition:none!important}}
+@keyframes villa-opening-olive{from{transform:rotate(-.7deg)}to{transform:rotate(.9deg)}}

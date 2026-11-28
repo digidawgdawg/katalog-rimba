@@ -1,0 +1,1310 @@
+{
+ "url": "http://127.0.0.1:8000/preview/forma-vow-scroll",
+ "at": "2026-11-12T06:39:04.122Z",
+ "allow": [
+  "eyebrow",
+  "few-pictures",
+  "covered-text",
+  "still-page",
+  "focal-point",
+  "headline-lines"
+ ],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 0,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 900,
+     "screens": 1,
+     "words": 35,
+     "img": 2,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "demo-couple.webp",
+      "invitation-phone-burgundy.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ALINA",
+     "words": 1,
+     "chars": 5,
+     "lines": 1,
+     "size": 58,
+     "vw": 4,
+     "font": "Bodoni Moda",
+     "weight": 400,
+     "tracking": -0.055,
+     "leading": 1,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.19,
+     "top": 174,
+     "tag": "span",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "ALINA & RAKA",
+     "words": 3,
+     "lines": 2,
+     "size": 58,
+     "font": "Bodoni Moda"
+    },
+    "headings": [
+     {
+      "text": "ALINA",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 58,
+      "vw": 4,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.19,
+      "top": 174,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "RAKA",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 58,
+      "vw": 4,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.17,
+      "top": 232,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "24 09 28",
+      "words": 3,
+      "chars": 8,
+      "lines": 3,
+      "size": 29,
+      "vw": 2,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.02,
+      "top": 562,
+      "tag": "time",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.49,
+       "mono": false
+      },
+      {
+       "family": "Mazzard",
+       "share": 0.42,
+       "mono": false
+      },
+      {
+       "family": "Bodoni Moda",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      16,
+      29,
+      58
+     ],
+     "sizeCount": 6,
+     "notLoaded": [
+      "Jost",
+      "Bodoni Moda"
+     ],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 58,
+      "vw": 4,
+      "font": "Bodoni Moda",
+      "text": "Alina"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.092,
+     "microSamples": [
+      "Wedding invitation"
+     ],
+     "upperShare": 0.14,
+     "centerShare": 0.43,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "Wedding invitation",
+      "above": "ALINA",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 135
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 68,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#202020",
+       "share": 0.37
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.32
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.21
+      },
+      {
+       "color": "#26332a",
+       "share": 0.1
+      }
+     ],
+     "button": {
+      "bg": "#faf9f6",
+      "hsl": {
+       "h": 45,
+       "s": 0.29,
+       "l": 0.97
+      },
+      "fg": "#26332a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 0,
+     "height": 50,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to main content",
+      "Buka Undangan"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 15,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.26
+     },
+     {
+      "type": "iframe",
+      "ratio": 0.22
+     },
+     {
+      "type": "img",
+      "ratio": 0.11
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 68,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 900,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "ALINA & RAKA",
+      "size": 58,
+      "top": 174,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 581,
+      "n": 1
+     },
+     {
+      "x": 617,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 2,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.29,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 480,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 0,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 1024,
+     "screens": 1,
+     "words": 35,
+     "img": 2,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "demo-couple.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ALINA",
+     "words": 1,
+     "chars": 5,
+     "lines": 1,
+     "size": 58,
+     "vw": 7.6,
+     "font": "Bodoni Moda",
+     "weight": 400,
+     "tracking": -0.055,
+     "leading": 1,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.51,
+     "top": 156,
+     "tag": "span",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "ALINA & RAKA",
+     "words": 3,
+     "lines": 2,
+     "size": 58,
+     "font": "Bodoni Moda"
+    },
+    "headings": [
+     {
+      "text": "ALINA",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 58,
+      "vw": 7.6,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.51,
+      "top": 156,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "RAKA",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 58,
+      "vw": 7.6,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.46,
+      "top": 214,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "24 09 28",
+      "words": 3,
+      "chars": 8,
+      "lines": 3,
+      "size": 29,
+      "vw": 3.8,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.03,
+      "top": 545,
+      "tag": "time",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.49,
+       "mono": false
+      },
+      {
+       "family": "Mazzard",
+       "share": 0.42,
+       "mono": false
+      },
+      {
+       "family": "Bodoni Moda",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      16,
+      29,
+      58
+     ],
+     "sizeCount": 6,
+     "notLoaded": [
+      "Jost",
+      "Bodoni Moda"
+     ],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 58,
+      "vw": 7.6,
+      "font": "Bodoni Moda",
+      "text": "Alina"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.092,
+     "microSamples": [
+      "Wedding invitation"
+     ],
+     "upperShare": 0.14,
+     "centerShare": 0.43,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "Wedding invitation",
+      "above": "ALINA",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 118
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 68,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#202020",
+       "share": 0.37
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.32
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.21
+      },
+      {
+       "color": "#26332a",
+       "share": 0.1
+      }
+     ],
+     "button": {
+      "bg": "#faf9f6",
+      "hsl": {
+       "h": 45,
+       "s": 0.29,
+       "l": 0.97
+      },
+      "fg": "#26332a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 0,
+     "height": 50,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to main content",
+      "Buka Undangan"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "iframe",
+      "ratio": 0.93
+     },
+     {
+      "type": "img",
+      "ratio": 0.24
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 68,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 1024,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "div.invitation-desktop-layout",
+      "tag": "div",
+      "top": 68,
+      "height": 956,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.rimba-opening",
+      "tag": "section",
+      "top": 68,
+      "height": 956,
+      "words": 19,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Alina",
+       "size": 58,
+       "tag": "h1"
+      },
+      "left": 169,
+      "right": 169,
+      "textLeft": 189,
+      "textRight": 175,
+      "fullBleed": false,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "ALINA & RAKA",
+      "size": 58,
+      "top": 156,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 189,
+      "n": 1
+     },
+     {
+      "x": 225,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 2,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 0,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 844,
+     "screens": 1,
+     "words": 30,
+     "img": 2,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "demo-couple.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ALINA",
+     "words": 1,
+     "chars": 5,
+     "lines": 1,
+     "size": 54.6,
+     "vw": 14,
+     "font": "Bodoni Moda",
+     "weight": 400,
+     "tracking": -0.055,
+     "leading": 1,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.77,
+     "top": 148,
+     "tag": "span",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "ALINA & RAKA",
+     "words": 3,
+     "lines": 2,
+     "size": 54.6,
+     "font": "Bodoni Moda"
+    },
+    "headings": [
+     {
+      "text": "ALINA",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 54.6,
+      "vw": 14,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 148,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "RAKA",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 54.6,
+      "vw": 14,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.68,
+      "top": 203,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "24 09 28",
+      "words": 3,
+      "chars": 8,
+      "lines": 3,
+      "size": 29,
+      "vw": 7.4,
+      "font": "Bodoni Moda",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.07,
+      "top": 529,
+      "tag": "time",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.57,
+       "mono": false
+      },
+      {
+       "family": "Mazzard",
+       "share": 0.33,
+       "mono": false
+      },
+      {
+       "family": "Bodoni Moda",
+       "share": 0.09,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      16,
+      29,
+      55
+     ],
+     "sizeCount": 6,
+     "notLoaded": [
+      "Jost",
+      "Bodoni Moda"
+     ],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 54.6,
+      "vw": 14,
+      "font": "Bodoni Moda",
+      "text": "Alina"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 1,
+     "microLabelShare": 0.107,
+     "microSamples": [
+      "Wedding invitation"
+     ],
+     "upperShare": 0.17,
+     "centerShare": 0.5,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "Wedding invitation",
+      "above": "ALINA",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 110
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf9f6",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 60,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#252525",
+       "top": 84,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#202020",
+       "share": 0.43
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.24
+      },
+      {
+       "color": "#faf9f6",
+       "share": 0.21
+      },
+      {
+       "color": "#26332a",
+       "share": 0.12
+      }
+     ],
+     "button": {
+      "bg": "#faf9f6",
+      "hsl": {
+       "h": 45,
+       "s": 0.29,
+       "l": 0.97
+      },
+      "fg": "#26332a"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": 0,
+     "height": 50,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to main content",
+      "Buka Undangan"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "iframe",
+      "ratio": 0.93
+     },
+     {
+      "type": "img",
+      "ratio": 0.45
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 60,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "mazzard"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 844,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "div.invitation-desktop-layout",
+      "tag": "div",
+      "top": 60,
+      "height": 784,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.rimba-opening",
+      "tag": "section",
+      "top": 60,
+      "height": 784,
+      "words": 19,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Alina",
+       "size": 55,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 44,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "ALINA & RAKA",
+      "size": 55,
+      "top": 148,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 44,
+      "n": 1
+     },
+     {
+      "x": 80,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 2,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "1 tiny uppercase letter-spaced label(s): \"Wedding invitation\"",
+   "fix": "Prefer sentence case at body size.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #faf9f6, button #faf9f6, text #faf9f6).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-count",
+   "width": 1440,
+   "message": "3 typefaces in use (Jost, Mazzard, Bodoni Moda).",
+   "fix": "Two at most.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-fallback",
+   "width": 1440,
+   "message": "Typeface(s) declared but not loaded, so a fallback is rendering: Jost, Bodoni Moda",
+   "fix": "Fix the font URL / family name, or the screenshots you are judging are not the design.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "small-text",
+   "width": 1440,
+   "message": "2 text block(s) under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "name-only-title",
+   "width": 1440,
+   "message": "The h1 is a bare name (\"ALINA & RAKA\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "hero-void",
+   "width": 1440,
+   "message": "29% of the first screen is one empty block (480×780px at 0,120).",
+   "fix": "Place the void on purpose or fill it: move the picture, the film or one fact into it, grow the headline to meet it, or shrink the screen to its content. A void reads as placed only when something closes it on the far side and it is the screen's one rest."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\forma-vow\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\forma-vow\\inspect\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\forma-vow\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\forma-vow\\inspect\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\forma-vow\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Acer\\Rimba\\katalog_rimba\\.taste-skill\\forma-vow\\inspect\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

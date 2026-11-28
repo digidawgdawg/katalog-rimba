@@ -1,0 +1,71 @@
+{
+  "templateId": "lentera-xi-scroll",
+  "generationMode": "Built-in ImageGen",
+  "references": [
+    "https://www.minted.com/product/enclosure-cards/MIN-4FA-DRF/happiness-x-2?color=A&greeting=",
+    "https://www.minted.com/category/wedding/chinese-wedding-invitations"
+  ],
+  "assets": [
+    {
+      "name": "moon-gate",
+      "prompt": "Original luxury Chinese wedding invitation backdrop, portrait 2:3, a contemporary Chinese moon gate reimagined as refined layered stationery. Deep cinnabar red lacquer and silk outer panels, very restrained brushed antique gold geometric lattice along the extreme left and right margins, a huge clean round moon-gate opening in the middle with warm ivory rice-paper filling instead of a view. The central safe zone must be completely blank softly luminous ivory, spanning at least 68 percent of width and from 22 percent to 84 percent of the height, so live invitation names and date can be placed over it. A subtle ink-painted landscape of low Chinese garden rocks and misty distant hills only at the bottom 8 percent. A few tiny crimson plum blossoms and delicate gold-tinted leaves at the extreme lower corners. The rounded moon-gate gold rim is delicate and architectural, not baroque. Full-bleed illustration, premium contemporary gouache and precise fine watercolor on handmade paper, muted sophisticated colors, softly dimensional paper relief. Avoid ornate pagoda roofs, dragons, phoenixes, lanterns, dense flowers, people and photography. No text, no Chinese characters, no logo, no watermark. Original fictional design, not a copy of a real invitation.",
+      "path": "public/images/refresh/xi-moon-gate-v2.webp",
+      "format": "webp",
+      "bytes": 282496,
+      "sha256": "16e5192993b11c18b649342355f2f16893ce21bcbf700fee12f5a45d6b25d1db",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false
+    },
+    {
+      "name": "silk-lantern",
+      "prompt": "One single elegant Chinese wedding lantern, isolated on genuine transparent background, original luxury fine gouache and watercolor stationery illustration. A tall oval cylindrical lantern of deep cinnabar-red silk with slender vertical antique gold ribs, small champagne-gold top and bottom cap, a delicate gold hanging cord visible above and long red silk tassel below. A subtle very fine geometric Chinese fret detail in gold around the silk, but no characters or lettering. Handcrafted graceful silhouette, slightly dimensional painted relief, sophisticated rich muted red and soft gold, portrait 1:2 composition with generous transparent margins, all tassel tips and hanging cord inside the canvas. No flowers, no other lanterns, no scenes, no background wash or glow, no cast shadow, no text, no logo. Designed as an independent swinging layer for a premium contemporary Chinese wedding invitation.",
+      "path": "public/images/refresh/xi-silk-lantern-v2.webp",
+      "format": "webp",
+      "bytes": 34902,
+      "sha256": "cec7363f8c54a0e92d7e9917dd638b95b8abcc871fd35e74fbf45b3143e37f68",
+      "dimensions": {
+        "width": 360,
+        "height": 720
+      },
+      "transparent": true
+    },
+    {
+      "name": "peony-spray",
+      "prompt": "Original high-end Chinese wedding botanical stationery ornament, isolated on genuine transparent alpha background. One airy asymmetrical peony spray growing diagonally from bottom left to upper right, two softly layered ivory and pale champagne peony blossoms with subtle cinnabar-red centers, three small red buds, a few delicate warm olive leaves, fine elegant branching stems with very subtle antique gold ink accents. Contemporary gongbi-inspired fine watercolor and gouache illustration, beautifully detailed petals, graceful negative space, restrained calm luxurious finish. Wide 3:2 composition, all branch tips comfortably within transparent canvas. No lanterns, no vase, no red background, no mist or glow, no shadow, no border, no Chinese characters, no lettering, no watermark. This artwork will decorate a Chinese wedding ceremony itinerary and silk fabric dress-code card without covering the live text.",
+      "path": "public/images/refresh/xi-peony-spray-v2.webp",
+      "format": "webp",
+      "bytes": 111294,
+      "sha256": "ae9cb6a78777f4f1a53870e40143fdc10f854eb037f582675e72c47875b8329a",
+      "dimensions": {
+        "width": 760,
+        "height": 507
+      },
+      "transparent": true
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "source": "Browser capture of the original Lentera Xi invitation hero, restored while retaining the new opening cover",
+      "format": "jpeg",
+      "bytes": 235915,
+      "sha256": "2ab39addeea591b1b0f3ee444fab4888d4964c00c051b35cf64bc17cd213f06c",
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      }
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "source": "Browser capture of the original Lentera Xi invitation hero, restored while retaining the new opening cover",
+      "format": "jpeg",
+      "bytes": 83803,
+      "sha256": "f89a4ec329dd78f1ec790cff1427981370d8ee45eee5a55789cdef70a91c4411",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}

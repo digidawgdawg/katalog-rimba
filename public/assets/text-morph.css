@@ -1,0 +1,14 @@
+﻿:root[data-text-morph-site] {
+    --rimba-text-morph-heading: 780ms;
+    --rimba-text-morph-copy: 480ms;
+    --rimba-text-morph-ui: 180ms;
+}
+rimba-text { display: inline; }
+rimba-anchor { display: none; position: absolute; width: 0; height: 0; pointer-events: none; }
+:root[data-text-morph-ready="true"] rimba-text { color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; }
+:root[data-text-morph-ready="true"] rimba-anchor { display: inline; }
+:root[data-text-morph-ready="true"] [data-text-morph-state="pending"] { opacity: 0; }
+:root[data-text-morph-boot="loading"] :is(header,main,footer) :is(h1,h2,h3,h4,h5,h6,p,a,button,label,legend,summary,li,dt,dd,figcaption,blockquote,th,td,caption,span,strong,b,em,small,time,output):not([aria-live],[aria-live] *,[role="alert"],[role="alert"] *,[role="status"],[role="status"] *,[data-text-morph-ignore],[data-text-morph-ignore] *) { opacity: 0; }
+rimba-char { position: absolute; display: block; white-space: pre; text-align: left; -webkit-text-fill-color: currentColor; pointer-events: none; transform-origin: 50% 80%; }
+rimba-char::before { content: attr(data-char); }
+:is(a,button,label,summary) rimba-text { pointer-events: none; }

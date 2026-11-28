@@ -1,0 +1,96 @@
+{
+  "templateId": "dayak",
+  "version": "3.0.0",
+  "direction": "Warm ivory with carved fern scrolls, natural rattan, beadwork and a naturalist hornbill illustration; original contemporary designs.",
+  "references": [
+    "https://www.indonesia.travel/hk-en/explore-indonesia/kalimantan/central-kalimantan/",
+    "https://www.indonesia.travel/nl/en/destination/1/central-kalimantan/central-borneo-souvenir-"
+  ],
+  "assets": [
+    {
+      "key": "corner",
+      "path": "public/images/dayak-corner-v3.webp",
+      "original": "assets/generated/dayak-corner-v3.png",
+      "width": 760,
+      "height": 741,
+      "alpha": true,
+      "bytes": 116644,
+      "sha256": "8584553d398c719b4013e030f645d0f37d5c642bc847f93d24e07d32d34e7218",
+      "originalSha256": "a300d52af1c84a8f9059ad5ba5ce9c33c4c7acfe3c717ff175a769fc48dcdd74",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated L-SHAPED CARVED WOOD CORNER ORNAMENT for a refined contemporary Dayak-inspired Indonesian wedding invitation. True transparent alpha background. Elegant dark warm ironwood carving, thin antique brass accents and subtle deep maroon inlay, airy fern-scroll vegetal curves inspired by Borneo woodcraft, slim stepped outer edges. The L belongs at the TOP LEFT of a photograph: its lower-right inner space is completely empty and transparent. Balanced proportions, sparse delicate detail, hand carved material relief, soft warm light, very fine cutout silhouette. Square canvas, all carved tips fully visible, ample clear transparent padding. One corner only, not a frame or collection. This is an original contemporary decorative plant-scroll design, not a reproduction of ceremonial or rank-restricted motifs. No human or animal faces, no deities, no masks, no aso heads, no skulls, no weapons, no headdress, no text, no logo, no temple, no Minangkabau roof, no flowers, no scenery, no paper background or opaque haze, no cast shadow."
+      }
+    },
+    {
+      "key": "band",
+      "path": "public/images/dayak-band-v3.webp",
+      "original": "assets/generated/dayak-band-v3.png",
+      "width": 1100,
+      "height": 75,
+      "alpha": true,
+      "bytes": 34892,
+      "sha256": "cd6a8da2312d651c3e4aead972321d531ffb718a00433f5f187a0f6dd2c8da51",
+      "originalSha256": "7006da0c7357d40c2b36cfdaa08fe25fbb11c4515f2979454e5733e6f1923a85",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated horizontal WOVEN RATTAN DIVIDER for a refined contemporary Dayak-inspired wedding invitation from Kalimantan. True transparent alpha background. A long very slender strip of warm natural rattan, tiny alternating dark-brown and deep-maroon diamond lattice accents, delicate ivory fiber edging, a small central open diamond knot, softly tapering ends. Original simple geometric basket-weave design inspired by Borneo craft materials, not a reproduction of a specific ceremonial pattern. Realistic woven material detail, elegant restrained heirloom quality, warm matte highlights, no glossy plastic, sparse airy silhouette. Wide landscape canvas, entire strip visible with generous transparent margins, no full rectangle behind it. No text, no logo, no people, no masks or sacred figures, no weapons, no feathers, no flowers, no landscape, no solid or paper background, no cast shadow. One divider only, not a sheet or collection."
+      }
+    },
+    {
+      "key": "beads",
+      "path": "public/images/dayak-beads-v3.webp",
+      "original": "assets/generated/dayak-beads-v3.png",
+      "width": 230,
+      "height": 1497,
+      "alpha": true,
+      "bytes": 99596,
+      "sha256": "d9743e5df6446e8801ddab60be6dadcf0159b128cd0c80db52acef20fa4aba60",
+      "originalSha256": "e97b237f7298fbbae62a37fbc94b9bd15c4d0fe64c8188d4a847024a95ba5b9c",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated narrow HANGING BEADWORK TASSEL for a refined contemporary Dayak-inspired Kalimantan wedding invitation. True transparent alpha background. Fine tiny glass beads in warm ivory, matte black-brown, deep maroon and a little antique brass form a slender geometric diamond lattice pendant hanging from a very thin fiber loop at the TOP, with three short graceful beaded tassels at bottom. Original simple contemporary craft geometry inspired by Dayak beadwork materials, no sacred, face, rank or ceremonial emblems. Extremely delicate hand-crafted material detail, understated premium appearance, light natural shadows within the beads only, full pendant visible. Tall portrait canvas, generous transparent padding. One pendant only, not earrings or necklace or a collection. No people, no animals, no headdress or feathers, no flowers, no lettering, no logo, no scenery, no opaque wash or paper background, no cast shadow."
+      }
+    },
+    {
+      "key": "fern",
+      "path": "public/images/dayak-fern-v3.webp",
+      "original": "assets/generated/dayak-fern-v3.png",
+      "width": 480,
+      "height": 734,
+      "alpha": true,
+      "bytes": 128464,
+      "sha256": "5770353ecf7377ecacbbde72d8b7f187418cba42a011d054b5b2c0e6ec12f029",
+      "originalSha256": "9d76a8aa6a4addd36a6016f43eb48dcb7e02b9df2b77e9fe863daa36338256be",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated KALIMANTAN FOREST FERN FROND botanical cutout for a warm ivory, ironwood and maroon Dayak-inspired wedding invitation. True transparent alpha background. A graceful single fresh fern stem with fine curling young tips and delicate leaflets, muted olive-sage green and a few copper-brown edges, gentle upward diagonal curve from bottom left to top right. Exquisite fine-art watercolor and gouache, realistic natural botanic detail, restrained elegant airy silhouette, every tip fully visible with generous clear alpha margins. Tall portrait canvas. One frond only, to animate separately from its base. No flowers, no palms, no bouquet, no pot or soil, no scenery, no text, no ribbon, no paper background or opaque watercolor wash, no glow, no cast shadow, no asset sheet."
+      }
+    },
+    {
+      "key": "hornbill",
+      "path": "public/images/dayak-hornbill-v3.webp",
+      "original": "assets/generated/dayak-hornbill-v3.png",
+      "width": 520,
+      "height": 702,
+      "alpha": true,
+      "bytes": 69998,
+      "sha256": "6b7e125725691219c49934d2db70346ff8ab5ade57dcb700d1a3927a91f63646",
+      "originalSha256": "a97296f32adc86da1d344e41b2165ba94acf98c6216c9774284b7224e3b8d94f",
+      "licenseStatus": "generated",
+      "generation": {
+        "tool": "image_gen (built-in)",
+        "mode": "generate",
+        "prompt": "ONE isolated natural RHINOCEROS HORNBILL (Buceros rhinoceros), a graceful Borneo forest bird, perched calmly on a slender short branch, facing left. True transparent alpha background. Accurate black feathers, ivory-white tail with dark band, muted warm amber-orange casque and beak, natural small dark eye, elegant relaxed posture, whole bird and tail fully visible. Fine-art watercolor and gouache botanical-naturalist illustration with exquisite feather detail, restrained warm ivory, charcoal, ochre and muted olive palette suited to an ironwood and maroon Indonesian Dayak-inspired wedding invitation. Landscape-ish compact composition, generous transparent margins. This is an ordinary living bird, NOT a ceremonial emblem, costume, sculpture, headdress or logo. No other birds, no hands, no masks, no weapons, no feather headdress, no flowers, no forest scene, no text, no background wash, no cast shadow or opaque haze."
+      }
+    }
+  ]
+}

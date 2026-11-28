@@ -1,0 +1,108 @@
+{
+  "templateId": "clair-obscur-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/clair-couple-v1.webp",
+      "sourcePath": "assets/generated/clair-couple-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 55774,
+      "sha256": "eaa224975ac0f4ff208ec1567c46aebd997df05df3f66e607ef27e50bfecd3c1",
+      "sourceSha256": "8b054ff41b659578c8f2a0c30c8e5d9f9af06651f880861d2f9b7ce003546ac3",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original black-and-white wedding editorial photograph for Clair Obscur, a minimalist digital invitation. Fictional adult Indonesian bride and groom in their late twenties, standing closely facing each other at floor-to-ceiling windows overlooking a modern city skyline. Bride in a sleek ivory silk gown, groom in a simple dark suit and white shirt. Intimate natural smiles, entire heads and upper bodies visible, city buildings clearly recognizable yet softly out of focus. Vertical 2:3 composition, couple center to lower center with generous dark clear space in upper quarter for white invitation names. Soft backlit daylight, high contrast rich black and luminous grayscale, refined analog film grain. No text, no frame, no logo, no watermark."
+    },
+    {
+      "path": "public/images/clair-venue-v1.webp",
+      "sourcePath": "assets/generated/clair-venue-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1250
+      },
+      "transparent": false,
+      "bytes": 229046,
+      "sha256": "e60614d0b5820952a2633e53ba17880d634390e51058612995fcded0cdc8cc03",
+      "sourceSha256": "364fc93828e53249846b8c9fbce09897c2864ee898c01df9c098bd45b86bbb19",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original black-and-white architectural wedding editorial photograph of a fictional modern city wedding venue. Portrait 4:5. Elegant white neoclassical restaurant facade with tall arched entrance and simple stone steps, a few slender plants, strong diagonal late-afternoon light and shadows. Minimal understated urban architecture, no people, no cars, no lettering or signs. Rich grayscale, premium analog film texture, quiet realistic scene, no logos or frame."
+    },
+    {
+      "path": "public/images/clair-detail-v1.webp",
+      "sourcePath": "assets/generated/clair-detail-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1250
+      },
+      "transparent": false,
+      "bytes": 55506,
+      "sha256": "3029de61b8b29073d75a727318598a1737c341b9ec66a7085dd6ce1170c42437",
+      "sourceSha256": "f030c6b949f07b7781b4e1e88f30581d57f529ef31c25c883f3dfca508c076fc",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original black-and-white intimate wedding detail photograph, vertical 4:5. Two adult hands with simple wedding bands gently joined on a windowsill, cropped to hands and ivory silk sleeve and dark tailored suit sleeve; blurred city skyline beyond glass. Natural anatomy, quiet editorial fashion framing with abundant softly lit negative space, deep charcoal and clean white midtones, subtle 35mm grain. Fictional subjects, no text, no logos, no frame or watermark."
+    },
+    {
+      "path": "public/images/clair-bride-v1.webp",
+      "sourcePath": "assets/generated/clair-bride-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 34764,
+      "sha256": "83196d41b8aa1b802f96634f05826c48322372e0a7a5f1974aeb073f4c649a94",
+      "sourceSha256": "e87d2504a5e610663602438b490f7873e6d8280b6194dc4b16b40698cd6ad206",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Standalone black-and-white wedding editorial portrait of the fictional adult Indonesian bride from the reference photograph. Preserve her face, softly pinned dark hair, pearl earrings, sleek ivory silk gown and translucent veil. Waist-up pose with complete head and room around it, smiling softly at camera beside the same large city-facing window. Refined analog grayscale, soft backlight, rich dark midtones and luminous natural skin, portrait 4:5. No groom, no flowers, no text, no frame, no logos."
+    },
+    {
+      "path": "public/images/clair-groom-v1.webp",
+      "sourcePath": "assets/generated/clair-groom-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 27376,
+      "sha256": "59a3eb5042c2449a0665289907ad033911557b14cb4aadd5ca917d45bd95a4dd",
+      "sourceSha256": "c331552810e706aca5bc96eff35d5d108ec94786726add6ba211379249ff5a86",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Standalone black-and-white wedding editorial portrait of the fictional adult Indonesian groom from the reference photograph. Preserve his face, softly wavy dark hair, simple dark tailored suit and white shirt. Waist-up pose with complete head and breathing room, smiling naturally at camera beside the same large city-facing window. Refined analog grayscale, gentle backlight, rich dark midtones and natural face, portrait 4:5. No bride, no flowers, no words, no border or logo."
+    },
+    {
+      "path": "public/audio/clair-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/clair-film.webm",
+      "bytes": 198958,
+      "sha256": "2b9c8ffc97088b8b6aea2ed9895814a256f7654ab357bdeeebea35bd83de72d4",
+      "licenseStatus": "original-generated",
+      "source": "Own generated clair-couple-v1.webp and clair-groom-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 91519,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "bb9a22cddcf7f6fe2e8ba2bd05122e1b5385a04b7dbf2a52eca0b105db6c3bc6",
+      "licenseStatus": "generated",
+      "source": "public/images/clair-couple-v1.webp",
+      "purpose": "Catalog photograph matching this master; real static cover is catalog-cover.html"
+    }
+  ]
+}

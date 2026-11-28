@@ -1,0 +1,42 @@
+/* Soft Bloom only: contemporary garden doors and individually painted stems. */
+.rimba-opening[data-cover=soft-bloom]{--sb-door-sage:#DAE2D1;--sb-door-paper:#FDFCFA;--sb-door-ink:#3A3A36;--sb-door-accent:#7E6996;background:var(--sb-door-paper)}
+.sb-opening-garden{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;background:radial-gradient(ellipse at 50% 0,#E9E6EE70,transparent 60%),var(--sb-door-paper,#FDFCFA);transition:opacity 500ms cubic-bezier(.33,1,.68,1) 350ms}
+.sb-opening-doorway{position:absolute;inset:14% 1% 2%;perspective:1200px}
+.sb-opening-leaf{position:absolute;inset:0;transform-origin:3% center;transition:transform 900ms cubic-bezier(.45,0,.2,1);backface-visibility:hidden;clip-path:inset(0 50% 0 0)}
+.sb-opening-leaf-right{clip-path:inset(0 0 0 50%);transform-origin:97% center}
+.sb-opening-leaf img{width:100%;height:100%;object-fit:contain;display:block}
+.rimba-opening[data-cover=soft-bloom][data-state=leaving]{background:transparent}
+.rimba-opening[data-cover=soft-bloom][data-state=leaving] .sb-opening-garden{opacity:0}
+.rimba-opening[data-cover=soft-bloom][data-state=leaving] .sb-opening-leaf-left{transform:rotateY(-88deg)}
+.rimba-opening[data-cover=soft-bloom][data-state=leaving] .sb-opening-leaf-right{transform:rotateY(88deg)}
+.sb-opening-flowers{position:absolute;bottom:-24px;left:-50px;width:210px;height:320px;pointer-events:none;transform:rotate(-8deg)}
+.sb-opening-flowers-right{left:auto;right:-50px;bottom:9%;transform:scaleX(-1) rotate(-6deg)}
+.sb-opening-stem{position:absolute;bottom:0;width:70%;transform-origin:50% 100%}
+.sb-opening-stem img{display:block;width:100%;height:auto;transform-origin:50% 98%;animation:sb-door-breeze 12s cubic-bezier(.45,0,.55,1) -3s infinite alternate}
+.sb-opening-stem-delphinium{left:-10%;transform:rotate(-13deg)}
+.sb-opening-stem-cosmos{left:14%;bottom:-15px;transform:rotate(9deg)}
+.sb-opening-stem-cosmos img{animation-duration:15s;animation-delay:-7s}
+.sb-opening-stem-sweetpea{left:36%;bottom:-40px;transform:rotate(19deg)}
+.sb-opening-stem-sweetpea img{animation-duration:13s;animation-delay:-2s}
+.sb-opening-stem-ranunculus{left:-12%;bottom:-70px;transform:rotate(-26deg)}
+.sb-opening-stem-ranunculus img{animation-duration:17s;animation-delay:-9s}
+@keyframes sb-door-breeze{from{transform:rotate(-2deg) translate3d(0,0,0)}to{transform:rotate(2deg) translate3d(2px,-2px,0)}}
+.invitation-preview-screen .rimba-opening[data-cover=soft-bloom] .rimba-opening-layout{padding:54px 28px 60px;gap:0;justify-content:space-between}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-identity{padding:0;width:100%;background:transparent}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-identity::before,.rimba-opening[data-cover=soft-bloom] .rimba-opening-welcome::before{display:none}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-identity h1{font-size:clamp(34px,10cqw,46px);line-height:1.15;gap:0 10px;color:var(--sb-door-ink);text-shadow:0 1px 12px var(--sb-door-paper)}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-identity>p:first-child{font-size:12px;letter-spacing:.08em;color:var(--sb-door-ink)}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-date{font-size:13px;color:var(--sb-door-ink)}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-welcome{padding:20px 18px 16px;width:100%;border-radius:90px 90px 5px 5px;background:#FDFCFAF0;border:1px solid #7E699630;box-shadow:0 10px 30px #3A3A3608}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-guest{margin:0 0 18px;gap:5px}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-guest small{font-size:12px;color:var(--sb-door-ink)}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-guest strong{font-size:20px;line-height:1.4;color:var(--sb-door-ink)}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-button{min-height:48px;border-radius:28px;background:var(--sb-door-accent);color:var(--sb-door-paper);font-size:13px}
+.rimba-opening[data-cover=soft-bloom] .rimba-opening-note{font-size:10px!important;color:var(--sb-door-ink)}
+@media(max-height:720px){.invitation-preview-screen .rimba-opening[data-cover=soft-bloom] .rimba-opening-layout{padding:34px 28px 34px}.sb-opening-flowers{width:170px;height:260px}.rimba-opening[data-cover=soft-bloom] .rimba-opening-welcome{padding:16px 16px 12px}}
+@media(prefers-reduced-motion:reduce){.sb-opening-stem img{animation:none}.sb-opening-leaf,.sb-opening-garden{transition:none}.rimba-opening[data-cover=soft-bloom][data-state=leaving] .sb-opening-leaf{transform:none}}
+.rimba-opening[data-cover=soft-bloom][data-opening-motion=reduced] .sb-opening-stem img{animation:none}
+.rimba-opening[data-cover=soft-bloom][data-opening-motion=reduced] .sb-opening-leaf{transition:none}
+.rimba-opening[data-cover=soft-bloom][data-opening-motion=reduced] .sb-opening-garden{transition:none}
+.rimba-opening[data-cover=soft-bloom][data-opening-motion=reduced][data-state=leaving] .sb-opening-leaf{transform:none}
+.rimba-opening[data-cover=soft-bloom][data-state=leaving] .sb-opening-stem img{animation-play-state:paused}

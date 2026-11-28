@@ -1,0 +1,268 @@
+{
+  "templateId": "jardin-soleil",
+  "version": "1.0.0",
+  "category": "Floral",
+  "referenceImage": "floral 4.jpg",
+  "assets": [
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpg",
+      "bytes": 302740,
+      "sha256": "b06cad35f7f0f330dcc5df080dc3518770d20855f4c972f2fe224b47dfc9c34b",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of refreshed Jardin Soleil cover"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpg",
+      "bytes": 189259,
+      "sha256": "e3b11ba2fe943640fba3d1bd1090f4bf977f16d8111f8e9c22d955f7bb0f6070",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of refreshed Jardin Soleil cover"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "source": "Existing original Rimba monogram"
+    },
+    {
+      "path": "public/opening.css",
+      "format": "css",
+      "bytes": 5523,
+      "sha256": "6813894651015d7161c66bc0f83a7dba6dac31899ddce6d6547d7fb07a332ab8",
+      "source": "Authored Jardin Soleil opening stylesheet"
+    },
+    {
+      "path": "public/audio/soleil-piano.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba illustrative piano composition"
+    },
+    {
+      "path": "public/images/soleil-curve.svg",
+      "format": "svg",
+      "bytes": 191,
+      "sha256": "615d2798586326739036af8ebd8959feab09f6710cc7deffa7ad04e187724b46",
+      "dimensions": {
+        "width": 200,
+        "height": 100
+      },
+      "transparent": true,
+      "source": "Authored garden itinerary or scalloped section artwork"
+    },
+    {
+      "path": "public/images/soleil-garland.webp",
+      "format": "webp",
+      "bytes": 151726,
+      "sha256": "ec56817ae95559073c5ea12e3d9bef910713bdf94b3bab380307a1a41c56b010",
+      "dimensions": {
+        "width": 1200,
+        "height": 400
+      },
+      "transparent": true,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "Transparent-background cutout premium watercolor floral garland for summer wedding stationery. A wide shallow arch of lush pink and coral garden roses, bright soft butter-yellow roses, small white hydrangea florets and delicate natural sage green leaves. Airy botanical hand painting with petal detail, fresh cheerful garden palette, traditional romantic watercolor, no text, no ribbons, no border, no shadows or colored background, genuine alpha transparency. Blossoms clustered at left and right ends and a small yellow-white floral cluster at center, with a graceful open concave lower edge, complete tips within the canvas, wide 3:1 horizontal composition."
+    },
+    {
+      "path": "public/images/soleil-hands.webp",
+      "format": "webp",
+      "bytes": 108168,
+      "sha256": "a0ce747f98b75bdc798ca1b849ae8c34bcf5d04101a759607752cece736c7b3c",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "Photorealistic fine art wedding detail photo of the same fictional couple in the reference, close-up of their naturally relaxed clasped hands, warm tan skin, simple gold wedding bands, ivory silk dress and beige linen suit sleeve. Nearby are a few soft coral and butter-yellow rose petals, white hydrangeas, sage leaves and cream wedding stationery with no writing. Gentle warm afternoon sunlight, natural skin texture, realistic fingers and anatomy. Horizontal 3:2, no faces, no text, no logos. Reference only provides clothing and skin consistency."
+    },
+    {
+      "path": "public/images/soleil-paper.webp",
+      "format": "webp",
+      "bytes": 14090,
+      "sha256": "296a424cecc52bf1194497aab802dbee268bba3b2d87164d9171457424071455",
+      "dimensions": {
+        "width": 900,
+        "height": 1272
+      },
+      "transparent": false,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "Flat scan of extremely pale butter-yellow cotton stationery paper. Almost uniform luminous ivory cream #FFFDE9 with the faintest warm yellow watercolor softness and very fine natural paper fibers, very low contrast, subtle handcrafted tactile texture. No dark areas, no flowers, no objects, no stains, no frame, no gradient vignette, no text. Portrait orientation, legibility for slate blue text is essential."
+    },
+    {
+      "path": "public/images/soleil-portrait.webp",
+      "format": "webp",
+      "bytes": 151244,
+      "sha256": "33d114c372b44259755112531fe35149760fa5c82ba4fbb3f36fd7e3146314dc",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "Photorealistic fine art pre-wedding portrait of a fictional Indonesian couple, both in their late twenties, in a sunlit summer rose garden. Bride has warm medium tan skin, softly rounded oval face, black almond eyes, long dark hair in soft loose waves tucked behind one ear, wears a graceful ivory silk dress with short puff sleeves. Groom has warm tan skin, short wavy black hair, clean shaven, wears an elegant light beige linen suit and white shirt. They gaze warmly at each other and smile naturally, waist-up with hands visible. Soft coral and butter-yellow roses, white hydrangeas and green foliage around them. Gentle warm afternoon light, real skin texture, refined analog wedding photography, pale warm creamy highlights and muted greens, realistic anatomy. Portrait 2:3, no text or logos."
+    },
+    {
+      "path": "public/images/soleil-posy.webp",
+      "format": "webp",
+      "bytes": 363046,
+      "sha256": "7d4b31621afda2072d011bf499e7829bbdcf4cba573cb1f8aa3d1070f7b696a0",
+      "dimensions": {
+        "width": 1200,
+        "height": 1166
+      },
+      "transparent": true,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "A small delicate round watercolor wedding posy isolated on genuinely transparent alpha background. Coral pink roses, pale peach blossoms, two butter-yellow roses, tiny white hydrangea flowers and fresh muted sage green leaves. Fine light botanical watercolor, airy edges, complete petite bouquet, flat stationery illustration with no vase, no stems wrapped in ribbon, no text, no background and no shadow. Cheerful refined summer garden aesthetic, natural botanical proportions, not a dense huge floral ball."
+    },
+    {
+      "path": "public/images/soleil-spray.webp",
+      "format": "webp",
+      "bytes": 182894,
+      "sha256": "6394caec6ba6c65508553a37c5e06308088b2c15db5b0bee8d45566f9ece49e0",
+      "dimensions": {
+        "width": 1200,
+        "height": 559
+      },
+      "transparent": true,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "Transparent-background cutout watercolor floral spray for elegant summer wedding stationery: three soft yellow roses with small white hydrangea blossoms and airy muted sage green leaves, with one tiny pale peach flower. Asymmetrical small horizontal botanical ornament, delicately painted petals and translucent natural green leaves, fresh warm cheerful pastel palette, all edges complete. No text, no ribbon, no border, no cast shadows, no background, genuine alpha transparency."
+    },
+    {
+      "path": "public/images/soleil-venue.webp",
+      "format": "webp",
+      "bytes": 253640,
+      "sha256": "44749185567bd8ffbd853e4904a26ebca0298fa0f18f4e43cae6101c2696891c",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "Original elegant watercolor illustration of a fictional intimate wedding garden pavilion in Bandung, with cream walls, pale blue framed tall arched windows, coral pink and butter-yellow rose arrangements, small white hydrangeas and fresh sage foliage. Outdoor dining tables with ivory linen and pale yellow napkins, wooden bistro chairs, warm late-afternoon light, graceful garden scenery. Refined hand painted romantic stationery artwork with delicate paper texture. Wide landscape 3:2 composition, no people, no labels, no text, no border. Do not depict an identifiable real venue."
+    },
+    {
+      "path": "public/images/soleil-walk.webp",
+      "format": "webp",
+      "bytes": 283280,
+      "sha256": "86e1979a1c6ca57dd2639fd98d4b638d212cd6bb89f5a910e5cd9b0d15be734f",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Jardin Soleil artwork, optimized to WebP",
+      "prompt": "Create a new full-length candid wedding photo of the SAME fictional Indonesian couple from the reference. Preserve faces, dark loose wavy hair, ivory silk short puff-sleeve dress and light beige linen suit. They walk hand-in-hand along a sunny garden path lined with coral pink and butter-yellow roses and white hydrangeas, smiling at each other. The bride carries a small loose pastel rose bouquet, a light breeze moves her hair naturally. Soft warm afternoon sunlight, natural skin texture, elegant realistic analog wedding photography. Portrait 2:3, no text or logos. Reference only guides identity and clothing, use a new scene and pose."
+    },
+    {
+      "path": "public/images/soleil-wave.svg",
+      "format": "svg",
+      "bytes": 187,
+      "sha256": "cb68378fb2b475884648aa61220b36d9d8570fe2ce091664d9e2ddcd7a0135f0",
+      "dimensions": {
+        "width": 390,
+        "height": 32
+      },
+      "transparent": true,
+      "source": "Authored garden itinerary or scalloped section artwork"
+    },
+    {
+      "path": "public/video/soleil-memories.webm",
+      "format": "webm",
+      "bytes": 738740,
+      "sha256": "5d718cba10d4bc7fb12e8fd4e2ed8f8e278cd5a973a477da1710218b1b6ed16b",
+      "source": "Original finite six-second motion sequence derived from the generated couple photographs"
+    },
+    {
+      "path": "public/images/garden-v2/garden-canopy.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 600
+      },
+      "transparent": true,
+      "bytes": 235856,
+      "sha256": "b6eeb66aa7a5b681d8ff631d0bdefb52086d1db82426de167e918a84f3d2f1f6",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Original Jardin Soleil wedding invitation botanical illustration. Fine-art watercolor and gouache, delicate natural paper pigment texture within the painted objects only, elegant French summer garden stationery, coral pink garden roses, pale butter yellow blooms, tiny ivory cosmos, muted sage foliage, restrained dusty blue buds. True transparent background outside artwork, no paper rectangle, no background, no cast shadow, no text, no letters, no watermark. Full uncropped illustration, generous transparent margin. Asset: wide hanging garden canopy. A gently bowed arch of abundant flowers, garland stems and airy foliage following the upper third of a landscape composition. More full at upper left, lighter trailing foliage toward upper right, mostly open transparent center and lower half, not a complete wreath. Refined small clusters, botanical irregularity, graceful tapering ends. Intended as a delicate hanging floral garland above wedding names."
+    },
+    {
+      "path": "public/images/garden-v2/garden-corner.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 667,
+        "height": 1000
+      },
+      "transparent": true,
+      "bytes": 262054,
+      "sha256": "c674762ed778fc81d0c7bfc882e00e1b38ef5b7ee06536a8fb666f24f9b88a3d",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Original Jardin Soleil wedding invitation botanical illustration. Fine-art watercolor and gouache, delicate natural paper pigment texture within the painted objects only, elegant French summer garden stationery, coral pink garden roses, pale butter yellow blooms, tiny ivory cosmos, muted sage foliage, restrained dusty blue buds. True transparent background outside artwork, no paper rectangle, no background, no cast shadow, no text, no letters, no watermark. Full uncropped illustration, generous transparent margin. Asset: a tall botanical corner spray growing diagonally from lower left toward upper right. Three coral roses at the base, two pale butter yellow roses at mid-height, a few ivory cosmos, light sage leaves and thin airy stems. Curved organic silhouette with lots of transparent gaps, no pot, no vase, not a wreath, not a frame, no ribbons. Portrait composition, flowers and stems gathered at the base to animate gently from the bottom. Intended at page edges, with text outside this asset."
+    },
+    {
+      "path": "public/images/garden-v2/garden-posy.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 720,
+        "height": 360
+      },
+      "transparent": true,
+      "bytes": 100882,
+      "sha256": "e9ce231af8f3c5f5f792e356dc34666e5579c4e53d425d24d364378233e8cc2b",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. Original Jardin Soleil wedding invitation botanical illustration. Fine-art watercolor and gouache, delicate natural paper pigment texture within the painted objects only, elegant French summer garden stationery, coral pink garden roses, pale butter yellow blooms, tiny ivory cosmos, muted sage foliage, restrained dusty blue buds. True transparent background outside artwork, no paper rectangle, no background, no cast shadow, no text, no letters, no watermark. Full uncropped illustration, generous transparent margin. Asset: one compact horizontal floral posy, two coral garden roses, one butter yellow rose, a few small ivory cosmos and fresh sage leaves, soft tiny dusty blue buds. An airy asymmetrical horizontal bow-like bouquet, stems extend gently sideways, full blooms centered in a low wide arrangement, no vase, no ribbon, no complete wreath, no frame. A small ornament for invitation headings and an outfit inspiration card. Composition mostly horizontal with transparent margins."
+    },
+    {
+      "path": "public/images/garden-v2/petal-coral.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 160,
+        "height": 107
+      },
+      "transparent": true,
+      "bytes": 6098,
+      "sha256": "4a19d2a4ba073298e93e56642d36327b14036e4db3a780d9795b8312367fc548",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. One SINGLE gently cupped coral pink rose petal, isolated on a genuinely transparent background. Original Jardin Soleil fine-art watercolor botanical illustration, realistic softly irregular rounded heart-like petal outline with a narrow natural base, fine darker coral veins, a very subtle soft fold catching warm sunlight. One petal only, no whole flower, no stem, no leaf, no objects, no text, no watermark, no shadow outside petal. Centered, full uncropped shape, transparent margin on every side. For a small animated falling petal on a premium wedding website."
+    },
+    {
+      "path": "public/images/garden-v2/petal-butter.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 160,
+        "height": 107
+      },
+      "transparent": true,
+      "bytes": 4132,
+      "sha256": "a235e8915aca5ca008c6379665c425f7e6487954a670dd769fc077817b451443",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Use case: stylized-concept. One SINGLE gently curved butter yellow rose petal, isolated on a genuinely transparent background. Original Jardin Soleil fine-art watercolor botanical illustration, softly irregular fan shaped petal outline with a narrow natural base, delicate golden veins, subtle pale cream rolled edge catching sunlight, soft light yellow pigment. One petal only, no whole flower, no stem, no leaf, no objects, no text, no watermark, no shadow outside petal. Centered full uncropped shape, transparent margin on every side. For a small animated falling petal on a premium wedding website."
+    }
+  ],
+  "visualRefresh": {
+    "version": 2,
+    "date": "2026-11-14",
+    "direction": "Coral and butter roses, ivory cosmos, sage foliage and dusty blue buds; separate transparent petals"
+  }
+}

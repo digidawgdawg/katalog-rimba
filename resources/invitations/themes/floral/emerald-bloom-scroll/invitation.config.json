@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "templateId": "emerald-bloom-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "The wedding of",
+  "greeting": {
+    "heading": "Dengan penuh cinta",
+    "text": "Kepada keluarga dan sahabat terkasih, dengan penuh syukur kami mengundang Anda untuk berbagi kebahagiaan pada hari pernikahan kami. Kehadiran dan doa Anda akan menjadi bagian terindah dari cerita ini."
+  },
+  "closing": {
+    "heading": "Kami menanti Anda",
+    "text": "Semoga hari ini menjadi kenangan yang hangat, bersama orang-orang yang paling berarti. Terima kasih atas cinta dan doa restu Anda.",
+    "source": "#AlyaDanRayan"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Maharani",
+      "parents": "Putri dari Bapak Hendra & Ibu Ratna",
+      "photo": "/assets/renderers/emerald-bloom-scroll/images/demo-couple.webp",
+      "instagram": "@alya.maharani"
+    },
+    "groom": {
+      "name": "Rayan",
+      "fullName": "Rayan Adiputra",
+      "parents": "Putra dari Bapak Surya & Ibu Dewi",
+      "photo": "/assets/renderers/emerald-bloom-scroll/images/demo-couple.webp",
+      "instagram": "@rayan.adiputra"
+    },
+    "hashtag": "#AlyaDanRayan",
+    "quote": "Bersamamu, setiap musim adalah waktu yang tepat untuk mencintai."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "16:30 WIB",
+      "venue": "The Garden House",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T16:30:00+07:00",
+      "endISO": "2027-06-20T17:30:00+07:00",
+      "photo": "/assets/renderers/emerald-bloom-scroll/images/demo-venue.webp"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Emerald Garden",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T18:00:00+07:00",
+      "endISO": "2027-06-20T21:00:00+07:00",
+      "photo": "/assets/renderers/emerald-bloom-scroll/images/demo-venue.webp"
+    }
+  },
+  "weddingDate": "2027-06-20T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/emerald-bloom-scroll/images/demo-couple.webp",
+      "alt": "Potret Alya dan Rayan ? foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/emerald-bloom-scroll/images/demo-rings.webp",
+      "alt": "Detail cincin pernikahan ? foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/emerald-bloom-scroll/images/demo-venue.webp",
+      "alt": "Suasana garden house ? foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/emerald-bloom-scroll/audio/garden-serenade.wav",
+    "file": "",
+    "title": "Garden Serenade",
+    "artist": "Rimba - komposisi ilustratif original"
+  },
+  "loveStory": [
+    {
+      "year": "2021",
+      "chapter": "Saat kita bertemu",
+      "description": "Dari sebuah percakapan sederhana, kami menemukan banyak alasan untuk terus saling mengenal.",
+      "image": "/assets/renderers/emerald-bloom-scroll/images/demo-couple.webp"
+    },
+    {
+      "year": "2024",
+      "chapter": "Memilih untuk tumbuh",
+      "description": "Kami belajar bahwa cinta adalah ruang untuk mendengarkan, bertumbuh, dan selalu kembali.",
+      "image": "/assets/renderers/emerald-bloom-scroll/images/demo-rings.webp"
+    },
+    {
+      "year": "2027",
+      "chapter": "Menuju selamanya",
+      "description": "Kini kami memilih melangkah bersama, membawa doa keluarga dan cinta yang terus bertumbuh.",
+      "image": "/assets/renderers/emerald-bloom-scroll/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Emerald garden",
+    "description": "Kami mengundang Anda mengenakan nuansa lembut berikut agar berpadu indah dengan suasana taman kami.",
+    "colors": [
+      {
+        "hex": "#D9D2C5",
+        "name": "Warm ivory"
+      },
+      {
+        "hex": "#A7B3A0",
+        "name": "Soft sage"
+      },
+      {
+        "hex": "#274C3A",
+        "name": "Emerald"
+      },
+      {
+        "hex": "#172D22",
+        "name": "Forest"
+      }
+    ],
+    "avoid": [
+      "Mohon hindari putih pengantin dari ujung kepala hingga kaki."
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO ? jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:30",
+        "title": "Akad nikah dan doa bersama"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto bersama keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "extras",
+      "resepsi",
+      "dresscode",
+      "gallery",
+      "video",
+      "gift",
+      "rsvp",
+      "guestinfo",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#071F19",
+      "surface": "#102E24",
+      "surface2": "#1B3D30",
+      "text": "#F2EDDF",
+      "textMuted": "#C1C9B8",
+      "textDim": "#A8B59D",
+      "accent": "#D4C7A5",
+      "gold": "#B2A17C",
+      "goldLight": "#E8DEC6",
+      "goldDim": "#718567",
+      "paper": "#D9D2C5",
+      "ink": "#20392E",
+      "paperMuted": "#4B5C4F"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Jost",
+      "scriptFont": "Cormorant Garamond"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/emerald-bloom-scroll/video/garden-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2027-06-10",
+  "shareMessage": "Dengan penuh cinta, Alya dan Rayan mengundang Anda untuk merayakan hari bahagia kami. Kehadiran serta doa Anda sangat berarti."
+}

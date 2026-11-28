@@ -1,0 +1,11 @@
+{
+  "name": "rimba-lumiere-note-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs lumiere-note-scroll",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/lumiere-note-renderer.test.mjs",
+    "build:demo-media": "node scripts/build-demo-media.mjs"
+  }
+}

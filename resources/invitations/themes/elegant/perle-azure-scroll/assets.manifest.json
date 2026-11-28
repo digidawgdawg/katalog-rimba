@@ -1,0 +1,123 @@
+{
+  "templateId": "perle-azure-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/perle-couple-v1.webp",
+      "sourcePath": "assets/generated/perle-couple-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 84230,
+      "sha256": "d331c425d412c428631a076b858a8bf8fd111bebe5537dbc09307b3bc6967986",
+      "sourceSha256": "be83046325fcc1c72e43ae9188d2a194f41f77268f39d20dfa7901a56bf61dfc",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original luxury wedding editorial photograph for Perle Azure invitation. Vertical 2:3 portrait of a fictional adult Indonesian bride and groom in their late twenties embracing tenderly in a sunlit formal garden, bride wearing flowing ivory silk dress with delicate translucent veil and pearl earrings, groom in pale dove-gray suit and ivory shirt. Both faces visible with warm natural smiles, waist-up composition with breathing room above heads, dark hair, very pale blue sky and trees softly blurred. Fine film photographic style, pearly light, subdued cool sage and powder-blue tones, romantic elegant real proportions. No text, no logo, no frame, no UI."
+    },
+    {
+      "path": "public/images/perle-silk-v1.webp",
+      "sourcePath": "assets/generated/perle-silk-v1.png",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 45440,
+      "sha256": "b61216ec3ff3abdb84b7c9bcb016612149c2a79c13d47cd33e76fa905967688a",
+      "sourceSha256": "68fb429c063a8c4bdd6bc4aa26f05b2eb51e0d0fca672ee3e22645d57694c5e2",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original close-up photograph of pearl-gray silk wedding drapery. Vertical 2:3 production background texture. Long naturally flowing vertical satin folds, very pale silver and cool ivory highlights, low contrast, soft diffuse daylight, no objects, no flowers, no hardware, no people, no text or logos. Restrained elegant luminous curtain fabric suitable behind dark text, continuous material fills all edges, no dark black folds."
+    },
+    {
+      "path": "public/images/perle-botanical-v1.webp",
+      "sourcePath": "assets/generated/perle-botanical-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 731
+      },
+      "transparent": true,
+      "bytes": 156930,
+      "sha256": "44a26bfe57f68073594ef1cd224f80b35f99412ee83b37735d9911212a4b1082",
+      "sourceSha256": "f76f328120c3583776633d4fc297a1ce65303b0ca29e56f36b5d6c9ffd3da82a",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original watercolor botanical cutout asset for pearl blue elegant wedding stationery. A graceful slender corner spray of white baby's breath tiny blossoms, pale dusty-blue hydrangea petals and translucent silver-blue eucalyptus leaves, loosely curving in a crescent upward from lower left with a lot of airy space. Delicate silver-gray fine stems, organic asymmetrical shape, soft painted paper texture inside petals, restrained low saturation, no roses or large bouquets. Entire spray fully visible, no cropping, transparent background with genuine alpha outside foliage. No vase, no frame, no lettering, no watermark."
+    },
+    {
+      "path": "public/images/perle-venue-v1.webp",
+      "sourcePath": "assets/generated/perle-venue-v1.png",
+      "dimensions": {
+        "width": 900,
+        "height": 1125
+      },
+      "transparent": false,
+      "bytes": 248664,
+      "sha256": "893515883cb118f8c12bc65d43fb2083f209218fe322b55791e6fa7b65738422",
+      "sourceSha256": "fdcdbf494d8b6cd6e82cd322ad77d44ee1dd6274786d88990b5d0d1669623dce",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Original wedding editorial architecture photograph of a fictional elegant white garden pavilion by a reflective lake. Vertical portrait 4:5, graceful pale stone arches, manicured lawn, small white floral arrangements at the entrance, pale blue hydrangeas and tall green trees, pearl-gray daylight, soft muted cool colors, understated luxury romantic setting. Symmetrical facade, quiet realistic photography, no people, no signage, no words, no logos or borders. This is an illustrative fictional wedding venue."
+    },
+    {
+      "path": "public/images/perle-bride-v1.webp",
+      "sourcePath": "assets/generated/perle-bride-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 78554,
+      "sha256": "eb48c06f120459e52724e29c949a08b5485e4e84be8db729b40842bfac96b28b",
+      "sourceSha256": "ea5fe42df83df191e658d9d6ba79f162bf452c022b3e5a9e59acf5d6074fbb20",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Create a standalone portrait of the fictional adult bride from the reference photograph. Preserve her face, dark softly gathered hair, pearl earrings, flowing ivory silk gown and translucent veil. Waist-up composition with full head visible, smiling warmly at camera holding a small white baby's breath bouquet, same sunlit garden background softly blurred. Luxury wedding editorial photograph, pearly luminous light, subdued pale blue and sage tones, portrait 4:5. No groom, no text, no frame, no logo."
+    },
+    {
+      "path": "public/images/perle-groom-v1.webp",
+      "sourcePath": "assets/generated/perle-groom-v1.png",
+      "dimensions": {
+        "width": 800,
+        "height": 1000
+      },
+      "transparent": false,
+      "bytes": 62884,
+      "sha256": "ded7affcb3e1ad0c036b38ac21a100cdcbf7691baf432705b5e633d7fcfb43b2",
+      "sourceSha256": "d2792d648071a6d3a5c2cc34c83235d9d1f1be811f5350e4bd6e78c2a5c82d00",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Create a standalone portrait of the fictional adult groom from the reference photograph. Preserve his face, dark softly wavy hair, pale dove-gray suit and ivory shirt. Waist-up composition with full head and breathing room, warm natural smile at camera, same sunlit garden background softly blurred. Luxury wedding editorial photograph, pearly luminous light, subdued pale blue and sage tones, portrait 4:5. No bride, no words, no frame, no logo."
+    },
+    {
+      "path": "public/audio/perle-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/perle-film.webm",
+      "bytes": 327740,
+      "sha256": "fd50bdc56bea23d9b1b3e9124800a278f37e60c7057a33d60e14b6a053f28445",
+      "licenseStatus": "original-generated",
+      "source": "Own generated perle-couple-v1.webp and perle-groom-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 109510,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "7b6bb5d5e7114fae2f1e4936c0d762334c9504101e201db49815e90ea6f2ae32",
+      "licenseStatus": "generated",
+      "source": "public/images/perle-couple-v1.webp",
+      "purpose": "Catalog photograph matching this master; real static cover is catalog-cover.html"
+    }
+  ]
+}

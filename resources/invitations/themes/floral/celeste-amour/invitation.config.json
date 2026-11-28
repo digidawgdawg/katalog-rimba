@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "templateId": "celeste-amour",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Untuk yang terkasih,",
+    "text": "Dengan penuh syukur dan sukacita, kami mengundang Anda untuk merayakan awal perjalanan kami. Kehadiran, doa, dan hangatnya kasih Anda akan melengkapi hari yang kami nantikan."
+  },
+  "closing": {
+    "heading": "Sampai bertemu di hari bahagia",
+    "text": "Di bawah langit yang sama, kami memulai cerita baru. Terima kasih telah menjadi bagian dari perjalanan kami. Kami menanti kehadiran dan doa baik Anda.",
+    "source": "#CelesteForUs"
+  },
+  "couple": {
+    "bride": {
+      "name": "Livia",
+      "fullName": "Livia Anindya",
+      "parents": "Putri dari Bapak Arya & Ibu Ratna",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Adrian",
+      "fullName": "Adrian Mahendra",
+      "parents": "Putra dari Bapak Aditya & Ibu Laras",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#CelesteForUs",
+    "quote": "Di antara langit yang luas dan hari-hari yang sederhana, kami menemukan rumah pada satu sama lain."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "29 Agustus 2027",
+      "time": "15:00 WIB",
+      "venue": "Villa Celeste",
+      "address": "Jl. Taman Langit No. 29, Bandung (lokasi ilustratif)",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-29T15:00:00+07:00",
+      "endISO": "2027-08-29T16:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "29 Agustus 2027",
+      "time": "17:00 WIB",
+      "venue": "Villa Celeste",
+      "address": "Jl. Taman Langit No. 29, Bandung (lokasi ilustratif)",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-29T17:00:00+07:00",
+      "endISO": "2027-08-29T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-08-29T15:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/celeste-amour/images/celeste-portrait.webp",
+      "alt": "Livia dan Adrian di taman konservatori"
+    },
+    {
+      "src": "/assets/renderers/celeste-amour/images/celeste-walk.webp",
+      "alt": "Langkah kecil menuju selamanya"
+    },
+    {
+      "src": "/assets/renderers/celeste-amour/images/celeste-hands.webp",
+      "alt": "Saling menggenggam, saling menjaga"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/celeste-amour/audio/celeste-piano.wav",
+    "file": "/assets/renderers/celeste-amour/audio/celeste-piano.wav",
+    "title": "Letters from the Sky",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Sebuah pertemuan kecil",
+      "year": "2022",
+      "description": "Pertemuan yang sederhana tumbuh menjadi percakapan panjang. Tanpa disadari, kami mulai saling menanti.",
+      "image": ""
+    },
+    {
+      "chapter": "Menemukan rumah",
+      "year": "2025",
+      "description": "Dalam hari yang tenang dan perjalanan yang tak selalu mudah, kami belajar menjadi tempat pulang bagi satu sama lain.",
+      "image": ""
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Dengan hati yang penuh syukur, kami memutuskan untuk melangkah bersama. Kali ini, untuk selamanya.",
+      "image": ""
+    }
+  ],
+  "dressCode": {
+    "theme": "Lavender garden",
+    "description": "Kami akan berbahagia jika Anda berkenan hadir dengan nuansa lavender, lilac, dusty blue, atau ivory. Pilih busana yang membuat Anda merasa nyaman dan istimewa.",
+    "colors": [
+      {
+        "name": "Lavender",
+        "hex": "#9380A0"
+      },
+      {
+        "name": "Lilac",
+        "hex": "#BAA7C6"
+      },
+      {
+        "name": "Dusty blue",
+        "hex": "#A9BACD"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#EAE0CE"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "14:30",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "15:00",
+        "title": "Akad nikah"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "17:00",
+        "title": "Sambutan & pertemuan keluarga"
+      },
+      {
+        "time": "18:00",
+        "title": "Jamuan perayaan"
+      },
+      {
+        "time": "20:30",
+        "title": "Salam hangat & penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "extras",
+      "location",
+      "dresscode",
+      "gift",
+      "lovestory",
+      "gallery",
+      "video",
+      "rsvp",
+      "guestinfo",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "location": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "extras": true,
+      "closing": true,
+      "guestinfo": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F8F3ED",
+      "surface": "#FFFCF6",
+      "surface2": "#E5DAEB",
+      "text": "#403247",
+      "textMuted": "#6C5A73",
+      "textDim": "#77657E",
+      "accent": "#705581",
+      "gold": "#705581",
+      "goldLight": "#B49CC5",
+      "goldDim": "#B7A27E"
+    },
+    "typography": {
+      "displayFont": "Palatino Linotype",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Segoe Script"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/celeste-amour/video/celeste-memories.webm",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/celeste-amour/images/celeste-portrait.webp",
+        "alt": "Livia dan Adrian di taman konservatori"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/renderers/celeste-amour/images/celeste-portrait.webp",
+        "alt": "Livia dan Adrian di taman konservatori"
+      },
+      {
+        "src": "/assets/renderers/celeste-amour/images/celeste-walk.webp",
+        "alt": "Langkah kecil menuju selamanya"
+      },
+      {
+        "src": "/assets/renderers/celeste-amour/images/celeste-hands.webp",
+        "alt": "Saling menggenggam, saling menjaga"
+      }
+    ],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/celeste-amour/images/celeste-walk.webp",
+        "alt": "Langkah kecil menuju selamanya"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/celeste-amour/images/celeste-portrait.webp",
+        "alt": "Livia dan Adrian di taman konservatori"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/celeste-amour/images/celeste-walk.webp",
+        "alt": "Langkah kecil menuju selamanya"
+      }
+    ]
+  },
+  "shareMessage": "Dengan penuh sukacita, kami mengundang Anda untuk hadir dan menjadi bagian dari hari bahagia kami.",
+  "guestInfo": {
+    "transport": "Area parkir tersedia di dekat pintu masuk. Tim kami akan membantu mengarahkan Anda menuju taman perayaan.",
+    "accommodation": "Bagi tamu dari luar kota, silakan memilih penginapan di kawasan Bandung Utara.",
+    "note": "Sebagian acara berlangsung di taman. Kami menyarankan alas kaki yang nyaman untuk menikmati perayaan."
+  },
+  "rsvpDeadline": "2027-08-15"
+}

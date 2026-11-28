@@ -1,0 +1,41 @@
+/* Testimonials 4: editorial introduction beside a native vertical review stream. */
+#review.watermelon-reviews .wm-reviews-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 64px; }
+#review.watermelon-reviews .section-heading { width: 100%; max-width: none; margin: 0; text-align: left; }
+#review.watermelon-reviews .section-heading h2 { max-width: 19ch; margin-top: 20px; font: 400 clamp(32px, 3.2vw, 44px)/1.25 var(--font-serif); text-wrap: balance; }
+#review.watermelon-reviews .section-heading p { max-width: 37ch; margin: 20px 0 0; font: 400 16px/1.75 var(--font-sans); color: #475b49; }
+#review.watermelon-reviews .wm-reviews-stage { min-width: 0; width: 100%; max-width: none; margin: 0; }
+.wm-reviews-viewport { min-width: 0; padding: 12px; }
+.wm-reviews-viewport.is-enhanced { height: 520px; padding-block: 24px; overflow-y: auto; overflow-x: hidden; scrollbar-width: none; mask-image: linear-gradient(to bottom, transparent, #000 16px, #000 calc(100% - 16px), transparent); }
+.wm-reviews-viewport::-webkit-scrollbar { display: none; }
+.wm-reviews-viewport:focus-visible { outline: 2px solid var(--color-deep-forest); outline-offset: 4px; border-radius: 4px; mask-image: none; }
+.wm-reviews-track { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 20px; }
+.wm-review-card { flex: none; min-width: 0; margin: 0; padding: 28px; border: 1px solid #829176; border-radius: var(--radius-md, 8px); background: #faf7ee; color: var(--color-deep-forest); box-shadow: 0 4px 12px #213d2710; }
+#review.watermelon-reviews .wm-review-card figcaption { display: flex; flex-direction: row; align-items: flex-start; gap: 12px; margin: 0; padding-bottom: 20px; border-bottom: 1px solid #c9d0bd; text-align: left; }
+.wm-review-avatar { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border-radius: var(--radius-md, 8px); background: var(--color-deep-forest); color: var(--color-ivory); font: 500 14px/1 var(--font-sans); }
+.wm-review-identity { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+#review.watermelon-reviews .wm-review-identity strong { font: 600 18px/1.4 var(--font-sans); overflow-wrap: anywhere; }
+#review.watermelon-reviews .review-stars { display: block; margin: 0; color: #775a24; font: 400 16px/1.35 var(--font-sans); }
+#review.watermelon-reviews .review-stars > span { letter-spacing: .08em; }
+.wm-review-context { color: #475b49; font: 400 12px/1.5 var(--font-sans); overflow-wrap: anywhere; }
+.wm-review-quote { flex-shrink: 0; margin-left: auto; color: var(--color-deep-forest); opacity: .7; }
+.wm-review-card blockquote { margin: 20px 0 0; padding: 0; }
+.wm-review-card blockquote p { margin: 0; color: var(--color-deep-forest); font: 400 16px/1.75 var(--font-sans); overflow-wrap: anywhere; white-space: pre-line; }
+.wm-reviews-empty { padding: 32px; border: 1px solid #829176; border-radius: var(--radius-md, 8px); background: #faf7ee; color: #475b49; }
+.wm-reviews-empty p { max-width: 36ch; font: 400 16px/1.75 var(--font-sans); }
+.wm-reviews-empty .text-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px; color: var(--color-deep-forest); }
+@media (min-width: 768px) and (max-width: 1023px) {
+    #review.watermelon-reviews .wm-reviews-layout { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 32px; }
+    .wm-review-card { padding: 24px; }
+}
+@media (max-width: 767px) {
+    #review.watermelon-reviews .wm-reviews-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    #review.watermelon-reviews .section-heading h2 { max-width: 19ch; font-size: 32px; }
+    #review.watermelon-reviews .section-heading p { margin-top: 16px; font-size: 15px; }
+    .wm-reviews-viewport.is-enhanced { height: 460px; }
+    .wm-review-card { padding: 24px; }
+    .wm-reviews-empty { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .wm-reviews-viewport.is-enhanced { height: auto; padding-block: 12px; overflow: visible; mask-image: none; }
+    .wm-review-card[data-review-copy] { display: none; }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "rimba-serambi-kencana",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs serambi-kencana",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/serambi-kencana-renderer.test.mjs"
+  }
+}

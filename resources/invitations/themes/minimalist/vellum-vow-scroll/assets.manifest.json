@@ -1,0 +1,143 @@
+{
+  "templateId": "vellum-vow-scroll",
+  "version": "1.0.0",
+  "category": "Minimalis",
+  "reference": "Minimalist 2.jpg - user-provided visual reference",
+  "generator": "Built-in image_gen",
+  "designDirection": {
+    "composition": "Type and nothing else",
+    "seed": 1775812422,
+    "idea": "A wax-sealed ivory envelope opens into an embossed pearl-white letter; lace frames and monochrome memories give the letter its texture.",
+    "referenceChoices": "Embossed oval initials, handwritten names, thin lace borders, ivory envelope, straight rectangular photographs and quiet gray panels.",
+    "motion": "1600ms content, 2000ms photographs, 65ms stagger capped at 260ms. Opening handoff 1100ms. Native scrolling and reduced-motion fallback."
+  },
+  "assets": [
+    {
+      "path": "public/images/ivory-envelope.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Create a premium wedding stationery PRODUCT CUTOUT as a production web asset. One closed horizontal envelope, viewed perfectly front-on, no perspective tilt. Fine matte warm ivory and very pale blush cotton paper, wide V-shaped triangular flap folded down, softly rounded bottom corners, a small round unlettered ivory wax seal at the center of the flap point. The seal has a delicate embossed botanical sprig without letters. Fine paper fibers and subtly raised flap edges, realistic soft natural shadows confined to the object, calm expensive minimal stationery. Envelope occupies central 85 percent of a square transparent canvas, full silhouette visible, with ample clear margin. Real alpha transparency around the entire envelope; no solid background, no tabletop, no hands, no loose paper, no other objects, no flowers around it, no lettering, no text, no watermark, no logo. The envelope will be displayed over a pale pearl-white website.",
+      "sourceSha256": "47cd29479d10a5b571588cd46f6c21d3be6eae79e2a82acca1c8ac25ac141c44",
+      "sha256": "fa4cc2c223467743c816983fe57838c2ebbc25bb934f52dda9472d2928cae90f",
+      "bytes": 70546,
+      "dimensions": {
+        "width": 1000,
+        "height": 684
+      },
+      "transparent": true
+    },
+    {
+      "path": "public/images/lace-frame.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Generate ONE rectangular portrait white Chantilly cotton lace picture frame as a transparent production website asset. A complete continuous delicate white and warm ivory needle lace border on all four sides, narrow finely scalloped edges, tiny eyelets, fine filigree loops and small stitched floral lace motifs, expensive tactile heirloom lace rather than gold ornamental baroque. Overall frame ratio 3:4, vertical orientation, straight rectangular edges, no perspective. Lace border occupies only about 9 percent of the total image width on each side, center opening is a very large EMPTY transparent rectangle, approximately 78 percent wide by 82 percent high. Outer surrounding area ALSO transparent. No paper inside, absolutely no filled center, no background at all, no dark drop shadow, no photograph, no text, no logo, no watermark. Clean detailed white lace strands with enough gray-ivory natural thread shadows to remain visible on pearl white. Entire frame visible and centered with a 2 percent transparent margin. Real alpha transparency is essential.",
+      "sourceSha256": "74b4227f574933d7c0cd0cf7f93cf2f6cd994878efd7e55800ade2a9e6bd200a",
+      "sha256": "e8c5e2190445dc348dde80b78141ca3573ba4adec6910ec668bcbdf3de9d37d3",
+      "bytes": 347026,
+      "dimensions": {
+        "width": 1000,
+        "height": 1333
+      },
+      "transparent": true
+    },
+    {
+      "path": "public/images/demo-couple.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Fine art BLACK AND WHITE wedding editorial photograph for a demo digital wedding invitation, featuring entirely fictional adult Indonesian bride and groom around age 28. They are embracing on a quiet beach with a pale ocean horizon behind them. Bride in a minimalist modest ivory satin long sleeve wedding dress, groom in a light gray tailored suit, both faces visible in a tender three-quarter profile as they smile at each other, natural and unposed. Composition from mid thigh upward with generous space over heads, entire faces and shoulders clear. Gentle analog film grain, luminous gray midtones, soft overcast daylight, elegant light monochrome photography rather than deep black fashion contrast. No lettering, no logo, no border, no watermark, no frame. Portrait 2:3 aspect ratio.",
+      "sourceSha256": "4808ad0371c2f9b5b9e6a6cdca86964669191170dd16c331ab11724fcbcb11fa",
+      "sha256": "6d42c99c4513681297c0f22e2710260150c589a079c58150b927829ee7e847cd",
+      "bytes": 46580,
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-hands.webp",
+      "source": "Built-in image_gen",
+      "licenseStatus": "generated",
+      "prompt": "Fine art black and white wedding detail photograph for a minimalist digital invitation demo. Close crop of the interlaced hands of a fictional adult Indonesian bride and groom, with simple wedding bands. Bride wears an ivory satin long sleeve dress with delicate white lace cuff, groom has a light wool suit sleeve. Their joined hands rest lightly on a fine ivory cotton stationery envelope on pale linen. A few folds of the bride's veil create soft background texture. Gentle high key gray tones, real natural skin texture and subtle analog grain, quiet romantic editorial photography. Portrait aspect ratio 2:3. No faces, no letters or words on the stationery, no logo, no text, no watermark, no picture frame.",
+      "sourceSha256": "d790ee440a77b5d1919246a6b23baa2e39ee3e70f1ccc205d4ad53ee8a2e9304",
+      "sha256": "41bf89cc4796cc686e12980e2e2004bd10e0d3beb481d913e6cef0aedeaf582e",
+      "bytes": 183554,
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": false
+    },
+    {
+      "path": "public/images/demo-portrait.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "04485905df2fb061bcd3931c3c4ad94979a193687268423b26ca2d7a59cb799e",
+      "bytes": 31424,
+      "dimensions": {
+        "width": 720,
+        "height": 1022
+      }
+    },
+    {
+      "path": "public/images/demo-detail.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "231ae44adbab1f041ef5b816d38e86ef9df29a462e855977ec1f60e748777dc8",
+      "bytes": 67744,
+      "dimensions": {
+        "width": 720,
+        "height": 520
+      }
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "a6a4b81df71fa0e6d36538d6953a7b60dbeb1e3c716f391fe55bca2854983357",
+      "bytes": 12834,
+      "dimensions": {
+        "width": 430,
+        "height": 740
+      }
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "source": "Responsive crop of original generated demo photograph",
+      "licenseStatus": "generated",
+      "sha256": "a81df2cbb7f562e3951260e08e75f497a9f4c11ebe190a3b79f1afff3d2e85c3",
+      "bytes": 23566,
+      "dimensions": {
+        "width": 450,
+        "height": 750
+      }
+    },
+    {
+      "path": "public/audio/vellum-nocturne.wav",
+      "source": "Original sixteen-second procedural eight-note wedding melody; synthesized locally, no sampled recording.",
+      "licenseStatus": "original",
+      "generator": "scripts/build-demo-media.mjs",
+      "sha256": "44ae4488cb49ea6cde2a0dd88a2c865a4aa23c21d8563ec6469a14305499cfc1",
+      "bytes": 512044
+    },
+    {
+      "path": "public/video/vellum-memories.webm",
+      "source": "Original six-second monochrome photo film using the generated fictional couple and hands photographs.",
+      "licenseStatus": "original",
+      "generator": "scripts/build-demo-media.mjs",
+      "sha256": "7bbde5af878226a7dde4289ffcf3b8bd8ec3fc1c157190127c7371938613452c",
+      "bytes": 253346
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "source": "Screenshot of the actual Vellum Vow catalog cover rendered in Edge at 390 x 844, device scale 2.",
+      "licenseStatus": "original",
+      "sha256": "bbdc5c29cb5ee233c045a27f514808de4ff6c48917fcc2a5ab49ba14ef716d2c",
+      "bytes": 91214,
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      }
+    }
+  ]
+}

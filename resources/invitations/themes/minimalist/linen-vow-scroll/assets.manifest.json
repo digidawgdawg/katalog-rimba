@@ -1,0 +1,123 @@
+{
+  "templateId": "linen-vow-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/linen-paper-v1.webp",
+      "sourcePath": "assets/generated/linen-paper-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 82534,
+      "sha256": "7d8404943d2a037afc26f8976c8e1e633be79b950ef0c323d8a28ba1808ac0a9",
+      "sourceSha256": "1f5fdad514491533383c11dde34d0449bfed29008efa300b9d74aaec65ecfabc",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. Asset type: final seamless square paper texture for a minimalist luxury wedding invitation, not a website screenshot. Warm ivory cotton-rag paper #F4F1E8 with extremely fine natural fibres and a very restrained woven linen grain. Almost uniform diffuse flat light, very low contrast so dark cocoa text stays perfectly readable. Fine organic artisanal material, soft subtle raised fibre detail visible only up close. Entire canvas filled edge to edge, tileable on all four sides. No creases, no stains, no torn edges, no mottled clouds, no vignette, no border, no lace, no flowers, no objects, no lettering, no logo. Quiet premium invitation stationery, not distressed vintage parchment."
+    },
+    {
+      "path": "public/images/cocoa-ribbon-v1.webp",
+      "sourcePath": "assets/generated/cocoa-ribbon-v1.png",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "transparent": true,
+      "bytes": 29710,
+      "sha256": "9e614fd23637ab30b90daf3a18f4ef21e1ef7fd2cf4ca92efb384ef13dad241e",
+      "sourceSha256": "502eedfc88fdc834a08c12d1ae68b1881ca79aa075974693a672106e2f2303cd",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: stylized-concept. Asset type: ONE delicate silk ribbon bow cutout for a premium minimalist wedding invitation. TRUE transparent alpha background, including the open spaces between ribbon loops. A small hand-tied narrow matte silk bow in muted cocoa brown #603D29, elegant asymmetrical slim loops and two long gently curling tails sweeping toward the bottom right. Natural soft fabric folds, tactile silk texture, restrained satin highlights, no metallic shine, no giant puffy bow, no heavy volume. Flat lay photographed straight from above with very soft diffuse warm light, clean sharp transparent edges and all tails fully visible inside the square canvas with breathing room. Isolated single bow only, not a bouquet, not a frame, no background, no paper, no checkerboard, no cast shadow outside the fabric, no glow, no text or logo. Should feel like a genuine fine ribbon resting on ivory wedding stationery and remain recognizable at 70-130px display width."
+    },
+    {
+      "path": "public/images/linen-couple-v1.webp",
+      "sourcePath": "assets/generated/linen-couple-v1.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 69284,
+      "sha256": "8ef2e12626c69ae8ae7b2df0e6fdfaca66d102b9ffc0e95cbf44c4df949e4016",
+      "sourceSha256": "f3b550bfa511ddf1b0258b78af735c57437352f74ae424fb404a9eabf76908ec",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Asset type: original illustrative demo photograph for a minimalist wedding invitation. Portrait 2:3 editorial photograph of a fictional Indonesian couple, both clearly adult around 28-32 years old, standing side by side holding hands in an elegant quiet interior with floor-to-ceiling ivory linen curtains and warm window light. Man wearing a clean dark espresso shirt tucked into tailored taupe trousers; woman wearing a refined plain black evening dress with a modest neckline and long dark hair pulled back neatly. Both with natural relaxed smiles, subtly affectionate body language, waist-to-full length framing with ample headroom and clean warm cream background. Understated luxury, analogue fine-grain editorial wedding photography, natural real skin texture, no over-retouching, believable hands and proportions. Palette ivory, cocoa, taupe and black; no bright colors. No logos, no typography, no border, no invitation mockup, no watermarks. Original fictional people, do not reproduce the people from the visual reference. This is demo imagery, not a real client's wedding."
+    },
+    {
+      "path": "public/images/linen-moment-v1.webp",
+      "sourcePath": "assets/generated/linen-moment-v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 63868,
+      "sha256": "b555ace6dc2fc2975c14b62d572a8c0abf2ef910d59cc5362f47165c45b1c88e",
+      "sourceSha256": "d217a7dcda60ec2d851b2b0781342d9b18d982b617047f2f58d707983098b77c",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Create a second original editorial demo photograph of the SAME fictional adult Indonesian couple shown in the reference image, preserve their faces, hairstyle, age, natural skin, espresso shirt and taupe trousers for the man and plain black long dress for the woman. Landscape 3:2 composition, they stand facing each other in front of the same softly lit ivory linen curtains, holding hands and sharing a relaxed affectionate laugh. Medium portrait waist-up, quiet natural wedding editorial moment, subject faces unobstructed, ample breathing room, warm cream and cocoa palette, realistic hands and body proportions, analogue fine-grain photography, soft window light, no overly smooth retouching. No text, watermark, logo or border, no extra people. A genuine different candid composition from the reference, not a duplicated image. This image is fictional demo content only."
+    },
+    {
+      "path": "public/images/linen-bride-v1.webp",
+      "sourcePath": "assets/generated/linen-bride-v1.png",
+      "dimensions": {
+        "width": 720,
+        "height": 960
+      },
+      "transparent": false,
+      "bytes": 32466,
+      "sha256": "f2a67fc9156d0d20992ac7279db26b048eb18c29c161edb3045e21af786c1c8a",
+      "sourceSha256": "1590cb07a8060a742f6bea7a8f10a9bb312db67db0452d40c2c7623733d539ca",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Create a single portrait 3:4 editorial photograph of ONLY the same fictional adult Indonesian woman shown in the reference photo. Preserve her face, age around 28-32, neat pulled-back dark hair, tiny earrings and modest plain black evening dress. She is standing alone by ivory linen curtains with soft warm window light, half-body portrait, relaxed natural smile, fine real skin detail, cream/cocoa/black palette, analogue wedding editorial style. No man, no extra people, no altered identity, no text or watermark, no frame. Leave comfortable headroom and keep both shoulders visible. This is fictional demo photography, not a real client."
+    },
+    {
+      "path": "public/images/linen-groom-v1.webp",
+      "sourcePath": "assets/generated/linen-groom-v1.png",
+      "dimensions": {
+        "width": 720,
+        "height": 960
+      },
+      "transparent": false,
+      "bytes": 32558,
+      "sha256": "f92f324ca8b69bece90b3e81b3e5113520c6d708f417b779b28f0412c8e75fd2",
+      "sourceSha256": "6584515808b78a3c2b4c35e7d12c45d5466ad0fee36988e011e88d8c2c81d04f",
+      "licenseStatus": "generated",
+      "generationTool": "image_gen (built-in)",
+      "generationPrompt": "Use case: photorealistic-natural. Create a single portrait 3:4 editorial photograph of ONLY the same fictional adult Indonesian man shown in the reference photo. Preserve his face, age around 28-32, short dark hairstyle and neat espresso-brown shirt. He is standing alone by ivory linen curtains in soft warm window light, half-body portrait, relaxed natural smile, natural real skin detail, subtle film grain, sophisticated understated wedding editorial mood. No woman, no extra people, no altered identity, no text or watermark, no frame. Leave comfortable headroom and keep both shoulders visible. This is fictional demo photography, not a real client."
+    },
+    {
+      "path": "public/audio/linen-notes.wav",
+      "bytes": 1058444,
+      "sha256": "9c02ebef4b6438f2e16a33b9c38a60418779daa54be57a65a0ff65df2bca1107",
+      "licenseStatus": "original-generated",
+      "source": "Deterministic original harmonic synthesis in build-assets.mjs; 24s mono PCM 22050Hz, no third-party recording"
+    },
+    {
+      "path": "public/video/linen-film.webm",
+      "bytes": 249460,
+      "sha256": "05dbb53f5458a949f921de234897f5a0aaa28ac20f5c9405f47d6365c1b6dc64",
+      "licenseStatus": "original-generated",
+      "source": "Own generated linen-couple-v1.webp and linen-moment-v1.webp; finite VP8 encoding via existing project approach",
+      "purpose": "6-second illustrative photo film, never merged into customer media"
+    },
+    {
+      "path": "public/catalog-preview.jpg",
+      "bytes": 115821,
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "sha256": "d99758d10d853c481ba75c52ff499a047ebb81221bb09c009c1af1c08f2df926",
+      "licenseStatus": "generated",
+      "source": "public/images/linen-couple-v1.webp",
+      "purpose": "Catalog photograph matching this master; real static cover is catalog-cover.html"
+    }
+  ]
+}

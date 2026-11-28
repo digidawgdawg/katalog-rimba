@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "templateId": "olive-vow-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Bersama keluarga tercinta",
+    "text": "Dengan penuh syukur, kami mengundang Anda menjadi bagian dari hari yang akan kami kenang seumur hidup."
+  },
+  "closing": {
+    "heading": "Sampai berjumpa",
+    "text": "Di antara begitu banyak cerita, terima kasih telah menjadi bagian dari cerita kami.",
+    "source": "#AlunaDanBagas"
+  },
+  "couple": {
+    "bride": {
+      "name": "Aluna",
+      "fullName": "Aluna Prameswari",
+      "parents": "Putri dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Bagas",
+      "fullName": "Bagas Pratama",
+      "parents": "Putra dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#AlunaDanBagas",
+    "quote": "Bersamamu, setiap musim terasa seperti pulang."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "16:30 WIB",
+      "venue": "Taman Laras",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T16:30:00+07:00",
+      "endISO": "2027-06-20T17:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Taman Laras",
+      "address": "Bandung, Jawa Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "embedUrl": "",
+      "startISO": "2027-06-20T18:00:00+07:00",
+      "endISO": "2027-06-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T16:30:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/olive-vow-scroll/images/demo-couple.webp",
+      "alt": "Pasangan fiktif dalam ilustrasi pernikahan Olive Vow"
+    },
+    {
+      "src": "/assets/renderers/olive-vow-scroll/images/demo-walk.webp",
+      "alt": "Pasangan fiktif berjalan bersama di taman"
+    },
+    {
+      "src": "/assets/renderers/olive-vow-scroll/images/demo-rings-bouquet.webp",
+      "alt": "Ilustrasi cincin pernikahan dan buket ivory di taman"
+    },
+    {
+      "src": "/assets/renderers/olive-vow-scroll/images/demo-garden-celebration.webp",
+      "alt": "Ilustrasi pasangan berjalan bergandengan di taman perayaan"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/olive-vow-scroll/audio/green-hour.wav",
+    "file": "",
+    "title": "Green Hour",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama berjumpa",
+      "year": "2022",
+      "description": "Percakapan kecil yang tumbuh menjadi tempat paling nyaman untuk pulang.",
+      "image": "/assets/renderers/olive-vow-scroll/images/demo-walk.webp"
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Kami memilih melanjutkan setiap cerita berikutnya bersama.",
+      "image": "/assets/renderers/olive-vow-scroll/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Semi formal",
+    "description": "Datanglah dengan nyaman dalam nuansa warna bumi yang lembut.",
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#F0EAD9"
+      },
+      {
+        "name": "Sage",
+        "hex": "#AFB5A0"
+      },
+      {
+        "name": "Taupe",
+        "hex": "#B9AA92"
+      },
+      {
+        "name": "Olive",
+        "hex": "#697250"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C5AC71"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Kedatangan tamu"
+      },
+      {
+        "time": "16:30",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:15",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Resepsi dan jamuan makan"
+      },
+      {
+        "time": "19:00",
+        "title": "Cerita dari keluarga"
+      },
+      {
+        "time": "20:00",
+        "title": "Musik dan perayaan"
+      },
+      {
+        "time": "21:00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "akad",
+      "resepsi",
+      "extras",
+      "dresscode",
+      "gift",
+      "location",
+      "lovestory",
+      "gallery",
+      "video",
+      "rsvp",
+      "guestinfo",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "location": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F5F0E6",
+      "surface": "#FCF9F1",
+      "surface2": "#DBD4C3",
+      "text": "#373A2E",
+      "textMuted": "#626451",
+      "textDim": "#626451",
+      "accent": "#515A3C",
+      "gold": "#877649",
+      "goldLight": "#C8B78C",
+      "goldDim": "#C8B78C"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Palatino Linotype"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/olive-vow-scroll/video/paper-memories.webm",
+  "guestInfo": {
+    "transport": "Contoh informasi: titik penjemputan dan transportasi menuju lokasi akan diinformasikan oleh pasangan.",
+    "accommodation": "Contoh informasi: hubungi pasangan untuk rekomendasi penginapan di dekat lokasi."
+  },
+  "rsvpDeadline": "2027-06-10"
+}

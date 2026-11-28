@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "templateId": "cherie-rouge-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan pernikahan",
+  "greeting": {
+    "heading": "Untuk yang terkasih",
+    "text": "Ada banyak hari yang kita lalui. Namun satu hari ini ingin kami rayakan bersama Anda. Dengan penuh syukur dan cinta, kami mengundang keluarga dan sahabat untuk menjadi bagian dari awal cerita kami."
+  },
+  "closing": {
+    "heading": "Sampai bertemu di hari bahagia",
+    "text": "Kehadiran dan doa Anda adalah bagian terindah dari perayaan kami. Terima kasih telah menemani cerita ini, dan menjadi orang-orang yang selalu kami kenang.",
+    "source": "#AlunaBersamaBima"
+  },
+  "couple": {
+    "bride": {
+      "name": "Aluna",
+      "fullName": "Aluna Kirana",
+      "parents": "Putri dari Bapak Arya dan Ibu Ratih",
+      "instagram": "@alunakirana",
+      "photo": "/assets/renderers/cherie-rouge-scroll/images/rouge-bride-v1.webp"
+    },
+    "groom": {
+      "name": "Bima",
+      "fullName": "Bima Adiputra",
+      "parents": "Putra dari Bapak Bagas dan Ibu Laras",
+      "instagram": "@bimaadiputra",
+      "photo": "/assets/renderers/cherie-rouge-scroll/images/rouge-groom-v1.webp"
+    },
+    "hashtag": "#AlunaBersamaBima",
+    "quote": "Di antara banyak cerita, kami memilih untuk menulis satu cerita bersama."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "09.00 WIB",
+      "venue": "Rumah Taman Senja",
+      "address": "Bandung, Jawa Barat\nAlamat dan lokasi ini merupakan contoh preview.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T09:00:00+07:00",
+      "endISO": "2028-09-24T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "24 September 2028",
+      "time": "11.00 WIB",
+      "venue": "Paviliun Taman Senja",
+      "address": "Bandung, Jawa Barat\nAlamat dan lokasi ini merupakan contoh preview.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-09-24T11:00:00+07:00",
+      "endISO": "2028-09-24T14:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-09-24T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-couple-v1.webp",
+      "alt": "Aluna dan Bima di taman ? foto demo ilustratif"
+    },
+    {
+      "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-walk-v1.webp",
+      "alt": "Berjalan bersama ? foto demo ilustratif"
+    },
+    {
+      "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-bouquet-v1.webp",
+      "alt": "Buket di hari bahagia ? detail demo"
+    },
+    {
+      "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-hands-v1.webp",
+      "alt": "Genggaman tangan ? detail demo"
+    },
+    {
+      "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-bride-v1.webp",
+      "alt": "Aluna ? figur demo ilustratif"
+    },
+    {
+      "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-groom-v1.webp",
+      "alt": "Bima ? figur demo ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/cherie-rouge-scroll/audio/rouge-nocturne.wav",
+    "file": "",
+    "title": "Rouge Nocturne",
+    "artist": "Rimba ? instrumental sintetis asli"
+  },
+  "loveStory": [
+    {
+      "year": "2021",
+      "chapter": "Dari sebuah pertemuan",
+      "description": "Percakapan sederhana tumbuh menjadi kebiasaan untuk saling berbagi cerita. Tanpa kami sadari, ada rumah yang mulai kami temukan pada satu sama lain.",
+      "image": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-couple-v1.webp"
+    },
+    {
+      "year": "2025",
+      "chapter": "Memilih untuk dekat",
+      "description": "Jarak dan waktu mengajarkan kami untuk saling mendengar. Di antara tawa dan perjalanan, kami memilih untuk tetap bergandengan.",
+      "image": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-walk-v1.webp"
+    },
+    {
+      "year": "2028",
+      "chapter": "Satu janji, selamanya",
+      "description": "Dengan restu keluarga, kami melangkah menuju janji yang sama: bertumbuh, saling menjaga, dan menyambut hari-hari bersama.",
+      "image": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-bouquet-v1.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "A little rouge, a little romance",
+    "description": "Kami akan senang melihat Anda hadir dalam busana bernuansa hangat berikut. Pilih yang paling nyaman dan terasa seperti diri Anda.",
+    "colors": [
+      {
+        "hex": "#791D29",
+        "name": "Burgundy"
+      },
+      {
+        "hex": "#C47176",
+        "name": "Dusty rose"
+      },
+      {
+        "hex": "#EDD0CD",
+        "name": "Blush"
+      },
+      {
+        "hex": "#38282A",
+        "name": "Espresso"
+      }
+    ],
+    "avoid": [
+      "Mohon hindari busana putih seluruhnya agar tetap menjadi warna khusus mempelai."
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO ? jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "09:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10:00",
+        "title": "Foto bersama keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12:00",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "13:00",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "14:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Aluna Kirana",
+      "note": "Beserta segenap keluarga"
+    },
+    {
+      "name": "Keluarga Besar Bima Adiputra",
+      "note": "Beserta segenap keluarga"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "extras",
+      "gallery",
+      "video",
+      "dresscode",
+      "gift",
+      "guestinfo",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "name": "Cherie Rouge",
+    "colors": {
+      "bg": "#FBF7EC",
+      "surface": "#FFFDF7",
+      "surface2": "#EDD0CD",
+      "text": "#38282A",
+      "textMuted": "#735158",
+      "accent": "#791D29",
+      "gold": "#791D29",
+      "goldLight": "#EDD0CD",
+      "ink": "#38282A",
+      "paper": "#FBF7EC",
+      "paperMuted": "#735158"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Playfair Display SC"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Aluna & Bima ? contoh",
+    "address": "Alamat hadiah ilustratif. Jangan mengirimkan hadiah ke alamat demo.",
+    "notes": "Silakan mengganti data ini dari editor undangan."
+  },
+  "demoVideo": "/assets/renderers/cherie-rouge-scroll/video/rouge-memories.webm",
+  "guestInfo": {
+    "transport": "Area parkir tersedia pada lokasi contoh. Detail transportasi dapat diubah dari dashboard.",
+    "accommodation": "Pilihan penginapan dapat ditambahkan untuk membantu tamu dari luar kota.",
+    "note": "Kehadiran Anda adalah hadiah bagi kami. Seluruh detail pada preview ini bersifat ilustratif."
+  },
+  "rsvpDeadline": "2028-09-14",
+  "shareMessage": "Dengan penuh bahagia, kami mengundang Anda merayakan pernikahan kami.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-couple-v1.webp",
+        "alt": "Aluna dan Bima di taman ? foto demo ilustratif"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-walk-v1.webp",
+        "alt": "Berjalan bersama ? foto demo ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/cherie-rouge-scroll/images/rouge-demo-couple-v1.webp",
+        "alt": "Aluna dan Bima di taman ? foto demo ilustratif"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "templateId": "linen-letter",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpg",
+      "dimensions": {
+        "width": 780,
+        "height": 1688
+      },
+      "transparent": false,
+      "bytes": 214231,
+      "sha256": "a0405a337670bff15da5009463495b6f8b4d72660b1062afc007c714f3849571",
+      "source": "Browser capture of the Linen Letter cover"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpg",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "bytes": 121760,
+      "sha256": "13266561526305e874cf555caaa3cc02788b5b7fb3febd8f6989609c3fc39117",
+      "source": "Browser capture of the Linen Letter cover"
+    },
+    {
+      "path": "public/audio/linen-piano.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba illustrative piano composition"
+    },
+    {
+      "path": "public/images/linen-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 109622,
+      "sha256": "ba95925274fceabfa4adc63f1e28c06b481066c896e1dec2ae89d6c47a2b6421",
+      "source": "Original generated illustrative wedding asset for Linen Letter"
+    },
+    {
+      "path": "public/images/linen-hands.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "bytes": 30116,
+      "sha256": "ab21363f91ee7cc172e14d018d019ebe8fd5f9829ed9cdd41701a7f0eea50ffe",
+      "source": "Original generated illustrative wedding asset for Linen Letter"
+    },
+    {
+      "path": "public/images/linen-table.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "bytes": 202386,
+      "sha256": "cc31519cd379ae13e1248c9e6f10d8e345357b3d69fc864ccb781d489e6352a6",
+      "source": "Original generated illustrative wedding asset for Linen Letter"
+    },
+    {
+      "path": "public/images/linen-walk.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 167288,
+      "sha256": "ecd6302bc98f9fc45a572904cdec20b32590dbef3b26af49a20512ea35fae517",
+      "source": "Original generated illustrative wedding asset for Linen Letter"
+    },
+    {
+      "path": "public/video/linen-memories.webm",
+      "format": "webm",
+      "bytes": 481348,
+      "sha256": "4c3be445d141bbe74898e2bb73c1aaa305bc44b3df51e2bc73f056f76d1c90dc",
+      "source": "Original photo film from the generated Linen Letter images"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing Rimba monogram used by Noir Vow"
+    }
+  ]
+}

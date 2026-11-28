@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Lockfile — gunakan bun.lockb (di-commit, jangan di-gitignore)
+# package-lock.json tidak dipakai, proyek ini menggunakan Bun
+package-lock.json
+
+# Next.js
+.next/
+out/
+
+# Build
+build/
+dist/
+
+# Env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+public/*
+!public/images/
+public/images/*
+!public/images/*.svg
+.next-validation/

@@ -1,0 +1,134 @@
+{
+  "templateId": "jardin-reverie-scroll",
+  "generationTool": "image_gen built-in",
+  "referenceUrl": "https://vinoandivelle.katsudoto.id/133695",
+  "referenceLimit": "Reference structure and asset links were readable. Original CDN images and runtime motion unavailable; palette and assets are an original Rimba interpretation.",
+  "assets": [
+    {
+      "key": "jardin-garden-v1",
+      "transparent_background": false,
+      "prompt": "Create an ORIGINAL premium wedding invitation illustration asset, portrait 2:3 canvas. A romantic old-world European garden in early morning, pale aged limestone terrace and open arch in the distance, soft ivy, climbing ivory garden roses, blush tea roses and sparse dusty-blue delphiniums. Warm ivory #F5F0E5, deep natural moss #304B3B, dusty blue #A6B8C1, muted blush #CDAAA3. Painterly watercolor and delicate gouache on fine paper, intricate organic botanical detail around OUTER edges, convincing gentle atmospheric depth. Composition designed for a mobile wedding invitation: upper center and middle 50 percent is a very quiet pale misty clearing with ample legible blank space for live HTML names; garden grows richly along lower corners and sides, not in the central text area. Elegant, naturally imperfect, no fantasy castle, no thick ornamental frame, no floating props. NO PEOPLE, NO LETTERS, NO TEXT, NO LOGOS, NO WATERMARK. Full bleed backdrop, fully opaque, no checkerboard. This is the background layer; foreground flowers will be separate assets.",
+      "sourcePath": "assets/generated/jardin-garden-v1.png",
+      "publicPath": "public/images/jardin-garden-v1.webp"
+    },
+    {
+      "key": "jardin-arch-v1",
+      "transparent_background": true,
+      "prompt": "Create one ORIGINAL isolated premium floral garden arch asset for an animated wedding invitation, portrait 2:3 proportions, truly transparent alpha background including the entire center opening. A slender aged pale limestone Roman arch with delicate engraved stone detail, soft creeping moss, natural loosely climbing ivory garden roses, blush tea roses and sparse dusty-blue delphiniums growing mostly at the upper left and lower right. Refined watercolor and gouache botanical illustration with subtle paper-like pigment edges, palette ivory #F5F0E5, stone #D8C9AD, moss #304B3B, dusty blue #A6B8C1, blush #CDAAA3. Very generous clear central opening, about 65 percent canvas width and 75 percent height, for live names or couple portrait behind. Full arch fits inside image with small breathing margin, naturally asymmetric florals, narrow supports. No scenery in central hole, no ground plane or backdrop, no people, no text, no logos, no solid white background, no checkerboard. Clean antialiased transparent cutout suitable for layering over a garden background.",
+      "sourcePath": "assets/generated/jardin-arch-v1.png",
+      "publicPath": "public/images/jardin-arch-v1.webp"
+    },
+    {
+      "key": "jardin-bouquet-v1",
+      "transparent_background": true,
+      "prompt": "One original isolated botanical wedding illustration, transparent background and portrait 2:3 canvas. An airy asymmetrical climbing rose spray suitable as the lower-left foreground of a luxury garden invitation. Delicate intertwined flexible stems starting at bottom left and rising toward upper left with a few flowering branches reaching right. Ivory garden roses, muted blush tea roses, just a few dusty-blue delphinium florets and small naturally varied moss-green leaves. Loose graceful silhouette with clear gaps between leaves and stems, detailed watercolor and gouache pigments matching antique limestone garden stationery. Warm ivory #F5F0E5, moss #304B3B, dusty blue #A6B8C1, blush #CDAAA3. Soft gentle light, intricate natural petal folds, not a stiff symmetrical bouquet, no vase, no ribbons, no words, no logo, no scenery or ground plane. Keep full botanical shape uncut with small transparent margin. Genuine transparent alpha, no opaque white rectangle, no checkerboard. This individual cutout will sway from its lower stem as a separate animation layer.",
+      "sourcePath": "assets/generated/jardin-bouquet-v1.png",
+      "publicPath": "public/images/jardin-bouquet-v1.webp"
+    },
+    {
+      "key": "jardin-petal-v1",
+      "transparent_background": true,
+      "prompt": "One SINGLE naturally curled tea-rose petal, isolated on a truly transparent background, square canvas. Fine art watercolor and gouache detail in muted dusty blush #CDAAA3 with a pale ivory edge, subtle veins and curled rim, soft realistic volume with no cast shadow. Small organic asymmetrical rounded-heart shape angled diagonally. Entire petal centered with generous transparent margin, no flowers, no leaves, no multiple petals, no text, no backdrop, no watermark, no checkerboard. A clean elegant sprite for subtle falling-petal animation in a romantic garden wedding invitation; the silhouette must read well at 12 to 22 pixels.",
+      "sourcePath": "assets/generated/jardin-petal-v1.png",
+      "publicPath": "public/images/jardin-petal-v1.webp"
+    },
+    {
+      "key": "jardin-foliage-v2",
+      "transparent_background": true,
+      "prompt": "Create one single ORIGINAL cutout botanical animation asset, a slender hanging willow/olive foliage branch for an illustrated luxury wedding garden. Portrait 2:3 canvas, true transparent background. A gently arcing thin woody stem starts near the TOP LEFT, bends down and right, with gracefully separated narrow sage-green and natural moss-green leaves. Long airy open spaces between leaves, delicate hand-painted watercolor/gouache detail, realistic soft pigment edges and fine veins. Palette muted moss #304B3B, sage #8B9C7B, ivory highlights #F5F0E5. One independent branch ONLY, no flowers, no whole scene, no border, no text, no vase, no frame, no opaque backdrop or checkerboard. Full branch visible inside canvas with 5 percent transparent margin, anchored at top so it can sway naturally from its stem. Clearly articulated beautiful leaves rather than dense solid foliage mass. Asset intended to hang into the upper side edge of a wedding invitation without covering central names. Single component, no sprite sheet or collage.",
+      "sourcePath": "assets/generated/jardin-foliage-v2.png",
+      "publicPath": "public/images/jardin-foliage-v2.webp"
+    },
+    {
+      "key": "jardin-rose-v2",
+      "transparent_background": true,
+      "prompt": "One ORIGINAL standalone botanical animation cutout: a graceful slender garden rose stem carrying ONE fully open ivory blush English garden rose and ONE small rosebud, separated moss green leaves, painted in exquisitely detailed watercolor and gouache. Portrait 2:3 composition. Stem starts at the BOTTOM CENTER, curves gently upward toward upper left; main rose lies in the upper half. Ivory petals #F5F0E5 with very subtle muted pink #CDAAA3 inner folds, earthy sage foliage #8B9C7B and moss #304B3B. Airy asymmetrical individual stem, not a bouquet or large arrangement. Entire plant fits inside with small transparent margins. This is a separate moving layer for a sophisticated floral wedding invitation, pivoting at the lower stem. TRUE TRANSPARENT background, crisp natural anti-aliased silhouette, no surrounding glow, no colored fog or blurred halo, no cast shadows, no opaque paper canvas, no white rectangle, no checkerboard. No lettering, no typography, no logo, no vase, no ribbon, no decorative frame or scenery. One asset only, not a sprite sheet.",
+      "sourcePath": "assets/generated/jardin-rose-v2.png",
+      "publicPath": "public/images/jardin-rose-v2.webp"
+    },
+    {
+      "key": "jardin-hydrangea-v2",
+      "transparent_background": true,
+      "prompt": "Create ONE original isolated botanical asset for a premium animated wedding garden: a delicate pale dusty-blue hydrangea stem with one airy flower cluster, a small side bud cluster, and two or three individually spaced sage-green leaves. Portrait 2:3 composition, stem growing from BOTTOM CENTER and leaning gently toward upper RIGHT, full plant within the canvas with small clear margin. Flower heads consist of many fine distinct ivory-blue four-petalled florets with painterly veins, tasteful dusty-blue #A6B8C1, pale ivory #F5F0E5, moss #304B3B, muted sage foliage. Highly refined watercolor and gouache botanical illustration, natural asymmetry, not flat vector art, not a bouquet mass. Genuine transparent alpha background all around and through gaps. No background paint, no colored haze or outer glow, no shadow, no backdrop, no checkerboard, no ground plane. No text, no vase, no border, no other objects. One individual flower stem cutout, ready to pivot naturally at its lower stem as an independent motion layer, no sprite sheet.",
+      "sourcePath": "assets/generated/jardin-hydrangea-v2.png",
+      "publicPath": "public/images/jardin-hydrangea-v2.webp"
+    },
+    {
+      "key": "jardin-butterfly-wing-v2",
+      "transparent_background": true,
+      "prompt": "Create ONE isolated RIGHT-HAND BUTTERFLY WING ASSEMBLY as a separable animation asset. Square canvas, genuine transparent background. Strict overhead flat natural-history view: one upper wing and its attached smaller lower wing, together forming only the RIGHT SIDE of a butterfly. The inner wing hinge is at the extreme LEFT midpoint of the visible silhouette; the upper forewing spreads to the UPPER RIGHT, the scalloped lower hindwing spreads to the LOWER RIGHT. No body, no left wing, no antennae, no legs. Elegant powder blue, warm ivory and soft gray-brown veins, subtle pale gold margin, detailed watercolor/gouache botanical illustration to match a romantic French garden wedding. Fine natural butterfly wing scales, gently scalloped edge, graceful rounded swallowtail-like silhouette with no long tail. The isolated wing fills 85 percent of the square with small transparent breathing margin, hinge edge as close as possible to LEFT border. Clear flat surface ready to rotate around the inner left hinge with CSS. Do not paint background, haze, halos, cast shadows, paper rectangle, text, frame or labels. Only ONE independent right wing assembly, not a full butterfly, not a sprite sheet.",
+      "sourcePath": "assets/generated/jardin-butterfly-wing-v2.png",
+      "publicPath": "public/images/jardin-butterfly-wing-v2.webp"
+    },
+    {
+      "key": "jardin-butterfly-body-v2",
+      "transparent_background": true,
+      "prompt": "ONE isolated butterfly BODY ONLY, with two fine gently curved antennae, no wings whatsoever. Full dorsal/top-down view, perfectly vertical, head at TOP, tapered segmented abdomen downward. Warm dark taupe and olive-brown natural soft fuzz with very fine ivory highlights. Delicate detailed watercolor and gouache natural-history illustration to match powder-blue/ivory butterfly wings and a refined garden wedding invitation. Narrow portrait 1:2 canvas, body horizontally centered, entire insect body and antennae fit inside with small transparent margin. Actual torso is slender, roughly 18 percent canvas width, antennae extend to 60 percent canvas width. Head sits at about25 percent canvas height; thorax at40 percent, lower abdomen ends at90 percent. The body is an independent animation component to overlay between two separately rendered wings. Genuine transparent background all around, crisp natural alpha edges, no background paper, no glow, no shadow, no checkerboard, no text, no labels, no scenery, no frame. BODY AND ANTENNAE ONLY; do not include any wing, flower or leaf.",
+      "sourcePath": "assets/generated/jardin-butterfly-body-v2.png",
+      "publicPath": "public/images/jardin-butterfly-body-v2.webp"
+    },
+    {
+      "key": "jardin-garden-v3",
+      "transparent_background": false,
+      "prompt": "Create an ORIGINAL luxurious illustrated garden wedding invitation BACKGROUND, tall portrait 2:3. Art direction: an intimate romantic botanical conservatory at dawn, sophisticated painterly watercolor/gouache with convincing atmospheric depth, soft limestone stairs leading through a distant open garden doorway, elegant old-world garden masonry barely visible behind foliage. Rich climbing ivory garden roses, blush peonies, airy pale-blue delphiniums, hanging white blossoms and sage/olive greenery occupy OUTER SIDES and upper corners; foreground lower corners feel abundant. Warm pale parchment ivory #F5F0E5, moss green #304B3B, muted dusty blue #A6B8C1, subtle blush #CDAAA3, weathered limestone #D8C9AD. The CENTER from 24 to68 percent canvas height and middle55 percent width must remain luminous, quiet pale mist so live dark HTML couple names are highly readable. Garden path is in lower third, with tiny distant urns/steps supporting depth, not a giant heavy stoneframe. Fullscene should look art-directed and naturally lush rather than symmetrical ornamentalclipart. Composition supports separate animated flowers placed later around outer edges. No people, no lettering, no logo, no watermark, no websiteUI, no rectangularpanel, no checkerboard. Full-bleed opaque finished illustration.",
+      "sourcePath": "assets/generated/jardin-garden-v3.png",
+      "publicPath": "public/images/jardin-garden-v3.webp"
+    },
+    {
+      "key": "jardin-climbing-rose-v3",
+      "transparent_background": true,
+      "prompt": "One ORIGINAL transparent botanical layer for a lavish watercolor garden wedding invitation. A tall naturally climbing ROSE VINE with three varied ivory garden roses, two softblush buds and delicate separated olive/sage leaves on loose woody stems. Portrait2:3. Main stem starts bottom-left and arches upalongLEFT with flowers branching towardright; clear irregular gaps, airy cascading silhouette, naturally imperfect. Roses meticulously painted with soft curledpaperlike petals; refined watercolor/gouache, palette warmivory#F5F0E5, verymutedblush#CDAAA3, moss#304B3B and sage#8B9C7B. It should look like living flowers growing around an old French garden doorway, not a tiedbouquet or symmetricflowerframe. Entire vine insidecanvas with5percenttransparentmargin, substantialblossoms readable when displayedat180pxwide. TRUE transparent alpha throughallgaps andoutside, no background, no haze, no glow, no castshadow, no vase, no ground, no lettering. ONE separate climbingvine assembly, not a scene or collage.",
+      "sourcePath": "assets/generated/jardin-climbing-rose-v3.png",
+      "publicPath": "public/images/jardin-climbing-rose-v3.webp"
+    },
+    {
+      "key": "jardin-hanging-blossom-v3",
+      "transparent_background": true,
+      "prompt": "One original isolated HANGING WHITE WISTERIA flowering branch for an animated luxury garden wedding invitation. Portrait 2:3 composition, true transparent background. A slender branch enters from TOP RIGHT, supporting three gracefully dangling strings of ivory wisteria blossoms of different lengths, with a few separate sage leaves. The longest strand falls toward lower left, smaller strands curl softly down the right. Detailed delicate watercolor and gouache, warm creamy ivory flowers with subtle pale champagne shadows, muted moss green leaves, natural botanical structure, fine airy silhouettes and gaps. Beautiful intricate blooms readable at small mobile size. Whole branch and all blossoms fit in canvas with small transparent margin. The upper-right branch is the pivot for gentle independent swaying; do not draw a rigid arch. No vase, no bow, no garden scenery, no solid background, no outer glow or haze, no shadow, no checkerboard, no lettering or logos. A single transparent hanging botanical cutout, not a complete invitation or a sprite sheet.",
+      "sourcePath": "assets/generated/jardin-hanging-blossom-v3.png",
+      "publicPath": "public/images/jardin-hanging-blossom-v3.webp"
+    },
+    {
+      "key": "jardin-peony-v3",
+      "transparent_background": true,
+      "prompt": "Create ONE ORIGINAL isolated foreground PEONY flower bed cutout for an animated premium watercolor wedding garden. Landscape 3:2 composition with true transparent background. Two generously open muted blush peonies, one creamy ivory rose, a small closed peony bud, and a few elegant dark sage leaves form an asymmetrical loose low cluster growing from the LOWER LEFT. Petal heads fill the left and center, several fine stems and leaves extend lightly right. Groundward stems gather at lower-left; the upper-right contour is airy. Full flower cluster stays inside canvas with a little transparent breathing room. Intricate romantic watercolor and gouache petals, naturally layered large blossoms, warm ivory#F5F0E5, soft blush#CDAAA3, moss#304B3B, delicate champagne centers. No vase, no tied bouquet, no ribbons, no soil, no scene. This separate layer will enter from bottom and gently sway over a garden backdrop; a floral cluster, not an entire frame. Real alpha transparency outside and between all leaves, no halo, no colored backdrop, no black rectangle, no shadow or lettering. One asset only.",
+      "sourcePath": "assets/generated/jardin-peony-v3.png",
+      "publicPath": "public/images/jardin-peony-v3.webp"
+    },
+    {
+      "key": "jardin-delphinium-v3",
+      "transparent_background": true,
+      "prompt": "One original isolated botanical motion asset: two airy tall DELPHINIUM flowering stalks, one taller and one shorter, growing from the bottom right and leaning gently left. Portrait2:3, entire stems and flowers inside canvas, small transparent margin. Many delicate individual pale powder-blue and ivory florets along thin green stems, several spaced lobed sage leaves. Fine botanical watercolor and gouache illustration, graceful natural spacing rather than a stiff dense spike. Palette dusty blue#A6B8C1, ivory#F5F0E5, moss#304B3B and sage#8B9C7B; subtle lavender accents only in flower shadows. This elegant separate plant layer belongs at the side of a romantic French garden wedding invitation and gently sways around its lower-right stem. TRUE TRANSPARENT alpha, no scene or ground, no vase, no frame, no words, no logos, no glow, no background paint or shadow. One cutout plant assembly only.",
+      "sourcePath": "assets/generated/jardin-delphinium-v3.png",
+      "publicPath": "public/images/jardin-delphinium-v3.webp"
+    },
+    {
+      "key": "jardin-butterfly-gold-wing-v3",
+      "transparent_background": true,
+      "prompt": "ONE independent RIGHT butterfly WING ASSEMBLY for a premium botanical wedding animation, true transparent background, SQUARE canvas. A graceful ivory and champagne-gold butterfly species with fine taupe veins, a faint blush undertone, delicate scalloped wing edges and very subtle tiny dark flecks. Natural watercolor/gouache illustration, fine wing scales and elegant restraint, no metallic glitter. Show ONLY the right forewing plus right hindwing joined at their root, strict overhead flat view ready to flap in CSS. Inner root sits near x10 percent and y52 percent of the canvas; upper wing fans to the upper right and lower wing rounds toward lower right. Wing fills most of image with small transparent margin. No body, no antennae, no left wing, no text, no backdrop, no paper rectangle, no cast shadow, no glow. This will be mirrored to create the other side and combined with a separate body. One wing asset, not a full butterfly or sprite sheet.",
+      "sourcePath": "assets/generated/jardin-butterfly-gold-wing-v3.png",
+      "publicPath": "public/images/jardin-butterfly-gold-wing-v3.webp"
+    },
+    {
+      "key": "jardin-butterfly-side-v3",
+      "transparent_background": true,
+      "prompt": "One original small BUTTERFLY resting in elegant SIDE PROFILE, transparent isolated cutout for a luxury botanical garden wedding invitation. Square canvas. The complete butterfly is visible: slim natural taupe body, delicate antennae pointed upper-left, tiny feet, and folded upright ivory and pale powder-blue wings seen from the side. Fine champagne veins and minute gray wing-edge speckles, airy scalloped silhouette, detailed hand-painted watercolor/gouache. Face points LEFT, wings rise toward upper-right, body slopes slightly diagonal. Delicate romantic natural-history illustration, distinct from a flat overhead butterfly. The full insect fits the canvas with transparent breathing room and no clipped antennae. Intended as a quietly perched accent near flower tips; do not include flower, leaf, stem or other perch because those are independent layers. Genuine transparent alpha background, no painted backdrop, no glow, no drop-shadow, no ground, no labels or logo. One complete side-view butterfly only, not multiple butterflies or a sprite sheet.",
+      "sourcePath": "assets/generated/jardin-butterfly-side-v3.png",
+      "publicPath": "public/images/jardin-butterfly-side-v3.webp"
+    },
+    {
+      "key": "jardin-gate-left-v1",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Create ONE original isolated LEFT LEAF of a tall, closed French romantic garden wrought-iron double gate, a production animation cutout for Jardin Reverie wedding invitation. ONLY THE LEFT HALF PANEL; not a full pair, no arch frame, no scenery. Straight-on orthographic frontal view, no perspective. Tall portrait 1:2 canvas. Entire leaf visible with tiny even transparent margins. Outer hinge edge is the vertical LEFT edge; inner meeting edge is the vertical RIGHT edge. The top gently rises from outer left toward the taller inner right, forming the left half of a rounded arch when mirrored. Exquisite fine aged champagne brass and muted sage-painted iron, delicate curved botanical metal filigree, several slender vertical bars, warm ivory small accents, a tasteful pierced ornamental lower quarter, softly hand-painted watercolor/gouache material with precise sharp silhouette. Elegant light airy grille with generous genuinely transparent space between bars. Two small hinges attached at left edge. NO real flowers or foliage attached: flowers are separate animated assets. NO text, monogram, letter, logo, ribbon, stone pillars, background, scenery, floor, shadow, white canvas, border or checkerboard. Genuine alpha transparency around AND inside all wrought-iron openings. Premium antique garden gate, intricate but legible at mobile size. This one left gate leaf will be mirrored for its matching right partner and rotate at the outer hinge.",
+      "sourcePath": "assets/generated/jardin-gate-left-v1.png",
+      "publicPath": "public/images/jardin-gate-left-v1.webp"
+    },
+    {
+      "key": "jardin-garden-depth-v4",
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. One ORIGINAL background painting for the depth layer of Jardin Reverie, a premium French garden wedding invitation. Vertical 2:3 composition. Fine hand-painted watercolor and gouache, soft morning golden light, pale ivory #F5F0E5 atmosphere, muted sage #8B9C7B, dusty blue #A6B8C1 and warm antique stone. View down a quiet limestone garden path and a few shallow steps toward a delicate distant arched conservatory opening. This is the CLEAN BACKGROUND LAYER of an animation: all foreground flowers, hanging foliage, rose vines and gate doors will be layered separately by code. Absolutely NO foreground flowers, no framing bouquets, no hanging branches, no vines around the screen edges, no foreground gate or pillars. Only distant small softly blurred hedges and trees below mid-height, fine sunlit mist. Upper two thirds extremely spacious luminous pale ivory sky and soft diffuse light for readable dark invitation names. Bottom third a gently detailed path with small distant garden borders; clear central perspective leads toward opening. Edge-to-edge image with no border. Romantic garden depth but restrained detail, refined painterly not plastic 3D. No people, text, logo, letters, watermark or UI. Background only, no transparent areas.",
+      "sourcePath": "assets/generated/jardin-garden-depth-v4.png",
+      "publicPath": "public/images/jardin-garden-depth-v4.webp"
+    }
+  ]
+}

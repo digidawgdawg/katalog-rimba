@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "templateId": "jardin-reverie-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Di taman cinta yang tumbuh",
+    "text": "Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk berbagi kebahagiaan pada hari pernikahan kami. Doa serta kehadiran Anda akan membuat hari ini terasa lengkap."
+  },
+  "closing": {
+    "heading": "Hingga hari bahagia tiba",
+    "text": "Terima kasih atas cinta dan doa yang menyertai perjalanan kami. Sampai berjumpa di awal kisah baru kami.",
+    "source": "#AlyaDanRaka"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alya",
+      "fullName": "Alya Maharani",
+      "parents": "Putri dari Bapak Arman dan Ibu Ratih",
+      "photo": "/assets/renderers/jardin-reverie-scroll/images/demo-bride.webp",
+      "instagram": "@alya.contoh"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Adiputra",
+      "parents": "Putra dari Bapak Surya dan Ibu Dewi",
+      "photo": "/assets/renderers/jardin-reverie-scroll/images/demo-groom.webp",
+      "instagram": "@raka.contoh"
+    },
+    "hashtag": "#AlyaDanRaka",
+    "quote": "Bersamamu, hal-hal sederhana terasa begitu berarti."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "09:00 WIB",
+      "venue": "Ruang Selaras",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-11-21T09:00:00+07:00",
+      "endISO": "2027-11-21T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "21 November 2027",
+      "time": "12:00 WIB",
+      "venue": "Ruang Selaras",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-11-21T12:00:00+07:00",
+      "endISO": "2027-11-21T15:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-11-21T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/jardin-reverie-scroll/images/demo-couple.webp",
+      "alt": "Foto ilustratif Jardin Reverie couple"
+    },
+    {
+      "src": "/assets/renderers/jardin-reverie-scroll/images/demo-detail.webp",
+      "alt": "Ilustrasi detail cincin Jardin Reverie"
+    },
+    {
+      "src": "/assets/renderers/jardin-reverie-scroll/images/demo-bride.webp",
+      "alt": "Foto ilustratif Jardin Reverie bride"
+    },
+    {
+      "src": "/assets/renderers/jardin-reverie-scroll/images/demo-groom.webp",
+      "alt": "Foto ilustratif Jardin Reverie groom"
+    },
+    {
+      "src": "/assets/renderers/jardin-reverie-scroll/images/demo-venue.webp",
+      "alt": "Ilustrasi venue Jardin Reverie"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/jardin-reverie-scroll/audio/jardin-notes.wav",
+    "file": "",
+    "title": "Garden Notes",
+    "artist": "Rimba - Original demo"
+  },
+  "loveStory": [
+    {
+      "chapter": "Percakapan pertama",
+      "year": "2022",
+      "description": "Sebuah pertemuan sederhana membawa kami pada percakapan yang tidak ingin segera berakhir.",
+      "image": "/assets/renderers/jardin-reverie-scroll/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Tempat untuk pulang",
+      "year": "2025",
+      "description": "Dari banyak perjalanan kecil, kami menemukan cara untuk selalu saling memilih.",
+      "image": "/assets/renderers/jardin-reverie-scroll/images/demo-detail.webp"
+    },
+    {
+      "chapter": "Satu cerita berikutnya",
+      "year": "2027",
+      "description": "Bersama keluarga dan sahabat, kami bersiap memulai lembar yang baru.",
+      "image": "/assets/renderers/jardin-reverie-scroll/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Garden celebration",
+    "description": "Hadir dengan busana yang nyaman dalam warna lembut taman: sage, ivory, dusty blue, atau rose.",
+    "colors": [
+      {
+        "name": "Sage",
+        "hex": "#A7B79C"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#F5F0E5"
+      },
+      {
+        "name": "Dusty Blue",
+        "hex": "#A6B8C1"
+      },
+      {
+        "name": "Rose",
+        "hex": "#CDAAA3"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "12.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "12.30",
+        "title": "Jamuan dan perayaan"
+      },
+      {
+        "time": "15.00",
+        "title": "Salam penutup"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Bapak Arman dan Ibu Ratih",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Bapak Surya dan Ibu Dewi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "akad",
+      "resepsi",
+      "rundown",
+      "dresscode",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "lovestory": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "gallery": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "rundown": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F5F0E5",
+      "surface": "#FFFCF6",
+      "surface2": "#E4E9DC",
+      "text": "#304B3B",
+      "textMuted": "#586958",
+      "textDim": "#667061",
+      "accent": "#304B3B",
+      "gold": "#9D8051",
+      "goldLight": "#D8C9AD",
+      "goldDim": "#B9A583"
+    },
+    "typography": {
+      "displayFont": "Playfair Display SC",
+      "bodyFont": "Mazzard",
+      "scriptFont": "Georgia"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/jardin-reverie-scroll/video/jardin-film.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Alya dan Raka.",
+  "sectionPhotos": {
+    "video": [
+      {
+        "src": "/assets/renderers/jardin-reverie-scroll/images/demo-detail.webp",
+        "alt": "Ilustrasi detail cincin Jardin Reverie"
+      }
+    ],
+    "cover": [
+      {
+        "src": "/assets/renderers/jardin-reverie-scroll/images/demo-couple.webp",
+        "alt": "Foto ilustratif Jardin Reverie couple"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/jardin-reverie-scroll/images/demo-couple.webp",
+        "alt": "Foto ilustratif Jardin Reverie couple"
+      }
+    ],
+    "event": [
+      {
+        "src": "/assets/renderers/jardin-reverie-scroll/images/demo-venue.webp",
+        "alt": "Ilustrasi lokasi acara Jardin Reverie"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-11-14",
+  "guestInfo": {
+    "transport": "Transportasi bersama tersedia dari titik kumpul. Informasi ini merupakan contoh tampilan.",
+    "accommodation": "Pilihan penginapan akan diinformasikan oleh keluarga.",
+    "note": "Hubungi keluarga untuk kebutuhan aksesibilitas atau informasi lainnya."
+  }
+}

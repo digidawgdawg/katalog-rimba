@@ -1,0 +1,181 @@
+{
+  "templateId": "violette-lettre",
+  "version": "1.0.0",
+  "category": "Floral",
+  "referenceImage": "floral 2.jpg",
+  "assets": [
+    {
+      "path": "public/catalog-preview.jpg",
+      "format": "jpg",
+      "bytes": 57441,
+      "sha256": "714e5af53571bef9428008b13894461ed242ae90601ccbd97ab9df364049ecf9",
+      "dimensions": {
+        "width": 780,
+        "height": 976
+      },
+      "transparent": false,
+      "source": "Browser capture of the actual Violette Lettre cover"
+    },
+    {
+      "path": "public/catalog-thumbnail.jpg",
+      "format": "jpg",
+      "bytes": 50641,
+      "sha256": "435fe4150ddb9d6c4645577b871ffe036a2a299f497fa19bf90df4d1a7b50ead",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "transparent": false,
+      "source": "Browser capture of the actual Violette Lettre cover"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "transparent": true,
+      "source": "Existing original Rimba monogram"
+    },
+    {
+      "path": "public/opening.css",
+      "format": "css",
+      "bytes": 3288,
+      "sha256": "8279fe05f2038e9fe75ccf5f9e838809f611dc2a97db2a8dd6f6d11118dd825e",
+      "source": "Authored Violette Lettre opening stylesheet"
+    },
+    {
+      "path": "public/audio/violette-piano.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba illustrative piano composition"
+    },
+    {
+      "path": "public/images/violette-birds.webp",
+      "format": "webp",
+      "bytes": 60770,
+      "sha256": "c509b7e7536b0d63e13d00350819686c1f3dc7fdd58ea864481b32edb6a0a486",
+      "dimensions": {
+        "width": 1000,
+        "height": 667
+      },
+      "transparent": true,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "Original refined watercolor and fine plum-gray ink drawing of three small swallows in gentle flight, isolated on completely transparent background. A loose diagonal rising composition, pale ivory wings with delicate dusty mauve and gray feather details, slender elegant birds, graceful natural proportions. Quiet antique botanical book illustration for wedding stationery, not cartoon, no hearts, no flowers, no landscape, no lettering or watermark. Wide 3:2 composition with lots of transparent space between birds."
+    },
+    {
+      "path": "public/images/violette-border.webp",
+      "format": "webp",
+      "bytes": 316138,
+      "sha256": "f4d7b30369046d30ab6db391538809a37f8f4a7044e11f7af7bd61c29048bae4",
+      "dimensions": {
+        "width": 900,
+        "height": 1350
+      },
+      "transparent": true,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "Edit this border image: REMOVE EVERY colored background fill, tinted wash, colored haze, gradient, shadow and opaque background pixel between the lines. Keep ONLY the actual thin plum line-art strokes of the floral border and the thin double rectangular rule. All empty spaces must be fully transparent, both outside the border and inside every flower petal and between every stem. The result should look like a delicate single-color pen engraving that can be printed over a completely white sheet, never like a plum colored mat or a colored background panel. Keep the portrait 2:3 composition and the same flowers in the outer 10 percent, center fully empty. Make the strokes clearly visible dusty plum #805575, thin but crisp. No text, no new elements, no solid filled surfaces or blur."
+    },
+    {
+      "path": "public/images/violette-frame.svg",
+      "format": "svg",
+      "bytes": 1632,
+      "sha256": "0bf28f04d32e71af089af37405990d89a671600e0cdce7e71bf411af473b8a61",
+      "dimensions": {
+        "width": 390,
+        "height": 780
+      },
+      "transparent": true,
+      "source": "Authored plum botanical line-art frame"
+    },
+    {
+      "path": "public/images/violette-gingham.webp",
+      "format": "webp",
+      "bytes": 66794,
+      "sha256": "1b43df6f4e178c7d66954242da3ace46e1b80763724f609c5ee969d05fd8eb78",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "transparent": false,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "Original perfectly seamless tileable plum mauve miniature gingham woven fabric textile scan for a refined wedding invitation. Very fine tiny checks made of dusty plum #76516F and softer muted mauve #916F88, delicate natural cotton woven threads, restrained low contrast microcheck squares about 6-10 pixels each at 1024 square size. Entire image evenly lit flat material scan, no large folds, no shadows, no objects, no text, no illustration. Elegant quiet fabric texture rather than high contrast checkerboard. Square image, seamless on all four sides."
+    },
+    {
+      "path": "public/images/violette-hands.webp",
+      "format": "webp",
+      "bytes": 54872,
+      "sha256": "c871a9c902eee2e32744c91c9de47eccfa653b258edf1f0e3833011a4e81f285",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "Create a new original wide 3:2 photograph using the reference only for the exact couple's skin tones and wardrobe. Intimate close-up of their gently intertwined hands, the man's charcoal plum sleeve at left and ivory crepe and sheer organza bridal fabric at right, little pale blue hydrangea blossoms nearby. Softly blurred white linen dinner table and a slender candle in background. Authentic anatomy, understated wedding editorial photography, warm creamy diffused light and muted plum, ivory, powder blue color palette, no text, no frame."
+    },
+    {
+      "path": "public/images/violette-hydrangea.webp",
+      "format": "webp",
+      "bytes": 156156,
+      "sha256": "fbc5072f1601ae4c6e68475172d77c1c720f58931ae79fc05ba99e0e12668ee4",
+      "dimensions": {
+        "width": 1000,
+        "height": 667
+      },
+      "transparent": true,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "An original high-end watercolor botanical cutout on completely transparent background, a small loose asymmetrical bouquet of powder blue and pale ivory hydrangea flower heads, tiny pale yellow accents and two airy muted eucalyptus leaves. Three hydrangea clusters, one larger dusty periwinkle blue flower head on the left, one ivory flower behind and a little lilac one on right, stems lightly trailing downward. Delicate detailed individual petals, soft muted colors, vintage wedding stationery illustration, not a photo, no vase, no bow, no frame, no words, no opaque background. Generous transparent margins, composition wider than tall."
+    },
+    {
+      "path": "public/images/violette-portrait.webp",
+      "format": "webp",
+      "bytes": 115786,
+      "sha256": "b07002447b534b09853611036016a0da1bc761d5a510f5c4def59dbeacc68a44",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "Original premium wedding editorial photograph, vertical portrait 2:3, fictional Indonesian couple age 28 and 30. Bride long dark hair in an elegant low bun, wearing a timeless modest ivory crepe gown with soft organza sleeves, holding a small powder blue and ivory hydrangea bouquet. Groom short dark hair, clean shaven, in a charcoal plum tailored suit with ivory shirt and no tie. They stand close smiling tenderly in an airy white garden pavilion with delicate hydrangeas, fine linens and softly blurred greenery. Restrained dusty mauve, cream and powder blue film color grading, natural skin, authentic romantic candid emotion, gently diffused daylight, beautiful editorial composition, three-quarter to full length. No text, no border, no watermark."
+    },
+    {
+      "path": "public/images/violette-venue.webp",
+      "format": "webp",
+      "bytes": 186230,
+      "sha256": "7b8cffc59141f65b1dfedbe9bad764ac22d1b08c0fbd64eb0d77a15243f400d2",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "transparent": false,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "Original wide 3:2 antique plum ink and delicate watercolor architectural sketch on warm ivory paper. A charming small white garden restaurant pavilion with French doors, slender terrace rail, an inviting long linen-covered outdoor dinner table, fine taper candles and powder blue hydrangea arrangements, airy garden trees in background. Very fine dusty plum pen strokes and extremely subtle blue and pale sage washes, generous white paper negative space, refined vintage wedding stationery aesthetic, fictional venue not an identifiable real building. No people, no text, no signs, no ornate border, no watermark."
+    },
+    {
+      "path": "public/images/violette-walk.webp",
+      "format": "webp",
+      "bytes": 165076,
+      "sha256": "5c9805a1625ab8f701e778a034185e247f7209b0fc17515c5170dc61f4623457",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "source": "Original AI-generated Violette Lettre artwork, optimized to WebP",
+      "prompt": "Create a new original portrait 2:3 editorial photograph of the exact fictional Indonesian couple and wardrobe in the reference. Same bride low dark bun, ivory crepe wedding dress with soft sheer organza sleeves, same groom charcoal plum suit and ivory shirt. They walk holding hands along a white garden pavilion path beside pale blue and ivory hydrangeas, relaxed natural smiles, flowing bridal train, summer late-afternoon diffused light, fine subtle film grain. Restrained white, mauve and powder blue palette. Full body elegant candid photography, no text, no frame."
+    },
+    {
+      "path": "public/video/violette-memories.webm",
+      "format": "webm",
+      "bytes": 588882,
+      "sha256": "cb14430aedd40a1fefd0d2ef69f3965edce12c51bae21317b1e1504207a3f179",
+      "source": "Original finite six-second motion sequence derived from the generated couple photographs"
+    }
+  ]
+}

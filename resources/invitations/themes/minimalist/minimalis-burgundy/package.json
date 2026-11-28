@@ -1,0 +1,11 @@
+{
+  "name": "rimba-minimalis-burgundy",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/minimalis-burgundy-renderer.test.mjs",
+    "build": "node ../../../../js/build-renderers.mjs minimalis-burgundy",
+    "build:demo-media": "node scripts/build-demo-media.mjs"
+  }
+}

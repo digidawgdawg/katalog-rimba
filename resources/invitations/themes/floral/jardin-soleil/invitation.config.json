@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "templateId": "jardin-soleil",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Keluarga dan sahabat terkasih",
+    "text": "Dengan penuh syukur dan sukacita, kami mengundang keluarga dan sahabat untuk hadir di hari pernikahan kami. Doa, senyum, dan kehadiran Anda akan melengkapi hangatnya perayaan ini."
+  },
+  "closing": {
+    "heading": "Kami menanti Anda",
+    "text": "Merupakan kebahagiaan bagi kami untuk merayakan hari ini bersama orang-orang terkasih. Terima kasih atas setiap doa dan kasih yang menyertai langkah kami.",
+    "source": "#TumbuhBersamamu"
+  },
+  "couple": {
+    "bride": {
+      "name": "Livia",
+      "fullName": "Livia Anindya",
+      "parents": "Putri dari Bapak Arya & Ibu Ratna",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Arga",
+      "fullName": "Arga Mahendra",
+      "parents": "Putra dari Bapak Aditya & Ibu Laras",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#TumbuhBersamamu",
+    "quote": "Bersamamu, hal-hal sederhana terasa istimewa. Kami ingin terus tumbuh, merawat bahagia, dan pulang pada cinta yang sama."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "4 Juni 2028",
+      "time": "16:00 WIB",
+      "venue": "Maison Soleil",
+      "address": "Jl. Taman Mawar No. 4, Bandung (lokasi ilustratif)",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-06-04T16:00:00+07:00",
+      "endISO": "2028-06-04T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "4 Juni 2028",
+      "time": "17:00 WIB",
+      "venue": "Maison Soleil",
+      "address": "Jl. Taman Mawar No. 4, Bandung (lokasi ilustratif)",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2028-06-04T17:00:00+07:00",
+      "endISO": "2028-06-04T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-06-04T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/jardin-soleil/images/soleil-portrait.webp",
+      "alt": "Livia dan Arga di taman mawar"
+    },
+    {
+      "src": "/assets/renderers/jardin-soleil/images/soleil-walk.webp",
+      "alt": "Berjalan bersama di taman mawar"
+    },
+    {
+      "src": "/assets/renderers/jardin-soleil/images/soleil-hands.webp",
+      "alt": "Saling menggenggam, memilih selamanya"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/jardin-soleil/audio/soleil-piano.wav",
+    "file": "/assets/renderers/jardin-soleil/audio/soleil-piano.wav",
+    "title": "A Letter in Bloom",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Percakapan pertama",
+      "year": "2022",
+      "description": "Sebuah pertemuan sederhana membawa kami pada percakapan yang terasa begitu akrab. Dari sana, kami mulai saling mengenal.",
+      "image": ""
+    },
+    {
+      "chapter": "Tumbuh bersama",
+      "year": "2025",
+      "description": "Kami belajar menemukan bahagia dalam keseharian, mendengarkan dengan lebih baik, dan saling mendukung dalam setiap langkah.",
+      "image": ""
+    },
+    {
+      "chapter": "Memilih selamanya",
+      "year": "2027",
+      "description": "Dengan hati yang penuh syukur, kami memutuskan untuk menulis bab berikutnya bersama, ditemani doa keluarga dan sahabat.",
+      "image": ""
+    }
+  ],
+  "dressCode": {
+    "theme": "A garden in bloom",
+    "description": "Kenakan warna lembut dari taman kami: kuning mentega, peach, pink, atau hijau sage. Kehadiran Anda akan melengkapi indahnya hari ini.",
+    "colors": [
+      {
+        "name": "Butter",
+        "hex": "#F2DC78"
+      },
+      {
+        "name": "Peach",
+        "hex": "#F2B99E"
+      },
+      {
+        "name": "Blush",
+        "hex": "#E7A8B3"
+      },
+      {
+        "name": "Sage",
+        "hex": "#A4AD7D"
+      }
+    ],
+    "avoid": [
+      "Warna neon"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "15:30",
+        "title": "Kedatangan keluarga & sahabat"
+      },
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "17:00",
+        "title": "Jamuan & perayaan"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup & salam hangat"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "location",
+      "akad",
+      "resepsi",
+      "extras",
+      "dresscode",
+      "gift",
+      "lovestory",
+      "gallery",
+      "video",
+      "guestinfo",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "location": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "extras": true,
+      "closing": true,
+      "guestinfo": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FFFDE8",
+      "surface": "#FFFEF5",
+      "surface2": "#F8EBD3",
+      "text": "#40586C",
+      "textMuted": "#566979",
+      "textDim": "#647886",
+      "accent": "#456681",
+      "gold": "#456681",
+      "goldLight": "#A5B4BE",
+      "goldDim": "#AAB8C0"
+    },
+    "typography": {
+      "displayFont": "Palatino Linotype",
+      "bodyFont": "Palatino Linotype",
+      "scriptFont": "Great Vibes"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/jardin-soleil/video/soleil-memories.webm",
+  "sectionPhotos": {
+    "gallery": [
+      {
+        "src": "/assets/renderers/jardin-soleil/images/soleil-portrait.webp",
+        "alt": "Livia dan Arga di taman mawar"
+      },
+      {
+        "src": "/assets/renderers/jardin-soleil/images/soleil-walk.webp",
+        "alt": "Berjalan bersama di taman mawar"
+      },
+      {
+        "src": "/assets/renderers/jardin-soleil/images/soleil-hands.webp",
+        "alt": "Saling menggenggam, memilih selamanya"
+      }
+    ],
+    "lovestory": [
+      {
+        "src": "/assets/renderers/jardin-soleil/images/soleil-walk.webp",
+        "alt": "Berjalan bersama di taman mawar"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/jardin-soleil/images/soleil-portrait.webp",
+        "alt": "Livia dan Arga di taman mawar"
+      }
+    ]
+  },
+  "shareMessage": "Dengan penuh sukacita, kami mengundang Anda untuk hadir dan menjadi bagian dari hari bahagia kami.",
+  "guestInfo": {
+    "transport": "Area parkir tersedia dekat pintu masuk. Tim kami siap mengarahkan Anda menuju taman perayaan.",
+    "accommodation": "Bagi keluarga dan sahabat dari luar kota, silakan memilih penginapan di kawasan Bandung Utara.",
+    "note": "Perayaan berlangsung di taman. Silakan mengenakan alas kaki yang nyaman dan membawa luaran ringan untuk suasana sore."
+  },
+  "rsvpDeadline": "2028-05-21"
+}

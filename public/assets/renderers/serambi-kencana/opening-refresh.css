@@ -1,0 +1,25 @@
+@import url('./serambi-scene.css');
+.invitation-desktop-layout[data-desktop-template=serambi-kencana] .invitation-desktop-panel::before{background-image:url('/assets/renderers/serambi-kencana/images/refresh/serambi-riau-v2.webp')}
+.rimba-opening[data-cover=serambi-kencana]{container:serambi-opening / size;background:var(--opening-accent,#71466e);color:var(--opening-ink,#332637)}
+.rimba-opening[data-cover=serambi-kencana] .serambi-native-scene{position:absolute;inset:0;overflow:hidden;background:linear-gradient(#51345455,#51345455),url('./images/refresh/songket-plum-v2.webp') center/500px;pointer-events:none;z-index:0}
+.rimba-opening[data-cover=serambi-kencana] .serambi-native-paper{position:absolute;inset:22% 13% 5%;background:#f8f2e6;overflow:hidden}
+.rimba-opening[data-cover=serambi-kencana] .serambi-native-landscape{position:absolute;inset:auto 0 0;width:100%;height:calc(100% + 9cqh);object-fit:cover;object-position:50% 100%;opacity:.7}
+.rimba-opening[data-cover=serambi-kencana] .serambi-native-haze{position:absolute;inset:0;background:linear-gradient(#f8f2e62b 45%,transparent 60%,#f8f2e6e6 84%,#f8f2e6 100%)}
+.rimba-opening[data-cover=serambi-kencana] .serambi-native-portal{inset:16px 8px 18px}
+.rimba-opening[data-cover=serambi-kencana] .serambi-native-lamp{position:absolute;top:14%;width:30px;height:auto;z-index:3;opacity:.95}
+.rimba-opening[data-cover=serambi-kencana] .serambi-native-lamp-left{left:1%}.rimba-opening[data-cover=serambi-kencana] .serambi-native-lamp-right{right:1%}
+.rimba-opening[data-cover=serambi-kencana] .rimba-opening-layout{position:relative;z-index:2;width:100%;max-width:none;min-height:100%;display:block;padding:0}
+.rimba-opening[data-cover=serambi-kencana] .rimba-opening-copy{position:relative;width:100%;max-width:none;min-height:100cqh;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:70px;padding:27cqh 16% 64px;margin:0;background:none;border:0;color:inherit}
+.rimba-opening[data-cover=serambi-kencana] .serambi-opening-identity{display:grid;justify-items:center;gap:18px;width:100%;text-align:center}
+.rimba-opening[data-cover=serambi-kencana] .serambi-opening-identity>p:first-child{font-size:13px;letter-spacing:.055em;line-height:1.7;color:var(--opening-ink,#332637)}
+.rimba-opening[data-cover=serambi-kencana] h1{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;font:400 clamp(34px,10.5cqw,48px)/1.16 'Playfair Display SC',Georgia,serif;margin:0;color:inherit;max-width:100%;overflow-wrap:anywhere}
+.rimba-opening[data-cover=serambi-kencana] h1>span{max-width:100%}.rimba-opening[data-cover=serambi-kencana] h1 em{font:italic 25px/1.3 Georgia,serif;color:var(--opening-accent,#71466e)}
+.rimba-opening[data-cover=serambi-kencana] .rimba-opening-date{font-size:13px;line-height:1.7;color:inherit}
+.rimba-opening[data-cover=serambi-kencana] .serambi-opening-welcome{display:grid;justify-items:center;gap:14px;width:100%}
+.rimba-opening[data-cover=serambi-kencana] .rimba-opening-guest{display:grid;justify-items:center;gap:6px;margin:0;color:inherit;width:100%}
+.rimba-opening[data-cover=serambi-kencana] .rimba-opening-guest>span{font-size:13px;line-height:1.7}.rimba-opening[data-cover=serambi-kencana] .rimba-opening-guest>strong{font:400 17px/1.6 'Playfair Display SC',Georgia,serif;color:inherit;max-width:100%;overflow-wrap:anywhere}
+.rimba-opening[data-cover=serambi-kencana] .rimba-opening-button{min-height:46px;width:100%;max-width:230px;padding:12px 18px;background:var(--opening-accent,#71466e);border:1px solid var(--opening-accent,#71466e);border-radius:3px;color:#fff9ee;font-size:13px;margin:0}
+.rimba-opening[data-cover=serambi-kencana] .rimba-opening-note{font-size:13px!important;line-height:1.6;margin:0;color:var(--opening-ink,#332637);opacity:.8}
+@container serambi-opening (max-height:680px){.rimba-opening[data-cover=serambi-kencana] .rimba-opening-copy{padding-top:27cqh;padding-bottom:48px;gap:30px}.rimba-opening[data-cover=serambi-kencana] h1{font-size:34px;gap:3px}.rimba-opening[data-cover=serambi-kencana] .serambi-opening-identity{gap:12px}.rimba-opening[data-cover=serambi-kencana] .serambi-opening-welcome{gap:10px}}
+@container serambi-opening (max-height:620px){.rimba-opening[data-cover=serambi-kencana] .rimba-opening-copy{padding-top:27cqh;padding-bottom:32px;gap:18px}.rimba-opening[data-cover=serambi-kencana] h1{font-size:30px;gap:3px}.rimba-opening[data-cover=serambi-kencana] h1 em{font-size:20px;line-height:1.2}.rimba-opening[data-cover=serambi-kencana] .serambi-opening-identity{gap:8px}.rimba-opening[data-cover=serambi-kencana] .serambi-opening-welcome{gap:9px}}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=serambi-kencana] *{animation:none!important;transition:none!important}}
