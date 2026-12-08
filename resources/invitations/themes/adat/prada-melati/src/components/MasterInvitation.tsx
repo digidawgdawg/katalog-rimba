@@ -15,6 +15,7 @@ import VideoSection from "@/components/sections/VideoSection";
 import { renderSection } from "@/components/RenderSection";
 import { APPEARANCE_VARIABLES, appearanceVariables } from "@/lib/invitation-appearance";
 import { useSectionEntrance } from "../../../../../_shared/lib/useSectionEntrance";
+import { useRevealCascade } from "@/components/shared/useRevealCascade";
 
 type ContentProps = { id: string; config: InvitationConfig; mode: "catalog" | "private" | "public"; videoUrl?: string | null; submitResponse?: (data: ResponseData) => Promise<void> };
 const SECTION_KEYS: Record<string, (keyof InvitationConfig)[]> = {
@@ -35,6 +36,7 @@ export default function MasterInvitation({ config, mode = "catalog", style, vide
 }) {
   const root = useRef<HTMLDivElement>(null);
   useSectionEntrance(root, style?.animation !== false, JSON.stringify([config.sections, config.gallery, config.loveStory, config.dressCode, videoUrl]), "prada");
+  useRevealCascade(root);
   useEffect(() => {
     const root = document.documentElement;
     for (const property of APPEARANCE_VARIABLES) root.style.removeProperty(property);

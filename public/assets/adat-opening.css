@@ -158,6 +158,15 @@
 .rimba-opening[data-adat-cover][data-state=leaving] :is(.foliage,.branch,.bouquet,.jasmine).left { translate:-32px 0; }
 .rimba-opening[data-adat-cover][data-state=leaving] :is(.foliage,.branch,.bouquet,.jasmine).right { translate:32px 0; }
 .rimba-opening[data-adat-cover][data-state=leaving] .lantern { translate:0 -60px; }
+/* Prada Melati: the cover parts like a kelir screen; the gunungan behind it is planted as it fades. */
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .adat-cover-layer { transition:translate 460ms var(--adat-enter),scale 460ms var(--adat-enter),opacity 360ms var(--adat-enter); }
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .jasmine.left { translate:-120px -24px; }
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .jasmine.right { translate:120px -24px; }
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .crest { translate:0 -56px;scale:1.2;opacity:0; }
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .corner.left { translate:-48px -48px; }
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .corner.right { translate:48px -48px; }
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .hem { translate:0 40px; }
+.rimba-opening[data-adat-cover=prada-melati][data-state=leaving] .rimba-opening-copy { transform:translateY(-22px) scale(.97); }
 @keyframes adat-cover-arrive { from { opacity:.2;transform:translateY(18px); } to { opacity:1;transform:none; } }
 @keyframes adat-cover-name { from { opacity:.2;transform:translateY(10px); } to { opacity:1;transform:none; } }
 @keyframes adat-cover-sway { from { transform:rotate(-1.4deg); } to { transform:rotate(1.4deg); } }

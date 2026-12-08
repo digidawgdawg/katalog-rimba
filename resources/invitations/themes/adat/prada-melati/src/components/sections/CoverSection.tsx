@@ -29,7 +29,7 @@ export default function CoverSection({
     // cover-in-scroll: disembunyikan >=1024px (globals.css) — di layar desktop
     // cover sudah ditampilkan statis oleh DesktopCover di panel kiri; dobel di
     // kolom scroll kanan bikin cover "muncul dua kali" (spec revisi).
-    <section className="snap-section cover-in-scroll">
+    <section className="snap-section cover-in-scroll pm-cover">
       <KelirScene preset={preset} kain="KainBadan">
         <RonceanMelati zIndex={3} />
         <SceneContent align="bottom">
@@ -43,12 +43,12 @@ export default function CoverSection({
           >
             {couple.groom.name} &amp; {couple.bride.name}
           </h1>
-          <GiltDivider className="my-4" />
+          <div data-prada-reveal="rule" className="my-4"><GiltDivider /></div>
           <p data-prada-reveal="copy" className="font-body text-halo text-[var(--text-muted)]">{dateStr}</p>
-          <div className="mt-6">
+          <div className="mt-6" data-prada-reveal="countdown">
             <Countdown targetDate={weddingDate} />
           </div>
-          <div className="mt-6"><p className="font-label" style={{fontSize:10, color:"var(--text-muted)"}}>Kepada Yth.</p><Suspense><GuestName /></Suspense></div>
+          <div className="mt-6" data-prada-reveal="copy"><p className="font-label" style={{fontSize:10, color:"var(--text-muted)"}}>Kepada Yth.</p><Suspense><GuestName /></Suspense></div>
         </SceneContent>
       </KelirScene>
     </section>

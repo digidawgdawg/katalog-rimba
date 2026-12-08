@@ -2,7 +2,7 @@
 import { useDecorativeReducedMotion } from "../../../../../../_shared/lib/useInvitationReducedMotion";
 
 import { useRef, type ReactNode } from "react";
-import { motion, useScroll, useInView } from "framer-motion";
+import { motion, useScroll, useInView, type TargetAndTransition, type Transition } from "framer-motion";
 
 import { asset, hideOnError } from "@/lib/assets";
 import { useScrollContainer } from "./scroll-context";
@@ -10,6 +10,54 @@ import { SceneProgressContext } from "./scene-progress";
 import GiltSweep from "./GiltSweep";
 import PojokKelir from "./PojokKelir";
 import type { KelirPreset } from "./sceneKelir";
+import { useOpeningReady } from "./useOpeningReady";
+
+/** Watak gerak masuk aktor, diturunkan dari jenis aktornya (lihat actorEntrance). */
+type ActorEntrance = "tancap" | "gapura" | "mekar" | "turun";
+
+const SETTLE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+
+/**
+ * Bahasa gerak kelir — tiap aktor masuk seperti benda nyatanya:
+ * - tancap: gunungan ditancapkan dalang ke gedebog, turun miring lalu tegak.
+ * - gapura: candi bentar/paduraksa bangkit dari tanah, berat dan perlahan.
+ * - mekar: ceplok/medallion berputar sambil mekar dari kuncup.
+ * - turun: kayon penutup menjuntai turun dari atas kelir.
+ */
+const ENTRANCES: Record<ActorEntrance, { start: TargetAndTransition; transition: Transition }> = {
+  tancap: {
+    start: { opacity: 0, y: "-9%", rotate: 4, scale: 1.04, filter: "blur(6px)" },
+    transition: { type: "spring", stiffness: 70, damping: 12, delay: 0.1, opacity: { duration: 0.9, ease: SETTLE, delay: 0.1 }, filter: { duration: 1.1, ease: SETTLE, delay: 0.1 } },
+  },
+  gapura: {
+    start: { opacity: 0, y: "9%", rotate: 0, scale: 0.94, filter: "blur(8px)" },
+    transition: { type: "spring", stiffness: 55, damping: 16, opacity: { duration: 1.1, ease: SETTLE }, filter: { duration: 1.2, ease: SETTLE } },
+  },
+  mekar: {
+    start: { opacity: 0, y: "0%", rotate: -40, scale: 0.55, filter: "blur(4px)" },
+    transition: { type: "spring", stiffness: 80, damping: 13, opacity: { duration: 0.8, ease: SETTLE }, filter: { duration: 0.9, ease: SETTLE } },
+  },
+  turun: {
+    start: { opacity: 0, y: "-14%", rotate: 0, scale: 1, filter: "blur(6px)" },
+    transition: { type: "spring", stiffness: 55, damping: 14, opacity: { duration: 1.1, ease: SETTLE }, filter: { duration: 1.2, ease: SETTLE } },
+  },
+};
+
+function actorEntrance(preset: KelirPreset, isHero: boolean): ActorEntrance {
+  if (!isHero) return "mekar";
+  if (preset.actorFromTop) return "turun";
+  return preset.actor === "AktorGunungan" ? "tancap" : "gapura";
+}
+
+/** Gerak diam sesudah aktor mendarat: gong & kayon berayun dari gantungannya,
+ *  gunungan bergoyang dari pangkalnya, ceplok berputar amat pelan. Gapura diam. */
+function idleClass(preset: KelirPreset, entrance: ActorEntrance): string | undefined {
+  if (preset.actor === "GongPrada") return "pm-idle-swing";
+  if (entrance === "turun") return "pm-idle-swing";
+  if (entrance === "tancap") return "pm-idle-sway";
+  if (entrance === "mekar") return "pm-idle-turn";
+  return undefined;
+}
 
 /** Lebar pinggiran kiri/kanan. Dipakai bersama: lebar gambar PinggiranTile DAN
  *  batas clip hem, supaya hem selalu berhenti pas di tepi dalam pinggiran dan
@@ -70,10 +118,14 @@ export default function KelirScene({
   });
 
   const isHero = preset.actorScale === undefined || preset.actorScale >= 1;
+  const opened = useOpeningReady();
+  const entrance = actorEntrance(preset, isHero);
+  const idle = reduced ? undefined : idleClass(preset, entrance);
 
-  // Menancap (spec §5.2): turun ke sumbu, overshoot miring, redam. Reduced → fade.
-  const rest = reduced ? { opacity: 1 } : { opacity: 1, y: "0%", rotate: 0 };
-  const start = reduced ? { opacity: 0 } : { opacity: 0, y: "-8%", rotate: 3 };
+  // Aktor menunggu sampul dibuka; sebelumnya ia sudah mendarat di balik sampul
+  // sehingga layar pembuka tampak beku. Reduced → fade saja.
+  const rest = reduced ? { opacity: 1 } : { opacity: 1, y: "0%", rotate: 0, scale: 1, filter: "blur(0px)" };
+  const start = reduced ? { opacity: 0 } : ENTRANCES[entrance].start;
 
   return (
     <div
@@ -105,7 +157,17 @@ export default function KelirScene({
         <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "var(--bg)", zIndex: 0 }} />
       )}
 
-      {/* 2 — Blencong (berkedip): pendar hangat menembus tenunan. Nol byte. */}
+      {/* 2 — Blencong (berkedip): pendar hangat menembus tenunan. Nol byte.
+             Dibungkus satu lapis yang "menyalakan" pelita saat undangan dibuka:
+             kelir gelap dulu, lalu cahayanya merekah sebelum aktor masuk. */}
+      <motion.div
+        aria-hidden="true"
+        data-motion-authored
+        initial={reduced ? false : { opacity: 0 }}
+        animate={{ opacity: opened ? 1 : 0 }}
+        transition={{ duration: reduced ? 0.2 : 1.4, ease: SETTLE }}
+        style={{ position: "absolute", inset: 0, pointerEvents: "none", zIndex: 1 }}
+      >
       <motion.div
         aria-hidden="true"
         style={{
@@ -123,14 +185,16 @@ export default function KelirScene({
             : { duration: 5, ease: "easeInOut", repeat: Infinity, repeatType: "mirror", times: [0, 0.15, 0.4, 0.6, 0.82, 1] }
         }
       />
+      </motion.div>
 
       {/* 3 — Aktor (menancap + kilau). gallery pakai sprig 4-sudut; sisanya satu aktor. */}
       {preset.actor && !preset.actorCorners && (
         <motion.div
           ref={actorRef}
+          data-motion-authored
           initial={start}
-          animate={actorIn ? rest : start}
-          transition={reduced ? { duration: 0.3 } : { type: "spring", stiffness: 120, damping: 14 }}
+          animate={actorIn && opened ? rest : start}
+          transition={reduced ? { duration: 0.3 } : ENTRANCES[entrance].transition}
           style={{
             position: "absolute",
             left: "50%",
@@ -146,14 +210,16 @@ export default function KelirScene({
               : { top: preset.actorY, width: `${(preset.actorScale ?? 0.6) * 100}%`, aspectRatio: "1 / 1" }),
           }}
         >
-          <GiltSweep
-            src={asset(preset.actor)}
-            progress={scrollYProgress}
-            style={{ width: "100%", height: "100%" }}
-            // Aset ter-generate lebih jenuh dari palet prada (#C9A227). Redam
-            // sedikit ke arah sogan-emas tanpa membunuh crackle — bukan bayangan.
-            imgStyle={{ filter: "saturate(0.82) brightness(0.92)" }}
-          />
+          <div className={idle} style={{ width: "100%", height: "100%" }}>
+            <GiltSweep
+              src={asset(preset.actor)}
+              progress={scrollYProgress}
+              style={{ width: "100%", height: "100%" }}
+              // Aset ter-generate lebih jenuh dari palet prada (#C9A227). Redam
+              // sedikit ke arah sogan-emas tanpa membunuh crackle — bukan bayangan.
+              imgStyle={{ filter: "saturate(0.82) brightness(0.92)" }}
+            />
+          </div>
         </motion.div>
       )}
 

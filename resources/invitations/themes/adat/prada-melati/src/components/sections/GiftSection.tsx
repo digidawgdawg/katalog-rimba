@@ -47,6 +47,7 @@ export default function GiftSection({ bankAccounts }: { bankAccounts: Invitation
             {bankAccounts.map((acc, i) => (
               <div
                 key={i}
+                data-prada-reveal="card"
                 className="flex items-center justify-between"
                 style={{ padding: "16px 18px", border: "1px solid var(--border)", background: "rgba(20,12,6,0.5)" }}
               >

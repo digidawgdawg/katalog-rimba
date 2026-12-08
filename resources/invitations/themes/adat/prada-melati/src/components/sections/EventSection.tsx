@@ -49,7 +49,7 @@ export default function EventSection({
           {/* Numeral tanggal sebagai blok terstruktur (spec §5): dNum jadi elemen
               terbesar section (di atas judul ≤38px), diapit halo — bukan lompat
               kasar dari judul langsung ke angka raksasa. */}
-          <div data-prada-reveal="copy" className="mt-5 flex flex-col items-center">
+          <div data-prada-reveal="numeral" className="mt-5 flex flex-col items-center">
             <span className="font-display text-gold-gradient" style={{ fontSize: "clamp(52px, 15cqw, 80px)", lineHeight: 0.95 }}>
               {dNum}
             </span>
@@ -60,7 +60,7 @@ export default function EventSection({
 
           {/* Venue */}
           <div
-            data-prada-reveal="copy"
+            data-prada-reveal="card"
             className="mt-5 w-full"
             style={{ padding: "14px 18px", border: "1px solid var(--border)", background: "rgba(20,12,6,0.5)" }}
           >

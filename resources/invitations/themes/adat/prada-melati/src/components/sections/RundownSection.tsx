@@ -22,7 +22,7 @@ function Timeline({ title, items }: { title: string; items: RundownItem[] }) {
         {items.map((item, i) => (
           <div
             key={i}
-            className="flex items-center gap-4"
+            className="pm-timeline-row flex items-center gap-4"
             style={{ padding: "14px 0", borderTop: i === 0 ? "none" : "1px solid var(--border)" }}
           >
             <span

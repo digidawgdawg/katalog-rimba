@@ -23,7 +23,7 @@ export default function ClosingSection({ couple, closing = defaults.closing }: {
           >
             {couple.groom.name}
           </h2>
-          <div className="my-2 flex items-center justify-center gap-3">
+          <div data-prada-reveal="rule" className="my-2 flex items-center justify-center gap-3">
             <div className="gold-divider" />
             <span className="font-display" style={{ color: "var(--gold)", fontSize: 22 }}>&amp;</span>
             <div className="gold-divider" />
@@ -45,8 +45,8 @@ export default function ClosingSection({ couple, closing = defaults.closing }: {
               {closing.source}
             </span>}
           </p>
-          <div className="gold-divider-full mx-auto mt-8" style={{ maxWidth: 220 }} />
-          <p className="font-label text-halo mt-4" style={{ color: "var(--gold)", fontSize: 12, letterSpacing: "0.2em", textTransform: "uppercase" }}>
+          <div data-prada-reveal="rule" className="gold-divider-full mx-auto mt-8" style={{ maxWidth: 220 }} />
+          <p data-prada-reveal="copy" className="font-label text-halo mt-4" style={{ color: "var(--gold)", fontSize: 12, letterSpacing: "0.2em", textTransform: "uppercase" }}>
             {couple.hashtag}
           </p>
         </SceneContent>

@@ -16,7 +16,7 @@ export default function TurutMengundangSection({
       <KelirScene preset={preset} kain="KainBadan">
         <SceneContent maxWidth={340}>
           <SectionHeader eyebrow="Turut Mengundang" title="Keluarga & Kerabat" />
-          <p className="font-body mb-7 mt-5 leading-relaxed text-[var(--text-muted)]" style={{ fontSize: "clamp(12px, 3cqw, 14px)" }}>
+          <p data-prada-reveal="copy" className="font-body mb-7 mt-5 leading-relaxed text-[var(--text-muted)]" style={{ fontSize: "clamp(12px, 3cqw, 14px)" }}>
             Terima kasih kepada keluarga dan kerabat yang turut mengundang serta
             mendoakan kebahagiaan kami.
           </p>

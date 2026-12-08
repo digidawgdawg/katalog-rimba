@@ -43,7 +43,7 @@ export default function Countdown({ targetDate }: { targetDate: string }) {
   return (
     <div className="flex items-start justify-center" style={{ gap: "clamp(14px, 5cqw, 22px)" }}>
       {items.map(({ val, label }) => (
-        <div key={label} className="flex flex-col items-center" style={{ gap: 4, minWidth: 40 }}>
+        <div key={label} className="pm-count-cell flex flex-col items-center" style={{ gap: 4, minWidth: 40 }}>
           <span
             className="font-display"
             style={{

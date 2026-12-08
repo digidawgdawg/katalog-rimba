@@ -1,7 +1,9 @@
 "use client";
 
-import { motion, type MotionValue } from "framer-motion";
+import { useRef } from "react";
+import { motion, useInView, type MotionValue } from "framer-motion";
 import { useDecorativeReducedMotion } from "../../../../../../_shared/lib/useInvitationReducedMotion";
+import { useOpeningReady } from "./useOpeningReady";
 
 import { asset } from "@/lib/assets";
 import GiltSweep from "./GiltSweep";
@@ -26,6 +28,15 @@ const POS = [
 /** Sudut bawah duduk 3.5px "tenggelam" di bawah garis atas hem — nudge yang sama
  *  seperti versi lama, hanya titik acuannya pindah dari dasar scene ke atas hem. */
 const bottomFor = (hemH: string) => `calc(${hemH} - 3.5px)`;
+
+/** Titik asal gerak masuk dalam ruang LOKAL aset (sebelum cermin). Cermin per
+ *  sudut ikut memantulkan offset ini, jadi satu nilai per varian cukup: tiap
+ *  sudut meluncur masuk dari arah sudutnya sendiri. praba diputar 90°, sehingga
+ *  "ke kiri-atas" di layar berarti x negatif, y positif di ruang lokalnya. */
+const ENTER_FROM: Record<PojokVariant, { x: string; y: string }> = {
+  sulur: { x: "-22%", y: "-22%" },
+  praba: { x: "-22%", y: "22%" },
+};
 
 // Orientasi per varian, urut kiri-atas → kanan-atas → kanan-bawah → kiri-bawah.
 // - sulur: dicermin dari aset kiri-atas.
@@ -64,11 +75,17 @@ export default function PojokKelir({
   bottomInset?: string;
 }) {
   const reduced = useDecorativeReducedMotion();
+  const opened = useOpeningReady();
+  const frame = useRef<HTMLDivElement>(null);
+  const inView = useInView(frame, { once: true, margin: "-12% 0px -12% 0px" });
   const src = asset(variant === "praba" ? "PojokPraba" : "PojokSulur");
+  const hidden = { opacity: 0, x: ENTER_FROM[variant].x, y: ENTER_FROM[variant].y, scale: 0.82 };
 
   return (
     <div
+      ref={frame}
       aria-hidden="true"
+      data-motion-authored
       style={{
         position: "absolute",
         inset: 0,
@@ -91,7 +108,14 @@ export default function PojokKelir({
             transform: TRANSFORMS[variant][i],
           }}
         >
-          {/* Mirror di div luar; sway (rotate) di div dalam → transform tak bentrok. */}
+          {/* Mirror di div luar; masuk (geser dari sudut) di div tengah; sway
+              (rotate) di div dalam → tiga transform tak saling bentrok. */}
+          <motion.div
+            style={{ width: "100%", height: "100%" }}
+            initial={reduced ? false : hidden}
+            animate={reduced || (inView && opened) ? { opacity: 1, x: "0%", y: "0%", scale: 1 } : hidden}
+            transition={{ duration: 1.3, ease: [0.16, 1, 0.3, 1], delay: 0.12 + (i % 2) * 0.14 + (i >= 2 ? 0.2 : 0) }}
+          >
           <motion.div
             style={{ width: "100%", height: "100%" }}
             animate={reduced ? undefined : { rotate: [-0.6, 0.6, -0.6] }}
@@ -103,6 +127,7 @@ export default function PojokKelir({
               style={{ width: "100%", height: "100%" }}
               imgStyle={{ filter: "saturate(0.82) brightness(0.92)", opacity: 0.9 }}
             />
+          </motion.div>
           </motion.div>
         </div>
         )
