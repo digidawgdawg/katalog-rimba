@@ -40,6 +40,10 @@
     $openingColor = fn (mixed $value, string $fallback): string => is_string($value) && preg_match('/^#[a-f0-9]{6}$/i', $value) ? $value : $fallback;
     $openingArtwork = ($openingBotanical || $openingInk) ? '' : ($openingConfig['sectionPhotos']['cover'][0]['src'] ?? ($openingConfig['gallery'][0]['src'] ?? ''));
     $openingArtwork = is_string($openingArtwork) && !str_contains($openingArtwork, '\\') && ((str_starts_with($openingArtwork, '/') && !str_starts_with($openingArtwork, '//')) || in_array(parse_url($openingArtwork, PHP_URL_SCHEME), ['http', 'https'], true)) ? $openingArtwork : '';
+    // These templates name the groom first on their cover, so the opening keeps the same order.
+    $openingNames = in_array($openingTemplate, ['warm-narrative', 'insang-kencana', 'noir-vow'], true)
+        ? [$openingConfig['couple']['groom']['name'], $openingConfig['couple']['bride']['name']]
+        : [$openingConfig['couple']['bride']['name'], $openingConfig['couple']['groom']['name']];
     if ($openingTemplate === 'swan-reverie-scroll') {
         $openingArtwork = '/assets/renderers/swan-reverie-scroll/images/refresh/swan-lake-v2.webp';
     }
@@ -61,7 +65,7 @@
         }
     }
 @endphp
-<section class="rimba-opening" data-react-opening @if(in_array($openingTemplate, ['swan-reverie-scroll', 'fleur-de-givre', 'cherie-rouge-scroll', 'vellum-vow-scroll', 'celeste-amour'], true)) data-cover-motion="authored" @endif data-cover="{{ $openingTemplate }}" @if($openingAdat) data-adat-cover="{{ $openingTemplate }}" @endif data-floral="{{ $openingFloral ? 'true' : 'false' }}" @if($openingBotanical) data-door-art="ornate" @endif data-opening-style="{{ $openingInk ? 'ink' : ($openingBotanical ? 'garden' : ($openingMinimalist ? 'minimalist' : ($openingElegant ? 'elegant' : ($openingMelayu ? 'melayu' : 'photo')))) }}" @if($openingMinimalist) data-cover-design="{{ $openingForma ? 'forma' : ($openingVellum ? 'vellum' : ($openingAurea ? 'aurea' : 'cinematic')) }}" @endif @if($openingElegant) data-elegant-variant="{{ $openingElegantDesigns[$openingTemplate] }}" @endif @if($openingMinimalist || $openingElegant || $openingMelayu) data-cover-has-art="{{ $openingArtwork !== '' ? 'true' : 'false' }}" @endif data-opening-scene="{{ $openingBotanical ? 'floral-gate' : 'standard' }}" data-opening-motion="{{ ($settings['style']['animation'] ?? null) === false ? 'reduced' : 'user' }}" aria-label="{{ $openingEnglish ? 'Invitation cover' : 'Sampul undangan' }}" style="--opening-bg:{{ $openingColor($openingColors['bg'] ?? null, '#FBF8F1') }};--opening-ink:{{ $openingColor($openingColors['text'] ?? null, '#293B38') }};--opening-accent:{{ $openingColor($openingColors['accent'] ?? $openingColors['gold'] ?? null, '#546955') }};@if($openingMinimalist || $openingElegant || $openingMelayu || $openingAdat || (in_array($openingTemplate, ['laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'cherie-rouge-scroll'], true) && isset($settings['style']['fontFamily'])))--opening-heading:{{ $openingHeading }}@endif">
+<section class="rimba-opening" data-react-opening @if(in_array($openingTemplate, ['noir-vow', 'minimalis-burgundy', 'swan-reverie-scroll', 'fleur-de-givre', 'cherie-rouge-scroll', 'vellum-vow-scroll', 'celeste-amour'], true)) data-cover-motion="authored" @endif data-cover="{{ $openingTemplate }}" @if($openingAdat) data-adat-cover="{{ $openingTemplate }}" @endif data-floral="{{ $openingFloral ? 'true' : 'false' }}" @if($openingBotanical) data-door-art="ornate" @endif data-opening-style="{{ $openingInk ? 'ink' : ($openingBotanical ? 'garden' : ($openingMinimalist ? 'minimalist' : ($openingElegant ? 'elegant' : ($openingMelayu ? 'melayu' : 'photo')))) }}" @if($openingMinimalist) data-cover-design="{{ $openingForma ? 'forma' : ($openingVellum ? 'vellum' : ($openingAurea ? 'aurea' : 'cinematic')) }}" @endif @if($openingElegant) data-elegant-variant="{{ $openingElegantDesigns[$openingTemplate] }}" @endif @if($openingMinimalist || $openingElegant || $openingMelayu) data-cover-has-art="{{ $openingArtwork !== '' ? 'true' : 'false' }}" @endif data-opening-scene="{{ $openingBotanical ? 'floral-gate' : 'standard' }}" data-opening-motion="{{ ($settings['style']['animation'] ?? null) === false ? 'reduced' : 'user' }}" aria-label="{{ $openingEnglish ? 'Invitation cover' : 'Sampul undangan' }}" style="--opening-bg:{{ $openingColor($openingColors['bg'] ?? null, '#FBF8F1') }};--opening-ink:{{ $openingColor($openingColors['text'] ?? null, '#293B38') }};--opening-accent:{{ $openingColor($openingColors['accent'] ?? $openingColors['gold'] ?? null, '#546955') }};@if($openingMinimalist || $openingElegant || $openingMelayu || $openingAdat || (in_array($openingTemplate, ['laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'cherie-rouge-scroll'], true) && isset($settings['style']['fontFamily'])))--opening-heading:{{ $openingHeading }}@endif">
     @if($openingTemplate === 'sagara-pasundan')<div class="sagara-opening-stage">@endif
     @if($openingTemplate === 'nusa-pranaya')
         <img class="nusa-opening-photo" src="{{ $openingArtwork !== '' ? $openingArtwork : asset('assets/renderers/nusa-pranaya/images/forest-light.webp') }}" width="1024" height="1536" alt="" aria-hidden="true" fetchpriority="high">
@@ -138,8 +142,10 @@
         <div class="violette-bookplate" aria-hidden="true"><img class="violette-opening-hydrangea" src="/assets/renderers/violette-lettre/images/violette-hydrangea.webp" width="1000" height="700" alt="" decoding="async"><img class="violette-opening-birds" src="/assets/renderers/violette-lettre/images/violette-birds.webp" width="1000" height="667" alt="" decoding="async"></div>
     @endif
     @if($openingAurea)
-        <img class="aurea-opening-foliage" src="/assets/renderers/aurea-vow-scroll/images/ivory-foliage.webp" width="1024" height="1024" alt="" aria-hidden="true" decoding="async">
-        <img class="aurea-opening-foliage aurea-opening-foliage-bottom" src="/assets/renderers/aurea-vow-scroll/images/ivory-foliage.webp" width="1024" height="1024" alt="" aria-hidden="true" decoding="async">
+        <div class="rimba-opening-ornaments" aria-hidden="true">
+            <img class="aurea-opening-foliage" src="/assets/renderers/aurea-vow-scroll/images/ivory-foliage.webp" width="1024" height="1024" alt="" decoding="async">
+            <img class="aurea-opening-foliage aurea-opening-foliage-bottom" src="/assets/renderers/aurea-vow-scroll/images/ivory-foliage.webp" width="1024" height="1024" alt="" decoding="async">
+        </div>
         <div class="aurea-opening-stamp" aria-hidden="true">@foreach($openingStamp as $number)<span>{{ $number }}</span>@endforeach</div>
     @endif
     @if($openingAdat)
@@ -209,7 +215,7 @@
                 <img class="dayak-opening-emblem" src="/assets/renderers/dayak/images/dayak-band-v3.webp" width="1100" height="75" alt="" aria-hidden="true" decoding="async">
             @endif
             @if($openingAdat && !$openingDayak)
-                <span class="adat-opening-seal" aria-hidden="true">{{ mb_substr($openingConfig['couple']['bride']['name'], 0, 1) }}<i>&amp;</i>{{ mb_substr($openingConfig['couple']['groom']['name'], 0, 1) }}</span>
+                <span class="adat-opening-seal" aria-hidden="true">{{ mb_substr($openingNames[0], 0, 1) }}<i>&amp;</i>{{ mb_substr($openingNames[1], 0, 1) }}</span>
             @endif
             @if($openingBotanical)<div class="rimba-opening-identity">@endif
             @if($openingMinimalist)<div class="minimalist-cover-identity">@endif
@@ -220,7 +226,7 @@
             @endif
             <p>{{ ($openingConfig['coverTitle'] ?? '') ?: $openingText($openingEnglish ? 'Wedding invitation' : 'Undangan pernikahan') }}</p>
             @if($openingInk)<img class="rimba-ink-opening" src="{{ asset('assets/renderers/bleu-vow-scroll/images/ink-pavilion.webp') }}" width="960" height="960" alt="" aria-hidden="true" decoding="async" fetchpriority="high">@endif
-            <h1><span>{{ $openingConfig['couple']['bride']['name'] }}</span><em>&amp;</em><span>{{ $openingConfig['couple']['groom']['name'] }}</span></h1>
+            <h1><span>{{ $openingNames[0] }}</span><em>&amp;</em><span>{{ $openingNames[1] }}</span></h1>
             @if($openingForma)
                 <time class="rimba-opening-date" datetime="{{ $openingConfig['weddingDate'] ?? '' }}" aria-label="{{ $openingDate }}" data-ui>@if(count($openingStamp) === 3)@foreach($openingStamp as $part)<span>{{ $part }}</span>@endforeach @else{{ $openingDate }}@endif</time>
             @else

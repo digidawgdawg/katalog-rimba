@@ -42,7 +42,8 @@ export default function InvitationExperience({
   initiallyOpen?: boolean;
   submitResponse?: (data: ResponseData) => Promise<void>;
   videoUrl?: string | null;
-}) {
+}) {
+
   // Tiga section terbaru (lovestory/rundown/turut) belum ada di draft studio
   // lama: id-nya bisa aktif sementara datanya kosong. Saring DI SINI, bukan
   // dengan me-return null di renderSection — jumlah sectionIds yang menentukan
@@ -71,7 +72,7 @@ export default function InvitationExperience({
       case "video":
         return <section key="video" id="video" className="snap-section flow-section reveal-scope"><div className="section-shell"><h2 className="noir-title" data-noir-reveal="rise">Cerita dalam Gerak</h2><InvitationVideo src={videoUrl ?? ""} poster={backdrop.poster || undefined} controls playsInline preload="metadata" style={{width:"100%",maxHeight:"60svh",objectFit:"contain"}} /></div></section>;
       case "cover":
-        return <CoverSection key="cover" couple={sectionConfig.couple} weddingDate={sectionConfig.weddingDate} title={sectionConfig.coverTitle} />;
+        return <CoverSection key="cover" couple={sectionConfig.couple} weddingDate={sectionConfig.weddingDate} coverVideo={{ src: backdrop.src }} poster={backdrop.poster || undefined} title={sectionConfig.coverTitle} />;
       case "greeting":
         return <GreetingSection key="greeting" couple={sectionConfig.couple} greeting={sectionConfig.greeting} />;
       case "couple":
@@ -113,16 +114,13 @@ export default function InvitationExperience({
             Video sendiri (lihat DesktopCover.tsx) — TIDAK boleh berbagi satu
             video dengan kolom kanan, itu bikin videonya meregang lintas kedua
             kolom (bug feedback owner 2026-08-01). */}
-        <DesktopCover couple={config.couple} weddingDate={config.weddingDate} coverVideo={{ src: backdrop.src }} poster={backdrop.poster} title={config.coverTitle} />
+        <DesktopCover couple={config.couple} weddingDate={config.weddingDate} coverVideo={{ src: backdrop.src }} title={config.coverTitle} />
 
         {/* Undangan: kolom sempit fokus-HP; di desktop discroll di sisi kanan */}
         <main className="content-scroll">
           {config.music && (config.music.src || config.music.file) && <MusicPlayer music={config.music} />}
           <div className="snap-container">
-            {/* Video latar TUNGGAL untuk seluruh kolom ini — sticky, terkurung
-                lebar .content-scroll (sempit di desktop, penuh di HP). Terus
-                main tanpa restart saat berpindah section. */}
-            <VideoBackdrop video={{ src: backdrop.src }} poster={backdrop.poster} />
+            <VideoBackdrop video={{ src: backdrop.src }} poster={backdrop.poster} pauseDuringCover={sectionIds.includes("cover")} />
             {/* Pemicu entrance dekorasi saat tiap section pertama masuk viewport */}
             <RevealController />
             {sectionIds.map((id) => (

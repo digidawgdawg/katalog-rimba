@@ -1,6 +1,7 @@
 "use client";
 import { rhythmVars } from "@/lib/rhythm";
 import { useEffect, useRef } from "react";
+import VideoBackdrop from "@/components/shared/VideoBackdrop";
 import type { InvitationConfig } from "@/lib/config-types";
 
 function Countdown({ target }: { target: string }) {
@@ -14,19 +15,31 @@ function Countdown({ target }: { target: string }) {
     };
     tick(); const timer = setInterval(tick, 1000); return () => clearInterval(timer);
   }, [target]);
-  return <dl className="noir-countdown" data-noir-reveal="cover" data-noir-step="3" ref={root}>{["Hari", "Jam", "Menit", "Detik"].map(label => <div key={label}><dd>00</dd><dt>{label}</dt></div>)}</dl>;
+  return <dl className="noir-countdown" ref={root}>{["Hari", "Jam", "Menit", "Detik"].map(label => <div key={label}><dd>00</dd><dt>{label}</dt></div>)}</dl>;
 }
 
-export default function CoverSection({ couple, weddingDate, title = "Undangan Pernikahan" }: {
-  couple: InvitationConfig["couple"]; weddingDate: string; title?: string;
+/**
+ * Layar pembuka sesudah "Buka Undangan": video pasangan berjalan sebagai latar
+ * penuh (hitam-putih, berulang, tanpa suara), nama & hitung mundur duduk di
+ * bawah di atas gradasi gelap. Foto sampul berjaga di belakang video.
+ */
+export default function CoverSection({ couple, weddingDate, coverVideo, poster, title = "Undangan Pernikahan" }: {
+  couple: InvitationConfig["couple"]; weddingDate: string; coverVideo?: InvitationConfig["coverVideo"]; poster?: string; title?: string;
 }) {
   const date = new Date(weddingDate), valid = Number.isFinite(date.getTime());
-  return <section style={rhythmVars("cover")} id="cover" className="snap-section noir-cover reveal-scope">
-    <div className="section-shell noir-cover-content">
-      <p data-noir-reveal="cover">{title}</p>
-      <h1 data-noir-reveal="cover" data-noir-step="1">{couple.groom.name}<span>&amp;</span>{couple.bride.name}</h1>
-      <p data-noir-reveal="cover" data-noir-step="2">{valid ? date.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" }) : "Tanggal akan diumumkan"}</p>
-      {valid && <Countdown target={weddingDate} />}
+  return <section style={rhythmVars("cover")} id="cover" className="snap-section noir-cover" data-motion-authored>
+    <div className="noir-cover-layout">
+      <VideoBackdrop video={coverVideo} poster={poster} framed />
+      <header className="noir-cover-title">
+        <h1><span>{couple.groom.name}</span>{" "}<em>&amp;</em>{" "}<span>{couple.bride.name}</span></h1>
+        <div className="noir-cover-meta">
+          <p>{title}</p>
+          {valid
+            ? <time dateTime={date.toISOString()}>{date.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}</time>
+            : <p>Tanggal akan diumumkan</p>}
+        </div>
+      </header>
+      {valid && <div className="noir-cover-enter noir-cover-enter-late"><Countdown target={weddingDate} /></div>}
     </div>
   </section>;
 }

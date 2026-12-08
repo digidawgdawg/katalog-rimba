@@ -1035,8 +1035,8 @@ textarea.input-field { resize: none; line-height: 1.7; }
   --gutter: var(--noir-gutter);
   --section-pad-bottom: var(--noir-space);
   --noir-ease: cubic-bezier(.22, .61, .36, 1);
-  --noir-reveal-duration: 3000ms;
-  --noir-photo-duration: 3600ms;
+  --noir-reveal-duration: 1100ms;
+  --noir-photo-duration: 1300ms;
   --noir-title-font: var(--font-display), 'Playfair Display SC', Georgia, serif;
   --noir-body-font: var(--font-body), 'Mazzard', sans-serif;
   --noir-reading-surface: color-mix(in srgb, var(--bg) 97%, transparent);
@@ -1055,19 +1055,65 @@ textarea.input-field { resize: none; line-height: 1.7; }
 .noir-edition :is(.type-eyebrow,.icon-badge,.rule-fade,.rule-diamond) { display: none; }
 .noir-edition :is(.type-body,.type-body-sm,.type-caption,.type-lead,.type-meta,.type-list) { font-size: 16px; font-style: normal; line-height: 1.8; letter-spacing: 0; }
 .noir-edition :is(.type-label,.type-label-accent) { font-family: var(--noir-body-font); font-size: 14px; letter-spacing: 0; text-transform: none; }
-.noir-backdrop-anchor { position: sticky; top: 0; height: 0; z-index: 0; pointer-events: none; }
-.noir-backdrop { position: absolute; inset: 0 0 auto; height: 100svh; overflow: hidden; background: var(--bg); }
+.noir-backdrop-anchor { position: sticky; top: 0; height: 0; z-index: 1; pointer-events: none; }
+.noir-backdrop-still { z-index: 0; }
+.noir-backdrop { position: absolute; inset: 0 0 auto; height: 100svh; overflow: hidden; }
 .noir-backdrop :is(video,img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
-.noir-backdrop video[hidden] { display: none; }
+.noir-backdrop video { background: var(--noir-film-shade); }
+.noir-backdrop video[hidden], .noir-backdrop video[hidden] ~ .noir-backdrop-shade { display: none; }
 .noir-backdrop-shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 15%, color-mix(in srgb, var(--noir-film-shade) 18%, transparent) 40%, color-mix(in srgb, var(--noir-film-shade) 84%, transparent)); }
-.noir-edition .noir-cover { min-height: 100svh; background: transparent; justify-content: flex-end; color: var(--noir-film-ink); }
-.noir-edition .noir-cover-content { position: relative; z-index: 2; width: 100%; max-width: none; align-items: stretch; gap: 0; padding: 120px var(--noir-gutter) max(40px, env(safe-area-inset-bottom)); text-align: left; }
-.noir-cover h1 { font-family: var(--noir-title-font); font-size: clamp(42px, 13vw, 68px); font-weight: 400; line-height: 1.04; color: inherit; margin: 20px 0; }
-.noir-cover h1 span { display: block; font-size: .5em; margin: 8px 0; }
-.noir-cover-content > p:first-child { font-size: 15px; }
-.noir-countdown { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 30px; }
-.noir-countdown dd { font-family: var(--noir-title-font); font-size: 26px; line-height: 1.2; font-variant-numeric: tabular-nums; }
-.noir-countdown dt { font-size: 13px; margin-top: 6px; }
+.noir-edition .noir-cover { z-index: 2; min-height: 100svh; background: var(--noir-film-shade); color: var(--noir-film-ink); }
+.noir-edition .noir-desktop { background: var(--noir-film-shade); }
+.noir-cover-layout {
+  --noir-cover-rule: color-mix(in srgb, var(--noir-film-ink) 23%, var(--noir-film-shade));
+  --noir-cover-muted: color-mix(in srgb, var(--noir-film-ink) 73%, var(--noir-film-shade));
+  display: grid;
+  align-content: end;
+  gap: clamp(22px, 3.6svh, 34px);
+  width: min(100%, 640px);
+  min-height: 100svh;
+  /* Ruang bawah memberi jarak dari tombol musik (52px, 24px dari tepi). */
+  padding: clamp(36px, 8svh, 72px) var(--noir-gutter) max(96px, calc(env(safe-area-inset-bottom) + 88px));
+}
+/* Video pembuka sebagai latar penuh layar yang terus berjalan. Lapisannya
+   absolute di dalam section cover, jadi ikut tergulir pergi bersama cover;
+   backdrop konten (sticky) baru diputar setelah cover keluar layar. */
+.noir-edition .noir-cover { position: relative; isolation: isolate; overflow: hidden; }
+.noir-cover-film { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.noir-cover-film .noir-backdrop { inset: 0; height: auto; transform-origin: 50% 40%; }
+.noir-cover-film :is(video, img) { object-fit: cover; object-position: center 30%; filter: grayscale(1) contrast(1.06); }
+/* Video horizontal dipotong ke layar tegak: fokus sedikit kiri dari tengah
+   menjaga subjek (tangan/wajah) tetap di bingkai pada sebagian besar rekaman. */
+.noir-cover-film video { background: transparent; object-position: 34% 45%; }
+.noir-cover-film video:not([hidden]) { animation: noir-film-in 1600ms ease 120ms both; }
+.noir-cover-shade { position: absolute; inset: 0; background:
+  linear-gradient(180deg, color-mix(in srgb, var(--noir-film-shade) 50%, transparent) 0%, transparent 20%),
+  linear-gradient(180deg, transparent 34%, color-mix(in srgb, var(--noir-film-shade) 55%, transparent) 56%, color-mix(in srgb, var(--noir-film-shade) 92%, transparent) 78%, var(--noir-film-shade) 100%); }
+.noir-cover .noir-cover-title h1 { text-shadow: 0 2px 22px color-mix(in srgb, var(--noir-film-shade) 75%, transparent); }
+.noir-cover .noir-countdown { border-top-color: color-mix(in srgb, var(--noir-film-ink) 30%, transparent); }
+
+/* Gerak masuk: kamera mundur pelan, lalu nama dan hitung mundur naik. Ditahan
+   selama sampul depan masih menutup, agar tamu benar-benar melihatnya. */
+.noir-cover-film .noir-backdrop { animation: noir-cover-push 3200ms cubic-bezier(.22,.61,.36,1) both; }
+:is(.noir-cover-title, .noir-cover-enter) { animation: noir-cover-rise 1000ms cubic-bezier(.16,1,.3,1) 380ms both; }
+.noir-cover-enter-late { animation-delay: 620ms; }
+html[data-rimba-opening="closed"] :is(.noir-cover-film .noir-backdrop, .noir-cover-title, .noir-cover-enter) { animation-play-state: paused; }
+html[data-noir-motion="reduced"] :is(.noir-cover-film .noir-backdrop, .noir-cover-film video, .noir-cover-title, .noir-cover-enter) { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-noir-motion="full"]) :is(.noir-cover-film .noir-backdrop, .noir-cover-film video, .noir-cover-title, .noir-cover-enter) { animation: none; }
+}
+@keyframes noir-film-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes noir-cover-push { from { transform: scale(1.08); } to { transform: none; } }
+@keyframes noir-cover-rise { from { opacity: 0; transform: translateY(22px); filter: blur(5px); } to { opacity: 1; transform: none; filter: none; } }
+.noir-cover-title { min-width: 0; }
+.noir-cover h1 { font-family: var(--noir-title-font); font-size: clamp(34px, 10.6vw, 72px); font-weight: 400; line-height: 1.05; color: inherit; margin: 0 0 15px; text-wrap: balance; }
+.noir-cover h1 em { font-size: .62em; font-weight: 400; }
+.noir-cover-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.noir-edition .noir-cover-meta :is(p, time) { font-size: 14px; line-height: 1.5; }
+.noir-cover-meta p { color: var(--noir-cover-muted); }
+.noir-countdown { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0; border-top: 1px solid var(--noir-cover-rule); padding-top: 18px; }
+.noir-countdown dd { font-family: var(--noir-title-font); font-size: clamp(24px, 6vw, 34px); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.noir-countdown dt { color: var(--noir-cover-muted); font-size: 12px; line-height: 1.5; margin-top: 4px; }
 .noir-desktop-copy { position: relative; z-index: 2; min-height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; padding: 56px; color: var(--noir-film-ink); }
 .noir-desktop-copy h2 { font-family: var(--noir-title-font); font-size: clamp(56px, 6vw, 96px); font-weight: 400; line-height: 1.04; margin: 24px 0; }
 .noir-desktop-copy h2 span { display: block; font-size: .5em; margin-block: 8px; }
@@ -1079,8 +1125,7 @@ textarea.input-field { resize: none; line-height: 1.7; }
 .noir-edition .noir-people { background: var(--bg); }
 .noir-people .section-shell { gap: 48px; }
 .noir-person { width: 100%; display: grid; gap: 22px; text-align: left; }
-.noir-person-photo { position: relative; width: 86%; aspect-ratio: 4/5; background: var(--surface); overflow: hidden; display: grid; place-items: center; }
-.noir-person-photo > span { font-family: var(--noir-title-font); font-size: 72px; }
+.noir-person-photo { position: relative; width: 86%; aspect-ratio: 4/5; background: var(--surface); overflow: hidden; }
 .noir-person-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
 .noir-person:nth-of-type(even) .noir-person-photo { margin-left: auto; }
 .noir-person:nth-of-type(even) .noir-person-copy { text-align: right; }
@@ -1166,7 +1211,6 @@ html[data-noir-motion="reduced"] .noir-edition [data-noir-shown] { opacity: 1; t
 .noir-edition [data-noir-shown="true"][data-noir-step="1"] { transition-delay: 80ms; }
 .noir-edition [data-noir-shown="true"][data-noir-step="2"] { transition-delay: 160ms; }
 .noir-edition [data-noir-shown="true"][data-noir-step="3"] { transition-delay: 240ms; }
-.noir-edition [data-noir-reveal="cover"][data-noir-pending] { transform: translate3d(0,28px,0); }
 .noir-edition [data-noir-reveal="greeting"][data-noir-pending] { transform: translate3d(0,18px,0); }
 .noir-edition [data-noir-reveal="portrait"][data-noir-shown="true"] { transition-duration: var(--noir-photo-duration); }
 .noir-edition [data-noir-reveal="portrait"][data-noir-pending] { transform: translate3d(0,32px,0) scale(.97); }
