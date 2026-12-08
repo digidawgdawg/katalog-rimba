@@ -1,8 +1,9 @@
-import { asset } from "@/lib/assets";
-import { hideBrokenImage } from "@/lib/image-fallback";
+import { GoldFiligree } from "./RoyalOrnaments";
 
-// Ornamen sudut emas. SudutEmas.webp digambar untuk sudut kiri-atas; sudut
-// lain di-mirror via scaleX/scaleY. Fallback aman bila aset belum ada.
+// Ornamen sudut emas. Filigri digambar untuk sudut kiri-atas; sudut lain
+// dicermin via transform. Gerak masuknya memakai properti `translate`
+// (independen dari transform cermin), jadi tiap sudut meluncur dari arahnya
+// sendiri; dijalankan oleh [data-tw-decor] milik SectionCastleDecor.
 const TRANSFORMS: Record<string, string> = {
   tl: "none",
   tr: "scaleX(-1)",
@@ -18,19 +19,18 @@ const POS: Record<string, React.CSSProperties> = {
 
 export default function GoldCorner({
   corner = "tl",
-  size = "clamp(90px, 26vw, 170px)",
+  size = "clamp(84px, 24vw, 150px)",
 }: {
   corner?: "tl" | "tr" | "bl" | "br";
   size?: string;
 }) {
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={asset("SudutEmas.webp")}
-      alt=""
-      aria-hidden
-      onError={hideBrokenImage}
-      style={{ position: "absolute", width: size, transform: TRANSFORMS[corner], pointerEvents: "none", zIndex: 1, ...POS[corner] }}
-    />
+    <div
+      aria-hidden="true"
+      className={`tw-enter tw-enter-corner tw-corner-${corner}`}
+      style={{ position: "absolute", width: size, pointerEvents: "none", zIndex: 1, color: "var(--gold-light)", opacity: 0.85, ...POS[corner] }}
+    >
+      <div style={{ transform: TRANSFORMS[corner] }}><GoldFiligree /></div>
+    </div>
   );
 }

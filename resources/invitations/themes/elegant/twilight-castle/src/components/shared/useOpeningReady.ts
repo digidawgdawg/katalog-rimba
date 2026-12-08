@@ -1,0 +1,21 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+/**
+ * True sesudah tamu menekan "Buka Undangan" (atau bila undangan tak punya
+ * sampul). Ornamen kastil menahan gerak masuknya sampai saat itu, supaya
+ * tamu benar-benar melihat lentera turun dan panji terbentang.
+ */
+export function useOpeningReady(): boolean {
+  const read = () => typeof document === "undefined" || document.documentElement.dataset.rimbaOpening !== "closed";
+  const [ready, setReady] = useState(read);
+  useEffect(() => {
+    const update = () => setReady(read());
+    const observer = typeof MutationObserver === "undefined" ? null : new MutationObserver(update);
+    observer?.observe(document.documentElement, { attributes: true, attributeFilter: ["data-rimba-opening"] });
+    update();
+    return () => observer?.disconnect();
+  }, []);
+  return ready;
+}

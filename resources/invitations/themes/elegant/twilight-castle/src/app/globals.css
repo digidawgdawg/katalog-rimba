@@ -590,6 +590,8 @@ html,body { height:100%; overflow:hidden; }
 .twilight-royal-content{position:relative;z-index:10;width:100%;max-width:440px;min-width:0;margin:0 auto;padding-inline:clamp(20px,6vw,32px);overflow-wrap:anywhere}
 .twilight-royal-heading{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-bottom:48px}
 .twilight-royal-crest{display:block;width:100px;max-width:35%;height:auto;color:var(--gold-light,var(--accent));flex:none}
+.twilight-gate-crest{width:clamp(54px,15vw,88px);margin-bottom:14px;animation:floatSlow 5s ease-in-out infinite}
+.twilight-gate-crest .twilight-royal-crest{width:100%;max-width:none}
 .twilight-royal-pair{display:flex;flex-direction:column;align-items:center;gap:22px}
 .twilight-royal-person{display:flex;flex-direction:column;align-items:center;gap:24px;width:calc(100% - 16px);max-width:360px;min-width:0;text-align:center}
 .twilight-royal-person[data-side=groom]{align-self:flex-start}.twilight-royal-person[data-side=bride]{align-self:flex-end}
@@ -713,3 +715,137 @@ html:root{--font-script:"Cormorant Garamond",Georgia,serif}
 @media(max-width:359px){.twilight-royal-content{padding-inline:23px}.twilight-dress-invitation{padding-inline:19px}.twilight-fabric-palette{gap:22px 9px}.twilight-itinerary-session li{grid-template-columns:58px minmax(0,1fr);gap:22px}.twilight-itinerary-session li::before{left:68px}.twilight-itinerary-session li::after{left:65px}.twilight-itinerary-time{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.twilight-master [data-twilight-reveal],.twilight-master [data-twilight-reveal][data-twilight-pending]{opacity:1;transform:none;transition:none}}
 .twilight-story-photo[data-photo-state=loading]{height:1px;min-height:1px;aspect-ratio:auto;padding:0;border:0;margin:0;overflow:hidden;opacity:0!important}
+
+/* ─── Koreografi "Fajar di Istana" ───────────────────────────────────────────
+   Dulu: setelah "Buka Undangan" gerbang langsung diam, ornamen tak pernah
+   tampil (aset CDN 404, kini SVG milik tema), dan setiap daun teks memudar
+   seragam 1,6–2 detik. Rujukan undangan katsudoto.id: lapisan masuk berurutan,
+   arah beragam, ornamen mendarat dulu lalu hidup. Bahasa dongengnya di sini:
+   istana menyala dari remang, mahkota turun, nama tajam dari kabut cahaya,
+   jendela lengkung potret menyala dari bawah, lentera turun lalu berayun.
+   Batas: durasi + delay per daun ≈ 1300ms (revealCap elegan MasterMotionFrame). */
+.twilight-master { --tw-ease:cubic-bezier(.16,1,.3,1); }
+
+/* Gerbang pembuka — ditahan selama sampul Laravel masih menutup layar. */
+.tw-gate-veil { position:absolute; left:50%; top:50%; z-index:-1; width:min(135%,640px); aspect-ratio:1; translate:-50% -50%; border-radius:50%; pointer-events:none; background:radial-gradient(closest-side,rgba(20,16,36,.8),rgba(20,16,36,.55) 50%,rgba(20,16,36,.2) 78%,transparent); animation:tw-fade 1200ms ease 150ms both; }
+.tw-gate-world-img { animation:tw-dawn 2600ms var(--tw-ease,ease) both; }
+.tw-gate-front-img { animation:tw-gate-settle 2000ms var(--tw-ease,ease) both; }
+.tw-gate-crest-in { animation:tw-crown 1100ms var(--tw-ease,ease) 450ms both; }
+.tw-gate-kicker { animation:tw-track 1000ms var(--tw-ease,ease) 650ms both; }
+/* Kilau: gradien 300% selalu menutup teks selama posisinya 0–100%; hanya pita
+   terang di tengahnya yang melintas. Bayangan lewat filter induk, karena
+   text-shadow akan tembus di teks transparan. */
+.tw-gate-names { filter:drop-shadow(0 2px 10px rgba(20,16,36,.85)) drop-shadow(0 0 2px rgba(20,16,36,.6)); }
+.tw-gate-name, .tw-gate-amp { display:inline-block; padding-inline:.04em; background:linear-gradient(100deg,var(--gold-light) 0 44%,#FFF6DA 50%,var(--gold-light) 56% 100%) 100% 0/300% 100% no-repeat; -webkit-background-clip:text; background-clip:text; color:transparent; }
+.tw-gate-name { animation:tw-name-left 1200ms var(--tw-ease,ease) 820ms both, tw-shimmer 7s ease-in-out 2.4s infinite; }
+.tw-gate-name-second { animation-name:tw-name-right, tw-shimmer; animation-delay:960ms, 2.6s; }
+.tw-gate-amp { font-family:var(--font-script),Georgia,serif; font-style:italic; animation:tw-amp 1000ms var(--tw-ease,ease) 1080ms both, tw-shimmer 7s ease-in-out 2.5s infinite; }
+.tw-gate-kicker, .tw-gate-date, .tw-gate-hint { text-shadow:0 1px 10px rgba(20,16,36,.95), 0 0 2px rgba(20,16,36,.7); }
+.tw-gate-crest-in { filter:drop-shadow(0 2px 8px rgba(20,16,36,.9)); }
+.tw-gate-date { animation:tw-rise 900ms var(--tw-ease,ease) 1280ms both; }
+.tw-gate-hint { animation:tw-hint-in 900ms var(--tw-ease,ease) 1520ms both; }
+html[data-rimba-opening="closed"] :is(.tw-gate-veil,.tw-gate-world-img,.tw-gate-front-img,.tw-gate-seq,.tw-gate-hint) { animation-play-state:paused; }
+
+/* Ornamen kastil (SectionCastleDecor / GoldCorner). */
+[data-tw-decor] .tw-enter { animation-duration:1300ms; animation-timing-function:var(--tw-ease,ease); animation-fill-mode:both; }
+[data-tw-decor="pending"] .tw-enter { opacity:0; }
+[data-tw-decor="shown"] .tw-enter-drop { animation-name:tw-drop; animation-duration:1500ms; }
+[data-tw-decor="shown"] .tw-enter-unfurl { animation-name:tw-unfurl; }
+[data-tw-decor="shown"] .tw-enter-ignite { animation-name:tw-ignite; animation-duration:1000ms; }
+[data-tw-decor="shown"] .tw-corner-bl { animation-name:tw-corner-bl; animation-delay:240ms; }
+[data-tw-decor="shown"] .tw-corner-br { animation-name:tw-corner-br; animation-delay:360ms; }
+[data-tw-decor="shown"] .tw-corner-tl { animation-name:tw-corner-tl; }
+[data-tw-decor="shown"] .tw-corner-tr { animation-name:tw-corner-tr; animation-delay:120ms; }
+.tw-ornament { display:block; width:100%; height:auto; overflow:visible; }
+.tw-lantern-halo, .tw-torch-halo { transform-box:fill-box; transform-origin:center; animation:tw-glow 2.8s ease-in-out infinite alternate; }
+.tw-lantern-flame, .tw-torch-flame { transform-box:fill-box; transform-origin:50% 100%; animation:flicker 1.6s ease-in-out infinite; }
+.tw-shooting-star { display:block; width:100%; height:2px; border-radius:2px; transform-origin:left center; rotate:-31deg; background:linear-gradient(90deg,#FFF6DA,rgba(232,200,116,.65) 18%,transparent); box-shadow:0 0 10px 1px rgba(255,227,163,.7); }
+
+/* Daun naratif — status dari RoyalRevealController (data-twilight-state). */
+.twilight-master [data-twilight-reveal] { transition:none; }
+.twilight-master [data-twilight-reveal][data-twilight-pending] { opacity:0; transform:none; }
+.twilight-master [data-twilight-step="1"] { --tw-step:90ms; }
+.twilight-master [data-twilight-step="2"] { --tw-step:180ms; }
+.twilight-master [data-twilight-state="shown"] { --tw-at:calc(var(--tw-cascade,0ms) + var(--tw-step,0ms)); animation:tw-rise 850ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master [data-twilight-reveal][data-twilight-instant="true"], .twilight-master [data-twilight-reveal]:focus-within { animation:none; }
+.twilight-master [data-twilight-reveal][data-twilight-instant="true"] *, .twilight-master [data-twilight-reveal]:focus-within * { animation:none; }
+
+/* Judul: mahkota turun berayun → judul tajam dari kabut cahaya emas. */
+.twilight-master :is(.twilight-royal-heading,.twilight-album-heading,.twilight-closing-crest)[data-twilight-state="shown"] { animation:tw-fade 400ms ease var(--tw-at) both; }
+.twilight-master :is(.twilight-royal-heading,.twilight-album-heading,.twilight-closing-crest)[data-twilight-state="shown"] .twilight-royal-crest { animation:tw-crown 950ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master :is(.twilight-royal-heading,.twilight-album-heading)[data-twilight-state="shown"] h2 { animation:tw-title 1000ms var(--tw-ease) calc(var(--tw-at) + 160ms) both; }
+.twilight-master :is(h2,h3)[data-twilight-reveal="heading"][data-twilight-state="shown"] { animation-name:tw-title; animation-duration:1000ms; }
+.twilight-master .twilight-closing-names[data-twilight-state="shown"] { animation:tw-fade 300ms ease var(--tw-at) both; }
+.twilight-master .twilight-closing-names[data-twilight-state="shown"] > span:first-child { animation:tw-name-left 1050ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master .twilight-closing-names[data-twilight-state="shown"] > em { animation:tw-amp 900ms var(--tw-ease) calc(var(--tw-at) + 220ms) both; }
+.twilight-master .twilight-closing-names[data-twilight-state="shown"] > span:last-child { animation:tw-name-right 1050ms var(--tw-ease) calc(var(--tw-at) + 120ms) both; }
+
+/* Potret: jendela lengkung menyala dari bawah, pria dari kiri, wanita dari
+   kanan; foto mengendap seperti mata yang menyesuaikan cahaya senja. */
+.twilight-master .twilight-royal-portrait[data-twilight-state="shown"] { animation:tw-portrait-left 1100ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master [data-side="bride"] > .twilight-royal-portrait[data-twilight-state="shown"] { animation-name:tw-portrait-right; }
+.twilight-master .twilight-royal-portrait[data-twilight-state="shown"] img { animation:tw-settle 1250ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master .twilight-royal-portrait[data-twilight-state="shown"] .twilight-royal-frame-pin { animation:tw-pin 650ms var(--tw-ease) calc(var(--tw-at) + 520ms) both; }
+.twilight-master :is(.twilight-royal-identity,.twilight-story-copy)[data-twilight-state="shown"] > * { animation:tw-rise 800ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master :is(.twilight-royal-identity,.twilight-story-copy)[data-twilight-state="shown"] > :nth-child(2) { animation-delay:calc(var(--tw-at) + 110ms); }
+.twilight-master :is(.twilight-royal-identity,.twilight-story-copy)[data-twilight-state="shown"] > :nth-child(n+3) { animation-delay:calc(var(--tw-at) + 220ms); }
+.twilight-master .twilight-royal-identity[data-twilight-state="shown"] > h3, .twilight-master .twilight-story-copy[data-twilight-state="shown"] > h3 { animation-name:tw-title; }
+.twilight-master .twilight-story-copy[data-twilight-state="shown"] { animation:tw-from-left 950ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master [data-side="right"] .twilight-story-copy[data-twilight-state="shown"] { animation-name:tw-from-right; }
+
+/* Kisah: foto bab terbuka seperti tirai jendela dari atas, masuk dari sisinya. */
+.twilight-master .twilight-story-photo[data-twilight-state="shown"] { animation:tw-chapter-left 1150ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master [data-side="right"] .twilight-story-photo[data-twilight-state="shown"] { animation-name:tw-chapter-right; }
+.twilight-master .twilight-story-photo[data-twilight-state="shown"] > img { animation:tw-settle 1250ms var(--tw-ease) var(--tw-at) both; }
+
+/* Galeri: baris meluncur bergantian, tiap foto terangkat dari kabut berurutan. */
+.twilight-master [data-twilight-reveal="gallery-row"][data-twilight-state="shown"] { animation:tw-fade 400ms ease var(--tw-at) both; }
+.twilight-master [data-twilight-reveal="gallery-row"][data-twilight-state="shown"] > * { animation:tw-photo-right 1000ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master [data-elegant-row="2"][data-twilight-state="shown"] > * { animation-name:tw-photo-left; }
+.twilight-master [data-twilight-reveal="gallery-row"][data-twilight-state="shown"] > :nth-child(2) { animation-delay:calc(var(--tw-at) + 100ms); }
+.twilight-master [data-twilight-reveal="gallery-row"][data-twilight-state="shown"] > :nth-child(3) { animation-delay:calc(var(--tw-at) + 200ms); }
+.twilight-master [data-twilight-reveal="gallery-row"][data-twilight-state="shown"] > :nth-child(n+4) { animation-delay:calc(var(--tw-at) + 300ms); }
+
+/* Film, swatch busana, jadwal. */
+.twilight-master [data-twilight-reveal="film"][data-twilight-state="shown"] { animation:tw-film 1150ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master [data-twilight-reveal="swatch"][data-twilight-state="shown"] { animation:tw-swatch 850ms var(--tw-ease) var(--tw-at) both; }
+.twilight-master .twilight-itinerary-time[data-twilight-state="shown"] { animation-name:tw-from-left; }
+.twilight-master .twilight-itinerary-session > h3[data-twilight-state="shown"] { animation-name:tw-title; animation-duration:950ms; }
+
+@keyframes tw-fade { from { opacity:0; } to { opacity:1; } }
+@keyframes tw-rise { from { opacity:0; transform:translateY(16px); filter:blur(3px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-title { from { opacity:0; transform:translateY(12px); filter:blur(8px); text-shadow:0 0 28px var(--gold-light); } 60% { opacity:1; } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-crown { from { opacity:0; transform:translateY(-18px) scale(.6) rotate(-10deg); } 70% { opacity:1; } to { opacity:1; transform:none; } }
+@keyframes tw-track { from { opacity:0; letter-spacing:.7em; } to { opacity:1; } }
+@keyframes tw-name-left { from { opacity:0; transform:translateX(-26px) scale(.96); filter:blur(10px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-name-right { from { opacity:0; transform:translateX(26px) scale(.96); filter:blur(10px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-amp { from { opacity:0; transform:scale(.3) rotate(-30deg); filter:blur(4px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-shimmer { 0%, 62%, 100% { background-position:100% 0; } 80% { background-position:0% 0; } }
+@keyframes tw-dawn { from { scale:1.14; filter:brightness(.35) saturate(.6) blur(3px); } to { scale:1; filter:none; } }
+@keyframes tw-gate-settle { from { scale:1.1; filter:brightness(.45); } to { scale:1; filter:none; } }
+@keyframes tw-hint-in { from { translate:0 12px; filter:blur(4px); } to { translate:0 0; filter:none; } }
+@keyframes tw-drop { from { opacity:0; translate:0 -120%; } 62% { opacity:1; translate:0 5%; } 82% { translate:0 -1.5%; } to { opacity:1; translate:0 0; } }
+@keyframes tw-unfurl { from { opacity:0; scale:1 0; } 70% { opacity:1; scale:1 1.04; } to { opacity:1; scale:1 1; } }
+@keyframes tw-ignite { from { opacity:0; scale:.5; filter:brightness(2.2); } 60% { opacity:1; } to { opacity:1; scale:1; filter:none; } }
+@keyframes tw-corner-bl { from { opacity:0; translate:-28px 28px; scale:.8; } to { translate:0 0; scale:1; } }
+@keyframes tw-corner-br { from { opacity:0; translate:28px 28px; scale:.8; } to { translate:0 0; scale:1; } }
+@keyframes tw-corner-tl { from { opacity:0; translate:-28px -28px; scale:.8; } to { translate:0 0; scale:1; } }
+@keyframes tw-corner-tr { from { opacity:0; translate:28px -28px; scale:.8; } to { translate:0 0; scale:1; } }
+@keyframes tw-glow { from { opacity:.65; transform:scale(.92); } to { opacity:1; transform:scale(1.06); } }
+@keyframes tw-portrait-left { from { opacity:0; transform:translate(-30px,20px) rotate(-2deg); clip-path:inset(100% -14px -14px -14px); } 30% { opacity:1; } to { opacity:1; transform:none; clip-path:inset(-14px); } }
+@keyframes tw-portrait-right { from { opacity:0; transform:translate(30px,20px) rotate(2deg); clip-path:inset(100% -14px -14px -14px); } 30% { opacity:1; } to { opacity:1; transform:none; clip-path:inset(-14px); } }
+@keyframes tw-settle { from { transform:scale(1.16); filter:brightness(.55) saturate(.7); } to { transform:none; filter:none; } }
+@keyframes tw-pin { from { opacity:0; scale:0; } to { opacity:1; scale:1; } }
+@keyframes tw-chapter-left { from { opacity:0; transform:translateX(-28px); clip-path:inset(0 0 100% 0); } 30% { opacity:1; } to { opacity:1; transform:none; clip-path:inset(-4px); } }
+@keyframes tw-chapter-right { from { opacity:0; transform:translateX(28px); clip-path:inset(0 0 100% 0); } 30% { opacity:1; } to { opacity:1; transform:none; clip-path:inset(-4px); } }
+@keyframes tw-from-left { from { opacity:0; transform:translateX(-24px); filter:blur(2px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-from-right { from { opacity:0; transform:translateX(24px); filter:blur(2px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-photo-left { from { opacity:0; transform:translate(-22px,18px) scale(.92); filter:blur(8px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-photo-right { from { opacity:0; transform:translate(22px,18px) scale(.92); filter:blur(8px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-film { from { opacity:0; transform:translateY(22px) scale(.94); filter:blur(6px); } to { opacity:1; transform:none; filter:none; } }
+@keyframes tw-swatch { from { opacity:0; transform:translateY(16px) scale(.6) rotate(-8deg); } to { opacity:1; transform:none; } }
+
+@media (prefers-reduced-motion:reduce) {
+  .twilight-master:not([data-animation="full"]) [data-tw-decor] .tw-enter { opacity:1; }
+}
+.master-shell[data-animation="off"] [data-tw-decor] .tw-enter { opacity:1; }

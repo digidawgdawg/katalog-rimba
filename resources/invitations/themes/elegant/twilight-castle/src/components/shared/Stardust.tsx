@@ -39,6 +39,7 @@ export default function Stardust({
   return (
     <div
       aria-hidden
+      data-motion-authored
       className={className}
       style={{ position: "absolute", inset: 0, pointerEvents: "none", overflow: "hidden", zIndex }}
     >

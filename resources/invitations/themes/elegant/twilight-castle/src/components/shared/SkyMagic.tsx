@@ -2,13 +2,13 @@
 
 // Elemen langit magis untuk section berlangit (RoyalGate world & Closing):
 // lentera terbang melayang NAIK dan bintang jatuh melesat diagonal — loop.
-// Framer Motion (mulus) + fallback aman + reduced-motion (statis/sembunyi).
+// Framer Motion (mulus) + reduced-motion (statis/sembunyi). Lentera & bintang
+// digambar sendiri (SVG/CSS) — aset webp lamanya tidak ada di CDN.
 
 import { useThemeReducedMotion } from "./MotionProvider";
 import { useMemo } from "react";
 import { motion } from "framer-motion";
-import { asset } from "@/lib/assets";
-import { hideBrokenImage } from "@/lib/image-fallback";
+import { SkyLantern } from "./RoyalOrnaments";
 
 // PRNG deterministik (pure) — bukan Math.random (impure & mismatch SSR).
 function seeded(n: number) {
@@ -55,7 +55,7 @@ export default function SkyMagic({
   );
 
   return (
-    <div aria-hidden="true" style={{ position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex }}>
+    <div aria-hidden="true" data-motion-authored style={{ position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex }}>
       {/* Lentera terbang — melayang naik */}
       {lanternList.map((l) => (
         <motion.div
@@ -73,13 +73,7 @@ export default function SkyMagic({
               : { duration: l.dur, delay: l.delay, repeat: Infinity, ease: "linear", times: [0, 0.12, 0.85, 1] }
           }
         >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={asset("LenteraTerbang.webp")}
-            alt=""
-            onError={hideBrokenImage}
-            style={{ display: "block", width: "100%", height: "auto", filter: "drop-shadow(0 0 10px rgba(232,200,116,0.5))" }}
-          />
+          <div style={{ filter: "drop-shadow(0 0 10px rgba(255,201,119,0.65))" }}><SkyLantern /></div>
         </motion.div>
       ))}
 
@@ -93,13 +87,8 @@ export default function SkyMagic({
             animate={{ x: [-10, -160], y: [-6, 96], opacity: [0, 1, 0] }}
             transition={{ duration: s.dur, delay: s.delay, repeat: Infinity, repeatDelay: s.repeatDelay, ease: "easeIn" }}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={asset("BintangJatuh.webp")}
-              alt=""
-              onError={hideBrokenImage}
-              style={{ display: "block", width: "100%", height: "auto" }}
-            />
+            {/* Ekor cahaya miring searah lintasan (kanan-atas → kiri-bawah). */}
+            <span className="tw-shooting-star" />
           </motion.div>
         ))}
     </div>

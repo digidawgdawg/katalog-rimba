@@ -35,11 +35,24 @@ export default function RoyalRevealController({ mode = "catalog", animation }: {
       node.getAnimations?.().forEach(effect => { if (effect.id?.startsWith("rimba-master-")) return; paused.delete(effect); effect.cancel(); });
     };
     let io: IntersectionObserver | null = null;
+    // Daun yang terbuka dalam satu gelombang diberi urutan --tw-cascade (0, 90,
+    // 180ms …) sesuai urutan dokumen, jadi judul → foto → teks mengalir, bukan
+    // muncul serentak. Dibatasi 4 langkah agar tetap di bawah revealCap elegan.
+    let wave: HTMLElement[] = [];
+    const flushWave = () => {
+      const nodes = wave; wave = [];
+      nodes.sort((a, b) => (a.compareDocumentPosition?.(b) ?? 0) & 4 ? -1 : 1);
+      nodes.forEach((node, index) => node.style?.setProperty?.("--tw-cascade", `${Math.min(index, 4) * 90}ms`));
+    };
     const show = (node: HTMLElement, instant = false) => {
       seen.add(node);
       if (instant) { node.dataset.twilightInstant = "true"; cancel(node); }
+      else { if (!wave.length) { void Promise.resolve().then(flushWave); } wave.push(node); }
       node.removeAttribute("data-twilight-pending");
       node.dataset.twilightShown = "true";
+      // Status bernama *-state memberi tahu MasterMotionFrame bahwa daun ini
+      // digerakkan tema sendiri, sehingga tak ditimpa entrance generik.
+      node.dataset.twilightState = instant ? "instant" : "shown";
       reached.delete(node);
       io?.unobserve(node);
     };
@@ -76,6 +89,7 @@ export default function RoyalRevealController({ mode = "catalog", animation }: {
         if (reduced() || !io) { show(node, true); return; }
         if (seen.has(node)) { show(node, true); return; }
         node.setAttribute("data-twilight-pending", "");
+        node.dataset.twilightState = "pending";
         io.observe(node);
       });
     };
@@ -119,6 +133,7 @@ export default function RoyalRevealController({ mode = "catalog", animation }: {
         node.removeAttribute("data-twilight-pending");
         delete node.dataset.twilightShown;
         delete node.dataset.twilightInstant;
+        delete node.dataset.twilightState;
       });
       registered.clear(); reached.clear(); paused.clear();
       generated.forEach(node => node.removeAttribute("data-twilight-reveal"));
