@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/e2e-pembelian-2026-12-08/README.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Uji end-to-end pembelian undangan digital — 8 Desember 2026",
+  "summary": "Hasil uji end-to-end alur pembelian undangan digital dengan Playwright: satu error CSP, tiga catatan UX/konfigurasi, dan data uji yang tersisa.",
+  "scope": ["pembelian undangan digital", "checkout", "pembayaran transfer", "konfirmasi pembayaran admin", "editor undangan", "publikasi undangan", "verifikasi email", "CSP", "Google sign-in", "MariaDB", "Playwright E2E"],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

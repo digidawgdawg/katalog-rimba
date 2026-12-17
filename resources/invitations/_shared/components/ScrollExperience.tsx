@@ -6,7 +6,7 @@ const entranceHistory = new WeakMap<HTMLElement, WeakSet<HTMLElement>>();
 export type ScrollSection = {id:string;title:string};
 type ScrollControl = { active:string; progress:number; navigate:(id:string,open?:boolean)=>void };
 
-export default function ScrollExperience({sections,renderSection,renderHeader,animated=true,prefix="iv",motionPreference="system"}:{sections:ScrollSection[];renderSection:(section:ScrollSection,navigate:ScrollControl["navigate"])=>ReactNode;renderHeader:(control:ScrollControl)=>ReactNode;animated?:boolean;prefix?:"vv"|"fv"|"iv"|"ov"|"sg"|"lx"|"rs"|"eb"|"bv"|"av"|"sk"|"lp"|"sp"|"np"|"ln";motionPreference?:"system"|"full"}) {
+export default function ScrollExperience({sections,renderSection,renderHeader,animated=true,prefix="iv",motionPreference="system"}:{sections:ScrollSection[];renderSection:(section:ScrollSection,navigate:ScrollControl["navigate"])=>ReactNode;renderHeader:(control:ScrollControl)=>ReactNode;animated?:boolean;prefix?:"vv"|"fv"|"iv"|"ov"|"sg"|"lx"|"rs"|"eb"|"bv"|"av"|"sk"|"lp"|"jg"|"ar"|"sp"|"np"|"ln"|"eh";motionPreference?:"system"|"full"}) {
   const root=useRef<HTMLDivElement>(null),content=useRef<HTMLDivElement>(null);
   const [active,setActive]=useState(sections[0]?.id??""),[progress,setProgress]=useState(0);
   const ids=sections.map(section=>section.id).join(","),current=useRef(sections);

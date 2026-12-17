@@ -1,6 +1,6 @@
 import {useEffect,useRef} from "react";
 
-export type TimelineDrawOptions={prefix:"bv"|"vs"|"vv"|"pa"|"sp"|"ps"|"cr";reader:string;shell:string;dot:string;branch:string};
+export type TimelineDrawOptions={prefix:"bv"|"vs"|"vv"|"pa"|"sp"|"ps"|"cr"|"tr";reader:string;shell:string;dot:string;branch:string};
 const completedTimelines = new WeakSet<HTMLElement>();
 
 export function useTimelineDraw(enabled:boolean,revision:unknown,options:TimelineDrawOptions){

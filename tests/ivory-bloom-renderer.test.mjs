@@ -41,7 +41,7 @@ function find(tree, match) {
   return React.Children.toArray(tree.props?.children).map(child => find(child, match)).find(Boolean);
 }
 
-test('Ivory uses the Linen Vow logo component and keeps edited closing copy and sharing',()=>{
+test('Ivory uses the Linen Vow logo component and keeps edited closing copy without sharing controls',()=>{
   const Closing=modules().component('components/sections/ClosingSection.tsx'),config=example();
   const Logo=modules().load(path.resolve('resources/invitations/_shared/components/RimbaLogo.tsx')).default;
   config.closing.text='Terima kasih keluarga kami.';config.shareUrl='https://example.test/our-wedding';
@@ -49,7 +49,7 @@ test('Ivory uses the Linen Vow logo component and keeps edited closing copy and 
     const html=renderToStaticMarkup(React.createElement(Closing,{config,locale,mode:'public'}));
     const footer=html.match(/<footer\b[^>]*aria-label="Rimba Digital"[^>]*>(.*?)<\/footer>/s)?.[1];
     assert.equal(footer,renderToStaticMarkup(React.createElement(Logo)));
-    assert.match(html,/Terima kasih keluarga kami/);assert.match(html,locale==='en'?/Share invitation/:/Bagikan undangan/);
+    assert.match(html,/Terima kasih keluarga kami/);assert.doesNotMatch(html,/<button\b|<a\b/);
     assert.doesNotMatch(html,/Dibuat oleh|Made by/);
   }
 });

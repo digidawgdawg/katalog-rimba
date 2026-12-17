@@ -25,12 +25,12 @@ class TextMorphTest extends TestCase
         $this->assertSame($title, $heading->textContent);
         $this->assertSame(0, $xpath->query('.//img', $heading)->length);
         $this->assertSame(0, $xpath->query('//*[@data-text-morph-toggle or @data-text-morph-phrase]')->length);
-        $this->assertSame(1, $xpath->query('//html[@data-text-morph-site]')->length);
+        $this->assertSame(0, $xpath->query('//html[@data-text-morph-site]')->length);
     }
 
     public function test_marketing_text_motion_is_kept_out_of_shopping_and_authentication_workflows(): void
     {
-        foreach (['/' => 1, '/en' => 1, '/katalog' => 0, '/login' => 0, '/register' => 0, route('ordering-guide', absolute: false) => 0] as $url => $expected) {
+        foreach (['/' => 0, '/en' => 0, '/katalog' => 0, '/login' => 0, '/register' => 0, route('ordering-guide', absolute: false) => 0] as $url => $expected) {
             $html = $this->get($url)->assertOk()->getContent();
             $document = new \DOMDocument;
             $document->loadHTML($html, LIBXML_NOERROR | LIBXML_NOWARNING);

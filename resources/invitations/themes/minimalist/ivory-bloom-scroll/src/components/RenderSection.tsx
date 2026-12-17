@@ -36,7 +36,7 @@ function RenderSection({id,config,locale,mode,guest,videoUrl,submitResponse,navi
   if(id==="gift")return <GiftSection config={sectionConfig} locale={locale} mode={mode}/>;
   if(id==="video")return <VideoSection src={videoUrl} poster={sectionConfig.gallery[0]?.src} locale={locale} mode={mode}/>;
   if(id==="rsvp")return <RSVPSection locale={locale} mode={mode} guest={guest} submitResponse={submitResponse}/>;
-  if(id==="closing")return <ClosingSection config={sectionConfig} locale={locale} mode={mode}/>;
+  if(id==="closing")return <ClosingSection config={sectionConfig}/>;
   return null;
 }
 export default memo(RenderSection);

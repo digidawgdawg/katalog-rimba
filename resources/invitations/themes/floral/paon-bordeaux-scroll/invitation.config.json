@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "templateId": "paon-bordeaux-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Pernikahan Kami",
+    "text": "Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Terima kasih atas doa dan kehadiran Anda di hari istimewa kami.",
+    "source": "#NayaRaffaSelamanya"
+  },
+  "couple": {
+    "bride": {
+      "name": "Naya",
+      "fullName": "Kanaya Prameswari",
+      "parents": "Putri dari Bapak Hendra Wiratama dan Ibu Ratna Sari",
+      "photo": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-bride.webp",
+      "instagram": "@naya.contoh"
+    },
+    "groom": {
+      "name": "Raffa",
+      "fullName": "Raffa Mahendra",
+      "parents": "Putra dari Bapak Arif Mahendra dan Ibu Dewi Lestari",
+      "photo": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-groom.webp",
+      "instagram": "@raffa.contoh"
+    },
+    "hashtag": "#NayaRaffaSelamanya",
+    "quote": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang. (QS. Ar-Rum: 21)"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "09:00 WIB",
+      "venue": "Pendopo Taman Merak",
+      "address": "Jl. Contoh Taman No. 21, Yogyakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yogyakarta",
+      "startISO": "2027-04-10T09:00:00+07:00",
+      "endISO": "2027-04-10T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "11:00 – 14:00 WIB",
+      "venue": "Pendopo Taman Merak",
+      "address": "Jl. Contoh Taman No. 21, Yogyakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yogyakarta",
+      "startISO": "2027-04-10T11:00:00+07:00",
+      "endISO": "2027-04-10T14:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-04-10T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-1.webp",
+      "alt": "Foto ilustratif: berjalan di taman"
+    },
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-2.webp",
+      "alt": "Foto ilustratif: potret di bangku batu"
+    },
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-3.webp",
+      "alt": "Foto ilustratif: di depan rumah kaca"
+    },
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-4.webp",
+      "alt": "Foto ilustratif: detail genggaman tangan"
+    },
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-5.webp",
+      "alt": "Foto ilustratif: tertawa dengan buket"
+    },
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-6.webp",
+      "alt": "Foto ilustratif: di tepi pagar batu"
+    },
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-7.webp",
+      "alt": "Foto ilustratif: menari di bawah wisteria"
+    },
+    {
+      "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-8.webp",
+      "alt": "Foto ilustratif: bersandar di bahu"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/paon-bordeaux-scroll/audio/pb-demo-waltz.wav",
+    "file": "",
+    "title": "Waltz Taman",
+    "artist": "Rimba · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan Pertama",
+      "year": "2021",
+      "description": "Kami bertemu di sebuah pameran bunga, berhenti di depan rangkaian dahlia yang sama dan mulai bercerita.",
+      "image": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-story-1.webp"
+    },
+    {
+      "chapter": "Tumbuh Bersama",
+      "year": "2023",
+      "description": "Musim berganti, kami belajar saling menjaga dengan sabar, seperti merawat taman kecil di halaman rumah.",
+      "image": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-story-2.webp"
+    },
+    {
+      "chapter": "Satu Janji",
+      "year": "2026",
+      "description": "Di bawah langit sore yang hangat, sebuah pertanyaan sederhana dijawab dengan ya.",
+      "image": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-7.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Busana Formal Bernuansa Hangat",
+    "description": "Kami akan berbahagia bila Anda hadir mengenakan warna-warna berikut.",
+    "colors": [
+      {
+        "hex": "#7D2229",
+        "name": "Marun"
+      },
+      {
+        "hex": "#A5785D",
+        "name": "Cokelat susu"
+      },
+      {
+        "hex": "#EAE2DC",
+        "name": "Krem"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "11.30",
+        "title": "Potong kue dan sambutan"
+      },
+      {
+        "time": "12.00",
+        "title": "Sesi foto"
+      },
+      {
+        "time": "13.00",
+        "title": "Dansa pertama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Hendra Wiratama",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Arif Mahendra",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "rsvp",
+      "gallery",
+      "video",
+      "lovestory",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "rsvp": true,
+      "gallery": true,
+      "video": true,
+      "lovestory": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#EAE2DC",
+      "surface": "#F4EEE9",
+      "surface2": "#7D2229",
+      "text": "#404040",
+      "textMuted": "#5F5552",
+      "textDim": "#8A7D78",
+      "accent": "#89565C",
+      "gold": "#A5785D",
+      "goldLight": "#E3D3C6",
+      "goldDim": "#6E3F45"
+    },
+    "typography": {
+      "displayFont": "Marcellus",
+      "bodyFont": "Playfair Display",
+      "scriptFont": "Marcellus"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/paon-bordeaux-scroll/video/pb-demo-film.webm",
+  "shareMessage": "Kami mengundang Anda merayakan hari bahagia Naya dan Raffa.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-poster.webp",
+        "alt": "Poster video ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/paon-bordeaux-scroll/images/pb-demo-gallery-7.webp",
+        "alt": "Foto ilustratif pasangan menari"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-04-03"
+}

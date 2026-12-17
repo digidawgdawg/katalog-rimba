@@ -37,14 +37,6 @@
     font-size:13px;letter-spacing:.035em;transition:transform 140ms var(--adat-enter);
 }
 .rimba-opening[data-adat-cover] .rimba-opening-note { margin:16px 0 0;font-size:11px!important;line-height:1.7; }
-.rimba-opening[data-adat-cover] .rimba-opening-effects {
-    position:fixed;inset:auto auto 14px 14px;display:inline-flex;align-items:center;gap:8px;
-    min-width:90px;min-height:44px;border:1px solid var(--adat-line);border-radius:24px;
-    background:var(--adat-paper);color:var(--adat-ink);font-size:12px;text-decoration:none;
-}
-.rimba-opening[data-adat-cover] .rimba-opening-effects::before { content:"";width:7px;height:7px;background:currentColor;border-radius:50%; }
-.rimba-opening[data-adat-cover] .rimba-opening-effects[aria-pressed=false]::before { background:transparent;outline:1px solid currentColor; }
-.rimba-opening[data-adat-cover] .rimba-opening-effects:disabled { opacity:.65;cursor:default; }
 .adat-opening-seal {
     display:flex;align-items:center;justify-content:center;gap:3px;width:58px;height:58px;margin:0 0 25px;
     border:1px solid var(--adat-gold);border-radius:50%;color:var(--adat-gold);

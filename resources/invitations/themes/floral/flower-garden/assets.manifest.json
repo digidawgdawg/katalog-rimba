@@ -1,0 +1,321 @@
+{
+  "templateId": "flower-garden",
+  "basePath": "/assets/renderers/flower-garden",
+  "sourceSheet": "assets/flower-garden/render/01-komposisi.png",
+  "imageTreatment": "Rimba-owned ImageGen renders cut to their alpha, resized for mobile and exported as WebP; frame veils cleaned to true transparency.",
+  "assets": {
+    "images/fg-sky.webp": {
+      "width": 1400,
+      "height": 700,
+      "source": "assets/flower-garden/pemandangan/langit-cerah.webp (resized)"
+    },
+    "images/fg-mountains.webp": {
+      "width": 1400,
+      "height": 370,
+      "source": "assets/flower-garden/pemandangan/gunung-berkabut.png (trimmed, resized)"
+    },
+    "images/fg-lake-bridge.webp": {
+      "width": 1400,
+      "height": 692,
+      "source": "assets/flower-garden/pemandangan/danau-jembatan-batu.png (trimmed, resized)"
+    },
+    "images/fg-gate.webp": {
+      "width": 900,
+      "height": 989,
+      "source": "assets/flower-garden/pemandangan/gapura-wisteria.png (trimmed, resized)"
+    },
+    "images/fg-gazebo.webp": {
+      "width": 760,
+      "height": 793,
+      "source": "assets/flower-garden/pemandangan/gazebo-air-mancur.png (trimmed, resized)"
+    },
+    "images/fg-birdbath.webp": {
+      "width": 423,
+      "height": 573,
+      "source": "assets/flower-garden/pemandangan/tempat-minum-burung.png (trimmed, resized)"
+    },
+    "images/fg-grass.webp": {
+      "width": 1400,
+      "height": 203,
+      "source": "assets/flower-garden/pemandangan/hamparan-rumput.png (trimmed, resized)"
+    },
+    "images/fg-hedge.webp": {
+      "width": 1400,
+      "height": 252,
+      "source": "assets/flower-garden/pemandangan/hamparan-semak.png (trimmed, resized)"
+    },
+    "images/fg-lakeshore.webp": {
+      "width": 1400,
+      "height": 212,
+      "source": "assets/flower-garden/pemandangan/hamparan-tepi-danau.png (trimmed, resized)"
+    },
+    "images/fg-tree-oak.webp": {
+      "width": 600,
+      "height": 567,
+      "source": "assets/flower-garden/pemandangan/pohon-rimbun.png (trimmed, resized)"
+    },
+    "images/fg-tree-cypress.webp": {
+      "width": 223,
+      "height": 631,
+      "source": "assets/flower-garden/pemandangan/pohon-cemara.png (trimmed, resized)"
+    },
+    "images/fg-tree-faded.webp": {
+      "width": 470,
+      "height": 526,
+      "source": "assets/flower-garden/pemandangan/pohon-latar-pudar.png (trimmed, resized)"
+    },
+    "images/fg-tree-blossom.webp": {
+      "width": 588,
+      "height": 607,
+      "source": "assets/flower-garden/pemandangan/pohon-berbunga.png (trimmed, resized)"
+    },
+    "images/fg-tree-saplings.webp": {
+      "width": 322,
+      "height": 623,
+      "source": "assets/flower-garden/pemandangan/rumpun-pohon-ramping.png (trimmed, resized)"
+    },
+    "images/fg-cover-mist.webp": {
+      "width": 900,
+      "height": 1350,
+      "source": "assets/flower-garden/pemandangan/latar-cover-taman-berkabut.webp (resized)"
+    },
+    "images/fg-bouquet-left.webp": {
+      "width": 266,
+      "height": 280,
+      "source": "assets/flower-garden/bunga/buket-sudut-kiri.png (trimmed, resized)"
+    },
+    "images/fg-bouquet-right.webp": {
+      "width": 266,
+      "height": 280,
+      "source": "assets/flower-garden/bunga/buket-sudut-kanan.png (trimmed, resized)"
+    },
+    "images/fg-peony-cluster.webp": {
+      "width": 273,
+      "height": 277,
+      "source": "assets/flower-garden/bunga/gugus-peony.png (trimmed, resized)"
+    },
+    "images/fg-tulips.webp": {
+      "width": 306,
+      "height": 156,
+      "source": "assets/flower-garden/bunga/deretan-tulip.png (trimmed, resized)"
+    },
+    "images/fg-hollyhock.webp": {
+      "width": 268,
+      "height": 294,
+      "source": "assets/flower-garden/bunga/deretan-hollyhock.png (trimmed, resized)"
+    },
+    "images/fg-stem-lavender.webp": {
+      "width": 116,
+      "height": 302,
+      "source": "assets/flower-garden/bunga/tangkai-lavender.png (trimmed, resized)"
+    },
+    "images/fg-stem-cosmos.webp": {
+      "width": 146,
+      "height": 294,
+      "source": "assets/flower-garden/bunga/tangkai-cosmos.png (trimmed, resized)"
+    },
+    "images/fg-stem-delphinium.webp": {
+      "width": 150,
+      "height": 305,
+      "source": "assets/flower-garden/bunga/tangkai-delphinium.png (trimmed, resized)"
+    },
+    "images/fg-stem-iris.webp": {
+      "width": 188,
+      "height": 304,
+      "source": "assets/flower-garden/bunga/tangkai-iris.png (trimmed, resized)"
+    },
+    "images/fg-stem-foxglove.webp": {
+      "width": 174,
+      "height": 305,
+      "source": "assets/flower-garden/bunga/tangkai-foxglove.png (trimmed, resized)"
+    },
+    "images/fg-garland-blossom.webp": {
+      "width": 295,
+      "height": 103,
+      "source": "assets/flower-garden/bunga/untaian-blossom.png (trimmed, resized)"
+    },
+    "images/fg-garland-peony.webp": {
+      "width": 298,
+      "height": 124,
+      "source": "assets/flower-garden/bunga/untaian-peony.png (trimmed, resized)"
+    },
+    "images/fg-garland-wild.webp": {
+      "width": 289,
+      "height": 118,
+      "source": "assets/flower-garden/bunga/untaian-bunga-liar.png (trimmed, resized)"
+    },
+    "images/fg-peony.webp": {
+      "width": 299,
+      "height": 266,
+      "source": "assets/flower-garden/bunga/peony-aksen.png (trimmed, resized)"
+    },
+    "images/fg-leaf-sprig.webp": {
+      "width": 263,
+      "height": 271,
+      "source": "assets/flower-garden/bunga/ranting-daun.png (trimmed, resized)"
+    },
+    "images/fg-swan-1.webp": {
+      "width": 260,
+      "height": 192,
+      "source": "assets/flower-garden/hewan/angsa-01.png (trimmed, resized)"
+    },
+    "images/fg-swan-2.webp": {
+      "width": 260,
+      "height": 180,
+      "source": "assets/flower-garden/hewan/angsa-02.png (trimmed, resized)"
+    },
+    "images/fg-hummingbird.webp": {
+      "width": 220,
+      "height": 183,
+      "source": "assets/flower-garden/hewan/kolibri.png (trimmed, resized)"
+    },
+    "images/fg-butterfly-pink.webp": {
+      "width": 160,
+      "height": 113,
+      "source": "assets/flower-garden/hewan/kupu-kupu-pink.png (trimmed, resized)"
+    },
+    "images/fg-butterfly-lilac.webp": {
+      "width": 160,
+      "height": 113,
+      "source": "assets/flower-garden/hewan/kupu-kupu-ungu.png (trimmed, resized)"
+    },
+    "images/fg-flock.webp": {
+      "width": 360,
+      "height": 196,
+      "source": "assets/flower-garden/hewan/kawanan-burung.png (trimmed, resized)"
+    },
+    "images/fg-bird-1.webp": {
+      "width": 140,
+      "height": 140,
+      "source": "assets/flower-garden/hewan/kepak/burung-01-naik.png (resized)"
+    },
+    "images/fg-bird-2.webp": {
+      "width": 140,
+      "height": 140,
+      "source": "assets/flower-garden/hewan/kepak/burung-02-miring.png (resized)"
+    },
+    "images/fg-bird-3.webp": {
+      "width": 140,
+      "height": 140,
+      "source": "assets/flower-garden/hewan/kepak/burung-03-datar.png (resized)"
+    },
+    "images/fg-bird-4.webp": {
+      "width": 140,
+      "height": 140,
+      "source": "assets/flower-garden/hewan/kepak/burung-04-turun.png (resized)"
+    },
+    "images/fg-frame-oval-mauve.webp": {
+      "width": 640,
+      "height": 871,
+      "source": "assets/flower-garden/bingkai/oval-mauve.png (trimmed, resized)"
+    },
+    "images/fg-frame-oval-ivory.webp": {
+      "width": 620,
+      "height": 856,
+      "source": "assets/flower-garden/bingkai/oval-gading.png (trimmed, resized)"
+    },
+    "images/fg-frame-event.webp": {
+      "width": 820,
+      "height": 1237,
+      "source": "assets/flower-garden/bingkai/kartu-acara-emas.png (trimmed, resized)"
+    },
+    "images/fg-frame-filigree.webp": {
+      "width": 734,
+      "height": 586,
+      "source": "assets/flower-garden/bingkai/filigri-emas-mendatar.png (trimmed, resized), pale veil removed"
+    },
+    "images/fg-frame-quote.webp": {
+      "width": 743,
+      "height": 703,
+      "source": "assets/flower-garden/bingkai/bingkai-kutipan-pita.png (trimmed, resized), pale veil removed"
+    },
+    "images/fg-divider-ribbon.webp": {
+      "width": 560,
+      "height": 220,
+      "source": "assets/flower-garden/bingkai/pemisah-pita-bunga.png (trimmed, resized, pale veil removed)"
+    },
+    "images/fg-linen.webp": {
+      "width": 512,
+      "height": 512,
+      "source": "assets/flower-garden/tekstur/linen-mint-seamless.png (resized)"
+    },
+    "images/fg-demo-couple.webp": {
+      "width": 1024,
+      "height": 1536,
+      "source": "assets/flower-garden/media-demo/foto/cover-pasangan.webp (resized)"
+    },
+    "images/fg-demo-groom.webp": {
+      "width": 900,
+      "height": 1350,
+      "source": "assets/flower-garden/media-demo/foto/potret-pria.webp (resized)"
+    },
+    "images/fg-demo-bride.webp": {
+      "width": 900,
+      "height": 1350,
+      "source": "assets/flower-garden/media-demo/foto/potret-wanita.webp (resized)"
+    },
+    "images/fg-demo-story-1.webp": {
+      "width": 1086,
+      "height": 724,
+      "source": "assets/flower-garden/media-demo/foto/kisah/kisah-01-pertemuan.webp (resized)"
+    },
+    "images/fg-demo-story-2.webp": {
+      "width": 1086,
+      "height": 724,
+      "source": "assets/flower-garden/media-demo/foto/kisah/kisah-02-jalan-sore.webp (resized)"
+    },
+    "images/fg-demo-poster.webp": {
+      "width": 1280,
+      "height": 720,
+      "source": "assets/flower-garden/media-demo/video/poster-pre-wedding.webp (resized)"
+    },
+    "audio/fg-spring-path.wav": {
+      "source": "assets/flower-garden/media-demo/audio/spring-path-original.wav",
+      "title": "Spring Path",
+      "license": "Original Rimba demo composition, royalty-free"
+    },
+    "video/fg-pre-wedding.webm": {
+      "source": "assets/flower-garden/media-demo/video/pre-wedding.webm"
+    },
+    "images/fg-demo-gallery-1.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-01.webp (resized)"
+    },
+    "images/fg-demo-gallery-2.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-02.webp (resized)"
+    },
+    "images/fg-demo-gallery-3.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-03.webp (resized)"
+    },
+    "images/fg-demo-gallery-4.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-04.webp (resized)"
+    },
+    "images/fg-demo-gallery-5.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-05.webp (resized)"
+    },
+    "images/fg-demo-gallery-6.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-06.webp (resized)"
+    },
+    "images/fg-demo-gallery-7.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-07.webp (resized)"
+    },
+    "images/fg-demo-gallery-8.webp": {
+      "width": 768,
+      "height": 512,
+      "source": "assets/flower-garden/media-demo/foto/galeri/galeri-08.webp (resized)"
+    }
+  }
+}

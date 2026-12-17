@@ -350,16 +350,19 @@ test('Roseraie gallery has two staggered photo rows and enlarges photos without 
   assert.doesNotMatch(empty,/data-photo-row|javascript:|Jeda gerak foto/);assert.match(empty,/Foto akan ditampilkan/);
 });
 
-test('Warisan sharing uses the saved WhatsApp message, safely encodes it and includes the actual invitation URL',()=>{
-  const Closing=modules().component('components/sections/ClosingSection.tsx'),config=example();
-  config.shareUrl='https://rimba.test/u/alyaraka';config.shareMessage='Salam keluarga & sahabat';
-  let html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'public'}));
-  assert.ok(html.includes('https://wa.me/?text='+encodeURIComponent(config.shareMessage+'\n'+config.shareUrl)));
-  assert.match(html,/<footer class="rs-footer"/);
-  config.entitlements.customStyle=false;
-  html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'public'}));
-  assert.ok(!html.includes(encodeURIComponent(config.shareMessage)));
-  html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'private'}));assert.doesNotMatch(html,/wa.me/);
+test('the closing keeps its message and logo without sharing controls',()=>{
+  const Closing=modules().component('components/sections/ClosingSection.tsx');
+  const config=example();
+  config.closing.text='Sampai bertemu bersama keluarga.';
+  config.shareUrl='https://rimba.example/u/our-wedding';
+  config.shareMessage='Salam dari kedua mempelai.';
+
+  for(const mode of ['catalog','private','public']){
+    const html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode}));
+    assert.match(html,/Sampai bertemu bersama keluarga/);
+    assert.match(html,/aria-label="Rimba Digital"/);
+    assert.doesNotMatch(html,/<button\b|<a\b|our-wedding|Salam dari kedua mempelai/);
+  }
 });
 
 test('Roseraie media has local files, real alpha for the botanical cutout, and decodable audio/video containers',async()=>{

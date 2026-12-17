@@ -89,6 +89,23 @@ class PrelaunchSecurityTest extends TestCase
         }
     }
 
+    #[TestWith(['rsvp.store'])]
+    #[TestWith(['api.v1.rsvp.store'])]
+    public function test_inactive_rsvp_stops_writes_until_the_owner_enables_it(string $route): void
+    {
+        $invitation = Invitation::factory()->create(['published_at' => now()]);
+        $invitation->update(['details' => $invitation->details + ['section_visibility' => ['rsvp' => false]]]);
+        $responseUrl = route($route, $invitation->slug);
+        $guest = ['name' => 'Fixture Guest', 'attendance' => 'yes', 'guests' => 1];
+
+        $this->postJson($responseUrl, $guest)->assertUnprocessable()->assertJsonValidationErrors('attendance');
+        $this->assertDatabaseCount('guest_responses', 0);
+
+        $invitation->update(['details' => array_replace($invitation->details, ['section_visibility' => ['rsvp' => true]])]);
+        $this->postJson($responseUrl, $guest)->assertCreated();
+        $this->assertDatabaseCount('guest_responses', 1);
+    }
+
     public function test_cors_rejects_a_foreign_origin_and_allows_the_configured_origin(): void
     {
         $headers = ['Origin' => 'https://foreign.example.test', 'Access-Control-Request-Method' => 'POST', 'Access-Control-Request-Headers' => 'content-type'];

@@ -57,7 +57,7 @@
                 <p>Pesanan ini tidak menerima konfirmasi pembayaran baru. Hubungi layanan Rimba untuk bantuan.</p>
             @endif
             <div class="card-actions"><a class="text-link" href="{{ route('orders.show', $order->reference) }}">Perbarui Status</a>
-                @if(filled($contacts['whatsapp'] ?? null))<a class="text-link" href="https://wa.me/{{ preg_replace('/\D/', '', $contacts['whatsapp']) }}?text={{ rawurlencode('Halo Rimba, saya membutuhkan bantuan konfirmasi transfer pesanan '.$order->reference) }}">Hubungi Bantuan</a>@endif
+                @if(filled($contacts['whatsapp'] ?? null))<a class="text-link" href="{{ $whatsappUrl }}?text={{ rawurlencode('Halo Rimba, saya membutuhkan bantuan konfirmasi transfer pesanan '.$order->reference) }}">Hubungi Bantuan</a>@endif
             </div>
         </article>
         <div class="card-actions"><a class="text-link" href="{{ route('dashboard') }}">Kembali ke dashboard</a></div>

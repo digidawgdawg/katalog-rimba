@@ -67,4 +67,24 @@ class BundledInvitationIntegrationTest extends TestCase
         $profile = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
         $this->assertSame(['web'], array_column($profile['services'], 'id'));
     }
+
+    #[TestWith(['emerald-bloom-scroll'])]
+    #[TestWith(['bleu-vow-scroll'])]
+    #[TestWith(['aurea-vow-scroll'])]
+    #[TestWith(['vellum-vow-scroll'])]
+    #[TestWith(['jardin-soleil'])]
+    #[TestWith(['fleur-de-givre'])]
+    public function test_invitation_cover_and_renderer_use_local_font_stylesheet(string $key): void
+    {
+        config(['rimba.react_renderers' => []]);
+        $this->artisan('rimba:themes-sync', ['--theme' => [$key]])->assertSuccessful();
+
+        $cover = $this->get('/preview/'.$key)->assertOk()
+            ->assertSee('/assets/fonts/invitation-fonts.css?v=', false)
+            ->assertDontSee('href="https://fonts.googleapis.com', false);
+
+        $this->get($this->bridge($cover->getContent())['url'])->assertOk()
+            ->assertSee('/assets/fonts/invitation-fonts.css?v=', false)
+            ->assertDontSee('href="https://fonts.googleapis.com', false);
+    }
 }

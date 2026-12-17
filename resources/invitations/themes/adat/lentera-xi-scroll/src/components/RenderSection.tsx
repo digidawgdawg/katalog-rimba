@@ -37,7 +37,7 @@ function RenderSection({id,config,locale,mode,guest,videoUrl,submitResponse,navi
     const info=sectionConfig.entitlements.customStyle?sectionConfig.guestInfo:null;
     return <div className="lx-section-inner lx-guest-info"><h2>{t.guestinfo}</h2><Flourish/>{info?.transport&&<article><LineIcon kind="transport"/><div><h3>{locale==="id"?"Transportasi":"Transportation"}</h3><p>{info.transport}</p></div></article>}{info?.accommodation&&<article><LineIcon kind="hotel"/><div><h3>{locale==="id"?"Penginapan":"Accommodation"}</h3><p>{info.accommodation}</p></div></article>}{info?.note&&<article><LineIcon/><div><h3>{locale==="id"?"Catatan untuk tamu":"A note for our guests"}</h3><p>{info.note}</p></div></article>}{couple.hashtag&&<article><LineIcon kind="camera"/><div><h3>{locale==="id"?"Abadikan momen":"Capture the moment"}</h3><p>{locale==="id"?"Bagikan kenangan Anda bersama kami.":"Share your memories with us."}</p><strong>{couple.hashtag}</strong></div></article>}</div>;
   }
-  if(id==="closing")return <ClosingSection config={sectionConfig} locale={locale} mode={mode}/>;
+  if(id==="closing")return <ClosingSection config={sectionConfig} locale={locale}/>;
   return null;
 }
 export default memo(RenderSection);

@@ -1,0 +1,9 @@
+{
+  "name": "rimba-timeless-romance",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs timeless-romance",
+    "typecheck": "node typecheck.mjs"
+  }
+}

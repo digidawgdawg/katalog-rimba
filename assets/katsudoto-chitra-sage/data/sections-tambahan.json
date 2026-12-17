@@ -1,0 +1,109 @@
+{
+ "rsvp": {
+  "h": 780,
+  "bg": "rgb(238, 243, 241) none",
+  "heads": [
+   "h1.rsvp-title | RSVP | \"Instrument Serif\" 31px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "button.rsvp-confirm-btn.confirm | Change | \"Visia Pro SemiBold\" 16px rgb(83, 89, 74) bg rgba(0, 0, 0, 0) r 24px"
+  ],
+  "reveal": [
+   "h1.rsvp-title=zoom-in@0/1500",
+   "div.rsvp-qrcard-img-wrap=fade-up@0/1200",
+   "div.rsvp-confirm-wrap=fade-up@0/1200",
+   "div.rsvp-message-wrap.going=fade-up@0/1200",
+   "div.rsvp-change-wrap=fade-up@0/1200"
+  ],
+  "inputs": [],
+  "wishCount": 0
+ },
+ "gift": {
+  "h": 1032,
+  "bg": "rgba(0, 0, 0, 0) none",
+  "heads": [
+   "h1.wedding-gift-title | Wedding Gift | \"Creattion Demo\" 43px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "h3.bank-name | BANK BCA (014) | \"Visia Pro Heavy\" 16px rgb(255, 255, 255) bg rgba(0, 0, 0, 0) r 0px",
+   "label. | Fill the form below, please | \"Visia Pro Heavy\" 16px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "button.wedding-gift-page.wedding-gift__next | Next | \"Visia Pro SemiBold\" 16px rgb(255, 255, 255) bg rgb(83, 89, 74) r 25px",
+   "button.wedding-gift-back-page.wedding-gift__prev |  | Roboto 28px rgba(0, 0, 0, 0.5) bg rgba(0, 0, 0, 0) r 0px",
+   "button.wedding-gift-page.submit | Confirm | \"Visia Pro SemiBold\" 16px rgb(255, 255, 255) bg rgb(83, 89, 74) r 25px"
+  ],
+  "reveal": [
+   "h1.wedding-gift-title=zoom-in@0/1500",
+   "p.wedding-gift-description=fade-up@0/1000"
+  ],
+  "inputs": [
+   "select-one:select_bank:",
+   "text::",
+   "text:name:Name",
+   "text:account_name:Account Owner Name",
+   "textarea:message:Message",
+   "text:amount:Amount",
+   "file:picture:",
+   "hidden:template:",
+   "hidden:post:"
+  ],
+  "wishCount": 0
+ },
+ "wish": {
+  "h": 1270,
+  "bg": "rgba(0, 0, 0, 0) none",
+  "heads": [
+   "h1.wedding-wish-title | Wedding Wish | \"Creattion Demo\" 43px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "button.submit.submit-comment | Send | \"Visia Pro SemiBold\" 16px rgb(255, 255, 255) bg rgb(83, 89, 74) r 15px",
+   "h3.comment-name | Katsudoto | \"Visia Pro Heavy\" 20px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "h3.comment-name | Nora | \"Visia Pro Heavy\" 20px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "h3.comment-name | Nora | \"Visia Pro Heavy\" 20px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "h3.comment-name | Nora | \"Visia Pro Heavy\" 20px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "h3.comment-name | Nora | \"Visia Pro Heavy\" 20px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "h3.comment-name | Nora | \"Visia Pro Heavy\" 20px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "button. | Show more comments | \"Visia Pro SemiBold\" 16px rgb(255, 255, 255) bg rgba(0, 0, 0, 0) r 20px"
+  ],
+  "reveal": [
+   "h1.wedding-wish-title=fade-up@0/1200",
+   "div.chitra-comment-box-wrap=fade-up@0/1200",
+   "div.comment-item=fade-up@0/1200",
+   "div.comment-item=fade-up@0/1200",
+   "div.comment-item=fade-up@0/1200",
+   "div.comment-item=fade-up@0/1200",
+   "div.comment-item=fade-up@0/1200",
+   "div.comment-item=fade-up@0/1200",
+   "div.more-comment-wrap.show=fade-up@0/1200"
+  ],
+  "inputs": [
+   "hidden:guestId:",
+   "hidden:code:",
+   "hidden:post:",
+   "text:name:Name",
+   "textarea:comment:Give your wish..."
+  ],
+  "wishCount": 6
+ },
+ "story": {
+  "h": 679,
+  "bg": "rgba(0, 0, 0, 0) none",
+  "heads": [
+   "h1.love-story-title | Our Story | \"Instrument Serif\" 40px rgb(63, 63, 63) bg rgba(0, 0, 0, 0) r 0px",
+   "h2.story-chitra__title | Our Memories | \"Creattion Demo\" 45px rgb(255, 255, 255) bg rgba(0, 0, 0, 0) r 0px",
+   "h2.story-chitra__title | Our Journey | \"Creattion Demo\" 45px rgb(255, 255, 255) bg rgba(0, 0, 0, 0) r 0px",
+   "button.story-chitra__arrow-btn.prev |  | Roboto 13.3333px rgb(255, 255, 255) bg rgba(0, 0, 0, 0) r 0px",
+   "button.story-chitra__arrow-btn.next |  | Roboto 13.3333px rgb(255, 255, 255) bg rgba(0, 0, 0, 0) r 0px"
+  ],
+  "reveal": [
+   "h2.story-chitra__title=fade-up@0/1000",
+   "p.story-chitra__caption=fade-up@0/1000",
+   "h2.story-chitra__title=fade-up@0/1000",
+   "p.story-chitra__caption=fade-up@0/1000",
+   "div.story-chitra__slider-nav=fade-up@0/1200"
+  ],
+  "inputs": [],
+  "wishCount": 0
+ },
+ "wishLinks": [
+  false,
+  true,
+  false,
+  false,
+  false,
+  false
+ ]
+}

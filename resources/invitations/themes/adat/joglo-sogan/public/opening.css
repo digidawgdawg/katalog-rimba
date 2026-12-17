@@ -1,0 +1,144 @@
+@font-face{font-family:"Joglo Cinzel";font-style:normal;font-weight:400 600;font-display:swap;src:url('/assets/renderers/joglo-sogan/fonts/Cinzel-latin.woff2') format('woff2')}
+@font-face{font-family:"Joglo Pinyon";font-style:normal;font-weight:400;font-display:swap;src:url('/assets/renderers/joglo-sogan/fonts/PinyonScript-latin.woff2') format('woff2')}
+/* Joglo Sogan · Vintage Jawa. A full-bleed sepia scene: pale trees framing a joglo in morning
+   mist, a ceplok batik veil in the sky, gunungan and roses at its foot, the names written straight
+   onto the sky. The scene arrives in order (joglo, trees, gunungan, roses, then the words); opening
+   the invitation walks the camera up to the joglo, whose carved double door slides open onto lamplight. */
+.rimba-opening[data-cover="joglo-sogan"]{--joglo-ease:cubic-bezier(.23,1,.32,1);--joglo-camera:cubic-bezier(.65,0,.35,1);isolation:isolate;color:#4A2C1A;background:#E9DCC2;overflow-y:auto;overflow-x:hidden}
+.rimba-opening[data-cover="joglo-sogan"]::before,.rimba-opening[data-cover="joglo-sogan"]::after,.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-art{display:none}
+.joglo-opening{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;max-width:520px;margin-inline:auto;container-type:inline-size;background:linear-gradient(180deg,#F1E6D0 0%,#EBDDC2 46%,#DCC7A0 100%)}
+/* The camera zooms toward the centre of the carved door: 9% house inset + 25.5% of its 0.64-ratio height. */
+.joglo-opening-world{position:absolute;inset:0;transform-origin:50% calc(91% - min(112cqw,560px) * .1635)}
+.joglo-opening-mountains{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 72%;opacity:.8;mask-image:linear-gradient(180deg,transparent,#000 44%,#000 82%,transparent)}
+.joglo-opening-veil{position:absolute;inset:4% 0 30%;background:url('/assets/renderers/joglo-sogan/images/sogan/ceplok.webp') 50% 0/52px;opacity:.55;-webkit-mask-image:radial-gradient(58% 46% at 50% 52%,#000 20%,transparent 78%);mask-image:radial-gradient(58% 46% at 50% 52%,#000 20%,transparent 78%)}
+.joglo-opening-mist{position:absolute;inset:0;background:radial-gradient(70% 22% at 50% 30%,#F7EEDCcc 0%,transparent 70%),radial-gradient(90% 26% at 50% 70%,#FFF8EA 0%,transparent 70%)}
+.joglo-opening-house{position:absolute;left:50%;bottom:9%;width:min(112%,560px);aspect-ratio:1000/640;translate:-50% 0;filter:drop-shadow(0 16px 16px #3E261730)}
+.joglo-opening-house>img{display:block;width:100%;height:100%}
+/* Door opening in the painting: x 403–597, y 427–526 of 1000×640. A crisp 8× redraw (fixed side
+   panels plus two sliding leaves over warm lamplight) fades in over the painted door as the camera
+   nears, so it stays sharp when it fills the screen. The doorway is x 44–150 of its 194 units. */
+.joglo-opening-door{position:absolute;left:40.3%;top:66.7%;width:19.4%;height:15.5%;overflow:hidden;opacity:0}
+.joglo-door-frame{position:absolute;inset:0;width:100%;height:100%;z-index:2}
+.joglo-door-light{position:absolute;left:22.2%;top:4%;width:54.6%;height:92%;background:radial-gradient(ellipse at 50% 62%,#FFFBEF 0%,#FBE7B5 38%,#E2B66E 72%,#A8743A 100%)}
+.joglo-door-leaf{position:absolute;top:4%;width:27.4%;height:92%;z-index:1;will-change:transform}
+.joglo-door-leaf-left{left:22.7%}
+.joglo-door-leaf-right{left:50%;scale:-1 1}
+.joglo-opening-flood{position:absolute;inset:0;z-index:7;opacity:0;pointer-events:none;background:radial-gradient(circle at 50% 72%,#FFFBF0 0%,#F8ECD2 55%,#EEDDBA 100%)}
+.joglo-opening-trees{position:absolute;top:-3%;height:84%;aspect-ratio:640/1500;z-index:1;transform-origin:0 0;opacity:.82}
+.joglo-opening-trees img{width:100%;height:100%;transform-origin:50% 100%}
+.joglo-opening-trees-left{left:max(-24%,-120px)}
+.joglo-opening-trees-right{right:max(-24%,-120px);transform-origin:100% 0}.joglo-opening-trees-right img{scale:-1 1}
+.joglo-opening-gunungan{position:absolute;bottom:10%;width:30%;max-width:150px;z-index:2;transform-origin:50% 100%}
+.joglo-opening-gunungan img{width:100%;height:auto}
+.joglo-opening-gunungan-left{left:-8%;rotate:-9deg}.joglo-opening-gunungan-right{right:-8%;rotate:9deg}.joglo-opening-gunungan-right img{scale:-1 1}
+.joglo-opening-floral{position:absolute;left:50%;bottom:-1%;width:116%;max-width:none;height:auto;translate:-50% 0;z-index:3}
+.joglo-opening-particles{position:absolute;inset:0;z-index:4}
+.joglo-opening-particles i{position:absolute;width:4px;height:4px;border-radius:50%;background:radial-gradient(circle,#FFFDF5 0 45%,#F5DFA8aa 60%,transparent 72%);opacity:0;animation:joglo-mote 11s linear infinite}
+.joglo-opening-particles i:nth-child(1){left:9%;top:17%;animation-duration:9.0s;animation-delay:0.0s;width:2px;height:2px}
+.joglo-opening-particles i:nth-child(2){left:46%;top:70%;animation-duration:11.4s;animation-delay:-1.6s;width:3px;height:3px}
+.joglo-opening-particles i:nth-child(3){left:83%;top:23%;animation-duration:13.8s;animation-delay:-3.2s;width:4px;height:4px}
+.joglo-opening-particles i:nth-child(4){left:20%;top:76%;animation-duration:16.2s;animation-delay:-4.8s;width:5px;height:5px}
+.joglo-opening-particles i:nth-child(5){left:57%;top:29%;animation-duration:18.6s;animation-delay:-6.4s;width:2px;height:2px}
+.joglo-opening-particles i:nth-child(6){left:94%;top:82%;animation-duration:9.0s;animation-delay:-8.0s;width:3px;height:3px}
+.joglo-opening-particles i:nth-child(7){left:31%;top:35%;animation-duration:11.4s;animation-delay:-9.6s;width:4px;height:4px}
+.joglo-opening-particles i:nth-child(8){left:68%;top:88%;animation-duration:13.8s;animation-delay:-11.2s;width:5px;height:5px}
+.joglo-opening-particles i:nth-child(9){left:5%;top:41%;animation-duration:16.2s;animation-delay:-12.8s;width:2px;height:2px}
+.joglo-opening-particles i:nth-child(10){left:42%;top:94%;animation-duration:18.6s;animation-delay:-14.4s;width:3px;height:3px}
+.joglo-opening-particles i:nth-child(11){left:79%;top:47%;animation-duration:9.0s;animation-delay:-16.0s;width:4px;height:4px}
+.joglo-opening-particles i:nth-child(12){left:16%;top:0%;animation-duration:11.4s;animation-delay:-17.6s;width:5px;height:5px}
+.joglo-opening-particles i:nth-child(13){left:53%;top:53%;animation-duration:13.8s;animation-delay:-19.2s;width:2px;height:2px}
+.joglo-opening-particles i:nth-child(14){left:90%;top:6%;animation-duration:16.2s;animation-delay:-20.8s;width:3px;height:3px}
+/* Flies the open sky above the names: lower, the copy's mist halo would swallow a white bird. */
+.joglo-opening-dove{position:absolute;top:5%;left:0;width:64px;z-index:4;opacity:0;animation:joglo-dove 18s linear 3s infinite}
+/* A painting cannot beat its wings, so the bird rides the air: a slow lift and dip with a slight bank. */
+.joglo-opening-dove img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 8px #3E261726);animation:joglo-glide 1.6s ease-in-out infinite alternate}
+
+/* Ambient life: trees breathe from their roots, gunungan rock gently. */
+.joglo-opening-trees img{animation:joglo-breeze 9s ease-in-out infinite alternate}
+.joglo-opening-trees-right img{animation-duration:11s;animation-delay:-4s}
+.joglo-opening-gunungan img{transform-origin:50% 100%;animation:joglo-wobble 6s ease-in-out 2.6s infinite alternate}.joglo-opening-gunungan-right img{animation-delay:-3s}
+
+/* Copy sits on the sky, not on a card; a soft halo of mist keeps it legible over the veil. */
+.rimba-opening[data-cover="joglo-sogan"][data-react-opening] .rimba-opening-layout{position:relative;min-height:max(100%,700px);display:flex;align-items:flex-start;justify-content:center;padding:clamp(96px,17vh,150px) 34px 320px;background:transparent;z-index:5}
+.rimba-opening[data-cover="joglo-sogan"][data-react-opening] .rimba-opening-copy{position:relative;width:100%;max-width:320px;display:grid;justify-items:center;text-align:center;gap:12px;padding:0;border:0;background:none;box-shadow:none;color:inherit}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-copy::before{content:"";position:absolute;inset:-34px -40px -30px;z-index:-1;background:radial-gradient(closest-side,#F4EAD6f2 40%,#F4EAD600 100%)}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-copy>p:first-child{font:500 12px/1.8 "Joglo Cinzel",Cinzel,Georgia,serif;text-transform:uppercase;letter-spacing:.24em;color:#5C3A20}
+.rimba-opening[data-cover="joglo-sogan"] h1{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:.32em;max-width:100%;margin:0 0 6px;font:600 clamp(34px,10cqw,44px)/1.12 "Joglo Cinzel",Cinzel,Georgia,serif;letter-spacing:.02em;overflow-wrap:anywhere;color:#4A2C1A;text-shadow:0 1px 0 #FBF5E9}
+.rimba-opening[data-cover="joglo-sogan"] h1 em{font:400 1.1em/1 "Joglo Pinyon","Pinyon Script",cursive;color:#8C6A33;letter-spacing:0}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-date{color:#5C3A20;font:500 12px/1.6 "Joglo Cinzel",Cinzel,Georgia,serif;letter-spacing:.16em}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-guest{color:inherit;width:auto;margin:14px 0 0;gap:2px;padding:0;background:transparent;border:0;border-radius:0}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-guest>span{font:italic 500 15px/1.6 "Cormorant Garamond","Cormorant",Georgia,serif;color:#5C3A20}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-guest>strong{color:#4A2C1A;font:600 17px/1.45 "Joglo Cinzel",Cinzel,Georgia,serif;letter-spacing:.04em;overflow-wrap:anywhere}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-button{margin-top:8px;background:linear-gradient(180deg,#6A4326,#4A2C1A);color:#FBF3E2;min-height:46px;border-radius:999px;border:1px solid #4A2C1A;box-shadow:inset 0 0 0 3px #4A2C1A,inset 0 0 0 4px #D6B57C80,0 10px 20px -12px #3E2617;font:500 12px/1 "Joglo Cinzel",Cinzel,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;padding:12px 26px;max-width:100%;transition:transform 160ms var(--joglo-ease),box-shadow 160ms var(--joglo-ease)}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-button:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-button:not(:disabled):hover{box-shadow:inset 0 0 0 3px #4A2C1A,inset 0 0 0 4px #E7CB92,0 14px 26px -12px #3E2617}}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-note{color:#5C3A20;font-size:11px;line-height:1.7}
+
+/* Arrival, one layer at a time: the joglo rises out of the mist first, the trees close in around
+   it, the gunungan swing up from their corners, the roses rise, and only then the words and the
+   button, each at the reference's 1.25s with full-height travel. */
+.rimba-opening[data-cover="joglo-sogan"] .joglo-opening-world{animation:joglo-settle 3200ms ease both}
+.rimba-opening[data-cover="joglo-sogan"] .joglo-opening-house{animation:joglo-house-in 1400ms var(--joglo-ease) 100ms both}
+.rimba-opening[data-cover="joglo-sogan"] .joglo-opening-trees-left{animation:joglo-trees-left 1800ms ease 600ms both}
+.rimba-opening[data-cover="joglo-sogan"] .joglo-opening-trees-right{animation:joglo-trees-right 1800ms ease 700ms both}
+.rimba-opening[data-cover="joglo-sogan"] .joglo-opening-gunungan-left{animation:joglo-rise-left 1500ms ease 1100ms both}
+.rimba-opening[data-cover="joglo-sogan"] .joglo-opening-gunungan-right{animation:joglo-rise-right 1500ms ease 1200ms both}
+.rimba-opening[data-cover="joglo-sogan"] .joglo-opening-floral{animation:joglo-roses-in 1500ms var(--joglo-ease) 1600ms both}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-copy>p:first-child{animation:joglo-fadeInUp 1250ms ease 2300ms both}
+.rimba-opening[data-cover="joglo-sogan"] h1{animation:joglo-zoomIn 1250ms ease 2450ms both}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-date{animation:joglo-fadeInDown 1250ms ease 2700ms both}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-guest{animation:joglo-fadeInDown 1250ms ease 2850ms both}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-button{animation:joglo-fadeInUp 1250ms ease 3050ms both}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-note{animation:joglo-fade 900ms ease 3400ms both}
+.rimba-opening[data-cover="joglo-sogan"] .rimba-opening-copy::before{animation:joglo-fade 1200ms ease 2200ms both}
+
+/* Leaving, over 3.8s: the words lift, the trees part, roses and gunungan sink, and the camera walks
+   up to the joglo until its carved door fills the screen. The two leaves slide aside into the walls
+   onto warm lamplight, the light floods the frame, and the invitation's own gateway waits behind it. */
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving]{transform:none;opacity:0;transition:opacity 700ms ease 3100ms}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .rimba-opening-copy{opacity:0;transform:translateY(-24px);filter:blur(3px);transition:opacity 600ms ease,transform 900ms var(--joglo-ease),filter 600ms ease}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-trees-left{animation:joglo-part-left 1600ms var(--joglo-camera) forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-trees-right{animation:joglo-part-right 1600ms var(--joglo-camera) forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-gunungan-left{animation:joglo-sink-left 1200ms var(--joglo-camera) forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-gunungan-right{animation:joglo-sink-right 1200ms var(--joglo-camera) forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-floral{animation:joglo-roses-out 1300ms var(--joglo-camera) forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-world{animation:joglo-approach 2300ms var(--joglo-camera) 200ms forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-house{animation:none}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-door{animation:joglo-fade 700ms ease 500ms forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-door-leaf-left{animation:joglo-slide-left 1300ms cubic-bezier(.65,0,.35,1) 1500ms forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-door-leaf-right{animation:joglo-slide-right 1300ms cubic-bezier(.65,0,.35,1) 1500ms forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] .joglo-opening-flood{animation:joglo-fade 800ms ease 2400ms forwards}
+.rimba-opening[data-cover="joglo-sogan"][data-state=leaving] :is(.joglo-opening-dove,.joglo-opening-particles){opacity:0;transition:opacity 500ms ease}
+
+@keyframes joglo-wobble{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes joglo-breeze{from{transform:rotate(-.8deg) skewX(.6deg)}to{transform:rotate(.8deg) skewX(-.6deg)}}
+@keyframes joglo-mote{0%{opacity:0;transform:translate3d(0,0,0)}15%{opacity:.9}70%{opacity:.7}100%{opacity:0;transform:translate3d(14px,-90px,0)}}
+@keyframes joglo-dove{0%{opacity:0;transform:translate3d(-90px,40px,0) rotate(-6deg)}6%{opacity:1}50%{transform:translate3d(220px,-20px,0) rotate(-2deg)}94%{opacity:1}100%{opacity:0;transform:translate3d(560px,-90px,0) rotate(-8deg)}}
+@keyframes joglo-glide{from{transform:translate3d(0,3px,0) rotate(2deg)}to{transform:translate3d(0,-5px,0) rotate(-3deg)}}
+@keyframes joglo-zoomIn{0%{opacity:0;transform:scale3d(.3,.3,.3)}50%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes joglo-fadeInUp{0%{opacity:0;transform:translate3d(0,100%,0)}100%{opacity:1;transform:none}}
+@keyframes joglo-fadeInDown{0%{opacity:0;transform:translate3d(0,-100%,0)}100%{opacity:1;transform:none}}
+@keyframes joglo-trees-left{from{opacity:0;transform:translate3d(-18%,0,0) scale(1.06)}to{opacity:1;transform:none}}
+@keyframes joglo-trees-right{from{opacity:0;transform:translate3d(18%,0,0) scale(1.06)}to{opacity:1;transform:none}}
+@keyframes joglo-settle{from{transform:scale(1.06)}to{transform:none}}
+@keyframes joglo-part-left{to{opacity:0;transform:translate3d(-62%,4%,0) scale(1.3)}}
+@keyframes joglo-part-right{to{opacity:0;transform:translate3d(62%,4%,0) scale(1.3)}}
+@keyframes joglo-sink-left{to{opacity:0;transform:translate3d(-30%,40%,0) rotate(-24deg)}}
+@keyframes joglo-sink-right{to{opacity:0;transform:translate3d(30%,40%,0) rotate(24deg)}}
+/* The door centre sits at 91% − 0.1635 × house width; lift it to mid-screen while zooming in. */
+@keyframes joglo-approach{from{transform:none}to{transform:translate3d(0,calc(min(112cqw,560px) * .1635 - 41%),0) scale(4.6)}}
+@keyframes joglo-house-in{from{opacity:0;transform:translate3d(0,8%,0) scale(.94)}to{opacity:1;transform:none}}
+@keyframes joglo-rise-left{from{opacity:0;transform:translate3d(-40%,30%,0) rotate(-30deg)}to{opacity:1;transform:none}}
+@keyframes joglo-rise-right{from{opacity:0;transform:translate3d(40%,30%,0) rotate(30deg)}to{opacity:1;transform:none}}
+@keyframes joglo-roses-in{from{opacity:0;transform:translate3d(0,35%,0)}to{opacity:1;transform:none}}
+@keyframes joglo-roses-out{from{opacity:1;transform:none}to{opacity:0;transform:translate3d(0,45%,0)}}
+@keyframes joglo-fade{from{opacity:0}to{opacity:1}}
+@keyframes joglo-slide-left{to{transform:translate3d(-100%,0,0)}}
+@keyframes joglo-slide-right{to{transform:translate3d(-100%,0,0)}}
+.invitation-desktop-layout[data-desktop-template="joglo-sogan"] .invitation-desktop-panel{background:linear-gradient(180deg,#5A3620,#3E2617);color:#FBF3E2;isolation:isolate;overflow:hidden}
+.invitation-desktop-layout[data-desktop-template="joglo-sogan"] .invitation-desktop-panel::before{content:"";position:absolute;inset:auto 0 0;height:60%;background:url('/assets/renderers/joglo-sogan/images/sogan/painted/pendopo-joglo.webp') center bottom/90% auto no-repeat;opacity:.18;z-index:-1}
+.invitation-desktop-layout[data-desktop-template="joglo-sogan"] .invitation-desktop-panel-content{color:inherit}.invitation-desktop-layout[data-desktop-template="joglo-sogan"] .invitation-desktop-guest{background:transparent;border-block:1px solid #D6B57C66}
+@media(max-height:700px){.rimba-opening[data-cover="joglo-sogan"][data-react-opening] .rimba-opening-layout{padding-top:76px}}
+.rimba-opening[data-cover="joglo-sogan"][data-opening-motion=reduced] *,.rimba-opening[data-cover="joglo-sogan"][data-opening-motion=reduced] .joglo-opening *{animation:none!important;transition:none!important}
+.rimba-opening[data-cover="joglo-sogan"][data-opening-motion=reduced][data-state=leaving]{transition:opacity 180ms ease-out!important}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover="joglo-sogan"] *{animation:none!important;transition:none!important}.joglo-opening-dove,.joglo-opening-flood{display:none}.rimba-opening[data-cover="joglo-sogan"][data-state=leaving]{transition:opacity 180ms ease-out}}

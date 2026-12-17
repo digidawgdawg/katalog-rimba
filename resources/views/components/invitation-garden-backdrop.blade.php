@@ -3,7 +3,6 @@
     $gardenArtwork = match ($template) {
         'roseraie-scroll' => asset('assets/renderers/roseraie-scroll/images/garden-panorama.webp'),
         'soft-bloom' => asset('assets/renderers/soft-bloom/images/LatarPadang.webp'),
-        'pavilion-romance' => 'https://assets-themes.rimba.io/floral/kenangan/pavilion-romance/LatarPavilionGarden.webp',
         'warm-narrative' => asset('assets/renderers/warm-narrative/images/refresh/warm-portal-v2.webp'),
         default => null,
     };

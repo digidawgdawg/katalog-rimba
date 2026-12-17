@@ -101,7 +101,7 @@ export default function EventSection({ couple, event, index, sectionId }: EventS
         {/* Motif tangkai kuncup */}
         <motion.div variants={fade(0.18)} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-10%" }} className="flex w-full items-center" style={{ gap: "var(--space-sm)" }}>
           <div className="rule-fade" />
-          <img src={asset("TangkaiKuncup.webp")} alt="" style={{ width: 34, height: 34, objectFit: "contain", flexShrink: 0 }} />
+          <img loading="lazy" decoding="async" src={asset("TangkaiKuncup.webp")} alt="" style={{ width: 34, height: 34, objectFit: "contain", flexShrink: 0 }} />
           <div className="rule-fade rule-fade-flip" />
         </motion.div>
 

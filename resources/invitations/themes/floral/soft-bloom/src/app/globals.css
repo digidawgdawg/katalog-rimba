@@ -102,7 +102,7 @@
   --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
   --dur-quick: 220ms;
   --dur-base: 0.3s;
-  --dur-enter: 3.2s;
+  --dur-enter: 1.3s;
 }
 
 /* ─── Design Tokens: RUANG (margin, gutter, ritme) ────────────────────────────

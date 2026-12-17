@@ -5,7 +5,6 @@
 
 import { asset } from "@/lib/assets";
 import { hideBrokenImage } from "@/lib/image-fallback";
-import BloomStems from "./BloomStems";
 
 type Corner = "tl" | "tr" | "bl" | "br";
 
@@ -46,12 +45,16 @@ export default function SectionDecor({
   opacity?: number;
   zIndex?: number;
 }) {
-  if (file === "SudutBunga.webp" || file === "SudutBunga2.webp") {
-    return <>{corners.map(c => <BloomStems key={c} corner={c} className={`sb-bloom-corner-${c}`} style={{ ...POS[c], position: "absolute", width: size, opacity, zIndex }} />)}</>;
-  }
   return (
     <>
-      {corners.map((c, i) => (
+      {corners.map((c, i) => {
+        // Sudut bawah memakai buket yang tumbuh dari tanah (SudutBawah), hanya
+        // dicerminkan kiri-kanan. Membalik rangkaian sudut-atas secara vertikal
+        // membuat kelopaknya menggantung terbalik di dasar section.
+        const isBottom = c === "bl" || c === "br";
+        const src = isBottom && file.startsWith("SudutBunga") ? "SudutBawah.webp" : file;
+        const mirror = src === "SudutBawah.webp" ? (c === "br" ? "scaleX(-1)" : "none") : MIRROR[c];
+        return (
         <div
           key={c}
           aria-hidden="true"
@@ -65,9 +68,9 @@ export default function SectionDecor({
             zIndex,
           }}
         >
-          <div data-scene-parallax="corner"><div data-scene-decor={c}><div style={{ transform: MIRROR[c] }}>
-          <img
-            src={asset(file)}
+          <div data-scene-parallax="corner"><div data-scene-decor={c}><div style={{ transform: mirror }}>
+          <img loading="lazy" decoding="async"
+            src={asset(src)}
             alt=""
             onError={hideBrokenImage}
             className="ambient-anim"
@@ -78,13 +81,17 @@ export default function SectionDecor({
               opacity,
               // Pivot di pangkal (sudut tempat rangkaian menempel) → ujung bunga
               // bergoyang seperti tertiup angin, pangkalnya diam.
-              transformOrigin: "top left",
+              transformOrigin: src === "SudutBawah.webp" ? "50% 100%" : "top left",
+              // Lukisan buket terpotong rata di dasarnya; larutkan pangkalnya ke
+              // kabut supaya tumbuh dari tanah, bukan berhenti di garis lurus.
+              ...(src === "SudutBawah.webp" ? { maskImage: "linear-gradient(to bottom, #000 72%, transparent 98%)", WebkitMaskImage: "linear-gradient(to bottom, #000 72%, transparent 98%)" } : {}),
               animation: `${i % 2 ? "swayAlt" : "sway"} ${DUR[i % DUR.length]}s ease-in-out ${(i * 0.5).toFixed(1)}s infinite alternate`,
             }}
           />
           </div></div></div>
         </div>
-      ))}
+        );
+      })}
     </>
   );
 }

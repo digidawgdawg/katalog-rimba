@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/ui/customer-auth-library.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Halaman masuk dan daftar: acuan library lokal",
+  "summary": "Design reference for the customer login and registration pages, adapting the Rimba shadcn Base Sera visual library to Blade.",
+  "scope": ["login page", "registration page", "customer auth", "Base Sera preset", "shadcn card", "shadcn field", "shadcn input", "shadcn button", "Google sign-in button", "customer-auth.css", "hero-couple.webp", "google-mark.svg", "Better Auth session", "CSRF"],
+  "cross_refs": ["../../../Rimba/components/login-form.tsx", "../../../Rimba/app/login/page.tsx", "../../../Rimba/components/ui/", "public/assets/hero-couple.webp", "public/assets/google-mark.svg", "public/assets/customer-auth.css"],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

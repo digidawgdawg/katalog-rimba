@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Observers\InvitationObserver;
+use App\Services\InvitationSectionVisibility;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -60,5 +61,17 @@ class Invitation extends Model
         return ($this->order->plan_snapshot['limits']['custom_style'] ?? false)
             && is_string($deadline) && preg_match('/\A\d{4}-\d{2}-\d{2}\z/D', $deadline) === 1
             && $deadline < now('Asia/Jakarta')->toDateString();
+    }
+
+    public function acceptsRsvp(): bool
+    {
+        return $this->isPublic() && app(InvitationSectionVisibility::class)->isEnabled($this->details ?? [], 'rsvp') && ! $this->rsvpIsClosed();
+    }
+
+    public function acceptsWishes(): bool
+    {
+        return $this->isPublic()
+            && in_array($this->theme->template_package['theme_id'] ?? null, ['timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll'], true)
+            && app(InvitationSectionVisibility::class)->isEnabled($this->details ?? [], 'wishes');
     }
 }

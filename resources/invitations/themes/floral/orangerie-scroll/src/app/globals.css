@@ -1,0 +1,266 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Orangerie — a wedding in a glasshouse. One impressionist painting of arched windows and rose beds
+ * stays still behind the whole invitation while the pages scroll over it; every page is transparent.
+ * Cut flowers in strong colour (lilies, dahlias, alstroemeria, tulips) grow in from the edges, the
+ * script is olive (#677013) and the names wine (#991432) on butter cream (#FAF2CE).
+ * Motion: each card opens as one, words rising first and flowers zooming in after them; stems sway
+ * ±3° from the root while their page is near the screen; the painting settles from 1.5× over 15s.
+ */
+:root{--bg:#FAF2CE;--surface:#FCF7F1;--surface2:#677013;--text:#2F2A1E;--textMuted:#5C5440;--textDim:#8A8064;--accent:#677013;--gold:#8A934A;--goldLight:#D8DCA8;--goldDim:#4F570E;--font-display:'Halant',Georgia,serif;--font-body:'Halant',Georgia,serif;--font-script:'Imperial Script','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol{margin:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--wine,#991432);outline-offset:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.or-master{--wine:#991432;--olive:var(--accent);--script-ink:var(--goldDim);--rose-ink:var(--wine);--cream:var(--surface);--glass:#FCF7F1A6;--or-ease:ease;position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--font-body)}
+.or-master .rimba-slideshow{position:relative;z-index:1;height:100%;width:100%}
+.or-master [data-scroll-reader]{scrollbar-width:none;background:transparent}.or-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.or-master [data-continuous-sections] .master-slide{min-height:0}
+.or-master .master-slide{overflow:clip;background:transparent}
+@media (min-width:700px){.or-master .master-slide{max-width:600px;margin-inline:auto}}
+
+/* ——— The orangery painting: still behind every page, washed with cream so copy stays legible ——— */
+.or-backdrop{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--bg)}
+.or-backdrop img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:.88}
+.or-backdrop::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 55% at 50% 42%,#FCF7F1B3,#FCF7F126 70%,#FAF2CE33),linear-gradient(#FAF2CE1F,#FAF2CE59)}
+@keyframes or-backdrop-settle{from{scale:1.5}to{scale:1}}
+:root:not([data-rimba-opening=closed]) .or-master[data-animation=on] .or-backdrop img{animation:or-backdrop-settle 15s ease-in-out both}
+
+/* ——— Pages and type ——— */
+.or-sec{position:relative;padding:72px 24px;text-align:center;isolation:isolate;overflow:clip}
+.or-script{font:400 clamp(42px,12cqw,52px)/1.15 var(--font-script);color:var(--script-ink);overflow-wrap:anywhere;text-wrap:balance;padding-inline:.12em;text-shadow:0 0 18px #FCF7F1}
+.or-eyebrow{font:500 15px/1.6 var(--font-body);letter-spacing:.06em;color:var(--text)}
+.or-lede{max-width:320px;margin:8px auto 24px;color:var(--text);text-shadow:0 0 12px #FCF7F1}
+.or-prose{max-width:320px;margin-inline:auto;color:var(--text);text-wrap:pretty}
+.or-note{font-size:15px;line-height:1.55;color:var(--textMuted);margin-bottom:12px}
+.or-art{position:absolute;display:block;pointer-events:none}.or-art>img,.or-art>i>img{display:block;width:100%;height:auto}
+.or-sway>img{transform-origin:var(--or-origin,50% 100%)}.or-art[data-mirror]>img{scale:-1 1;translate:var(--or-flip,0) 0}
+.or-amp{padding-inline:.18em;color:var(--script-ink)}
+.or-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 24px;border:1px solid var(--olive);border-radius:8px;background:var(--olive);color:var(--accent-ink,#FFF8E6);font:500 16px/1 var(--font-body);text-decoration:none;transition:filter .3s,translate .3s}
+.or-button:not(:disabled):hover{filter:brightness(1.1);translate:0 -1px}
+.or-button-quiet{background:#FCF7F1D9;color:var(--olive)}
+.or-button-wide{width:100%;background:var(--wine);border-color:var(--wine);color:#FFF8E6}
+.or-text-button{background:none;border:0;color:var(--wine);text-decoration:underline;min-height:44px}
+.or-copy{min-height:44px;padding:8px 4px;border:0;border-bottom:1px solid currentColor;background:none;color:var(--olive);font-weight:600}
+.or-feedback{display:block;min-height:1.4em;margin-top:6px;font-size:15px;color:var(--wine)}
+.or-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.or-hashtag{font:500 17px/1.5 var(--font-body);color:var(--text)}
+.or-date{font:500 18px/1.6 var(--font-body);color:var(--text)}
+.or-guest{display:grid;margin-top:8px}.or-guest small{font-size:14px;color:var(--textMuted)}.or-guest strong{font-weight:600;font-size:19px;color:var(--wine);overflow-wrap:anywhere}
+.or-icon{width:48px;height:48px}
+
+/* ——— Portraits: the capsule of the cover, the soft oval of the couple ——— */
+.or-portrait{position:relative;margin:0 auto;overflow:hidden;background:#E9E3C4}
+.or-portrait img{display:block;width:100%;height:100%;object-fit:cover}
+.or-portrait-capsule{width:min(74%,290px);aspect-ratio:300/472;border:6px solid var(--olive);border-radius:999px;box-shadow:0 22px 40px -26px #3B3A12}
+.or-portrait-oval{width:100%;aspect-ratio:274/374;border-radius:50%}
+.or-photo-fallback{display:grid;place-items:center;width:100%;height:100%;font:400 72px/1 var(--font-script);color:var(--wine);background:radial-gradient(#FCF7F1,#E6E2B9)}
+
+/* ——— Cover ——— */
+.or-cover{position:relative;min-height:100dvh;padding:52px 18px 40px;text-align:center;overflow:clip;display:flex;flex-direction:column;align-items:center}
+.or-cover-title{margin-bottom:4px}
+.or-names{font-size:clamp(44px,13cqw,58px);line-height:1.1}
+.or-names span{display:inline}
+.or-cover .or-hashtag{margin-top:6px}
+.or-cover-stage{position:relative;width:100%;margin-top:22px;padding-bottom:34px}
+.or-cover-cluster{left:0;right:0;bottom:0;width:min(96%,360px);margin-inline:auto;z-index:2}
+.or-cover-stem{bottom:26px;width:42%;z-index:1}.or-cover-stem-left{left:-8%}.or-cover-stem-right{right:-8%}
+.or-cover-butterfly-1{top:6%;right:6%;width:54px;z-index:3}.or-cover-butterfly-2{top:46%;left:4%;width:46px;z-index:3}
+.or-cover-details{margin-top:10px}
+
+/* ——— A few words, in a tall olive-ruled oval wreathed with stems ——— */
+.or-greeting{padding-block:60px}
+.or-oval{position:relative;z-index:1;display:grid;align-content:center;gap:14px;width:min(88%,340px);min-height:470px;margin:0 auto;padding:70px 30px;border:1.5px solid var(--olive);border-radius:50%;background:linear-gradient(#FCF7F1E6,#FAF2CECC);box-shadow:0 18px 40px -30px #3B3A12}
+.or-oval .or-script{font-size:clamp(38px,11cqw,46px)}
+.or-oval blockquote{font-style:italic;color:var(--olive);text-wrap:balance}
+.or-oval-stems{position:absolute;top:40%;bottom:30px;width:32%;z-index:2;pointer-events:none}
+.or-oval-stems-left{left:-4%}.or-oval-stems-right{right:-4%}
+.or-oval-stem-1{bottom:0;width:72%}.or-oval-stem-2{bottom:34%;width:64%}.or-oval-stem-3{bottom:64%;width:44%}
+.or-oval-stems-left .or-sway{left:0}.or-oval-stems-right .or-sway{right:0}
+
+/* ——— Couple ——— */
+.or-person{position:relative;margin-top:30px}
+.or-person-stage{position:relative;width:min(66%,262px);margin:0 auto 26px}
+.or-person-spray{top:-6%;width:46%;z-index:2}.or-person-start .or-person-spray{left:-22%}.or-person-end .or-person-spray{right:-22%}
+.or-person-butterfly{width:46px;bottom:12%;z-index:3}.or-person-start .or-person-butterfly{right:-14%}.or-person-end .or-person-butterfly{left:-14%}
+.or-role{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--textMuted)}
+.or-person-name{color:var(--wine);font-size:clamp(40px,11.5cqw,50px)}
+.or-parents{display:grid;justify-items:center;gap:8px;max-width:300px;margin:6px auto 0}
+.or-ig{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--wine);text-decoration:none;border-bottom:1px solid currentColor}.or-ig svg{width:18px}
+.or-separator{margin-top:36px;font-size:58px}
+
+/* ——— Save the date: frosted glass panes ——— */
+.or-countdown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:290px;margin:22px auto 24px}
+.or-countdown div{display:grid;justify-items:center;padding:22px 6px 16px;border:1px solid var(--olive);border-radius:12px;background:var(--glass);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.or-countdown dd{font:400 54px/1 var(--font-script);color:var(--script-ink);font-variant-numeric:lining-nums}
+.or-countdown dt{margin-top:8px;font-size:15px;color:var(--text)}
+.or-savedate-stem{bottom:0;width:34%;z-index:-1}.or-savedate-stem-left{left:-12%}.or-savedate-stem-right{right:-12%}
+.or-savedate-butterfly-1{top:30%;right:3%;width:44px}.or-savedate-butterfly-2{bottom:10%;left:16%;width:44px}
+
+/* ——— Agenda: the day, then each event under a lattice arbour ——— */
+.or-date-band{margin-top:4px}
+.or-weekday{color:var(--wine)}
+.or-date-row time{display:flex;justify-content:center;align-items:center;margin-top:4px;color:var(--wine);font-size:17px}
+.or-date-row span{padding:4px 18px}.or-date-row span+span{border-left:1px solid var(--wine)}
+.or-event{position:relative;width:min(100%,360px);margin:30px auto 0;padding:31% 15% 48px}
+.or-event-trellis{inset:0;z-index:-1}.or-event-trellis>img{width:100%;height:100%;object-fit:fill}
+.or-event-card{position:relative;display:grid;justify-items:center;gap:4px;padding:16px 8px 20px;border-radius:140px 140px 16px 16px;background:radial-gradient(90% 70% at 50% 40%,#FCF7F1F2,#FCF7F1B3)}
+.or-event-icon{color:var(--olive)}
+.or-event .or-script{font-size:clamp(38px,11cqw,46px)}
+.or-event-time{font-weight:600;color:var(--olive)}
+.or-venue{font-weight:600;color:var(--olive)}
+.or-address{font-style:italic;font-size:15px;color:var(--text);text-wrap:balance}
+.or-event .or-actions{flex-direction:column;align-items:center;gap:8px}
+.or-event-foot{bottom:-30px;z-index:2}.or-event-foot-left{left:-20%;width:38%}.or-event-foot-right{right:-16%;width:34%}
+.or-event-butterfly{top:22%;right:2%;width:42px}
+.or-agenda-second{padding-top:8px}
+
+/* ——— Dress code: alternating attire cards with the palette beside them ——— */
+.or-dress-theme{margin:6px 0 20px;color:var(--text)}
+.or-attire{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;max-width:340px;margin:0 auto 18px}
+.or-attire-gentlemen{grid-template-columns:auto 1fr}
+.or-attire-card{display:grid;place-items:center;width:120px;height:112px;border:1.5px solid var(--olive);border-radius:8px;background:#FCF7F1E6;color:#1F1B12}.or-attire-card .or-icon{width:70px;height:70px}
+.or-attire-side{display:grid;gap:8px}.or-attire-ladies .or-attire-side{justify-items:end}.or-attire-gentlemen .or-attire-side{justify-items:start}
+.or-attire-label{font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--olive)}
+.or-swatches{display:flex;flex-wrap:wrap;gap:8px}
+.or-swatch-item{display:grid;justify-items:center;gap:2px}.or-swatch-item small{font-size:11px;color:var(--textMuted);max-width:56px}
+.or-swatch{display:block;width:32px;height:32px;border-radius:50%;background:var(--or-swatch);border:2px solid #FCF7F1;box-shadow:0 0 0 1px var(--gold)}
+.or-dress-note{max-width:320px;margin:12px auto 0;padding:14px 18px;border-radius:12px;background:#FCF7F1E6}
+.or-attire-avoid{max-width:320px;margin:14px auto 0;padding:12px 18px;border:1px dashed var(--olive);border-radius:12px}
+.or-attire-avoid h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--textMuted)}
+
+/* ——— Rundown: a dashed rail with hollow stops ——— */
+.or-rundown-card{max-width:340px;margin:20px auto 0;padding:20px 18px 12px;border-radius:14px;background:#FAF2CEE6;text-align:left}
+.or-itinerary+.or-itinerary{margin-top:14px}
+.or-itinerary h3{text-align:center;font-size:32px}
+.or-itinerary ol{list-style:none;padding:0;margin:8px 0 10px}
+.or-itinerary li{position:relative;display:grid;grid-template-columns:76px 1fr;gap:26px;padding:10px 0}
+.or-itinerary li::before{content:"";position:absolute;left:88px;top:0;bottom:0;border-left:1.5px dashed var(--olive)}
+.or-itinerary li::after{content:"";position:absolute;left:82px;top:16px;width:11px;height:11px;border:1.5px solid var(--olive);border-radius:50%;background:#FAF2CE}
+.or-itinerary time{font-size:15px;color:var(--text);font-variant-numeric:lining-nums tabular-nums}
+
+/* ——— Gallery: one photograph at a time, a strip of thumbnails beneath ——— */
+.or-gallery-stage{position:relative;margin-inline:-24px;padding-bottom:6px}
+.or-carousel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:13%;border-radius:22px;scrollbar-width:none;overscroll-behavior-x:contain;box-shadow:0 22px 34px -24px #3B3A12}.or-carousel::-webkit-scrollbar{display:none}
+.or-slide{flex:0 0 100%;aspect-ratio:4/5;padding:0;border:0;background:#E6E2B9;overflow:hidden;scroll-snap-align:center}
+.or-slide img{display:block;width:100%;height:100%;object-fit:cover}
+.or-thumbs{display:flex;gap:8px;overflow-x:auto;margin:16px 13% 0;padding:3px;scrollbar-width:none}.or-thumbs::-webkit-scrollbar{display:none}
+.or-thumb{flex:0 0 70px;height:70px;padding:0;border:0;border-radius:8px;overflow:hidden;background:#E6E2B9;opacity:.72;transition:opacity .3s}
+.or-thumb[aria-current=true]{opacity:1;outline:2px solid var(--olive);outline-offset:2px}
+.or-thumb img{width:100%;height:100%;object-fit:cover}
+.or-gallery-stem{bottom:70px;width:30%;z-index:-1}.or-gallery-stem-left{left:-6%}.or-gallery-stem-right{right:-6%}
+.or-gallery-rose{bottom:76px;width:30%;z-index:2}.or-gallery-rose-left{left:4%}.or-gallery-rose-right{right:4%}.or-gallery-rose-right>img{scale:-1 1}
+.or-master [data-gallery-dialog]{background:#1F1D0FF2!important;color:#fff!important}
+.or-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.or-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Video ——— */
+.or-footage{max-width:360px;margin:20px auto 0;padding:6px;border:1.5px solid var(--olive);border-radius:12px;background:#FCF7F1D9;box-shadow:0 18px 30px -22px #3B3A12}
+.or-film video{display:block;width:100%;border-radius:8px;background:#1F1D0F}
+.or-caption{margin-top:12px;color:var(--olive)}
+
+/* ——— Love story: a round-topped photograph and its chapter card ——— */
+.or-story-stage{position:relative;margin-top:18px}
+.or-book{display:grid;max-width:310px;margin:0 auto}
+.or-page{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .6s var(--or-ease),visibility 0s .6s}
+.or-page[data-active=true]{opacity:1;visibility:visible;transition-delay:0s}
+.or-page-photo{position:relative;width:78%;margin:0 auto;aspect-ratio:4/5;border-radius:200px 200px 16px 16px;overflow:hidden;background:#E6E2B9;box-shadow:0 18px 30px -22px #3B3A12}
+.or-page-photo img{width:100%;height:100%;object-fit:cover}
+.or-page-card{margin-top:-24px;position:relative;padding:20px 18px 16px;border:1.5px solid var(--olive);border-radius:18px;background:#FAF2CEF0}
+.or-page-card h3{font:600 17px/1.4 var(--font-body);color:var(--olive)}
+.or-page-year{font-size:14px;color:var(--textMuted)}
+.or-page-card>p:last-of-type{margin-top:8px;text-wrap:pretty}
+.or-book-nav{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.or-arrow{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--olive);color:#FFF8E6;font:400 26px/1 var(--font-body)}
+.or-count{font-weight:600}
+.or-dots{display:flex;justify-content:center;gap:6px;margin-top:12px}.or-dots i{width:8px;height:8px;border:1px solid var(--olive);border-radius:50%}.or-dots i[data-active=true]{background:var(--olive)}
+.or-story-stem{top:8%;width:30%;z-index:-1}.or-story-stem-left{left:-6%}.or-story-stem-right{right:-6%}
+
+/* ——— RSVP: an arch-topped card crowned with a garland ——— */
+.or-rsvp{padding-top:90px}
+.or-arch-card{position:relative;max-width:360px;margin:0 auto;padding:120px 20px 24px;border-radius:180px 180px 18px 18px;background:#FCF7F1EB;box-shadow:0 20px 40px -30px #3B3A12}
+.or-rsvp-garland{top:-34px;left:-8%;width:116%}
+.or-card{position:relative;margin-top:8px;text-align:left}
+.or-rsvp label{display:block;margin:12px 0 4px;font-size:15px;font-weight:600;color:var(--text)}
+.or-rsvp input:not([type=radio]),.or-rsvp textarea{width:100%;min-height:46px;padding:10px 14px;border:0;border-bottom:1.5px solid var(--gold);border-radius:6px 6px 0 0;background:#FFFDF6;color:var(--text);font-size:17px}
+.or-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.or-attendance{margin-top:12px!important}.or-attendance legend{font-size:15px;font-weight:600;margin-bottom:6px}
+.or-attendance label{display:flex!important;align-items:center;gap:10px;min-height:46px;margin:6px 0!important;padding:8px 14px;border:1px solid var(--goldLight);border-radius:8px;background:#FFFDF6;font-weight:500!important}
+.or-attendance label:has(input:checked){border-color:var(--olive);background:#EEF0D6;color:var(--goldDim)}
+.or-attendance input{accent-color:var(--olive);width:18px;height:18px}
+.or-rsvp .or-button{margin-top:18px}
+
+/* ——— Gift ——— */
+.or-account{max-width:340px;margin:0 auto 16px;border:1.5px solid var(--olive);border-radius:14px;background:#FCF7F1EB;overflow:hidden}
+.or-account h3{padding:12px;background:var(--wine);color:#FFF8E6;font:600 16px/1.3 var(--font-body);letter-spacing:.06em}
+.or-account>div{display:grid;justify-items:center;gap:2px;padding:16px 16px 10px}
+.or-account-label{font-size:14px;color:var(--textMuted)}
+.or-account-number{font-size:21px;font-weight:600;letter-spacing:.06em;color:var(--olive);font-variant-numeric:lining-nums}
+.or-shipping{position:relative;max-width:340px;margin:28px auto 0;padding:26px 20px 18px;border:1.5px solid var(--olive);border-radius:18px;background:#FCF7F1EB}
+.or-shipping .or-script{font-size:38px}
+.or-shipping-name{font-weight:600;color:var(--wine)}
+.or-shipping-corner{width:84px;z-index:1}.or-shipping-corner-top{top:-26px;right:-22px}.or-shipping-corner-bottom{bottom:-26px;left:-22px}.or-shipping-corner-bottom>img{scale:-1 -1}
+
+/* ——— Families, thanks, finale ——— */
+.or-family{margin-top:16px}.or-family h3{font:600 18px/1.4 var(--font-body);color:var(--wine)}.or-family p{color:var(--textMuted)}
+.or-thanks{padding-bottom:40px}.or-thanks .or-prose{margin-top:10px}
+.or-signoff{display:grid;margin-top:16px;color:var(--wine);font-weight:600}.or-signoff span{font-style:italic;font-weight:400;color:var(--textMuted)}
+.or-finale{min-height:min(860px,100dvh);padding:84px 24px 300px}
+.or-finale-copy{position:relative;z-index:3}
+.or-finale-names{display:grid;font-size:clamp(48px,14cqw,62px);line-height:1.05;margin:6px 0 10px}
+.or-finale-date{margin-top:4px;font-weight:500}
+.or-finale-line{margin-top:12px;font-style:italic;color:var(--olive)}
+.or-finale-butterfly-1{top:20%;right:16%;width:52px;z-index:3}.or-finale-butterfly-2{bottom:22%;left:30%;width:46px;z-index:3}
+.or-brand{position:relative;display:flex;justify-content:center;padding:26px 0 30px;background:#FAF2CE;color:var(--olive)}
+.or-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.or-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px}
+
+/* Pillars of stems up both edges and the flower bed along the foot (finale; the opening scene mirrors it). */
+.or-pillar{position:absolute;bottom:0;width:50%;height:92%;z-index:1;pointer-events:none}
+.or-pillar-left{left:0}.or-pillar-right{right:0}
+.or-pillar .or-sway{bottom:var(--b);width:var(--w)}
+.or-pillar-left .or-sway{left:var(--x)}.or-pillar-right .or-sway{right:var(--x)}
+.or-pillar-1{--x:-14%;--b:6%;--w:62%}.or-pillar-2{--x:22%;--b:16%;--w:40%}.or-pillar-3{--x:-8%;--b:24%;--w:56%}.or-pillar-4{--x:14%;--b:34%;--w:50%}
+.or-pillar-5{--x:-22%;--b:42%;--w:78%}.or-pillar-6{--x:-2%;--b:52%;--w:56%}.or-pillar-7{--x:-16%;--b:60%;--w:66%}
+.or-bed{position:absolute;left:0;right:0;bottom:0;height:0;z-index:2;pointer-events:none}
+.or-bed .or-sway{bottom:-8px}
+.or-bed-left{left:-10%;width:52%}.or-bed-right{right:-10%;width:52%}.or-bed-center{left:0;right:0;margin-inline:auto;width:62%}
+
+/* ——— Reveal: pending poses; shown = rest. Individual translate/scale so layout transforms survive ——— */
+.or-master[data-animation=on] [data-or-reveal]{transition:opacity 1.2s var(--or-ease) var(--or-delay,0ms),translate 1.2s var(--or-ease) var(--or-delay,0ms),scale 1.2s var(--or-ease) var(--or-delay,0ms)}
+.or-master[data-animation=on] [data-or-role=ornament]{transition-duration:1.5s}
+.or-master[data-animation=on] [data-or-state=pending]{opacity:0}
+.or-master[data-animation=on] [data-or-reveal=rise][data-or-state=pending]{translate:0 28px}
+.or-master[data-animation=on] [data-or-reveal=fall][data-or-state=pending]{translate:0 -28px}
+.or-master[data-animation=on] [data-or-reveal=left][data-or-state=pending]{translate:-28px 0}
+.or-master[data-animation=on] [data-or-reveal=right][data-or-state=pending]{translate:28px 0}
+.or-master[data-animation=on] [data-or-reveal=zoom][data-or-state=pending]{scale:.6}
+.or-master[data-animation=on] [data-or-reveal=settle][data-or-state=pending]{scale:1.06}
+.or-master[data-animation=on] [data-or-reveal=fade][data-or-state=pending]{opacity:0}
+.or-master[data-animation=on] [data-or-reveal=from-top-left][data-or-state=pending]{translate:-28px -28px;scale:.95}
+.or-master[data-animation=on] [data-or-reveal=from-top-right][data-or-state=pending]{translate:28px -28px;scale:.95}
+.or-master[data-animation=on] [data-or-reveal=from-bottom-left][data-or-state=pending]{translate:-28px 28px;scale:.95}
+.or-master[data-animation=on] [data-or-reveal=from-bottom-right][data-or-state=pending]{translate:28px 28px;scale:.95}
+
+/* ——— Ambient (Warisan): stems sway ±3° from the root, butterflies drift in and keep beating ——— */
+@keyframes or-sway{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes or-flap{0%,100%{scale:1 1}50%{scale:.8 1}}
+@keyframes or-drift{0%{translate:-120% 120%;opacity:0}8%{opacity:1}20%{translate:-90% 70%}35%{translate:-50% 80%}50%{translate:-35% 35%}65%{translate:-10% 45%}80%{translate:0 10%}100%{translate:0 0}}
+@keyframes or-hover{from{translate:0 0;rotate:-5deg}to{translate:8px -10px;rotate:5deg}}
+.or-master[data-ambient=on] .or-sway>img{transform-origin:var(--or-origin,50% 100%);animation:or-sway var(--or-sway-time,5s) ease-in-out var(--or-beat,0s) infinite alternate}
+.or-master[data-ambient=on] .or-butterfly>i{display:block;animation:or-hover 6s ease-in-out infinite alternate}
+.or-master[data-ambient=on] .or-butterfly[data-or-state=shown]>i{animation:or-drift 8s linear both,or-hover 6s ease-in-out 8s infinite alternate}
+.or-master[data-ambient=on] .or-butterfly img{animation:or-flap 1s ease-in-out infinite}
+.or-master[data-ambient=on] .or-butterfly-blue img{animation-duration:1.15s}
+.or-master [data-or-visible=false] :is(.or-sway>img,.or-butterfly>i,.or-butterfly img),.or-master:has(dialog[open]) :is(.or-sway>img,.or-butterfly>i,.or-butterfly img){animation-play-state:paused}
+
+@media (prefers-reduced-motion:reduce){
+  .or-master *,.or-master *::before,.or-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .or-master [data-or-state]{opacity:1!important;translate:none!important;scale:none!important}
+  .or-carousel,.or-thumbs{scroll-behavior:auto}
+}
+.or-master[data-animation=off] [data-or-state]{opacity:1!important;translate:none!important;scale:none!important;transition:none!important}
+@media (min-width:700px){.or-sec{padding-inline:40px}}

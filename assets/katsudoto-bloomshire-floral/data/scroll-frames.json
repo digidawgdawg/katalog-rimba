@@ -1,0 +1,97 @@
+[
+ {
+  "f": "00-y0.png",
+  "y": 0,
+  "sec": "cover"
+ },
+ {
+  "f": "01-y760.png",
+  "y": 760,
+  "sec": "quote"
+ },
+ {
+  "f": "02-y1520.png",
+  "y": 1520,
+  "sec": "couple"
+ },
+ {
+  "f": "03-y2280.png",
+  "y": 2280,
+  "sec": "couple"
+ },
+ {
+  "f": "04-y3040.png",
+  "y": 3040,
+  "sec": "save_the_date"
+ },
+ {
+  "f": "05-y3800.png",
+  "y": 3800,
+  "sec": "event"
+ },
+ {
+  "f": "06-y4560.png",
+  "y": 4560,
+  "sec": "event"
+ },
+ {
+  "f": "07-y5320.png",
+  "y": 5320,
+  "sec": "event"
+ },
+ {
+  "f": "08-y6080.png",
+  "y": 6080,
+  "sec": "rsvp-wrap"
+ },
+ {
+  "f": "09-y6840.png",
+  "y": 6840,
+  "sec": "rundown"
+ },
+ {
+  "f": "10-y7600.png",
+  "y": 7600,
+  "sec": "gallery_photo"
+ },
+ {
+  "f": "11-y8360.png",
+  "y": 8360,
+  "sec": "love_story"
+ },
+ {
+  "f": "12-y9120.png",
+  "y": 9120,
+  "sec": "live_streaming"
+ },
+ {
+  "f": "13-y9880.png",
+  "y": 9880,
+  "sec": "filter_instagram"
+ },
+ {
+  "f": "14-y10640.png",
+  "y": 10640,
+  "sec": "wedding-gift-wrap"
+ },
+ {
+  "f": "15-y11400.png",
+  "y": 11400,
+  "sec": "container"
+ },
+ {
+  "f": "16-y12160.png",
+  "y": 12160,
+  "sec": "wedding_wish"
+ },
+ {
+  "f": "17-y12920.png",
+  "y": 12920,
+  "sec": "footnote"
+ },
+ {
+  "f": "18-y13680.png",
+  "y": 13680,
+  "sec": "footnote"
+ }
+]

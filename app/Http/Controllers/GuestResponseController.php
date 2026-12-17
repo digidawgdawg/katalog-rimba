@@ -16,7 +16,14 @@ class GuestResponseController extends Controller
 {
     public function store(StoreGuestResponseRequest $request, Invitation $invitation): RedirectResponse|JsonResponse
     {
-        $invitation->responses()->create($request->validated());
+        $response = $invitation->responses()->create($request->validated());
+        if ($response->attendance === 'wish') {
+            $message = 'Terima kasih. Ucapan Anda sudah dikirim kepada pasangan.';
+
+            return $request->expectsJson()
+                ? response()->json(['message' => $message], 201)
+                : back()->with('status', $message);
+        }
         if ($request->expectsJson()) {
             return response()->json(['message' => 'Konfirmasi kehadiran berhasil disimpan.'], 201);
         }

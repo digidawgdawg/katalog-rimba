@@ -1,6 +1,8 @@
 @php($googleReady = config('services.google.enabled') && filled(config('services.google.client_id')) && filled(config('services.google.client_secret')))
 @push('metadata')
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@500&display=swap">
+    @if($googleReady)
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@500&display=swap">
+    @endif
     <link rel="stylesheet" href="{{ asset('assets/google-auth.css') }}?v={{ app(\App\Services\InvitationAssetVersion::class)->file(public_path('assets/google-auth.css')) }}">
 @endpush
 <div class="auth-social" data-text-morph-ignore>

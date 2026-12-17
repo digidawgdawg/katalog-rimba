@@ -1,0 +1,10 @@
+{
+  "name": "rimba-arum-velours",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build-renderers.mjs arum-velours",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/arum-velours-renderer.test.mjs"
+  }
+}

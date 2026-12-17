@@ -84,7 +84,7 @@ test('dirty-state protection also tracks forms inserted after page load',()=>{
  const register=map=>(key,fn)=>map.set(key,[...(map.get(key)??[]),fn]);
  const form={matches:()=>true},workspace={dataset:{},contains:target=>target===form,addEventListener:register(events)};
  runInNewContext(fs.readFileSync(new URL('../public/assets/admin-workspace.js',import.meta.url),'utf8'),{
-  document:{querySelectorAll:selector=>selector==='.admin-workspace'?[workspace]:[]},window:{addEventListener:register(windowEvents),confirm:()=>true},
+  document:{querySelectorAll:selector=>selector==='.admin-workspace'?[workspace]:[],addEventListener(){}},window:{addEventListener:register(windowEvents),confirm:()=>true},
  });
  events.get('input').forEach(fn=>fn({target:{closest:()=>form}}));assert.equal(workspace.dataset.unsaved,'true');
  let protectedInput=false;windowEvents.get('beforeunload').forEach(fn=>fn({preventDefault(){protectedInput=true;}}));assert.equal(protectedInput,true);

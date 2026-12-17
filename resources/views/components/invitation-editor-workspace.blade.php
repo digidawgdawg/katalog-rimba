@@ -35,6 +35,7 @@
     @if($inline)
         @push('metadata')<script defer src="{{ asset('assets/customer-dashboard-editor.js') }}?v={{ filemtime(public_path('assets/customer-dashboard-editor.js')) }}"></script>@endpush
     @endif
+    <x-photo-crop-dialog />
     <section class="invitation-editor" data-invitation-editor @if($inline) data-dashboard-editor data-dashboard-edit-url="{{ route('invitations.edit', $invitation) }}" hidden @endif data-section-order="{{ json_encode($sectionSchema['order']) }}" data-editor-return-section="{{ old('_editor_section', '') }}" data-editor-errors="{{ $errors->any() && (!$inline || old('_editor_return') === 'dashboard') ? 'true' : 'false' }}" data-editor-unsaved="{{ array_key_exists('title', session()->getOldInput()) ? 'true' : 'false' }}">
         <header class="customer-page-heading editor-page-heading">
             <div>@if($inline)<h2 id="dashboard-editor-title" data-dashboard-modal-title tabindex="-1">Edit undangan</h2>@else<h1>Isi undangan</h1>@endif<p>{{ $invitation->details['title'] ?? 'Undangan Anda' }} <span class="editor-publication-state">{{ $invitation->published_at ? 'Terbit' : 'Draf' }}</span></p></div>
@@ -197,7 +198,7 @@
                             @foreach(['bank_name' => 'Nama bank', 'bank_number' => 'Nomor rekening', 'bank_holder' => 'Atas nama'] as $field => $label)
                                 <x-invitation-editor-field :name="$field" :label="$label" :value="$invitation->details[$field] ?? ''" :max="$field === 'bank_number' ? 50 : 100" />
                             @endforeach
-                            @if(in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) && ($limits['custom_style'] ?? false))
+                            @if(in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) && ($limits['custom_style'] ?? false))
                                 <div class="editor-shipping-fields"><h3>Informasi pengiriman kado</h3><p class="form-help">Opsional. Alamat yang diisi akan terlihat oleh tamu pada undangan yang dipublikasikan.</p>
                                     <x-invitation-editor-field name="gift_recipient" label="Nama penerima" :value="$invitation->details['gift_recipient'] ?? ''" :max="150" />
                                     <x-invitation-editor-field name="gift_address" label="Alamat penerima kado" type="textarea" :value="$invitation->details['gift_address'] ?? ''" :max="1000" :rows="3" />
@@ -243,10 +244,10 @@
                                     <label for="invitation-animation">Animasi undangan</label>
                                     <select id="invitation-animation" name="animation" aria-describedby="invitation-animation-help">
                                         <option value="" @selected($animation === null || $animation === '')>Ikuti pengaturan perangkat</option>
-                                        <option value="1" @selected((string) $animation === '1')>{{ in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? (in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? 'Aktifkan animasi lembut saat menggulir' : 'Aktifkan animasi surat dan perpindahan slide') : 'Aktifkan animasi dan bunga jatuh' }}</option>
+                                        <option value="1" @selected((string) $animation === '1')>{{ in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? (in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? 'Aktifkan animasi lembut saat menggulir' : 'Aktifkan animasi surat dan perpindahan slide') : 'Aktifkan animasi dan bunga jatuh' }}</option>
                                         <option value="0" @selected($animation === false || (string) $animation === '0')>Tanpa animasi</option>
                                     </select>
-                                    <p id="invitation-animation-help" class="form-help">{{ in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? (in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? 'Animasi masuk saat menggulir. Pengurangan gerakan pada perangkat tetap dihormati.' : 'Animasi membuka amplop dan perpindahan slide. Pengurangan gerakan pada perangkat tetap dihormati.') : 'Pilih Aktifkan untuk menampilkan animasi template, termasuk bunga jatuh. Ikuti perangkat menghormati pengaturan pengurangan gerakan perangkat Anda.' }}</p>
+                                    <p id="invitation-animation-help" class="form-help">{{ in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? (in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll'], true) ? 'Animasi masuk saat menggulir. Pengurangan gerakan pada perangkat tetap dihormati.' : 'Animasi membuka amplop dan perpindahan slide. Pengurangan gerakan pada perangkat tetap dihormati.') : 'Pilih Aktifkan untuk menampilkan animasi template, termasuk bunga jatuh. Ikuti perangkat menghormati pengaturan pengurangan gerakan perangkat Anda.' }}</p>
                                 @else
                                     <input type="hidden" name="animation" value="0"><label class="checkbox-label"><input type="checkbox" name="animation" value="1" aria-describedby="invitation-animation-help" @checked(old('animation', $invitation->details['animation'] ?? false))> Animasi saat membuka bagian undangan</label><p id="invitation-animation-help" class="form-help">Aktifkan untuk memakai animasi template. Pengaturan pengurangan gerakan pada perangkat tamu tetap dihormati.</p>
                                 @endif
@@ -273,7 +274,8 @@
                             </x-invitation-editor-section>
                             @endif
                         @endif
-                        @if(in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true) && ($limits['custom_style'] ?? false))
+                        @if(in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true) && ($limits['custom_style'] ?? false))
+                            @php($rsvpSectionRendered = true)
                             <x-invitation-editor-section id="rsvp" :visibility="$sectionVisibility['rsvp'] ?? []" title="Konfirmasi Kehadiran" description="Tanggal pengingat untuk tamu. Formulir tetap bisa digunakan setelah tanggal ini." :fields="in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll'], true) ? ['rsvp_deadline', 'guest_transport', 'guest_accommodation', 'guest_notes'] : ['rsvp_deadline']">
                                 <x-invitation-editor-field name="rsvp_deadline" label="Konfirmasi kehadiran paling lambat" type="date" :value="$invitation->details['rsvp_deadline'] ?? ''" />
                                 <p class="form-help">Opsional. Respons tamu tersedia di RSVP &amp; Ucapan. Tanggal ini tidak mengirim pesan otomatis.</p>
@@ -297,28 +299,36 @@
                                 @endif
                                 <p class="form-help">Kosongkan informasi yang tidak ingin ditampilkan kepada tamu.</p>
                             </x-invitation-editor-section>
+                            @php($rsvpSectionRendered = true)
                             <x-invitation-editor-section id="rsvp" :visibility="$sectionVisibility['rsvp'] ?? []" title="Konfirmasi Kehadiran" description="Atur pengingat konfirmasi RSVP pada undangan." :fields="['rsvp_deadline']">
                                 <x-invitation-editor-field name="rsvp_deadline" label="Konfirmasi kehadiran paling lambat" type="date" :value="$invitation->details['rsvp_deadline'] ?? ''" />
                                 <p class="form-help">Tanggal ini merupakan pengingat untuk tamu, bukan penutupan formulir otomatis. Respons yang masuk tersedia di <a class="text-link" href="#responses">RSVP & Ucapan</a>.</p>
                             </x-invitation-editor-section>
                         @endif
                         @if($templateCopy)
-                            <x-invitation-editor-section id="closing" :visibility="$sectionVisibility['closing'] ?? []" title="Penutup Undangan" description="Ucapan terima kasih dan kutipan penutup untuk tamu." :fields="in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true) ? ['closing_heading', 'closing_text', 'closing_source', 'share_message'] : ['closing_heading', 'closing_text', 'closing_source']">
+                            <x-invitation-editor-section id="closing" :visibility="$sectionVisibility['closing'] ?? []" title="Penutup Undangan" description="Ucapan terima kasih dan kutipan penutup untuk tamu." :fields="in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true) ? ['closing_heading', 'closing_text', 'closing_source', 'share_message'] : ['closing_heading', 'closing_text', 'closing_source']">
                                 <x-invitation-editor-field name="closing_heading" label="Judul penutup" :value="$copyValue('closing_heading')" :max="150" :default-text="$templateCopy['closing']['heading']" :placeholder="$templateCopy['closing']['heading']" />
                                 <x-invitation-editor-field name="closing_text" label="Pesan atau kutipan penutup" type="textarea" :value="$copyValue('closing_text')" :max="1500" :rows="4" :default-text="$templateCopy['closing']['text']" :placeholder="$templateCopy['closing']['text']" />
                                 <x-invitation-editor-field name="closing_source" label="Sumber kutipan (opsional)" :value="$copyValue('closing_source')" :max="150" :default-text="$templateCopy['closing']['source']" :placeholder="$templateCopy['closing']['source']" />
                                 <p class="form-help">Isian kosong menggunakan teks penutup bawaan template.</p>
-                                @if(in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true) && ($limits['custom_style'] ?? false))
+                                @if(in_array($themeKey, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true) && ($limits['custom_style'] ?? false))
                                     <x-invitation-editor-field name="share_message" label="Pesan saat membagikan undangan" type="textarea" :value="$invitation->details['share_message'] ?? ''" :max="1000" :rows="3" hint="Teks untuk tombol WhatsApp pada penutup. Tautan undangan ditambahkan otomatis; pesan dikirim setelah Anda melanjutkan di WhatsApp." />
                                 @endif
                             <x-invitation-section-photo :invitation="$invitation" :media="$media" :fields="$sectionPhotoFields" section="closing" :max-size="$photoFileLimit" />
                                 </x-invitation-editor-section>
                         @endif
-                        @if(!($limits['custom_style'] ?? false))
-                            <x-invitation-editor-section id="rsvp" title="Konfirmasi Kehadiran" :visibility="$sectionVisibility['rsvp'] ?? []" description="Atur apakah formulir konfirmasi ditampilkan pada undangan.">
-                                <p class="form-help">Konfirmasi dan ucapan tamu yang sudah masuk tetap tersedia pada RSVP &amp; Ucapan.</p>
-                            </x-invitation-editor-section>
-                        @endif
+                        @unless($rsvpSectionRendered ?? false)
+                            @if($limits['custom_style'] ?? false)
+                                <x-invitation-editor-section id="rsvp" title="Konfirmasi Kehadiran" :visibility="$sectionVisibility['rsvp'] ?? []" description="Atur formulir konfirmasi dan tanggal pengingat untuk tamu." :fields="['rsvp_deadline']">
+                                    <x-invitation-editor-field name="rsvp_deadline" label="Konfirmasi kehadiran paling lambat" type="date" :value="$invitation->details['rsvp_deadline'] ?? ''" />
+                                    <p class="form-help">Opsional. Respons tamu tersedia di <a class="text-link" href="#responses">RSVP &amp; Ucapan</a>. Tanggal ini tidak mengirim pesan otomatis.</p>
+                                </x-invitation-editor-section>
+                            @else
+                                <x-invitation-editor-section id="rsvp" title="Konfirmasi Kehadiran" :visibility="$sectionVisibility['rsvp'] ?? []" description="Atur apakah formulir konfirmasi ditampilkan pada undangan.">
+                                    <p class="form-help">Konfirmasi dan ucapan tamu yang sudah masuk tetap tersedia pada RSVP &amp; Ucapan.</p>
+                                </x-invitation-editor-section>
+                            @endif
+                        @endunless
                         @if($invitation->theme->isWorkspace())
                             <x-invitation-editor-section id="copy" title="Teks Lainnya" group="settings" description="Label tambahan yang khusus digunakan oleh template ini. Teks asli tetap tersedia." :fields="['template_text']">
                                 <p class="form-help">Teks setiap bagian tersedia di bagian masing-masing. Di sini Anda dapat mengganti label bersama, tombol, dan keterangan tambahan pada template {{ $invitation->theme->name }}.</p>
@@ -336,7 +346,14 @@
                         </x-invitation-editor-section>
                         <x-invitation-editor-section id="responses" title="RSVP & Ucapan" group="settings" :description="$responses->total().' respons tamu'">
                             @forelse($responses as $response)
-                                <article class="customer-response"><div><h3>{{ $response->name }}</h3><p>{{ ['yes' => 'Hadir', 'no' => 'Berhalangan', 'maybe' => 'Belum pasti'][$response->attendance] }} · {{ $response->guests }} tamu</p>@if($response->message)<blockquote>{{ $response->message }}</blockquote>@endif</div><form method="POST" action="{{ route('responses.destroy', [$invitation, $response]) }}">@csrf @method('DELETE')<button type="submit">Hapus</button></form></article>
+                                <article class="customer-response"><div><h3>{{ $response->name }}</h3>
+                                    @if($response->attendance === 'wish')
+                                        <p>Ucapan</p>
+                                    @else
+                                        <p>{{ ['yes' => 'Hadir', 'no' => 'Berhalangan', 'maybe' => 'Belum pasti'][$response->attendance] }} · {{ $response->guests }} tamu</p>
+                                    @endif
+                                    @if($response->message)<blockquote>{{ $response->message }}</blockquote>@endif
+                                </div><form method="POST" action="{{ route('responses.destroy', [$invitation, $response]) }}">@csrf @method('DELETE')<button type="submit">Hapus</button></form></article>
                             @empty<p class="form-help">Belum ada respons tamu. Konfirmasi akan muncul setelah undangan dibagikan.</p>@endforelse
                             @if($responses->hasPages()){{ $responses->fragment('responses')->links() }}@endif
                         </x-invitation-editor-section>

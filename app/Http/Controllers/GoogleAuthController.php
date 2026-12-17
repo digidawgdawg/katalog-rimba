@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Auth\BetterAuthService;
 use App\Auth\BetterAuthUnavailable;
 use App\Models\User;
+use App\Services\AdminCustomerActivities;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Http\Client\RequestException;
@@ -33,7 +34,7 @@ class GoogleAuthController extends Controller
         ]));
     }
 
-    public function callback(Request $request): RedirectResponse
+    public function callback(Request $request, AdminCustomerActivities $activities): RedirectResponse
     {
         abort_unless(config('services.google.enabled'), 404);
         $state = $request->session()->pull('google_state');
@@ -74,6 +75,7 @@ class GoogleAuthController extends Controller
             $user->email_verified_at = now();
             try {
                 $user->save();
+                $activities->recordAccount($user, 'customer_registered');
             } catch (UniqueConstraintViolationException) {
                 // Two browsers may finish the same Google sign-up at the same time.
                 $user = User::where('google_id', $profile['sub'])->first();
@@ -94,6 +96,7 @@ class GoogleAuthController extends Controller
         }
         Auth::guard('web')->login($user);
         $request->session()->regenerate();
+        $activities->recordAccount($user, 'customer_logged_in');
 
         return redirect()->intended(route('dashboard'));
     }

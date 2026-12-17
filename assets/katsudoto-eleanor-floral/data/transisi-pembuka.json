@@ -1,0 +1,425 @@
+[
+ {
+  "ms": 104,
+  "y": -155,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "0/13",
+  "heroScale": "matrix(1.5, 0, 0, 1.5, 0, 0)"
+ },
+ {
+  "ms": 215,
+  "y": -295,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "0/13",
+  "heroScale": "matrix(1.49996, 0, 0, 1.49996,"
+ },
+ {
+  "ms": 318,
+  "y": -401,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "0/13",
+  "heroScale": "matrix(1.49983, 0, 0, 1.49983,"
+ },
+ {
+  "ms": 433,
+  "y": -505,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "0/13",
+  "heroScale": "matrix(1.49957, 0, 0, 1.49957,"
+ },
+ {
+  "ms": 545,
+  "y": -580,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "0/13",
+  "heroScale": "matrix(1.49926, 0, 0, 1.49926,"
+ },
+ {
+  "ms": 676,
+  "y": -643,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "1/13",
+  "heroScale": "matrix(1.49886, 0, 0, 1.49886,"
+ },
+ {
+  "ms": 787,
+  "y": -722,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "4/13",
+  "heroScale": "matrix(1.4981, 0, 0, 1.4981, 0"
+ },
+ {
+  "ms": 899,
+  "y": -772,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "4/13",
+  "heroScale": "matrix(1.49736, 0, 0, 1.49736,"
+ },
+ {
+  "ms": 1015,
+  "y": -816,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "4/13",
+  "heroScale": "matrix(1.49651, 0, 0, 1.49651,"
+ },
+ {
+  "ms": 1116,
+  "y": -849,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "6/13",
+  "heroScale": "matrix(1.49568, 0, 0, 1.49568,"
+ },
+ {
+  "ms": 1231,
+  "y": -884,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "6/13",
+  "heroScale": "matrix(1.49459, 0, 0, 1.49459,"
+ },
+ {
+  "ms": 1331,
+  "y": -911,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "6/13",
+  "heroScale": "matrix(1.49356, 0, 0, 1.49356,"
+ },
+ {
+  "ms": 1432,
+  "y": -936,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "8/13",
+  "heroScale": "matrix(1.49244, 0, 0, 1.49244,"
+ },
+ {
+  "ms": 1548,
+  "y": -963,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "8/13",
+  "heroScale": "matrix(1.49101, 0, 0, 1.49101,"
+ },
+ {
+  "ms": 1648,
+  "y": -985,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "8/13",
+  "heroScale": "matrix(1.48969, 0, 0, 1.48969,"
+ },
+ {
+  "ms": 1748,
+  "y": -1006,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "11/13",
+  "heroScale": "matrix(1.48827, 0, 0, 1.48827,"
+ },
+ {
+  "ms": 1862,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.48701, 0, 0, 1.48701,"
+ },
+ {
+  "ms": 1962,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.48514, 0, 0, 1.48514,"
+ },
+ {
+  "ms": 2065,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.48314, 0, 0, 1.48314,"
+ },
+ {
+  "ms": 2168,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.48133, 0, 0, 1.48133,"
+ },
+ {
+  "ms": 2280,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.47908, 0, 0, 1.47908,"
+ },
+ {
+  "ms": 2381,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.47705, 0, 0, 1.47705,"
+ },
+ {
+  "ms": 2498,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.47456, 0, 0, 1.47456,"
+ },
+ {
+  "ms": 2617,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.47194, 0, 0, 1.47194,"
+ },
+ {
+  "ms": 2718,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.46958, 0, 0, 1.46958,"
+ },
+ {
+  "ms": 2832,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.46671, 0, 0, 1.46671,"
+ },
+ {
+  "ms": 2935,
+  "y": -1013,
+  "op": "1",
+  "cls": "hide",
+  "inDom": true,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.46414, 0, 0, 1.46414,"
+ },
+ {
+  "ms": 3047,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.46102, 0, 0, 1.46102,"
+ },
+ {
+  "ms": 3149,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.45824, 0, 0, 1.45824,"
+ },
+ {
+  "ms": 3263,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.45486, 0, 0, 1.45486,"
+ },
+ {
+  "ms": 3363,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.45187, 0, 0, 1.45187,"
+ },
+ {
+  "ms": 3463,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.44877, 0, 0, 1.44877,"
+ },
+ {
+  "ms": 3563,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.44558, 0, 0, 1.44558,"
+ },
+ {
+  "ms": 3663,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.44229, 0, 0, 1.44229,"
+ },
+ {
+  "ms": 3763,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.43891, 0, 0, 1.43891,"
+ },
+ {
+  "ms": 3863,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.43543, 0, 0, 1.43543,"
+ },
+ {
+  "ms": 3964,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.43184, 0, 0, 1.43184,"
+ },
+ {
+  "ms": 4081,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.42755, 0, 0, 1.42755,"
+ },
+ {
+  "ms": 4197,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.42313, 0, 0, 1.42313,"
+ },
+ {
+  "ms": 4313,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.41858, 0, 0, 1.41858,"
+ },
+ {
+  "ms": 4413,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.41458, 0, 0, 1.41458,"
+ },
+ {
+  "ms": 4513,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.41049, 0, 0, 1.41049,"
+ },
+ {
+  "ms": 4613,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.40631, 0, 0, 1.40631,"
+ },
+ {
+  "ms": 4716,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.40204, 0, 0, 1.40204,"
+ },
+ {
+  "ms": 4830,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.39695, 0, 0, 1.39695,"
+ },
+ {
+  "ms": 4930,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.3925, 0, 0, 1.3925, 0"
+ },
+ {
+  "ms": 5013,
+  "y": 0,
+  "op": "",
+  "cls": "hide",
+  "inDom": false,
+  "coverOn": "13/13",
+  "heroScale": "matrix(1.38872, 0, 0, 1.38872,"
+ }
+]

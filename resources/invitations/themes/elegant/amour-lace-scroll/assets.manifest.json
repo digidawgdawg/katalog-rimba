@@ -66,12 +66,12 @@
       "path": "public/images/amour-moment-v1.webp",
       "sourcePath": "assets/generated/amour-moment-v1.png",
       "dimensions": {
-        "width": 1440,
-        "height": 1080
+        "width": 1400,
+        "height": 1050
       },
       "transparent": false,
-      "bytes": 61026,
-      "sha256": "2106ed81fcb9fafd78037a4a8b10f1c5f48134bdff48832bbcbbb2344b7bba34",
+      "bytes": 35962,
+      "sha256": "b109e6f01f7038b1cde6db336c557067ba2f0d85b914736ba0acfdde4febc7a2",
       "sourceSha256": "c6816a303c4a94b931a74a8ed5192fdf22721cb5ad60b4b93bdb75547a08952e",
       "licenseStatus": "generated",
       "generationTool": "image_gen (built-in)",

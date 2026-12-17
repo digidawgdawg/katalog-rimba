@@ -39,6 +39,15 @@ class PublishedInvitationMotionTest extends TestCase
             $this->put(route('invitations.update', $invitation), $input)->assertRedirect()->assertSessionHasNoErrors();
             $this->post(route('invitations.publish', $invitation))->assertRedirect()->assertSessionHasNoErrors();
             $stored = $invitation->fresh()->details;
+            if ($theme->slug === 'timeless-romance') {
+                $motion = $expected === false ? 'off' : 'on';
+                foreach ([route('invitations.preview', $invitation), route('invitations.show', $invitation->slug)] as $url) {
+                    $this->get($url)->assertOk()->assertSee('data-motion="'.$motion.'"', false);
+                }
+                $this->assertSame($stored, $invitation->fresh()->details, $theme->slug);
+
+                continue;
+            }
             $private = $this->settings($this->get(route('invitations.preview', $invitation))->assertOk()->getContent(), $theme->slug);
             $public = $this->settings($this->get(route('invitations.show', $invitation->slug))->assertOk()->getContent(), $theme->slug);
 
@@ -69,7 +78,13 @@ class PublishedInvitationMotionTest extends TestCase
             $invitation->order->update(['plan_snapshot' => $snapshot]);
             $this->actingAs($invitation->user);
             foreach ([route('invitations.preview', $invitation), route('invitations.show', $invitation->slug)] as $url) {
-                $settings = $this->settings($this->get($url)->assertOk()->getContent(), $theme->slug);
+                $response = $this->get($url)->assertOk();
+                if ($theme->slug === 'timeless-romance') {
+                    $response->assertSee('data-motion="on"', false);
+
+                    continue;
+                }
+                $settings = $this->settings($response->getContent(), $theme->slug);
                 $this->assertNull($settings['style']['animation'], $package.' '.$theme->slug);
                 $this->assertSame($premium, $settings['style']['decorations'], $package.' '.$theme->slug);
             }

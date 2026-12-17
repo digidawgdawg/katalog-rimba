@@ -30,9 +30,7 @@
 .rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced] .soleil-opening-botanicals>span>img{animation:none}
 @media(prefers-reduced-motion:reduce){.soleil-opening-botanicals>span>img{animation:none!important}}
 
-.rimba-opening[data-cover=jardin-soleil] .soleil-opening-effects{width:44px;height:44px;left:14px;bottom:14px;border:1px solid var(--opening-accent);border-radius:50%;background:var(--opening-bg);color:var(--opening-accent)}
 .rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced],.rimba-opening[data-cover=jardin-soleil][data-opening-motion=reduced] .rimba-opening-copy{transition:none;transform:none}
-@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=jardin-soleil] .soleil-opening-effects{display:none}}
 .rimba-opening[data-cover=jardin-soleil][data-state=leaving]{transform:none;opacity:0;transition:opacity 620ms cubic-bezier(.76,0,.24,1)}
 .rimba-opening[data-cover=jardin-soleil] .soleil-opening-botanicals>span{transition:translate 620ms cubic-bezier(.22,1,.36,1)}
 .rimba-opening[data-cover=jardin-soleil][data-state=leaving] .soleil-opening-garland-top{translate:0 -24px}

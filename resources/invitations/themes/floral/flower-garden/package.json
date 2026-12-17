@@ -1,0 +1,9 @@
+{
+  "name": "rimba-flower-garden",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs flower-garden",
+    "typecheck": "node typecheck.mjs"
+  }
+}

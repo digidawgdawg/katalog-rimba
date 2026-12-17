@@ -38,7 +38,7 @@ export default function SideVines({
             transform: s === "right" ? "scaleX(-1)" : "none",
           }}
         >
-          <img
+          <img loading="lazy" decoding="async"
             src={asset(file)}
             alt=""
             onError={hideBrokenImage}

@@ -31,7 +31,7 @@ export default function Bird({
         ...style,
       }}
     >
-      <img
+      <img loading="lazy" decoding="async"
         src={asset(file)}
         alt=""
         onError={hideBrokenImage}

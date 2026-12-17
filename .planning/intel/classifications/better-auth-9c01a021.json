@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/specs/better-auth.md",
+  "type": "SPEC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Better Auth untuk pelanggan Rimba",
+  "summary": "Technical spec replacing the planned Fortify auth with Better Auth 1.7.27 for customers, covering session handling, password migration, and Google OAuth verification.",
+  "scope": ["Better Auth", "Laravel authentication", "users.id", "Node worker", "SQLite session store", "Laravel password hasher", "Google OAuth callback", "session cookies", "CSRF", "admin authentication"],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

@@ -26,7 +26,9 @@ export interface ParallaxLayer {
 
 function Layer({ layer, order, delay }: { layer: ParallaxLayer; order: number; delay: number }) {
   const box = layer.box;
-  const range = layer.depth > 0 ? Math.min(36, 24 + layer.depth * 80) : 0;
+  // Scroll parallax is retired: moving dozens of painted layers on every scroll frame made the reader stutter.
+  // Depth now only shapes each ornament's breeze, and the paper stays still under the copy.
+  const range = 0;
   const heightDriven = box?.height !== undefined && box.width === undefined;
   const wind = typeof layer.wind === "object" ? layer.wind : {};
   const windMotion = wind.motion ?? (box?.width === "100%" ? "float" : "sway");

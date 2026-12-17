@@ -1,0 +1,9 @@
+{
+  "name": "rimba-salvia-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs salvia-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

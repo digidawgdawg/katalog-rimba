@@ -105,6 +105,26 @@ class PhotoPrivacyTest extends TestCase
         Storage::disk('local')->assertMissing($path);
     }
 
+    public function test_hidden_gallery_removes_public_photo_links_and_keeps_owner_access(): void
+    {
+        Storage::fake('local');
+        $invitation = Invitation::factory()->create(['published_at' => now()]);
+        $path = 'invitations/'.$invitation->id.'/gallery.png';
+        Storage::disk('local')->put($path, base64_decode(self::PNG));
+        $invitation->update(['media' => [['kind' => 'photo', 'path' => $path]]]);
+        $photo = route('invitations.media', [$invitation, 0]);
+        $publicData = route('api.v1.invitations.show', $invitation->slug);
+        $this->getJson($publicData)->assertOk()->assertJsonPath('content.gallery.0.src', $photo);
+        $this->get($photo)->assertOk();
+
+        $invitation->update(['details' => $invitation->details + ['section_visibility' => ['gallery' => false]]]);
+        $this->getJson($publicData)->assertOk()->assertJsonPath('content.gallery', [])->assertJsonPath('content.music.cover', '');
+        $this->get(route('invitations.show', $invitation->slug))->assertOk()->assertDontSee($photo, false);
+        $this->get($photo)->assertNotFound();
+        $this->actingAs($invitation->user)->get($photo)->assertOk();
+        Storage::disk('local')->assertExists($path);
+    }
+
     public function test_clean_copies_do_not_bypass_ownership_or_publication(): void
     {
         Storage::fake('local');

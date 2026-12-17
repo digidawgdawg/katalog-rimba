@@ -1,0 +1,91 @@
+{
+  "templateId": "paon-bordeaux-scroll",
+  "name": "Paon Bordeaux",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "preset": "maroon-cream-peacock-garden",
+  "navigation": {
+    "axis": "vertical",
+    "durationMs": 1800
+  },
+  "supportedFeatures": [
+    "portraits",
+    "gallery",
+    "rsvp",
+    "wishes",
+    "music",
+    "gift",
+    "story",
+    "video",
+    "rundown",
+    "inviting",
+    "palette",
+    "font",
+    "locale"
+  ],
+  "assets": {
+    "localKit": "public",
+    "status": "awaiting-rendered-artwork",
+    "assetsManifest": "./assets.manifest.json"
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Kutipan"
+    },
+    {
+      "id": "couple",
+      "title": "Pernikahan Kami"
+    },
+    {
+      "id": "akad",
+      "title": "Akad Nikah"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "rundown",
+      "title": "Susunan Acara"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & Ucapan"
+    },
+    {
+      "id": "gallery",
+      "title": "Potret Kami"
+    },
+    {
+      "id": "video",
+      "title": "Film Kami"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah Kami"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda Kasih"
+    },
+    {
+      "id": "turut",
+      "title": "Turut Mengundang"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "reference": "Section order, colour blocking and motion grammar reviewed from a Katsudoto floral invitation. Artwork, copy and code are original to Rimba."
+}

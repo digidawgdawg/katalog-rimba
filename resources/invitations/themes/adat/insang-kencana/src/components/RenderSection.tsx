@@ -30,7 +30,7 @@ export function renderSection(id: string, config: InvitationConfig, options: {vi
     case "rundown": return <RundownSection rundown={sectionConfig.rundown ?? {akad:[], resepsi:[]}} />;
     case "turut": return <TurutMengundangSection turutMengundang={sectionConfig.turutMengundang ?? []} />;
     case "closing": return <ClosingSection couple={sectionConfig.couple} closing={sectionConfig.closing} />;
-    case "video": return <VideoSection src={options.videoUrl} poster={sectionConfig.sectionPhotos?.video?.[0]?.src} names={`${sectionConfig.couple.bride.name} & ${sectionConfig.couple.groom.name}`} />;
+    case "video": return <VideoSection src={options.videoUrl} poster={sectionConfig.sectionPhotos?.video?.[0]?.src} names={`${sectionConfig.couple.groom.name} & ${sectionConfig.couple.bride.name}`} />;
     default: return null;
   }
 }

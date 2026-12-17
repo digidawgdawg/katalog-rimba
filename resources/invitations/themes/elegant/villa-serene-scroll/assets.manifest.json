@@ -10,8 +10,8 @@
         "height": 1500
       },
       "transparent": false,
-      "bytes": 221128,
-      "sha256": "8815fb1b807878ead9f10eb8a4fd90fcd5127076576dd2cc8268076c2f4b5acc",
+      "bytes": 172966,
+      "sha256": "1d6790f86878020a8fe6c06bd2a614a4e4e82daf5d45a49abb1b4149512189bc",
       "sourceSha256": "2b9cf0c10687dd3932295d1e92dd8b3c73f14bb88159104051d644a8a44aaa50",
       "licenseStatus": "generated",
       "generationTool": "image_gen (built-in)",

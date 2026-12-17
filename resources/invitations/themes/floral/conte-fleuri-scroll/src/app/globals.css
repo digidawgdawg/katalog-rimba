@@ -1,0 +1,286 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Conte Fleuri — a fairy-tale garden in storybook pages. Cream (#F5F0E0) and sage (#C4CE9A) pages
+ * alternate; olive-gold script titles, dusty-rose names, engraved serif copy. Gilt baroque drawings
+ * (crest, mirror, scroll corners, castle) sit among painted wildflowers, swans and butterflies.
+ * Motion: each card opens as one (copy first, then ornaments, 1.6/1.8s on a long ease-out), and
+ * painted stems keep swaying only while their page is near the screen.
+ */
+:root{--bg:#F5F0E0;--surface:#FBEEDB;--surface2:#C4CE9A;--text:#6B5A4B;--textMuted:#806C5C;--textDim:#A69180;--accent:#A0585D;--gold:#9D8F5B;--goldLight:#D9CB98;--goldDim:#7E7146;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Cormorant Garamond',Georgia,serif;--font-script:'Great Vibes','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol{margin:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.cf-master{--rose-ink:#7D4C4E;--script-ink:var(--goldDim);--cream:var(--surface);--sage:var(--surface2);--cf-ease:cubic-bezier(.22,1,.36,1);position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:500 18px/1.55 var(--font-body)}
+.cf-master .rimba-slideshow{height:100%;width:100%}
+.cf-master [data-scroll-reader]{scrollbar-width:none;background:transparent}.cf-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.cf-master [data-continuous-sections] .master-slide{min-height:0}
+.cf-master .master-slide{overflow:clip}
+
+/* ——— Pages and type ——— */
+.cf-sec{position:relative;padding:80px 24px;text-align:center;isolation:isolate;overflow:clip}
+[data-tone=cream]{background:var(--bg)}
+[data-tone=sage]{--text:#54473B;--textMuted:#5E5042;--script-ink:#6E6238;background:var(--sage)}
+[data-pattern=crowns]{background:var(--sage) url(/assets/renderers/conte-fleuri-scroll/images/cf-crown-pattern.svg) 0 0/70px}
+.cf-script{font:400 clamp(38px,11cqw,46px)/1.2 var(--font-script);color:var(--script-ink);overflow-wrap:anywhere;text-wrap:balance;padding-inline:.12em}
+.cf-eyebrow{font:600 13px/1.6 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:var(--textMuted)}
+.cf-lede{max-width:330px;margin:10px auto 26px;color:var(--text)}
+.cf-prose{max-width:330px;margin-inline:auto;color:var(--text);text-wrap:pretty}
+.cf-note{font-size:15px;line-height:1.6;color:var(--textMuted);margin-bottom:14px}
+.cf-art{position:absolute;display:block;pointer-events:none}.cf-art>img,.cf-art>i>img{display:block;width:100%;height:auto}
+.cf-divider{position:relative;display:block;width:190px;margin:12px auto}
+.cf-amp{font-size:.7em;color:var(--script-ink);padding-inline:.1em}
+.cf-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 26px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:var(--accent-ink,#fff);font:600 16px/1 var(--font-body);letter-spacing:.04em;text-decoration:none;transition:filter .3s,translate .3s}
+.cf-button:not(:disabled):hover{filter:brightness(1.08);translate:0 -1px}
+.cf-button-quiet{background:transparent;color:var(--rose-ink);border-color:var(--gold)}
+.cf-button-wide{width:100%}
+.cf-text-button{background:none;border:0;color:var(--rose-ink);text-decoration:underline;min-height:44px}
+.cf-feedback{display:block;min-height:1.4em;margin-top:8px;font-size:15px;color:var(--rose-ink)}
+.cf-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.cf-hashtag{font:500 16px/1.5 var(--font-body);letter-spacing:.06em;color:var(--script-ink)}
+.cf-date{font:600 14px/1.6 var(--font-body);letter-spacing:.18em;text-transform:uppercase;color:var(--text)}
+.cf-guest{display:grid;margin-top:10px}.cf-guest small{font-size:14px;color:var(--textMuted)}.cf-guest strong{font-weight:600;font-size:19px;color:var(--rose-ink);overflow-wrap:anywhere}
+
+/* ——— Photograph frames: a window the photo fills, the drawn frame laid over it ——— */
+.cf-frame{position:relative;margin:0 auto}
+.cf-window{position:absolute;overflow:hidden;background:#E6E3C6}.cf-window img{display:block;width:100%;height:100%;object-fit:cover}
+.cf-frame-art{position:absolute;pointer-events:none;max-width:none}
+.cf-photo-fallback{display:grid;place-items:center;width:100%;height:100%;font:400 64px/1 var(--font-script);color:var(--rose-ink);background:radial-gradient(#F4EEDC,#E1E2BF)}
+.cf-frame-mirror{aspect-ratio:280/420}.cf-frame-mirror .cf-frame-art{inset:0;width:100%;height:100%}
+.cf-frame-mirror .cf-window{left:12.86%;top:14.29%;width:74.29%;height:71.43%;border-radius:50%}
+.cf-frame-scallop{aspect-ratio:300/360}.cf-frame-scallop .cf-frame-art{inset:0;width:100%;height:100%}
+.cf-frame-scallop .cf-window{left:17.33%;top:14.44%;width:65.33%;height:71.11%;border-radius:50%}
+.cf-frame-cut{aspect-ratio:300/390}.cf-frame-cut .cf-window{inset:0;-webkit-mask:url(/assets/renderers/conte-fleuri-scroll/images/cf-cut-mask.svg) 0 0/100% 100% no-repeat;mask:url(/assets/renderers/conte-fleuri-scroll/images/cf-cut-mask.svg) 0 0/100% 100% no-repeat}
+.cf-frame-cut .cf-frame-art{left:-10%;top:-3.59%;width:120%;height:107.69%}
+
+/* ——— Crest ——— */
+.cf-crest{position:relative;display:block;width:78px;margin:0 auto}.cf-crest>img{display:block;width:100%;height:auto}
+.cf-crest b{position:absolute;left:0;right:0;top:56%;font:400 25px/1 var(--font-script);color:var(--rose-ink);text-align:center}.cf-crest b i{font-style:normal;font-size:.6em;padding-inline:1px;color:var(--script-ink)}
+
+/* ——— Cover ——— */
+.cf-cover{position:relative;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:52px 22px 44px;overflow:clip;text-align:center;isolation:isolate}
+.cf-cover-bg{position:absolute;inset:0;z-index:-2;background:linear-gradient(#F5F0E0cc,#F5F0E000 26%,#F5F0E000 58%,#F5F0E0f2 88%),url(/assets/renderers/conte-fleuri-scroll/images/cf-cover-garden.webp) 50% 40%/cover}
+.cf-cover-willow{top:-6%;width:42%;z-index:-1}.cf-cover-willow-left{left:-18%}.cf-cover-willow-right{right:-18%}.cf-cover-willow-right>img{scale:-1 1}
+.cf-cover-crest{width:70px}
+.cf-cover-title{margin-bottom:6px}
+.cf-cover-stage{position:relative;width:min(62cqw,270px);margin-top:6px}
+.cf-cover-bluebell{left:-36%;bottom:-4%;width:50%}.cf-cover-hydrangea{right:-34%;bottom:2%;width:48%}
+.cf-cover-climber{left:-30%;bottom:-20%;width:58%;z-index:1}.cf-cover-peony{right:-30%;bottom:-16%;width:70%;z-index:1}
+.cf-cover-bow{left:0;right:0;top:-7%;width:76%;margin-inline:auto;z-index:1}
+.cf-cover-butterfly-1{left:-14%;top:6%;width:22%}.cf-cover-butterfly-2{right:-12%;top:38%;width:17%}
+.cf-plaque{position:relative;z-index:2;margin-top:28px;padding:16px 28px 18px;max-width:330px;background:#FBF3E3eb;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:4px;border-radius:3px;box-shadow:0 18px 30px -24px #5B4A2E}
+.cf-names{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 .18em;font-size:clamp(40px,12cqw,50px);line-height:1.1;color:var(--rose-ink)}
+.cf-plaque .cf-date{margin-top:6px}
+
+/* ——— Greeting: a blush curtain stage ——— */
+.cf-greeting{padding:0}
+.cf-stage{position:relative;min-height:660px;padding:112px 68px 190px;background:radial-gradient(ellipse at 50% 38%,#FFF9EE,#F5EBD8 72%)}
+.cf-curtain{top:0;bottom:76px;width:29%;z-index:1}.cf-curtain>img{height:100%}.cf-curtain-left{left:0}.cf-curtain-right{right:0}.cf-curtain-right>img{scale:-1 1}
+.cf-valance{top:0;left:0;right:0;height:60px;z-index:2}.cf-valance>img{height:100%}
+.cf-stage-copy{position:relative;z-index:3;max-width:300px;margin:0 auto;display:grid;gap:14px}
+.cf-stage-copy blockquote{font:italic 500 18px/1.55 var(--font-body);color:var(--rose-ink)}
+.cf-stage-foot{position:absolute;left:0;right:0;bottom:0;height:190px;z-index:3}
+.cf-stage-swan{bottom:22px;width:36%}.cf-stage-swan-left{left:2%}.cf-stage-swan-right{right:2%}
+.cf-stage-bed{left:0;right:0;bottom:-8px;width:84%;margin-inline:auto}
+
+/* ——— Couple ——— */
+.cf-couple{padding-top:0}
+.cf-couple-head{position:relative;padding-top:150px}
+.cf-couple-garland{top:-14px;left:-8%;width:116%}
+.cf-person{position:relative;margin-top:34px}
+.cf-person-stage{position:relative;width:min(70cqw,300px);margin:0 auto 18px}
+.cf-person-branch{top:-6%;width:62%;z-index:1}.cf-person-start .cf-person-branch{right:-22%}.cf-person-end .cf-person-branch{left:-22%}.cf-person-end .cf-person-branch>img{scale:-1 1}
+.cf-person-peony{bottom:-10%;width:46%;z-index:1}.cf-person-start .cf-person-peony{left:-18%}.cf-person-end .cf-person-peony{right:-18%}
+.cf-person-leaf{bottom:-4%;width:36%}.cf-person-start .cf-person-leaf{right:-14%}.cf-person-end .cf-person-leaf{left:-14%}.cf-person-end .cf-person-leaf>img{scale:-1 1}
+.cf-person-butterfly{top:34%;width:16%}.cf-person-start .cf-person-butterfly{right:-10%}.cf-person-end .cf-person-butterfly{left:-10%}
+.cf-role{font:600 13px/1.6 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:var(--textMuted)}
+.cf-person-name{color:var(--rose-ink);font-size:clamp(36px,10cqw,42px)}
+.cf-parents{max-width:320px;margin:4px auto 0;padding:16px 18px;background:var(--surface);border:1px solid var(--gold);box-shadow:inset 0 0 0 4px var(--surface),inset 0 0 0 5px var(--goldLight)}
+.cf-ig{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;color:var(--rose-ink);text-decoration:none;border-bottom:1px solid var(--goldLight)}.cf-ig svg{width:18px;height:18px}
+.cf-separator{margin-top:34px;font-size:64px;line-height:1;color:var(--goldDim)}
+
+/* ——— Save the date ——— */
+.cf-calendar-wrap{position:relative;max-width:350px;margin:0 auto}
+.cf-calendar-card{position:relative;padding:40px 24px 52px;background:#FBF1DF;border:1px solid var(--gold);border-radius:22px 22px 0 0;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 13px) no-repeat,radial-gradient(circle 13px at 50% 0,#000 97%,#0000) bottom/26px 13px repeat-x;
+  mask:linear-gradient(#000 0 0) top/100% calc(100% - 13px) no-repeat,radial-gradient(circle 13px at 50% 0,#000 97%,#0000) bottom/26px 13px repeat-x}
+.cf-calendar-card .cf-script{color:var(--rose-ink);font-size:36px}
+.cf-calendar-castle{right:0;left:0;bottom:12px;width:86%;margin-inline:auto;opacity:.32;z-index:0}
+.cf-calendar-crown{position:relative;width:62px;height:26px;margin:0 auto 4px;overflow:hidden}
+.cf-corners img{position:absolute;width:44px;height:44px}.cf-corners img:nth-child(1){left:8px;top:8px}.cf-corners img:nth-child(2){right:8px;top:8px;scale:-1 1}.cf-corners img:nth-child(3){left:8px;bottom:20px;scale:1 -1}.cf-corners img:nth-child(4){right:8px;bottom:20px;scale:-1 -1}
+.cf-calendar{position:relative;z-index:1;margin-top:10px}
+.cf-calendar-month{font:600 15px/1.6 var(--font-body);letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
+.cf-calendar-weekdays,.cf-calendar ol{display:grid;grid-template-columns:repeat(7,1fr);gap:4px 0}
+.cf-calendar-weekdays{margin:10px 0 4px}.cf-calendar-weekdays small{font:600 15px/1.4 var(--font-body);color:var(--rose-ink)}
+.cf-calendar ol{list-style:none;padding:0}.cf-calendar li{display:grid;place-items:center;height:34px;font-size:16px;color:var(--textMuted)}
+.cf-calendar li[aria-current=date] time{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink,#fff);font-weight:700;box-shadow:0 0 0 3px #FBF1DF,0 0 0 4px var(--accent)}
+.cf-calendar-bouquet{bottom:-26px;width:38%;z-index:2}.cf-calendar-bouquet-left{left:-20%}.cf-calendar-bouquet-right{right:-20%}
+.cf-countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:350px;margin:46px auto 22px}
+.cf-countdown>div{padding:12px 2px 10px;background:#FBF1DF;border:1px solid var(--gold);border-radius:14px}
+.cf-countdown dd{font:500 36px/1 var(--font-display);color:var(--goldDim);font-variant-numeric:lining-nums tabular-nums}.cf-countdown dt{margin-top:6px;font-size:14px;color:var(--text)}
+
+/* ——— Agenda ——— */
+.cf-agenda{padding-top:0}
+.cf-agenda-head{position:relative;padding-top:170px}
+.cf-canopy{top:-40px;width:50%}.cf-canopy-left{left:-12%}.cf-canopy-right{right:-12%}.cf-canopy-right>img{scale:-1 1}
+.cf-canopy-middle{left:0;right:0;top:-70px;width:42%;margin-inline:auto}
+.cf-date-pill{display:inline-block;margin-top:6px;padding:8px 22px;border-radius:999px;background:#EFE4CB;color:var(--rose-ink);font-weight:600}
+.cf-agenda-second .cf-event{margin-top:0}
+.cf-agenda-second{padding-top:20px}.cf-agenda-solo{padding-top:0}
+.cf-event{position:relative;max-width:350px;margin:30px auto 0}
+.cf-event-arch{position:relative;height:250px}
+.cf-event-gazebo{left:0;right:0;top:0;width:80%;margin-inline:auto}
+.cf-event-card{position:relative;z-index:1;margin-top:-30px;padding:30px 24px 30px;background:var(--surface);border:1px solid var(--gold);border-radius:150px 150px 18px 18px;box-shadow:inset 0 0 0 5px var(--surface),inset 0 0 0 6px var(--goldLight)}
+.cf-event-icon{display:inline-block;color:var(--goldDim)}.cf-icon{width:52px;height:52px}
+.cf-event-card .cf-script{color:var(--rose-ink)}
+.cf-event-time{font-weight:700;letter-spacing:.06em}
+.cf-rule{display:block;width:64px;height:1px;margin:12px auto;background:var(--gold)}
+.cf-venue{font-weight:700;font-size:19px;color:var(--rose-ink)}.cf-address{color:var(--textMuted)}
+.cf-event-peony{left:-16%;bottom:-34px;width:42%;z-index:2}.cf-event-leaf{right:-12%;bottom:-20px;width:34%;z-index:2}
+
+/* ——— Dress code ——— */
+.cf-attire{display:flex;justify-content:center;gap:16px;margin:18px 0 20px}
+.cf-attire-panel{display:grid;justify-items:center;gap:4px;width:122px;padding:20px 8px 14px;background:#FBF1DF;border:1px solid var(--gold);border-radius:70px 70px 14px 14px;color:var(--goldDim)}
+.cf-attire-panel small{font-weight:600;color:var(--text)}
+.cf-dress{max-width:330px;margin:0 auto}.cf-dress h3{font:600 20px/1.4 var(--font-body);color:var(--rose-ink)}
+.cf-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:20px 0}
+.cf-swatch-item{display:grid;justify-items:center;gap:4px;width:66px}.cf-swatch-item small{font-size:14px;line-height:1.3}
+.cf-swatch{width:42px;height:42px;border-radius:50%;background:var(--cf-swatch);box-shadow:0 0 0 3px #FBF1DF,0 0 0 4px var(--gold)}
+.cf-attire-avoid{max-width:300px;margin:0 auto 110px;padding:12px 16px;border:1px dashed var(--goldDim);border-radius:12px}.cf-attire-avoid h4{font:600 14px/1.5 var(--font-body);letter-spacing:.14em;text-transform:uppercase}
+.cf-dress-bed{left:0;right:0;bottom:-6px;width:min(78%,290px);margin-inline:auto}
+
+/* ——— Rundown: gilt double frame ——— */
+.cf-rundown{padding-bottom:0}
+.cf-rundown-frame{position:relative;z-index:1;max-width:330px;margin:22px auto 0;padding:26px 22px;background:var(--surface);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:5px;border-radius:4px}
+.cf-itinerary+.cf-itinerary{margin-top:22px}.cf-itinerary .cf-script{font-size:32px;color:var(--rose-ink)}
+.cf-itinerary ol{list-style:none;padding:0;margin-top:8px;text-align:left}
+.cf-itinerary li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:6px 0}.cf-itinerary li+li{border-top:1px dotted var(--goldLight)}
+.cf-itinerary time{font-weight:700;color:var(--goldDim);font-variant-numeric:lining-nums tabular-nums}
+.cf-rundown-peony{top:120px;width:36%;z-index:2}.cf-rundown-peony-left{left:-16%}.cf-rundown-peony-right{right:-16%}
+.cf-rundown-pond{position:relative;height:150px;margin-top:-10px}
+.cf-rundown-swan{bottom:12px;width:38%}.cf-rundown-swan-left{left:10%}.cf-rundown-swan-right{right:10%}.cf-rundown-swan-right>img{scale:-1 1}
+
+/* ——— Gallery: centred carousel under a rose arch ——— */
+.cf-gallery-stage{position:relative;margin-inline:-24px;padding-top:96px}
+.cf-gallery-arch{top:0;left:-4%;width:108%;z-index:2}
+.cf-gallery-bow{left:0;right:0;top:44px;width:42%;margin-inline:auto;z-index:3}
+.cf-carousel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 16% 18px;scrollbar-width:none;overscroll-behavior-x:contain}.cf-carousel::-webkit-scrollbar{display:none}
+.cf-slide{flex:0 0 68%;aspect-ratio:4/5;margin-inline:-3%;padding:0;border:6px solid #FBF1DF;border-radius:6px;background:#E6E3C6;overflow:hidden;scroll-snap-align:center;box-shadow:0 16px 26px -18px #3E3A22;scale:.84;opacity:.8;transition:scale .6s var(--cf-ease),opacity .6s var(--cf-ease)}
+.cf-slide[data-active=true]{position:relative;z-index:1;scale:1;opacity:1}
+.cf-slide img{display:block;width:100%;height:100%;object-fit:cover}
+.cf-book-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:10px}
+.cf-arrow{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;background:var(--surface);color:var(--rose-ink);font:400 26px/1 var(--font-body)}
+.cf-count{min-width:56px;font-weight:600}
+.cf-master [data-gallery-dialog]{background:#2E2A1CF2!important;color:#fff!important}
+.cf-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.cf-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Love story: storybook pages ——— */
+.cf-story-rose{left:-14%;bottom:-20px;width:44%}
+.cf-book{display:grid;max-width:340px;margin:22px auto 0}
+.cf-page{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s linear .6s}
+.cf-page[data-active=true]{opacity:1;visibility:visible;transition:opacity .6s ease}
+.cf-page-photo{position:relative;aspect-ratio:4/5;background:#E6E3C6;overflow:hidden}.cf-page-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.cf-page-corner{width:46%}.cf-page-corner-start{left:6px;top:6px}.cf-page-corner-end{right:6px;bottom:6px}.cf-page-corner-end>img{rotate:180deg}
+.cf-page-card{position:relative;margin:-36px 16px 0;padding:18px 18px 20px;background:var(--surface);border:1px solid var(--gold);border-radius:4px}
+.cf-page-year{font:600 13px/1.5 var(--font-body);letter-spacing:.18em;text-transform:uppercase;color:var(--textMuted)}
+.cf-page-card .cf-script{font-size:34px;color:var(--rose-ink)}
+.cf-dots{display:flex;gap:8px;align-items:center}.cf-dots i{width:8px;height:8px;border-radius:50%;background:var(--goldLight)}.cf-dots i[data-active=true]{background:var(--accent)}
+
+/* ——— Video ——— */
+.cf-footage{max-width:360px;margin:0 auto;padding:6px;background:var(--surface);border:1px solid var(--gold);border-radius:8px;box-shadow:0 18px 28px -20px #4A3F25}
+.cf-film video{display:block;width:100%;border-radius:4px;background:#2E2A1C}
+.cf-caption{margin-top:14px;font-style:italic;color:var(--textMuted)}
+.cf-video-rose{left:-16%;bottom:-24px;width:40%}
+
+/* ——— RSVP ——— */
+.cf-rsvp{padding-top:150px}
+.cf-rsvp-garland{top:-20px;left:-6%;width:112%}
+.cf-card{position:relative;z-index:1;max-width:360px;margin:0 auto;padding:24px 20px;background:var(--surface);border:1px solid var(--gold);border-radius:18px;text-align:left}
+.cf-rsvp label{display:block;margin:12px 0 4px;font-size:16px;font-weight:600;color:var(--text)}
+.cf-rsvp input:not([type=radio]),.cf-rsvp textarea{width:100%;min-height:46px;padding:10px 14px;border:1px solid #CDBF93;border-radius:12px;background:#FFFBF2;color:var(--text);font-size:17px}
+.cf-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.cf-attendance{margin-top:12px!important}.cf-attendance legend{font-size:16px;font-weight:600;margin-bottom:6px}
+.cf-attendance label{display:flex!important;align-items:center;gap:10px;min-height:46px;margin:6px 0!important;padding:8px 14px;border:1px solid #CDBF93;border-radius:999px;background:#FFFBF2;font-weight:500!important}
+.cf-attendance label:has(input:checked){border-color:var(--accent);background:#F6E4DF;color:var(--rose-ink)}
+.cf-attendance input{accent-color:var(--accent);width:18px;height:18px}
+.cf-rsvp .cf-button{margin-top:18px}
+.cf-rsvp-flower{bottom:-30px;width:30%;z-index:2}.cf-rsvp-flower-left{left:-12%}.cf-rsvp-flower-right{right:-12%}
+.cf-rsvp .cf-card{margin-bottom:90px}
+
+/* ——— Gift ——— */
+.cf-gift-card{position:relative;max-width:360px;margin:0 auto;padding:36px 22px 150px;background:#FBF1DF;border:1px solid var(--gold);border-radius:24px;overflow:hidden}
+.cf-gift-castle{left:0;right:0;bottom:0;width:92%;margin-inline:auto;opacity:.55}
+.cf-gift-bluebell{right:-12%;bottom:-20px;width:36%;z-index:1}.cf-gift-rose{left:-6%;bottom:-16px;width:34%;z-index:1}
+.cf-accounts{position:relative;z-index:2;display:grid;gap:10px;text-align:left}
+.cf-account{border:1px solid var(--gold);border-radius:14px;background:var(--surface)}
+.cf-account summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:50px;padding:10px 16px;cursor:pointer;list-style:none;font-weight:700;color:var(--rose-ink)}.cf-account summary::-webkit-details-marker{display:none}
+.cf-account summary small{font-weight:500;font-size:14px;color:var(--textMuted);text-align:right}
+.cf-account summary::after{content:'';width:8px;height:8px;border-right:1.5px solid var(--goldDim);border-bottom:1.5px solid var(--goldDim);rotate:45deg;transition:rotate .3s;flex:none}
+.cf-account[open] summary::after{rotate:225deg}
+.cf-account>div{padding:0 16px 16px}.cf-account-number{font:700 22px/1.3 var(--font-display);letter-spacing:.06em;color:var(--text);overflow-wrap:anywhere}
+
+/* ——— Families, thanks, finale ——— */
+.cf-family{max-width:320px;margin:14px auto 0}.cf-family h3{font:700 19px/1.4 var(--font-body);color:var(--rose-ink)}.cf-family p{color:var(--textMuted)}
+.cf-thanks{padding:110px 70px 200px}
+.cf-satin{top:40px;width:22%}.cf-satin-left{left:-2%}.cf-satin-right{right:-2%}.cf-satin-right>img{scale:-1 1}
+.cf-thanks-branch{left:0;right:0;top:-6px;width:min(70%,290px);margin-inline:auto}
+.cf-thanks-note{position:relative;z-index:1;display:grid;gap:14px;max-width:290px;margin:0 auto}
+.cf-signoff{display:grid;font-weight:700;color:var(--rose-ink)}.cf-signoff span{font-weight:500;font-style:italic;color:var(--textMuted)}
+.cf-thanks-bed{position:absolute;left:0;right:0;bottom:0;height:200px}
+.cf-thanks-rose{left:2%;bottom:-20px;width:40%}.cf-thanks-peony{right:0;bottom:-24px;width:44%}
+.cf-finale{padding:70px 26px 300px}
+.cf-frame-lines{position:absolute;inset:14px;pointer-events:none}
+.cf-line-corner{width:72px}.cf-line-corner-0{left:0;top:0}.cf-line-corner-1{right:0;top:0}.cf-line-corner-1>img{scale:-1 1}.cf-line-corner-2{left:0;bottom:0}.cf-line-corner-2>img{scale:1 -1}.cf-line-corner-3{right:0;bottom:0}.cf-line-corner-3>img{scale:-1 -1}
+.cf-finale-crest{margin-bottom:18px}
+.cf-finale .cf-frame-cut{width:min(58cqw,240px)}
+.cf-finale-names{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .18em;margin-top:26px;font-size:clamp(40px,12cqw,50px);color:var(--rose-ink)}
+.cf-finale-line{font-style:italic;margin:6px 0}
+.cf-meadow{position:absolute;bottom:0;width:56%;height:340px;pointer-events:none}.cf-meadow-left{left:-4%}.cf-meadow-right{right:-4%;transform:scaleX(-1)}
+.cf-meadow-1{left:4%;bottom:40px;width:34%}.cf-meadow-2{left:28%;bottom:28px;width:32%}.cf-meadow-3{left:50%;bottom:12px;width:40%}
+.cf-meadow-4{left:-10%;bottom:-10px;width:80%}.cf-meadow-5{left:26%;bottom:-6px;width:66%}
+.cf-finale-butterfly-1{left:12%;top:32%;width:15%}.cf-finale-butterfly-2{right:10%;top:22%;width:12%}
+.cf-brand{display:flex;justify-content:center;padding:22px 0 28px;background:var(--sage)}
+
+.cf-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.cf-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px}
+
+/* ——— Storybook reveal: pending poses; shown = rest. Individual translate/scale so layout transforms survive ——— */
+.cf-master[data-animation=on] [data-cf-reveal]{transition:opacity 1.6s var(--cf-ease) var(--cf-delay,0ms),translate 1.6s var(--cf-ease) var(--cf-delay,0ms),scale 1.6s var(--cf-ease) var(--cf-delay,0ms)}
+.cf-master[data-animation=on] [data-cf-role=ornament]{transition-duration:1.8s}
+.cf-master[data-animation=on] [data-cf-state=pending]{opacity:0}
+.cf-master[data-animation=on] [data-cf-reveal=rise][data-cf-state=pending]{translate:0 28px}
+.cf-master[data-animation=on] [data-cf-reveal=fall][data-cf-state=pending]{translate:0 -28px}
+.cf-master[data-animation=on] [data-cf-reveal=left][data-cf-state=pending]{translate:-28px 0;scale:.95}
+.cf-master[data-animation=on] [data-cf-reveal=right][data-cf-state=pending]{translate:28px 0;scale:.95}
+.cf-master[data-animation=on] [data-cf-reveal=bloom][data-cf-state=pending]{scale:.9}
+.cf-master[data-animation=on] [data-cf-reveal=settle][data-cf-state=pending]{scale:1.06}
+.cf-master[data-animation=on] [data-cf-reveal=garland][data-cf-state=pending]{scale:1.22}
+.cf-master[data-animation=on] [data-cf-reveal=fade][data-cf-state=pending]{opacity:0}
+
+/* ——— Ambient (Warisan): stems sway from their roots, butterflies flutter, swans float ——— */
+@keyframes cf-sway-left{from{rotate:-2.8deg}to{rotate:2.2deg}}
+@keyframes cf-sway-right{from{rotate:2.8deg}to{rotate:-2.2deg}}
+@keyframes cf-sway-soft{0%,100%{rotate:-1.8deg;translate:0 0}50%{rotate:1.8deg;translate:0 -2px}}
+@keyframes cf-flap{from{scale:1 1}to{scale:.42 1}}
+@keyframes cf-flit{0%,100%{translate:0 0;rotate:-6deg}50%{translate:10px -14px;rotate:6deg}}
+@keyframes cf-float{from{translate:0 0}to{translate:0 -4px}}
+.cf-master[data-ambient=on] .cf-sway>img{transform-origin:var(--cf-origin,50% 100%);animation:cf-sway-left 5.2s ease-in-out var(--cf-beat,0s) infinite alternate}
+.cf-master[data-ambient=on] .cf-sway-right>img{animation-name:cf-sway-right;animation-duration:5.8s}
+.cf-master[data-ambient=on] .cf-sway-soft>img{animation:cf-sway-soft 6.4s ease-in-out var(--cf-beat,0s) infinite}
+.cf-master[data-ambient=on] .cf-butterfly>i{display:block;animation:cf-flit 7s ease-in-out infinite}
+.cf-master[data-ambient=on] .cf-butterfly img{animation:cf-flap .32s ease-in-out infinite alternate}
+.cf-master[data-ambient=on] .cf-butterfly-lilac>i{animation-duration:9s;animation-direction:reverse}
+.cf-master[data-ambient=on] .cf-swan>img{animation:cf-float 2.8s ease-in-out infinite alternate}
+.cf-master [data-cf-visible=false] :is(.cf-sway>img,.cf-butterfly>i,.cf-butterfly img,.cf-swan>img),.cf-master:has(dialog[open]) :is(.cf-sway>img,.cf-butterfly>i,.cf-butterfly img,.cf-swan>img){animation-play-state:paused}
+
+@media (prefers-reduced-motion:reduce){
+  .cf-master *,.cf-master *::before,.cf-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .cf-master [data-cf-state]{opacity:1!important;translate:none!important;scale:none!important}
+  .cf-carousel{scroll-behavior:auto}
+}
+.cf-master[data-animation=off] [data-cf-state]{opacity:1!important;translate:none!important;scale:none!important;transition:none!important}
+@media (min-width:700px){.cf-sec{padding-inline:40px}.cf-stage{padding-inline:110px}}

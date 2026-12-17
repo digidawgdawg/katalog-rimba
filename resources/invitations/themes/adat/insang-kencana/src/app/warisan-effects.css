@@ -9,8 +9,6 @@
 .ik-gold-pendant-right img{animation-duration:11s;animation-delay:-4s}
 .ik-gold-petal{position:absolute;top:-10%;width:var(--ik-gold-size,18px);height:var(--ik-gold-size,18px);background:center/contain no-repeat;opacity:0;animation:ik-gold-fall var(--ik-gold-duration,20s) linear var(--ik-gold-delay,0s) infinite;animation-play-state:paused}
 .ik-warisan-master[data-ik-effects=running] :is(.ik-gold-pendant img,.ik-gold-petal){animation-play-state:running}
-.ik-gold-toggle{position:absolute;z-index:90;left:12px;bottom:calc(14px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;min-height:44px;max-width:calc(100% - 92px);padding:10px 13px;border:1px solid var(--accent);border-radius:3px;background:var(--bg);color:var(--text);font:14px/1.4 var(--font-body),Arial,sans-serif;cursor:pointer}
-.ik-gold-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @keyframes ik-gold-sway{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
 @keyframes ik-gold-fall{0%{transform:translate3d(0,-6svh,0) rotate(0);opacity:0}12%{opacity:.58}55%{transform:translate3d(var(--ik-gold-drift,30px),55svh,0) rotate(150deg);opacity:.45}88%{opacity:.45}100%{transform:translate3d(0,118svh,0) rotate(300deg);opacity:0}}
 @media(max-width:600px){.ik-gold-pendant{width:28px;opacity:.38}.ik-gold-petal:nth-of-type(n+5){display:none}}

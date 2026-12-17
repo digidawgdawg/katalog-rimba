@@ -43,7 +43,7 @@ export default function BottomClusters({
             zIndex,
           }}
         >
-          <img
+          <img loading="lazy" decoding="async"
             src={asset(file)}
             alt=""
             onError={hideBrokenImage}

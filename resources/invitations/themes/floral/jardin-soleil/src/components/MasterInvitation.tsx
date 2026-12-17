@@ -18,9 +18,7 @@ import GiftSection from "./sections/GiftSection";
 import DressCodeSection from "./sections/DressCodeSection";
 import VideoSection from "./sections/VideoSection";
 import MusicPlayer from "./MusicPlayer";
-import InvitationSettings from "./InvitationSettings";
 
-const palettes:Record<string,Record<string,string>>={original:{},sage:{"--bg":"#F4F5EF","--surface":"#FFFFF9","--surface2":"#DFE6D7","--text":"#344530","--textMuted":"#596A52","--accent":"#546C49","--goldDim":"#A9B69B","--jl-blue":"#546C49"},stone:{"--bg":"#F5F2EF","--surface":"#FFFDFA","--surface2":"#E3DBD5","--text":"#493D35","--textMuted":"#6A5D53","--accent":"#796354","--goldDim":"#B7A795","--jl-blue":"#796354"}};
 
 function Countdown({date,locale}:{date:string;locale:Locale}){
   const [now,setNow]=useState(()=>Date.now());
@@ -39,13 +37,12 @@ function WeddingCalendar({date,locale}:{date:string;locale:Locale}){
 }
 
 export default function MasterInvitation({config,mode,guest,style,videoUrl,submitResponse}:{config:InvitationConfig;mode:Mode;guest:string;style?:Appearance;videoUrl?:string|null;submitResponse:(data:ResponseData)=>Promise<void>}){
-  const [locale,setLocale]=useState<Locale>(config.locale),[palette,setPalette]=useState("original"),[font,setFont]=useState("original"),[shareFeedback,setShareFeedback]=useState(""),[gardenPaused,setGardenPaused]=useState(false);
+  const locale=config.locale;
   const reader=useRef<HTMLDivElement>(null);
-  useEffect(()=>setLocale(config.locale),[config.locale]);
   const t=getCopy(locale),en=locale==="en",ids=visibleSections(manifest,config,videoUrl),rights=config.entitlements;
   const decorations=style?.animation!==false&&(style?.decorations??rights.customStyle);
   const variables:Record<string,string>={};
-  if(mode==="catalog"){Object.assign(variables,palettes[palette]??{});if(font!=="original")variables["--font-display"]=font;}else if(rights.customStyle){Object.assign(variables,appearanceVariables(style));}
+  if(mode!=="catalog"&&rights.customStyle){Object.assign(variables,appearanceVariables(style));}
   if(variables["--font-display"])variables["--jl-script"]=variables["--font-display"];
   if(variables["--accent"])variables["--jl-blue"]=variables["--accent"];
   useEffect(()=>{
@@ -55,7 +52,6 @@ export default function MasterInvitation({config,mode,guest,style,videoUrl,submi
     return()=>{stopEntry();stopGarden();};
   },[mode,style?.animation,decorations,ids.join(',')]);
 
-  async function share(){const url=safeUrl(config.shareUrl);if(!url||mode==="private")return;try{if(navigator.share)await navigator.share({title:config.coverTitle,url});else{await navigator.clipboard.writeText(url);setShareFeedback(t.shareCopied);}}catch(error){if(error instanceof DOMException&&error.name==="AbortError")return;setShareFeedback(t.shareFailed);}}
 
   function section(id:string){
     const c=withSectionPhotos(config,id),couple=c.couple,photo=safeUrl(c.gallery[0]?.src,true);
@@ -78,10 +74,10 @@ export default function MasterInvitation({config,mode,guest,style,videoUrl,submi
     if(id==="rsvp")return <RSVPSection locale={locale} mode={mode} guest={guest} deadline={c.rsvpDeadline} artwork={c.gallery!==config.gallery?photo:undefined} submitResponse={submitResponse}/>;
     if(id==="extras")return <div className="jl-letter jl-agenda"><Flourish/><h2>{en?"The celebration":"Rangkaian"}</h2><ol>{agendaItems(c.rundown).map((item,index,items)=><li key={index}><span className="jl-agenda-heart" aria-hidden="true"><svg viewBox="0 0 20 18"><path d="M10 17 2 9C-4 2 5-3 10 3c5-6 14-1 8 6Z"/></svg></span><time>{item.time}</time><p>{item.title}</p>{index<items.length-1&&<DrawnLine className="jl-agenda-connector" viewBox="0 0 200 100" strokeWidth={.8} dashed path="M5 3C5 60 100 28 110 66S170 96 195 97"/>}</li>)}</ol>{c.turutMengundang.length>0&&<div className="jl-inviting"><h3>{t.inviting}</h3>{c.turutMengundang.map((person,index)=><p key={index}>{person.name}{person.note&&<small>{person.note}</small>}</p>)}</div>}</div>;
     if(id==="guestinfo")return <div className="jl-letter jl-guestinfo"><Flourish/><h2>{en?"A little guidance":"Untuk kenyamanan Anda"}</h2>{[[en?"Getting here":"Menuju perayaan",c.guestInfo.transport],[en?"Where to stay":"Tempat beristirahat",c.guestInfo.accommodation],[en?"A note from us":"Catatan dari kami",c.guestInfo.note]].filter(([,text])=>text).map(([heading,text])=><article key={heading}><h3>{heading}</h3><p>{text}</p></article>)}</div>;
-    if(id==="closing")return <div className="jl-letter jl-closing"><Ribbon/><h2>{c.closing.heading}</h2><p className="jl-countdown-heading">{en?"Until our wedding day":"Menuju hari bahagia"}</p><Countdown date={c.weddingDate} locale={locale}/><p>{c.closing.text}</p><p className="jl-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}<div className="jl-share-actions"><button className="jl-button jl-button-outline" type="button" onClick={share} disabled={!safeUrl(c.shareUrl)||mode==="private"}>{t.share}</button>{safeUrl(c.shareUrl)&&mode!=="private"&&<a className="jl-text-link" href={`https://wa.me/?text=${encodeURIComponent((c.shareMessage||c.coverTitle)+"\n"+c.shareUrl)}`} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>}</div><p role="status" className="jl-feedback">{shareFeedback}</p>{(c.sectionPhotos?.closing?.length??0)>0&&photo&&<figure className="jl-torn-photo jl-closing-photo"><img src={photo} width={1024} height={1536} alt={en?"Together, always":"Bersama, selamanya"} loading="lazy"/></figure>}<Spray/><footer className="jl-brand-footer"><RimbaLogo size={48} className="jl-rimba-mark"/></footer></div>;
+    if(id==="closing")return <div className="jl-letter jl-closing"><Ribbon/><h2>{c.closing.heading}</h2><p className="jl-countdown-heading">{en?"Until our wedding day":"Menuju hari bahagia"}</p><Countdown date={c.weddingDate} locale={locale}/><p>{c.closing.text}</p><p className="jl-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}{(c.sectionPhotos?.closing?.length??0)>0&&photo&&<figure className="jl-torn-photo jl-closing-photo"><img src={photo} width={1024} height={1536} alt={en?"Together, always":"Bersama, selamanya"} loading="lazy"/></figure>}<Spray/><footer className="jl-brand-footer"><RimbaLogo size={48} className="jl-rimba-mark"/></footer></div>;
     return null;
   }
   if(!ids.length)return <main className="jl-loading" role="status">{t.empty}</main>;
-  return <main className="jl-master" lang={locale} data-mode={mode} data-garden-paused={String(gardenPaused)} data-animation={style?.animation!==false?"on":"off"} style={variables as CSSProperties}><div className="jl-reader" data-scroll-reader tabIndex={0} aria-label={en?'Invitation contents':'Isi undangan'} ref={reader}>{decorations&&<FallingPetals/>}{ids.map((id,index)=><section id={`jl-${id}`} key={id} className={`jl-section jl-section-${id} ${["greeting","rsvp"].includes(id)?"jl-panel-wash":"jl-panel-paper"}`} data-jardin-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}{id!=="cover"&&<GardenEdges side={index%2?"left":"right"}/>}</section>)}<InvitationSettings locale={locale} setLocale={setLocale} demo={mode==="catalog"} palette={palette} font={font} onPalette={setPalette} onFont={setFont}/></div>{decorations&&<button className="jl-garden-control" type="button" aria-pressed={gardenPaused} aria-label={en?gardenPaused?"Resume garden motion":"Pause garden motion":gardenPaused?"Lanjutkan animasi bunga":"Jeda animasi bunga"} onClick={()=>setGardenPaused(value=>!value)}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true"><path d="M5 20C4 9 11 3 20 3c0 11-6 17-15 17Zm0 0L17 6"/>{gardenPaused&&<path d="m3 21 18-18"/>}</svg></button>}<MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
+  return <main className="jl-master" lang={locale} data-mode={mode} data-animation={style?.animation!==false?"on":"off"} style={variables as CSSProperties}><div className="jl-reader" data-scroll-reader tabIndex={0} aria-label={en?'Invitation contents':'Isi undangan'} ref={reader}>{decorations&&<FallingPetals/>}{ids.map((id,index)=><section id={`jl-${id}`} key={id} className={`jl-section jl-section-${id} ${["greeting","rsvp"].includes(id)?"jl-panel-wash":"jl-panel-paper"}`} data-jardin-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}{id!=="cover"&&<GardenEdges side={index%2?"left":"right"}/>}</section>)}</div><MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
 }
 

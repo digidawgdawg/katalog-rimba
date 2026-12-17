@@ -111,7 +111,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .fv-rsvp form:focus-within{animation:none;transform:none;opacity:1}.fv-rsvp-deadline{font-size:14px;color:var(--textMuted)}.fv-rsvp-deadline time{display:block;font:24px/1.5 var(--font-display);color:var(--text);margin-top:4px}
 .fv-closing{position:relative;padding-top:20px}.fv-closing-portrait{width:80%;max-width:350px;margin:0 0 0 auto;padding-right:24px}.fv-closing-portrait .fv-framed-photo{border-radius:80px 0 0 0}
 .fv-closing-copy{padding-bottom:48px}.fv-closing-names{display:flex;flex-direction:column;gap:7px;font:46px/1 var(--font-display);text-transform:uppercase}.fv-closing-names em{font:italic 27px var(--font-display)}.fv-closing-source{font-size:13px;color:var(--textMuted)}
-.fv-share-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;width:100%}.fv-share-actions>.fv-text-link{width:100%}
 .fv-closing .elegant-brand-footer{background:var(--bg);color:var(--textMuted);padding-top:20px;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
 .fv-floating-controls{position:absolute;right:15px;bottom:max(15px,env(safe-area-inset-bottom));z-index:20}
 .fv-music button{display:grid;place-items:center;width:44px;height:44px;background:var(--bg);color:var(--text);border:1px solid var(--fv-rule);border-radius:50%}.fv-music svg{width:17px;height:17px}.fv-music small{position:absolute;right:0;bottom:48px;background:var(--bg);padding:10px;min-width:160px;font-size:13px}

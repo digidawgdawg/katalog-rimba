@@ -54,7 +54,7 @@ function RenderSection({id,config,locale,mode,guest,videoUrl,submitResponse,prev
       {couple.hashtag&&<article><LineIcon kind="camera"/><div><h3>{locale==="id"?"Abadikan momen":"Capture the moment"}</h3><p>{locale==="id"?"Bagikan kenangan bersama kami.":"Share your memories with us."}</p><strong>{couple.hashtag}</strong></div></article>}
     </div>;
   }
-  if(id==="closing")return <ClosingSection config={sectionConfig} locale={locale} mode={mode}/>;
+  if(id==="closing")return <ClosingSection config={sectionConfig} locale={locale}/>;
   return null;
 }
 const floralSections:Record<string,"arch"|"garden"|"border"|"stationery">={greeting:"arch",akad:"stationery",resepsi:"stationery",extras:"border",lovestory:"stationery",gallery:"stationery",dresscode:"arch",gift:"stationery",video:"border",rsvp:"stationery",guestinfo:"border",closing:"arch"};

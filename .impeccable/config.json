@@ -225,6 +225,78 @@
         ],
         "createdAt": "2026-11-17T09:14:23.834Z",
         "reason": "Codex review: generated fixture loads external admin CSS. Browser audit measured the main heading at 28px and body text at 14px (2:1); the source detector assumes 16px for all roles. Evidence: premium-audit-2026-11-17/measurements-admin-overview.json and public/assets/admin-workspace.css lines 25-26."
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "public/assets/renderers/lentera-xi-scroll/renderer.css"
+        ],
+        "createdAt": "2026-12-09T02:59:29.068Z",
+        "reason": "Codex: .lx-silk-swatch uses paired inset shadows to depict the lit and shaded edges of a silk sample in the dress-code palette. The rule is unchanged from the pre-edit renderer."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "assets/katsudoto-eloise/preview-layered.html"
+        ],
+        "createdAt": "2026-12-10T02:43:59.813Z",
+        "reason": "Codex review: this standalone Eloise asset preview deliberately uses its ivory #FAF7F2. The same color is a stop in the artwork palette in render-assets.py and is defined as ivory in the preview; the composition separately offers paper, dark, and alpha-check backdrops."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "public/assets/renderers/joglo-sogan/catalog-cover.html"
+        ],
+        "createdAt": "2026-12-10T04:32:16.080Z",
+        "reason": "Codex: the reported guest panel is hidden by .jg-cover-static .jg-cover-invitation { display: none } on this static cover."
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "public/assets/renderers/joglo-sogan/catalog-cover.html"
+        ],
+        "createdAt": "2026-12-10T04:32:16.088Z",
+        "reason": "Codex: the linked stylesheet applies the reported #b48a5a inset shadow only to .jg-arch-panel, which this static cover does not render."
+      },
+      {
+        "rule": "organic-clip-path",
+        "value": "*",
+        "files": [
+          "public/assets/renderers/arum-velours/catalog-cover.html"
+        ],
+        "createdAt": "2026-12-10T04:32:16.099Z",
+        "reason": "Codex: the linked stylesheet applies the 24-point polygon to .ar-gunungan img, which this static cover does not render."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/assets/renderers/timeless-romance/catalog-cover.html"
+        ],
+        "createdAt": "2026-12-10T07:30:31.562Z",
+        "reason": "Codex review: the ivory-gate-antique-gold preset deliberately uses #F8F5EE as ivory paper beside its antique-gold frames and white roses, as specified in the Timeless Romance template manifest and stylesheet."
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "public/assets/renderers/timeless-romance/catalog-cover.html"
+        ],
+        "createdAt": "2026-12-10T08:05:59.845Z",
+        "reason": "Codex: the only flagged #ffc964 shadow renders the soft light around the three literal candle flames on the candelabrum in this catalog cover."
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "public/assets/renderers/timeless-romance/catalog-cover.html"
+        ],
+        "createdAt": "2026-12-10T08:05:59.852Z",
+        "reason": "Codex: the linked renderer CSS assigns the reported #6a1a18 to transparent gradient to .tr-stage-box in Save the Date. The static catalog cover contains no .tr-stage-box."
       }
     ]
   }

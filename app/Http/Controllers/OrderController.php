@@ -9,6 +9,7 @@ use App\Models\Order;
 use App\Models\Plan;
 use App\Models\Theme;
 use App\Models\User;
+use App\Services\CustomerInvitationSummary;
 use App\Services\DemoPayments;
 use App\Services\InvitationEditorWorkspace;
 use App\Services\ManualTransferPayments;
@@ -89,7 +90,7 @@ class OrderController extends Controller
         return view('receipt', ['order' => $order->load('user', 'invitation')]);
     }
 
-    public function dashboard(Request $request, InvitationEditorWorkspace $workspace): View
+    public function dashboard(Request $request, InvitationEditorWorkspace $workspace, CustomerInvitationSummary $summary): View
     {
         $user = $request->user();
         $customerReview = CustomerReview::whereBelongsTo($user)->with('invitation.order')->first();
@@ -103,11 +104,17 @@ class OrderController extends Controller
         $reviewInvitation ??= Invitation::whereBelongsTo($user)->with('order')
             ->whereNotNull('first_published_at')->latest('first_published_at')->latest('id')->first();
 
-        $orders = Order::whereBelongsTo($user)->whereHas('invitation')->with('invitation.theme', 'invitation.order')->latest()->paginate(10);
+        $orders = Order::whereBelongsTo($user)->whereHas('invitation')
+            ->with([
+                'invitation' => fn ($query) => $query->withCount(CustomerInvitationSummary::responseCounts())
+                    ->withSum(['responses as attending_guests' => fn ($responses) => $responses->where('attendance', 'yes')], 'guests'),
+                'invitation.theme', 'invitation.order',
+            ])->latest()->paginate(10);
         $editable = $user->hasVerifiedEmail() ? $orders->first(fn (Order $order): bool => $order->invitation !== null && $user->can('update', $order->invitation)) : null;
 
         return view('dashboard', [
             'orders' => $orders,
+            'summaries' => $orders->getCollection()->mapWithKeys(fn (Order $order): array => [$order->id => $summary->forOrder($order)]),
             'inlineEditor' => $editable ? $workspace->data($editable->invitation, inline: true) : null,
             'reviewInvitation' => $reviewInvitation,
             'canReview' => $reviewInvitation && $request->user()->can('review', $reviewInvitation),

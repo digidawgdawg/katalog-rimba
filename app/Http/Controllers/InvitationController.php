@@ -168,7 +168,7 @@ class InvitationController extends Controller
     {
         $request->validate(['to' => ['nullable', 'string', 'max:100']]);
 
-        return view('invitation', $this->presentation->data($invitation) + [
+        return view('invitation', $this->presentation->data($invitation, public: ! $private) + [
             'invitation' => $invitation, 'theme' => $invitation->theme,
             'guest' => $request->query('to', 'Tamu Undangan'), 'demo' => false, 'privatePreview' => $private,
             'embeddedPreview' => $private && $embedded,
@@ -177,7 +177,8 @@ class InvitationController extends Controller
 
     public function media(Request $request, Invitation $invitation, int $index, PrivateFilePath $files, PhotoMetadata $photos): BinaryFileResponse
     {
-        abort_unless($invitation->isPublic() || (auth()->check() && Gate::allows('update', $invitation)), 404);
+        $public = $invitation->isPublic() && $this->presentation->publicMedia($invitation)->has($index);
+        abort_unless($public || (auth()->check() && Gate::allows('update', $invitation)), 404);
         $media = $invitation->media[$index] ?? null;
         $path = $media && is_string($media['path'] ?? null) ? $files->resolve('invitations/'.$invitation->id, $media['path']) : null;
         abort_unless($path, 404);
@@ -233,7 +234,14 @@ class InvitationController extends Controller
         abort_unless($invitation->isPublic() && filled($invitation->details['date'] ?? null), 404);
         $date = Carbon::parse($invitation->details['date']);
         $escape = fn (string $value): string => str_replace(['\\', "\r\n", "\n", "\r", ';', ','], ['\\\\', '\\n', '\\n', '\\n', '\\;', '\\,'], $value);
-        $body = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Rimba//Invitation//ID\r\nBEGIN:VEVENT\r\nUID:".$invitation->slug."@rimba\r\nDTSTAMP:".now()->utc()->format('Ymd\THis\Z')."\r\nDTSTART;VALUE=DATE:".$date->format('Ymd')."\r\nDTEND;VALUE=DATE:".$date->addDay()->format('Ymd')."\r\nSUMMARY:".$escape($invitation->details['title'])."\r\nLOCATION:".$escape($invitation->details['venue'] ?? '')."\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";
+        $time = $invitation->details['time'] ?? null;
+        if (in_array($invitation->theme->template_package['theme_id'] ?? null, ['timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll'], true) && is_string($time) && preg_match('/\A(?:[01]\d|2[0-3]):[0-5]\d\z/', $time)) {
+            $start = Carbon::parse($invitation->details['date'].' '.$time, 'Asia/Jakarta')->utc();
+            $calendarDate = 'DTSTART:'.$start->format('Ymd\THis\Z')."\r\n";
+        } else {
+            $calendarDate = 'DTSTART;VALUE=DATE:'.$date->format('Ymd')."\r\nDTEND;VALUE=DATE:".$date->addDay()->format('Ymd')."\r\n";
+        }
+        $body = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Rimba//Invitation//ID\r\nBEGIN:VEVENT\r\nUID:".$invitation->slug."@rimba\r\nDTSTAMP:".now()->utc()->format('Ymd\THis\Z')."\r\n".$calendarDate.'SUMMARY:'.$escape($invitation->details['title'])."\r\nLOCATION:".$escape($invitation->details['venue'] ?? '')."\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";
 
         return response($body)->header('Content-Type', 'text/calendar; charset=utf-8')->header('Content-Disposition', 'attachment; filename="undangan.ics"');
     }

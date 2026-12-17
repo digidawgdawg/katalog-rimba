@@ -1,0 +1,111 @@
+{
+  "templateId": "eternal-harmony",
+  "name": "Eternal Harmony",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "renderer": "continuous-scroll",
+  "navigation": {
+    "kind": "scroll",
+    "axis": "vertical"
+  },
+  "preview": {
+    "width": 412,
+    "height": 915,
+    "package": "warisan"
+  },
+  "locales": [
+    "id",
+    "en"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "title": "Gerbang harmoni"
+    },
+    {
+      "id": "hero",
+      "title": "Dua hati"
+    },
+    {
+      "id": "countdown",
+      "title": "Menuju hari bahagia"
+    },
+    {
+      "id": "quote",
+      "title": "Kutipan"
+    },
+    {
+      "id": "greeting",
+      "title": "Mempelai"
+    },
+    {
+      "id": "gallery",
+      "title": "Galeri"
+    },
+    {
+      "id": "video",
+      "title": "Film pernikahan"
+    },
+    {
+      "id": "akad",
+      "title": "Hari bahagia"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "extras",
+      "title": "Rangkaian acara"
+    },
+    {
+      "id": "lovestory",
+      "title": "Gulungan kisah"
+    },
+    {
+      "id": "gift",
+      "title": "Hongbao digital"
+    },
+    {
+      "id": "guestinfo",
+      "title": "Bingkai foto"
+    },
+    {
+      "id": "rsvp",
+      "title": "Doa dan harapan"
+    },
+    {
+      "id": "thanks",
+      "title": "Terima kasih"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "capabilities": [
+    "continuous-scroll",
+    "gate-opening",
+    "rsvp",
+    "wedding-wish",
+    "countdown",
+    "calendar",
+    "maps",
+    "photo-lightbox",
+    "music-player",
+    "video",
+    "love-story",
+    "dresscode",
+    "digital-envelope",
+    "gift-shipping",
+    "itinerary",
+    "inviting-families",
+    "photo-frame",
+    "locale-id-en",
+    "custom-palette-font",
+    "reduced-motion",
+    "editable-ceremony-label"
+  ],
+  "entitlementSource": "Laravel order.plan_snapshot.limits"
+}

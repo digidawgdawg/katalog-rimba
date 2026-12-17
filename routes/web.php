@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AccountController;
 use App\Http\Controllers\AdminAuthController;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AdminNotificationController;
@@ -61,6 +62,9 @@ Route::middleware('auth:web')->group(function (): void {
     Route::get('/email/verify/{id}/{hash}', [AuthController::class, 'verify'])->middleware(['signed', 'throttle:6,1'])->name('verification.verify');
     Route::post('/email/verification-notification', [AuthController::class, 'resend'])->middleware('throttle:3,1')->name('verification.send');
     Route::get('/dashboard', [OrderController::class, 'dashboard'])->name('dashboard');
+    Route::get('/akun', [AccountController::class, 'show'])->name('account');
+    Route::put('/akun/profil', [AccountController::class, 'updateProfile'])->middleware('throttle:10,1')->name('account.profile');
+    Route::put('/akun/kata-sandi', [AccountController::class, 'updatePassword'])->middleware('throttle:6,1')->name('account.password');
 });
 
 Route::middleware(['auth:web', 'verified'])->group(function (): void {

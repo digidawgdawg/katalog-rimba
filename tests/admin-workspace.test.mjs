@@ -13,7 +13,7 @@ function mount(){
   forms.push(form);
  }
  window.confirm=()=>{confirmation.prompts++;return confirmation.discard};
- runInNewContext(source,{document:{querySelectorAll:selector=>selector==='.content-section-picker'?[picker]:selector==='.admin-workspace'?[workspace]:[]},window,Set});
+ runInNewContext(source,{document:{...eventful(),querySelectorAll:selector=>selector==='.content-section-picker'?[picker]:selector==='.admin-workspace'?[workspace]:[]},window,Set});
  return {picker,select,button,forms,confirmation,submit(index){const event={defaultPrevented:false,preventDefault(){this.defaultPrevented=true}};forms[index].emit('submit',event);return event},wouldLeave(){let blocked=false;const event={preventDefault(){blocked=true}};window.emit('beforeunload',event);return blocked}};
 }
 test('choosing a homepage section navigates once without a second open button',()=>{const app=mount();assert.equal(app.button.hidden,true);app.select.emit('change');assert.equal(app.picker.submissions,1)});

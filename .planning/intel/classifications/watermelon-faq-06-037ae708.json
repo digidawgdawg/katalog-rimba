@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/ui/watermelon-faq-06.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Watermelon FAQ 06 untuk Rimba",
+  "summary": "Describes the adapted Watermelon FAQ 06 section for the Rimba homepage: behavior, content, config and verification notes.",
+  "scope": ["Watermelon FAQ 06 component", "Rimba homepage", "watermelon-faq.blade.php", "rimba.js accordion", "watermelon-faq.css", "config/rimba.php fallback FAQ", "lang/en.json translations", "homepage FAQ admin settings", "browser verification"],
+  "cross_refs": ["C:/Users/Acer/Rimba/Rimba/components/ui/faq-06.tsx", "resources/views/components/watermelon-faq.blade.php", "public/assets/rimba.js", "public/assets/watermelon-faq.css", "marketing-refinement.css", "config/rimba.php", "lang/en.json", "storage/framework/testing/homepage-faq-before.json", "storage/screenshots/watermelon-faq/"],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

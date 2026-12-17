@@ -31,7 +31,7 @@ export function installKencanaMotion(node: HTMLElement, reader: Element | null):
     targets.forEach((target, index) => {
       if (!permitted()) { target.removeAttribute("data-kencana-state"); return; }
       if (visited.has(target)) return;
-      target.style.setProperty("--ik-delay", `${Math.min(index * 65, 195)}ms`);
+      target.style.setProperty("--ik-delay", `${Math.min(index * 100, 400)}ms`);
       target.dataset.kencanaState = "pending";
       if (opened()) observer.observe(target);
     });

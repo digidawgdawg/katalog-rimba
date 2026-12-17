@@ -21,11 +21,17 @@ try {
     }
     $container = new Container;
     $container->instance('config', new Repository(['hashing' => $configuration]));
-    $hasher = (new HashManager($container))->driver();
+    $hashes = new HashManager($container);
+    $hash = $input['hash'] ?? null;
+    $driver = is_string($hash) && strlen($hash) <= 1024 ? match (password_get_info($hash)['algoName']) {
+        'bcrypt' => 'bcrypt',
+        'argon2i' => 'argon',
+        'argon2id' => 'argon2id',
+        default => null,
+    } : null;
     $result = match ($input['operation'] ?? null) {
-        'verify' => is_string($input['hash'] ?? null) && strlen($input['hash']) <= 1024
-            && $hasher->check($input['password'], $input['hash']),
-        'hash' => $hasher->make($input['password']),
+        'verify' => $driver !== null && $hashes->driver($driver)->check($input['password'], $hash),
+        'hash' => $hashes->driver()->make($input['password']),
         default => throw new RuntimeException,
     };
     echo json_encode(['result' => $result], JSON_THROW_ON_ERROR);

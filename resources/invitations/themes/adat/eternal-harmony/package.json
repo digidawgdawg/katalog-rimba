@@ -1,0 +1,10 @@
+{
+  "name": "rimba-eternal-harmony",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs eternal-harmony --runtime-only",
+    "typecheck": "node typecheck.mjs",
+    "test": "node --test ../../../../../tests/eternal-harmony-renderer.test.mjs"
+  }
+}

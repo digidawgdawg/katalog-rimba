@@ -20,7 +20,6 @@
 .rimba-opening[data-cover="emerald-bloom-scroll"][data-ambient=on]:not([data-ambient-hidden=true]) .emerald-opening-slot img{animation-play-state:running}
 .rimba-opening[data-cover="emerald-bloom-scroll"][data-state=leaving] .emerald-opening-garden{opacity:0}
 .rimba-opening[data-cover="emerald-bloom-scroll"][data-react-opening][data-state=leaving]{background:transparent;opacity:0;transition:opacity 140ms ease-out 1800ms}
-.rimba-opening[data-cover="emerald-bloom-scroll"][data-state=leaving] .rimba-opening-effects{opacity:0;pointer-events:none;transition:opacity 160ms ease-out}
 .rimba-opening[data-cover="emerald-bloom-scroll"][data-react-opening] .rimba-opening-layout{position:relative;z-index:4;display:flex;align-items:center;justify-content:center;gap:0;padding:56px 45px 70px;min-height:100%}
 .rimba-opening[data-cover="emerald-bloom-scroll"][data-react-opening] .rimba-opening-copy{position:relative;display:grid;justify-items:center;gap:16px;width:100%;max-width:300px;padding:26px 18px 22px;background:#0b2c23f5;border:1px solid #baa57c;border-radius:120px 120px 3px 3px;box-shadow:0 0 0 6px #0b2c2380;animation:none;color:#f2eddf}
 .rimba-opening[data-cover="emerald-bloom-scroll"][data-react-opening] :is(.rimba-opening-identity,.rimba-opening-welcome){--opening-bg:#0b2c23;--opening-ink:#f2eddf;--opening-accent:#d4c7a5;position:relative;width:100%;max-width:100%;padding:0;background:none;color:#f2eddf;animation:none}

@@ -1,0 +1,165 @@
+{
+ "top": [
+  {
+   "sel": "div.inner",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.details",
+   "x": 0,
+   "y": 178,
+   "w": 390,
+   "h": 482,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "h1.aos-animate.aos-init",
+   "x": 10,
+   "y": 188,
+   "w": 370,
+   "h": 203,
+   "anim": null,
+   "transition": "opacity, transform 1.2s ease 0s",
+   "aos": {
+    "aos": "zoom-out",
+    "dur": "1200"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "p.aos-animate.aos-init",
+   "x": 10,
+   "y": 401,
+   "w": 370,
+   "h": 49,
+   "anim": null,
+   "transition": "opacity, transform 1s ease 0.1s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1000",
+    "delay": "100"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.aos-animate.aos-init",
+   "x": 10,
+   "y": 450,
+   "w": 370,
+   "h": 200,
+   "anim": null,
+   "transition": "opacity, transform 1s ease 0.4s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1000",
+    "delay": "400"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "a#startToExplore.link",
+   "x": 103,
+   "y": 598,
+   "w": 184,
+   "h": 42,
+   "anim": null,
+   "transition": "all 0.25s ease-in-out 0s",
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.highlight.aos-animate.aos-init",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": "opacity, transform 1s ease 0s",
+   "aos": {
+    "aos": "zoom-out",
+    "dur": "1000"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div#cover-opening.preview-container.cover-show.slick-initialized",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.slick-list",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.slick-track",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.picture.mobile.slick-slide",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img.picture",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://img.katsudoto.id/yGHnKsRaM5y-3ruN3X6bXd8N095LWRv8jjAvrjgq5kM/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2NvdmVyL3RodW1iX2xnXzk3MDA4XzE2NjE1MDIzODRfMjAwMF8yMDAwLmpwZWc.webp"
+  }
+ ],
+ "btn": [
+  "<a href=\"javascript:;\" onclick=\"startTheJourney()\" class=\"link\" id=\"startToExplore\">Open Invitation</a>"
+ ]
+}

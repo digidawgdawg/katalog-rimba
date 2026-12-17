@@ -1,12 +1,12 @@
 "use client";
 import {BotanicalBand} from "../shared/BotanicalSpray";
+import RoseCrescent from "../shared/RoseCrescent";
 
 import { motion } from "framer-motion";
 import Image from "next/image";
 import FallingFlowers from "@/components/shared/FallingFlowers";
 import Meadow from "@/components/shared/Meadow";
 import TallBlooms from "@/components/shared/TallBlooms";
-import SceneBackground from "@/components/shared/SceneBackground";
 import FloralDivider from "@/components/shared/FloralDivider";
 import FloralTitle from "@/components/shared/FloralTitle";
 import { hideBrokenImage } from "@/lib/image-fallback";
@@ -28,7 +28,6 @@ export default function ClosingSection({ couple, closing }: { couple: Invitation
           bergoyang di depannya supaya kaki section terasa hidup. Kanvas semak
           1536×1024 dengan bunga di 71% bagian bawah — top transparan, aman
           menumpuk di belakang teks yang sudah diberi sapuan kertas. */}
-      <SceneBackground file="ClosingGardenPavilion.webp" scrim={0.5} edgeFade />
       <BotanicalBand style={{
           position: "absolute",
           left: 0,
@@ -52,7 +51,7 @@ export default function ClosingSection({ couple, closing }: { couple: Invitation
           paddingBottom: "calc(150px + env(safe-area-inset-bottom))",
           // Sapuan kertas lembut di belakang teks — kutipan tetap terbaca di
           // atas padang bunga tanpa panel kotak yang memotong bingkai penuh.
-          background: "radial-gradient(75% 62% at 50% 46%, rgba(253,252,250,0.88), rgba(253,252,250,0.55) 62%, rgba(253,252,250,0) 100%)",
+          background: "radial-gradient(75% 62% at 50% 46%, color-mix(in srgb, var(--bg) 88%, transparent), color-mix(in srgb, var(--bg) 55%, transparent) 62%, color-mix(in srgb, var(--bg) 0%, transparent) 100%)",
         }}
       >
         <motion.div
@@ -86,7 +85,7 @@ export default function ClosingSection({ couple, closing }: { couple: Invitation
           {couple.bride.name}
         </motion.h2>
 
-        <FloralDivider width="70vw" maxWidth={320} style={{ margin: "clamp(18px, 4vh, 28px) 0" }} />
+        <RoseCrescent className="pavilion-closing-crescent" />
 
         <motion.p
           variants={fadeUp}

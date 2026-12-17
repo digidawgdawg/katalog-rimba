@@ -33,10 +33,14 @@ function load(relative, globals = {}, cache = new Map()) {
 const config = JSON.parse(fs.readFileSync(path.join(source, '../invitation.config.json'), 'utf8'));
 const render = (file, props) => renderToStaticMarkup(React.createElement(load(file).default, props));
 
-test('the cover keeps wedding details without backdrop or scroll controls',()=>{
-  const html=render('components/sections/CoverSection.tsx',{couple:config.couple,weddingDate:config.weddingDate});
+test('the cover keeps wedding details and frames the film separately from its animated text',()=>{
+  const html=render('components/sections/CoverSection.tsx',{couple:config.couple,weddingDate:config.weddingDate,coverVideo:{src:'/customer/film.mp4'}});
   assert.ok(html.includes(config.couple.groom.name));assert.ok(html.includes(config.couple.bride.name));
   assert.match(html,/<dl[^>]+class="noir-countdown"/);
+  assert.match(html,/class="noir-cover-film"[^>]*>.*<video[^>]*src="\/customer\/film\.mp4".*class="noir-cover-title"/);
+  assert.doesNotMatch(html,/<video[^>]*poster=/);
+  assert.match(html,/<section[^>]+data-motion-authored="true"/);
+  assert.doesNotMatch(html,/data-noir-reveal/);
   assert.doesNotMatch(html,/<button|noir-film-control|noir-scroll-hint|Gulir untuk membaca|Jeda video latar/);
 });
 
@@ -85,6 +89,20 @@ test('backdrop selects customer footage first, rejects active URLs and supplies 
   assert.equal(fs.readFileSync(path.join(source, '../public/images/couple-film.mp4')).subarray(4, 8).toString(), 'ftyp');
 });
 
+test('decorative video never uses the couple photo as its poster', () => {
+  const poster = '/customer/cover.jpg';
+  const video = { src: '/customer/film.mp4' };
+  const backdrop = render('components/shared/VideoBackdrop.tsx', { video, poster });
+  assert.match(backdrop, /class="noir-backdrop-anchor noir-backdrop-still"[^>]*>.*<img[^>]*src="\/customer\/cover\.jpg"/);
+  assert.doesNotMatch(backdrop, /<video[^>]*\bposter=/);
+
+  const desktop = render('components/shared/DesktopCover.tsx', {
+    couple: config.couple, weddingDate: config.weddingDate, coverVideo: video,
+  });
+  assert.match(desktop, /<video[^>]*src="\/customer\/film\.mp4"/);
+  assert.doesNotMatch(desktop, /noir-backdrop-still|<img/);
+});
+
 test('video pauses behind the gate, offscreen, hidden or reduced and cleans up observers', async () => {
   const events = new Map(), listeners = new Map(); let intersection, mutation, disconnected = 0, plays = 0, pauses = 0;
   const media = { matches: false, addEventListener: (key, callback) => listeners.set(key, callback), removeEventListener: key => listeners.delete(key) };
@@ -94,7 +112,7 @@ test('video pauses behind the gate, offscreen, hidden or reduced and cleans up o
   class IO { constructor(callback) { intersection = callback; } observe() {} disconnect() { disconnected++; } }
   class MO { constructor(callback) { mutation = callback; } observe() {} disconnect() { disconnected++; } }
   const { installBackdropPlayback } = load('lib/backdrop-media.ts', { document: doc, window: { matchMedia: () => media }, IntersectionObserver: IO, MutationObserver: MO });
-  const cleanup = installBackdropPlayback(video, {});
+  const cleanup = installBackdropPlayback(video, {dataset:{}});
   assert.equal(plays, 0); root.dataset.rimbaOpening = 'open'; mutation(); assert.equal(plays, 1);
   doc.hidden = true; events.get('visibilitychange')(); assert.ok(video.hidden);
   doc.hidden = false; events.get('visibilitychange')(); assert.equal(plays, 2);
@@ -114,7 +132,7 @@ test('lower packages keep the cinematic still while Warisan may play its decorat
   const document={documentElement:root,hidden:false,addEventListener(){},removeEventListener(){}};
   const video={hidden:false,play(){plays++;return Promise.resolve();},pause(){pauses++;},addEventListener(){},removeEventListener(){}};
   const {installBackdropPlayback}=load('lib/backdrop-media.ts',{document,window:{matchMedia:()=>({matches:false,addEventListener(){},removeEventListener(){}})},MutationObserver:class{constructor(callback){mutation=callback;}observe(){}disconnect(){}}});
-  const cleanup=installBackdropPlayback(video,{});
+  const cleanup=installBackdropPlayback(video,{dataset:{}});
   assert.equal(plays,0);assert.equal(video.hidden,true);
   root.dataset.rimbaDecorations='on';mutation();assert.equal(plays,1);
   root.dataset.rimbaDecorations='off';mutation();assert.equal(video.hidden,true);assert.ok(pauses>0);
@@ -133,18 +151,55 @@ test('reader keeps editable copy, square portraits, story chapters and closing a
   assert.match(reader, /noir-edition/); assert.match(reader, /poster=/);
 });
 
+test('portrait frames never render initials and are omitted when a photo is absent', () => {
+  const couple = structuredClone(config.couple);
+  couple.groom.photo = '';
+  const html = render('components/sections/CoupleSection.tsx', { couple });
+  assert.equal((html.match(/class="noir-person-photo"/g) ?? []).length, 1);
+  assert.match(html, /class="noir-person-photo"[^>]*><img[^>]*loading="lazy"/);
+  assert.doesNotMatch(html, /<span\b[^>]*aria-hidden="true"/);
+  assert.ok(html.includes(couple.groom.fullName));
+});
+
 test('autoplay rejection leaves the still visible and late rejection cannot affect a disposed pane', async () => {
   let rejectPlay, rejectSecond, pauses = 0;
   const events = new Map(), preference = { matches: false, addEventListener() {}, removeEventListener() {} };
   const doc = { hidden: false, documentElement: { dataset: {} }, addEventListener() {}, removeEventListener() {} };
   const video = { hidden: true, play: () => new Promise((resolve, reject) => { rejectPlay = reject; }), pause: () => { pauses++; }, addEventListener: (name, callback) => events.set(name, callback), removeEventListener: name => events.delete(name) };
   const { installBackdropPlayback } = load('lib/backdrop-media.ts', { document: doc, window: { matchMedia: () => preference } });
-  const cleanup = installBackdropPlayback(video, {}); assert.equal(video.hidden, false);
+  const pane = {dataset:{}};
+  const cleanup = installBackdropPlayback(video, pane); assert.equal(video.hidden, false);
   rejectPlay(Error('Autoplay denied')); await Promise.resolve(); assert.equal(video.hidden, true);
+  assert.equal(pane.dataset.noirFilmUnavailable, 'true');
   cleanup(); assert.equal(events.size, 0);
   video.play = () => new Promise((resolve, reject) => { rejectSecond = reject; });
-  const close = installBackdropPlayback(video, {}); close(); const before = video.hidden;
+  const close = installBackdropPlayback(video, pane); close(); const before = video.hidden;
   rejectSecond(Error('Old request')); await Promise.resolve(); assert.equal(video.hidden, before); assert.ok(pauses >= 2);
+  assert.equal(pane.dataset.noirFilmUnavailable, undefined);
+});
+
+test('the content backdrop waits until the framed cover is outside the viewport', () => {
+  const pane = {dataset:{}}, cover = {};
+  let intersect, plays = 0, pauses = 0;
+  const observed = [];
+  class IO {
+    constructor(callback) { intersect = callback; }
+    observe(target) { observed.push(target); }
+    disconnect() {}
+  }
+  const doc = {hidden:false,documentElement:{dataset:{}},addEventListener(){},removeEventListener(){}};
+  const preference = {matches:false,addEventListener(){},removeEventListener(){}};
+  const video = {hidden:true,play(){plays++;},pause(){pauses++;},addEventListener(){},removeEventListener(){}};
+  const {installBackdropPlayback} = load('lib/backdrop-media.ts', {document:doc,window:{matchMedia:()=>preference},IntersectionObserver:IO});
+  const cleanup = installBackdropPlayback(video, pane, cover);
+  assert.deepEqual(observed, [pane, cover]);
+  intersect([{target:pane,isIntersecting:true},{target:cover,isIntersecting:true}]);
+  assert.equal(plays, 0);
+  intersect([{target:cover,isIntersecting:false}]);
+  assert.equal(plays, 1);
+  intersect([{target:cover,isIntersecting:true}]);
+  assert.equal(pauses, 1);
+  cleanup();
 });
 
 test('entrances wait for the gate, reveal once, ignore clock text mutations and release keyboard focus', () => {
@@ -204,7 +259,6 @@ function revealHarness({reduced=false,opening='closed',unsupported=false}={}) {
 
 test('each Noir section has distinct leaf reveal roles without an animated ancestor',()=>{
   const cases=[
-    ['CoverSection',{couple:config.couple,weddingDate:config.weddingDate},'cover'],
     ['GreetingSection',{couple:config.couple},'greeting'],['CoupleSection',{couple:config.couple},'portrait'],
     ['LoveStorySection',{loveStory:[{chapter:'Saved chapter',year:'2024',description:'Saved copy',image:'/saved.jpg'}]},'chapter'],
     ['GallerySection',{gallery:[{src:'/saved.jpg',alt:'Original'}]},'album'],

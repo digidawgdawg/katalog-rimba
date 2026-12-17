@@ -32,9 +32,9 @@ export default function CinematicBackdrop({ src, poster, paused = false }: { src
       document.removeEventListener("invitation-video-stop", resume);
     };
   }, [url, paused]);
-  return <div className="mb-cinematic-backdrop" data-cinematic-backdrop aria-hidden="true">
-    {image && <img src={image} alt="" decoding="async" fetchPriority="high" onError={event => { event.currentTarget.hidden = true; }} />}
-    {url && <video ref={video} src={url} poster={image || undefined} muted loop playsInline preload="none" tabIndex={-1} onError={event => { event.currentTarget.hidden = true; }} />}
+  return <div className="mb-cinematic-backdrop" data-cinematic-backdrop data-motion-authored aria-hidden="true">
+    {url && <video key={url} ref={video} src={url} poster={image || undefined} muted loop playsInline preload="none" tabIndex={-1} onError={event => { event.currentTarget.hidden = true; }} />}
+    {image && <img key={image} src={image} alt="" decoding="async" fetchPriority="high" onError={event => { event.currentTarget.hidden = true; }} />}
     <div className="mb-cinematic-scrim" />
   </div>;
 }

@@ -2,6 +2,8 @@
 
 namespace Tests\Feature;
 
+use App\Models\Theme;
+use App\Services\ReactInvitationRenderer;
 use App\Services\UploadLimits;
 use Illuminate\Support\Facades\Artisan;
 use Tests\TestCase;
@@ -49,6 +51,25 @@ class RuntimeConfigTest extends TestCase
     {
         $this->app->detectEnvironment(fn (): string => 'production');
         $this->assertSame(1, Artisan::call('rimba:runtime-config'));
+    }
+
+    public function test_production_uses_local_renderers_unless_external_previews_are_enabled(): void
+    {
+        $this->app->detectEnvironment(fn (): string => 'production');
+        config(['rimba.react_renderers' => ['warm-narrative' => 'https://preview.example.test']]);
+        $theme = Theme::factory()->make(['template_package' => ['source' => 'digitalrimba', 'theme_id' => 'warm-narrative']]);
+        $renderer = app(ReactInvitationRenderer::class);
+
+        $this->assertNull($renderer->origin($theme));
+
+        config(['rimba.allow_external_renderers' => true]);
+        $this->assertSame('https://preview.example.test', $renderer->origin($theme));
+    }
+
+    public function test_mail_failover_cannot_write_account_email_bodies_to_application_logs(): void
+    {
+        $this->assertSame('array', config('mail.mailers.log.transport'));
+        $this->assertNotContains('log', config('mail.mailers.failover.mailers'));
     }
 
     public function test_health_check_identifies_the_rimba_application(): void

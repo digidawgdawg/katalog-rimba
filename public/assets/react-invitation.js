@@ -8,7 +8,6 @@
     const retry = container.querySelector('[data-react-retry]');
     const opening = container.querySelector('[data-react-opening]');
     const openButton = opening?.querySelector('[data-opening-button]');
-    const effectsButton = opening?.querySelector('[data-opening-effects]');
     const desktopLayout = container.querySelector('[data-invitation-desktop-layout]');
     const hostColors = window.RimbaInvitationColors?.mount(document);
     let readerColors, readerColorDocument;
@@ -138,8 +137,10 @@
     }
     const decorationsAllowed = () => settings.style?.decorations === true && settings.style?.animation !== false;
     document.documentElement.dataset.rimbaDecorations = decorationsAllowed() ? 'on' : 'off';
-    let ambientEnabled = decorationsAllowed() && !(openingMotionPreference?.matches ?? false);
-    let motionFull = false;
+    const ambientEnabled = () => decorationsAllowed() && !openingMotionPreference?.matches;
+    const syncOpeningAmbient = () => {
+        if (opening) opening.dataset.ambient = ambientEnabled() ? 'on' : 'off';
+    };
     const csrf = document.querySelector('meta[name="csrf-token"]').content;
     let waiting;
     function send(message) {
@@ -180,33 +181,8 @@
         const artworkReady = () => { if (!opened) opening.dataset.doorReady = 'ready'; };
         image?.addEventListener('load', artworkReady, { once: true });
         image?.addEventListener('error', artworkReady, { once: true });
-        opening.dataset.ambient = ambientEnabled ? 'on' : 'off';
-    }
-    if (effectsButton) {
-        effectsButton.setAttribute('aria-pressed', String(ambientEnabled));
-        effectsButton.addEventListener('click', () => {
-            if (!decorationsAllowed()) return;
-            if (opening.dataset.adatCover && (settings.style?.animation === false || openingMotionPreference?.matches)) return;
-            ambientEnabled = !ambientEnabled;
-            motionFull = ambientEnabled;
-            opening.dataset.ambient = ambientEnabled ? 'on' : 'off';
-            opening.dataset.motion = motionFull ? 'full' : 'system';
-            effectsButton.setAttribute('aria-pressed', String(ambientEnabled));
-        });
-    }
-    if (opening?.dataset.adatCover) {
-        const syncAdatMotion = () => {
-            const disabled = !decorationsAllowed() || !!openingMotionPreference?.matches;
-            if (effectsButton) effectsButton.disabled = disabled;
-            if (!disabled) return;
-            ambientEnabled = false;
-            motionFull = false;
-            opening.dataset.ambient = 'off';
-            opening.dataset.motion = 'system';
-            effectsButton?.setAttribute('aria-pressed', 'false');
-        };
-        syncAdatMotion();
-        openingMotionPreference?.addEventListener?.('change', syncAdatMotion);
+        syncOpeningAmbient();
+        openingMotionPreference?.addEventListener?.('change', syncOpeningAmbient);
     }
     openButton?.addEventListener('click', () => {
         if (opened || openButton.disabled) return;
@@ -215,15 +191,20 @@
         opening.setAttribute('aria-hidden', 'true');
         const floralGate = opening.dataset.openingScene === 'floral-gate';
         const reverieGate = settings.config.templateId === 'jardin-reverie-scroll';
+        const timelessGate = ['timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'salvia-scroll'].includes(settings.config.templateId);
         const cherieCover = settings.config.templateId === 'cherie-rouge-scroll';
         const vellumEnvelope = settings.config.templateId === 'vellum-vow-scroll';
         const celesteEnvelope = settings.config.templateId === 'celeste-amour';
         const letterCover = cherieCover || vellumEnvelope;
         const slowBotanicalGate = ['pavilion-romance', 'emerald-bloom-scroll'].includes(settings.config.templateId);
         const formaCover = settings.config.templateId === 'forma-vow-scroll';
+        const jogloGate = settings.config.templateId === 'joglo-sogan';
+        const arumEnvelope = settings.config.templateId === 'arum-velours';
         const elegantCover = ['elegant', 'melayu'].includes(opening.dataset.openingStyle);
         const adatCover = !!opening.dataset.adatCover;
-        let reducedOpening = settings.style?.animation === false || (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false);
+        const harmonyGate = settings.config.templateId === 'eternal-harmony';
+        const instantOpening = ['noir-vow', 'minimalis-burgundy'].includes(settings.config.templateId);
+        let reducedOpening = instantOpening || settings.style?.animation === false || (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false);
         let letterSequence = null;
         if (letterCover && !reducedOpening) {
             try { letterSequence = (vellumEnvelope ? window.RimbaVellumOpening : window.RimbaCherieOpening)?.prepare?.(opening); }
@@ -253,7 +234,7 @@
             contentRevealed = true;
             prepareTemplateCover();
             try { frame.contentDocument.documentElement.dataset.rimbaOpening = 'open'; } catch {}
-            send({ type: 'RIMBA_RENDERER_OPEN', audioStarted, ambientEnabled, motionFull });
+            send({ type: 'RIMBA_RENDERER_OPEN', audioStarted, ambientEnabled: ambientEnabled(), motionFull: false });
             if (floralGate) revealDesktop();
         };
         let reduceLetterMotion, completeCelesteTransition;
@@ -291,16 +272,25 @@
             };
             openingMotionPreference?.addEventListener?.('change', reduceLetterMotion);
         }
-        if (reverieGate && !reducedOpening) setTimeout(revealContent, 600);
+        if (instantOpening) {
+            finishOpening();
+            frame.focus();
+            return;
+        }
+        if (timelessGate && !reducedOpening) setTimeout(revealContent, 200);
+        else if (reverieGate && !reducedOpening) setTimeout(revealContent, 600);
         else if (refinedFloralCover && !reducedOpening) setTimeout(revealContent, 240);
         else if (formaCover && !reducedOpening) setTimeout(revealContent, 450);
+        else if (jogloGate && !reducedOpening) setTimeout(revealContent, 3000);
+        else if (arumEnvelope && !reducedOpening) setTimeout(revealContent, 3400);
+        else if (harmonyGate && !reducedOpening) setTimeout(revealContent, 1100);
         else if (letterSequence && !reducedOpening) setTimeout(revealContent, letterSequence.revealDelay);
         else if (celesteEnvelope && !reducedOpening) setTimeout(revealContent, 2400);
         else if (['pavilion-romance', 'soft-bloom'].includes(settings.config.templateId) && !reducedOpening) setTimeout(revealContent, 350);
         else if (floralGate && !reducedOpening) setTimeout(revealContent, settings.config.templateId === 'emerald-bloom-scroll' ? 180 : 620);
         else revealContent();
         if (!letterSequence && !celesteEnvelope) frame.focus();
-        const coverFinishDelay = letterCover ? (letterSequence?.finishDelay ?? 180) : settings.config.templateId === 'swan-reverie-scroll' ? (reducedOpening ? 180 : 1100) : refinedFloralCover ? (reducedOpening ? 180 : 700) : reverieGate ? (reducedOpening ? 180 : 1450) : formaCover ? (reducedOpening ? 180 : 1100) : celesteEnvelope ? (reducedOpening ? 180 : 3300) : adatCover ? (reducedOpening ? 180 : 480) : (floralGate ? (reducedOpening ? 180 : slowBotanicalGate ? 1950 : 1050) : (elegantCover ? (reducedOpening ? 180 : 260) : 750));
+        const coverFinishDelay = letterCover ? (letterSequence?.finishDelay ?? 180) : settings.config.templateId === 'swan-reverie-scroll' ? (reducedOpening ? 180 : 1100) : refinedFloralCover ? (reducedOpening ? 180 : 700) : reverieGate ? (reducedOpening ? 180 : 1450) : timelessGate ? (reducedOpening ? 180 : 1850) : formaCover ? (reducedOpening ? 180 : 1100) : jogloGate ? (reducedOpening ? 180 : 3800) : arumEnvelope ? (reducedOpening ? 180 : 4000) : celesteEnvelope ? (reducedOpening ? 180 : 3300) : harmonyGate ? (reducedOpening ? 180 : 2300) : adatCover ? (reducedOpening ? 180 : 480) : (floralGate ? (reducedOpening ? 180 : slowBotanicalGate ? 1950 : 1050) : (elegantCover ? (reducedOpening ? 180 : 260) : 750));
         if (zoomReader && !reducedOpening) frame.style.setProperty('--reader-camera-delay', `${settings.config.templateId === 'soft-bloom' ? 0 : Math.max(0, coverFinishDelay - 560)}ms`);
         setTimeout(() => {
             if (zoomReader && !reducedOpening) window.requestAnimationFrame(finishOpening);
@@ -334,12 +324,7 @@
             settings.videoUrl = next.videoUrl;
             if (zoomReader && settings.style?.animation === false && frame.dataset.contentMotion) completeReaderZoom();
             document.documentElement.dataset.rimbaDecorations = decorationsAllowed() ? 'on' : 'off';
-            if (!decorationsAllowed()) {
-                ambientEnabled = false;
-                motionFull = false;
-                if (opening) opening.dataset.ambient = 'off';
-                effectsButton?.setAttribute('aria-pressed', 'false');
-            }
+            syncOpeningAmbient();
             updateDesktop();
             send({ type: 'RIMBA_RENDERER_CONFIG', config: settings.config, mode: settings.mode, hasOpening: !!opening, style: settings.style, videoUrl: settings.videoUrl });
             return;
@@ -355,7 +340,7 @@
             loading.hidden = true;
             if (openButton) openButton.disabled = false;
             if (opening && !opened) opening.dataset.arrival = 'ready';
-            if (opened && opening && contentRevealed) send({ type: 'RIMBA_RENDERER_OPEN', audioStarted: false, ambientEnabled, motionFull });
+            if (opened && opening && contentRevealed) send({ type: 'RIMBA_RENDERER_OPEN', audioStarted: false, ambientEnabled: ambientEnabled(), motionFull: false });
         }
         if (event.data.type !== 'RIMBA_RSVP_SUBMIT' || !opened) return;
         const { requestId, data } = event.data;

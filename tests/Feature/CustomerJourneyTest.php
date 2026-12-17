@@ -92,9 +92,9 @@ class CustomerJourneyTest extends TestCase
         }
         CustomerReview::factory()->create(['text' => 'Ulasan yang masih menunggu moderasi.', 'status' => 'pending']);
 
-        $response = $this->get('/')->assertOk()->assertSeeInOrder(['Sari &amp; Liber', '5 dari 5 bintang', $copy['reviews'][0]['text']], false)
+        $response = $this->get('/')->assertOk()->assertSeeInOrder([$copy['reviews'][0]['text'], 'Sari &amp; Liber', '5 dari 5 bintang'], false)
             ->assertSee('5 dari 5 bintang')->assertSee('4 dari 5 bintang')->assertDontSee('Belum ada penilaian')->assertDontSee('Nadia &amp; Arif', false)
-            ->assertSee('data-review-interval="3500"', false)
+            ->assertDontSee('data-review-interval', false)
             ->assertDontSee('data-review-controls', false)->assertDontSee('data-review-position', false)
             ->assertDontSee('Ulasan yang masih menunggu moderasi.')
             ->assertDontSee('5 / 5')->assertDontSee('4 / 5');

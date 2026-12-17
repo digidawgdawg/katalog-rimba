@@ -1,0 +1,61 @@
+/* Timeless Romance opening: the reference's dark "top cover" — script names over a carved arch, a lit
+   candelabra trailing smoke, ivory roses and burgundy satin. Opening slides the whole cover up (1.8s). */
+.rimba-opening[data-cover=timeless-romance]{--tro-bg:#17130e;--tro-gold:#b8a274;--tro-ivory:#ece7dc;--tro-ease:cubic-bezier(.23,.56,.38,.78);background:var(--tro-bg)!important;color:var(--tro-ivory);overflow:hidden;opacity:1;transition:transform 1.8s var(--tro-ease),visibility 0s linear 1.8s}
+.rimba-opening[data-cover=timeless-romance]::before,.rimba-opening[data-cover=timeless-romance]::after{display:none!important}
+.rimba-opening[data-cover=timeless-romance][data-state=leaving]{transform:translate3d(0,-120%,0);opacity:1!important;pointer-events:none}
+.tro-scene{position:relative;z-index:1;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;width:100%;height:100%;min-height:100dvh;max-width:520px;margin:0 auto;padding:clamp(34px,7vh,72px) 22px clamp(24px,4vh,40px);box-sizing:border-box;text-align:center}
+.tro-backdrop{position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(135deg,transparent 33%,#000 66%);mask-image:linear-gradient(135deg,transparent 33%,#000 66%);-webkit-mask-size:300% 300%;mask-size:300% 300%;-webkit-mask-position:100% 100%;mask-position:100% 100%}
+.tro-drape{position:absolute;left:-10%;top:-2%;width:32%;max-width:180px}.tro-drape img{display:block;width:100%;height:auto;transform-origin:0 0}
+.tro-satin{position:absolute;left:-20%;right:-20%;bottom:-6%}.tro-satin img{display:block;width:100%;height:auto}
+.tro-heading{display:grid;gap:8px;justify-items:center}
+.rimba-opening[data-cover=timeless-romance] .tro-label{display:inline-flex;align-items:center;gap:8px;margin:0;font:500 .72rem/1.4 var(--font-body,'Jost',sans-serif);letter-spacing:.24em;text-transform:uppercase;color:var(--tro-ivory)}.tro-label svg{width:14px;height:14px;color:var(--tro-ivory)}
+.rimba-opening[data-cover=timeless-romance] .tro-heading h1{display:grid;margin:0;max-width:none;font:400 clamp(2.6rem,12vw,3.5rem)/1.15 'Great Vibes',cursive!important;letter-spacing:0!important;text-transform:none!important;color:var(--tro-gold)!important;text-shadow:0 2px 18px #0008}
+.tro-heading h1 span:last-child{padding-left:1.4em}
+.tro-frame{position:relative;align-self:center;width:min(66vw,280px,calc((100dvh - 400px)*.706));aspect-ratio:848/1201;margin:14px 0}
+.tro-photo{position:absolute;inset:7.4% 9% 4.6%;overflow:hidden;border-radius:50% 50% 0 0/31% 31% 0 0;background:#2a221a}.tro-photo img{width:100%;height:100%;object-fit:cover}
+.tro-arch{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 10px 24px #000a)}
+.tro-candles{position:absolute;right:-16%;bottom:-2%;width:32%;z-index:1}.tro-candles>img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 14px #000c)}
+.tro-flame{position:absolute;width:26%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#FFE7A8b0 0,#FFC46440 38%,transparent 70%);mix-blend-mode:screen;transform-origin:50% 60%}
+.tro-flame-1{left:15.5%;top:11.8%}.tro-flame-2{left:50.9%;top:3.1%}.tro-flame-3{left:86.9%;top:20%}
+.tro-smoke{position:absolute;left:42%;top:-30%;width:16%;height:30%;pointer-events:none}.tro-smoke i{position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e8e2d688,transparent 68%);filter:blur(6px);opacity:0}
+.tro-rose{position:absolute;bottom:-9%;width:56%}.tro-rose img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 12px #0009)}
+.tro-rose-left{left:-22%;bottom:-14%;width:62%;transform-origin:18% 12%}.tro-rose-right{right:-14%;bottom:24%;width:40%;transform-origin:10% 80%}
+.tro-details{display:grid;gap:10px;justify-items:center;position:relative;z-index:2}
+.tro-guest{display:grid;gap:2px;margin:0;font:400 1rem/1.4 var(--font-heading,'Cormorant Garamond',serif);color:var(--tro-ivory)}.tro-guest small{font:500 .66rem/1.4 var(--font-body,'Jost',sans-serif);letter-spacing:.22em;text-transform:uppercase;color:var(--tro-gold)}.tro-guest strong{font-weight:500;font-size:1.15rem}
+.tro-date{font:400 .86rem/1.4 var(--font-heading,'Cormorant Garamond',serif);letter-spacing:.08em;color:#cfc4ac}
+.tro-button{min-height:44px;padding:10px 30px;border:0;border-radius:999px;background:var(--tro-gold);color:#fbf7ee;font:500 .95rem/1 var(--font-heading,'Cormorant Garamond',serif);letter-spacing:.04em;box-shadow:0 10px 26px #0009,inset 0 1px 0 #fff4;cursor:pointer;transition:transform .3s ease,filter .3s ease,opacity .3s}
+.tro-button:disabled{opacity:.6;cursor:progress}.tro-button:not(:disabled):hover{filter:brightness(1.08);transform:translateY(-1px)}.tro-button:focus-visible{outline:2px solid var(--tro-ivory);outline-offset:4px}
+.tro-demo{margin:0;font:400 .68rem/1.4 var(--font-body,'Jost',sans-serif);letter-spacing:.08em;color:#a99c80}
+.tro-scene[data-has-photo=false] .tro-frame{width:min(56vw,230px)}
+
+/* Arrival: the AOS choreography of the reference top cover, compressed for a phone. */
+@keyframes tro-fade-up{from{opacity:0;transform:translate3d(0,60px,0)}to{opacity:1;transform:none}}
+@keyframes tro-zoom-out{from{opacity:0;transform:scale(1.2)}to{opacity:1;transform:none}}
+@keyframes tro-zoom-in{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes tro-fade-right{from{opacity:0;transform:translate3d(-80px,0,0)}to{opacity:1;transform:none}}
+@keyframes tro-reveal{from{-webkit-mask-position:0 0;mask-position:0 0}to{-webkit-mask-position:100% 100%;mask-position:100% 100%}}
+@keyframes tro-goyang{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes tro-flicker{0%,100%{transform:scale(1);opacity:1}30%{transform:scale(.86);opacity:.75}55%{transform:scale(1.08);opacity:.95}80%{transform:scale(.94);opacity:.8}}
+@keyframes tro-smoke{0%{opacity:0;transform:translate(0) scale(.4)}8%{opacity:.58}25%{opacity:.5;transform:translate(-8px,-60px) scale(1.5)}55%{opacity:.25;transform:translate(-26px,-150px) scale(2.4)}80%{opacity:.1}to{opacity:0;transform:translate(-30px,-260px) scale(3.5)}}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-backdrop{animation:tro-reveal 4.5s cubic-bezier(.25,.6,.3,1) both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .rimba-opening[data-cover=timeless-romance] .tro-label{animation:tro-fade-up 1000ms ease both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-heading h1{animation:tro-fade-up 1200ms ease 500ms both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-frame{animation:tro-zoom-out 2000ms ease 200ms both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-candles{animation:tro-zoom-in 1500ms ease 600ms both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-rose-left{animation:tro-fade-right 2400ms ease 1300ms both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-rose-right{animation:tro-zoom-out 2400ms ease 1500ms both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-drape{animation:tro-fade-right 2600ms ease 900ms both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-details{animation:tro-zoom-in 1500ms ease 1100ms both}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-flame{animation:tro-flicker 1.6s ease-in-out infinite}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-flame-2{animation-duration:1.9s;animation-delay:-.6s}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-flame-3{animation-duration:1.4s;animation-delay:-.3s}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-smoke i{animation:tro-smoke 7s ease-out infinite}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-smoke i:nth-child(2){animation-delay:2.3s}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-smoke i:nth-child(3){animation-delay:4.6s}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-rose img,.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-drape img{animation:tro-goyang 4s ease-in-out infinite alternate}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-rose-right img{animation-delay:-2s}
+.rimba-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-drape img{animation-duration:6s}
+.rimba-opening[data-cover=timeless-romance][data-opening-motion=reduced]{transition:opacity .2s ease}
+.rimba-opening[data-cover=timeless-romance][data-opening-motion=reduced][data-state=leaving]{transform:none;opacity:0!important}
+@media (prefers-reduced-motion:reduce){.rimba-opening[data-cover=timeless-romance] *{animation:none!important}.rimba-opening[data-cover=timeless-romance]{transition:opacity .2s}.rimba-opening[data-cover=timeless-romance][data-state=leaving]{transform:none;opacity:0!important}.tro-backdrop{-webkit-mask:none;mask:none}}
+

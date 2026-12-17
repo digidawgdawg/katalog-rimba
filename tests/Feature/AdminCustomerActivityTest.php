@@ -15,6 +15,37 @@ class AdminCustomerActivityTest extends TestCase
 {
     use RefreshDatabase;
 
+    public function test_successful_registration_and_login_reach_the_admin_inbox(): void
+    {
+        $admin = User::factory()->create(['is_admin' => true]);
+        $unverifiedAdmin = User::factory()->unverified()->create(['is_admin' => true]);
+        $credentials = ['email' => 'new-customer@example.test', 'password' => 'StrongPassword123'];
+        $registration = $credentials + ['name' => 'Pelanggan Baru', 'password_confirmation' => $credentials['password']];
+
+        $this->post(route('register.store'), $registration)->assertRedirect('/login')->assertSessionHasNoErrors();
+        $customer = User::where('email', $credentials['email'])->sole();
+        $this->post(route('register.store'), $registration)->assertRedirect('/login');
+        $this->post(route('login.store'), array_replace($credentials, ['password' => 'IncorrectPassword123']))->assertSessionHasErrors('email');
+        $this->post(route('login.store'), $credentials)->assertRedirect('/dashboard')->assertSessionHasNoErrors();
+        $this->assertAuthenticatedAs($customer, 'web');
+
+        $this->asAdmin($admin)->get('/admin')->assertOk()
+            ->assertSee('Notifikasi, 2 belum dibaca')
+            ->assertSee('Pelanggan baru mendaftar')
+            ->assertSee('Pelanggan masuk');
+        $feed = $this->asAdmin($admin)->getJson(route('admin.notifications.feed'))
+            ->assertOk()->assertJsonPath('unread_count', 2)
+            ->assertJsonPath('items.0.title', 'Pelanggan masuk')
+            ->assertJsonPath('items.1.title', 'Pelanggan baru mendaftar')
+            ->assertJsonPath('items.0.description', $customer->name);
+        $this->assertStringNotContainsString($customer->email, $feed->getContent());
+        $this->assertSame(0, $unverifiedAdmin->notifications()->count());
+
+        $this->followingRedirects()->post($feed->json('items.0.open_url'))
+            ->assertOk()->assertSee($customer->email)->assertDontSee($unverifiedAdmin->email);
+        $this->assertNotNull($admin->notifications()->findOrFail($feed->json('items.0.id'))->read_at);
+    }
+
     public function test_invitation_creation_notifies_only_verified_admins_with_a_small_activity_snapshot(): void
     {
         $admins = User::factory()->count(2)->create(['is_admin' => true]);

@@ -192,9 +192,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .eb-closing-names{font:clamp(32px,9cqw,44px)/1.2 var(--font-display),Georgia,serif!important;opacity:1!important}
 .eb-closing-names em{display:block;font:italic 23px/1.7 var(--font-script),Georgia,serif}
 .eb-closing-source{font-size:13px;letter-spacing:.05em}
-.eb-share-actions{display:flex;flex-direction:column;gap:12px;width:100%;max-width:290px;margin-top:8px}
-.eb-share-actions .eb-button{border-color:var(--goldDim);color:inherit}
-.eb-share-actions .eb-whatsapp{background:var(--bg);color:var(--accent)}
 .eb-closing .elegant-brand-footer{border-top:1px solid #ffffff25;min-height:64px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
 .eb-closing .elegant-brand-footer>span:first-child{font-size:22px;line-height:1}
 .eb-floating-controls{position:absolute;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30}
@@ -281,13 +278,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 @keyframes eb-margin-petal{0%{opacity:0;transform:translate3d(0,-20px,0)}8%,86%{opacity:.55}100%{opacity:0;transform:translate3d(var(--eb-floral-wind),104%,0)}}
 @keyframes eb-plum-turn{from{transform:rotate(-25deg)}to{transform:rotate(150deg)}}
 .eb-floating-controls{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-.eb-floral-toggle{position:relative;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--eb-line);border-radius:50%;background:var(--bg);color:var(--accent);box-shadow:0 4px 18px color-mix(in srgb,var(--accent) 6%,transparent)}
-.eb-floral-paused{position:absolute;right:3px;bottom:4px;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--bg)}
-.eb-floral-toggle-label{position:absolute;right:52px;top:50%;transform:translateY(-50%);width:max-content;max-width:180px;padding:6px 10px;border:1px solid var(--eb-line);border-radius:4px;background:var(--bg);color:var(--accent);font-size:12px;line-height:1.5;opacity:0;visibility:hidden;pointer-events:none}
-.eb-floral-toggle:is(:hover,:focus-visible) .eb-floral-toggle-label{opacity:1;visibility:visible}
 .eb-master[data-animation=off] .eb-section-florals *{animation:none!important}
-.eb-master[data-animation=off] .eb-floral-drift,.eb-master[data-animation=off] .eb-floral-toggle{display:none}
-@media(prefers-reduced-motion:reduce){.eb-floral-drift,.eb-floral-toggle{display:none}.eb-floral-bough{animation:none!important;transform:none}}
+.eb-master[data-animation=off] .eb-floral-drift{display:none}
+@media(prefers-reduced-motion:reduce){.eb-floral-drift{display:none}.eb-floral-bough{animation:none!important;transform:none}}
 
 /* Hide the visual rail; native wheel, touch and keyboard scrolling stay active. */
 html, body, .eb-scroll { scrollbar-width:none; scrollbar-gutter:auto; -ms-overflow-style:none; }
@@ -422,15 +415,12 @@ html::-webkit-scrollbar, body::-webkit-scrollbar, .eb-scroll::-webkit-scrollbar 
 .eb-closing-canopy{position:relative;inset:auto;width:100%;height:auto;z-index:1;order:7}
 .eb-closing-names{font:300 64px/.95 var(--font-display),Georgia,serif!important;letter-spacing:-.03em}
 .eb-closing-names em{font-family:var(--font-display);font-size:30px;line-height:1.3}
-.eb-share-actions{max-width:300px;gap:12px}
-.eb-share-actions .eb-whatsapp{background:var(--accent);color:var(--on-accent)}
 .eb-closing .elegant-brand-footer{--accent:var(--bg);--on-accent:var(--textMuted);border-top:1px solid var(--eb-line);padding-block:15px}
 .eb-closing .elegant-brand-footer>span:first-child{font-size:20px;font-weight:400}
 .eb-floating-controls{z-index:30}
-.eb-floral-toggle,.eb-music>button{background:var(--bg);border-color:var(--eb-line);color:var(--accent);box-shadow:none}
+.eb-music>button{background:var(--bg);border-color:var(--eb-line);color:var(--accent);box-shadow:none}
 .eb-section-florals{color:var(--gold);z-index:3}
 .eb-floral-bough{width:clamp(104px,25cqw,130px);opacity:.64}
-.eb-floral-toggle-label{border-radius:0}
 .eb-master .eb-section-heading[data-elegant-state=shown] .eb-seal-ink{animation:eb-seal-reveal 1250ms var(--elegant-ease) both;transform-origin:center;transform-box:fill-box}
 .eb-flourish-ink{stroke-dasharray:1;stroke-dashoffset:0}
 .eb-master .eb-section-heading[data-elegant-state=shown] .eb-flourish-ink{animation:eb-line-reveal 1500ms var(--elegant-ease) both}

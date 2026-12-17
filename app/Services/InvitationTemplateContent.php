@@ -160,7 +160,7 @@ class InvitationTemplateContent
                 }
             }
         }
-        if (in_array($key, ['pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'dayak', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (in_array($key, ['pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'dayak', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             $fields['cover_photo'] = ['section' => 'cover', 'slot' => 'cover', 'label' => 'Foto sampul'];
             $fields['closing_photo'] = ['section' => 'closing', 'slot' => 'closing', 'label' => 'Foto penutup'];
         }
@@ -182,7 +182,7 @@ class InvitationTemplateContent
         if (in_array($key, ['bleuet-jardin-scroll', 'melayu'], true)) {
             $fields['closing_photo'] = ['section' => 'closing', 'slot' => 'closing', 'label' => 'Foto penutup'];
         }
-        if (($limits['video'] ?? false) && in_array($key, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'dayak', 'melayu', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (($limits['video'] ?? false) && in_array($key, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'dayak', 'melayu', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             $fields['video_photo'] = ['section' => 'video', 'slot' => 'video', 'label' => 'Foto poster video'];
         }
 

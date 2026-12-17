@@ -18,6 +18,7 @@ class SecurityHeadersTest extends TestCase
     protected function tearDown(): void
     {
         Request::setTrustedHosts([]);
+        Request::setTrustedProxies([], 0);
         parent::tearDown();
     }
 
@@ -114,6 +115,29 @@ class SecurityHeadersTest extends TestCase
             ->assertHeader('Strict-Transport-Security', 'max-age=31536000');
         $this->get('http://rimba.example.test/katalog?kategori=Floral')->assertStatus(308)
             ->assertRedirect('https://rimba.example.test/katalog?kategori=Floral');
+    }
+
+    public function test_production_honors_https_forwarded_by_a_configured_proxy(): void
+    {
+        $this->app['env'] = 'production';
+        config(['app.url' => 'https://rimba.example.test', 'trustedproxy.proxies' => ['192.0.2.10']]);
+
+        $this->withServerVariables(['REMOTE_ADDR' => '192.0.2.10'])
+            ->get('http://rimba.example.test/login', ['X-Forwarded-Proto' => 'https'])
+            ->assertOk()
+            ->assertHeader('Strict-Transport-Security', 'max-age=31536000');
+    }
+
+    public function test_production_ignores_https_forwarded_by_an_untrusted_client(): void
+    {
+        $this->app['env'] = 'production';
+        config(['app.url' => 'https://rimba.example.test', 'trustedproxy.proxies' => ['192.0.2.10']]);
+
+        $this->withServerVariables(['REMOTE_ADDR' => '198.51.100.20'])
+            ->get('http://rimba.example.test/login', ['X-Forwarded-Proto' => 'https'])
+            ->assertStatus(308)
+            ->assertRedirect('https://rimba.example.test/login')
+            ->assertHeaderMissing('Strict-Transport-Security');
     }
 
     public function test_vite_development_connections_are_allowed_only_in_local_mode(): void

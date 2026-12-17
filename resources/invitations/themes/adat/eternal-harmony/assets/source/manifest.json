@@ -1,0 +1,86 @@
+[
+  {
+    "name": "gate-left",
+    "width": 187,
+    "height": 355,
+    "png": "gate-left.png",
+    "webp": "gate-left.webp"
+  },
+  {
+    "name": "gate-right",
+    "width": 186,
+    "height": 354,
+    "png": "gate-right.png",
+    "webp": "gate-right.webp"
+  },
+  {
+    "name": "moon-frame",
+    "width": 328,
+    "height": 367,
+    "png": "moon-frame.png",
+    "webp": "moon-frame.webp"
+  },
+  {
+    "name": "lattice-frame",
+    "width": 280,
+    "height": 371,
+    "png": "lattice-frame.png",
+    "webp": "lattice-frame.webp"
+  },
+  {
+    "name": "peony-left",
+    "width": 324,
+    "height": 261,
+    "png": "peony-left.png",
+    "webp": "peony-left.webp"
+  },
+  {
+    "name": "peony-right",
+    "width": 328,
+    "height": 256,
+    "png": "peony-right.png",
+    "webp": "peony-right.webp"
+  },
+  {
+    "name": "crane-pair",
+    "width": 355,
+    "height": 265,
+    "png": "crane-pair.png",
+    "webp": "crane-pair.webp"
+  },
+  {
+    "name": "cloud-divider",
+    "width": 360,
+    "height": 75,
+    "png": "cloud-divider.png",
+    "webp": "cloud-divider.webp"
+  },
+  {
+    "name": "tea-set",
+    "width": 301,
+    "height": 233,
+    "png": "tea-set.png",
+    "webp": "tea-set.webp"
+  },
+  {
+    "name": "lantern",
+    "width": 186,
+    "height": 319,
+    "png": "lantern.png",
+    "webp": "lantern.webp"
+  },
+  {
+    "name": "hongbao",
+    "width": 330,
+    "height": 224,
+    "png": "hongbao.png",
+    "webp": "hongbao.webp"
+  },
+  {
+    "name": "lattice-corner",
+    "width": 289,
+    "height": 305,
+    "png": "lattice-corner.png",
+    "webp": "lattice-corner.webp"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/better-auth.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Better Auth di Rimba",
+  "summary": "Describes the Better Auth integration for customer and admin authentication and sessions in Rimba, including setup, runtime requirements, Google login, and operations.",
+  "scope": ["Better Auth", "Rimba", "admin login", "customer sessions", "Google login", "Laravel admin guard", "SQLite auth database", "Node auth worker"],
+  "cross_refs": ["google-login.md"],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

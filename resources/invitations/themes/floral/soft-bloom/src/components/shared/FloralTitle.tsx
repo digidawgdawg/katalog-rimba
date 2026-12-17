@@ -30,7 +30,7 @@ export default function FloralTitle({
   const glowShadow =
     "0 1px 3px var(--paper-strong), 0 0 18px var(--paper-strong), 0 0 34px var(--paper)";
   const sprig = (flip: boolean) => (
-    <img
+    <img loading="lazy" decoding="async"
       src={asset("TangkaiKuncup.webp")}
       alt=""
       aria-hidden="true"

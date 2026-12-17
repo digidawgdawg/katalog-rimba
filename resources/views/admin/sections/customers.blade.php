@@ -3,7 +3,7 @@
         <label for="customer-search">Cari pelanggan<input id="customer-search" type="search" name="q" value="{{ $filters['q'] }}" placeholder="Nama atau email pelanggan" maxlength="100"></label>
         <label for="customer-verification">Verifikasi email<select id="customer-verification" name="verification"><option value="">Semua pelanggan</option><option value="pending" @selected($filters['verification'] === 'pending')>Belum verifikasi</option><option value="verified" @selected($filters['verification'] === 'verified')>Terverifikasi</option></select></label>
         <button class="button" type="submit">Cari</button>
-        @if($filters['q'] !== '' || $filters['verification'] !== '')<a class="text-link" href="{{ route('admin.section', 'customers') }}">Hapus filter</a>@endif
+        @if($filters['q'] !== '' || $filters['verification'] !== '' || $filters['customer'])<a class="text-link" href="{{ route('admin.section', 'customers') }}">Hapus filter</a>@endif
     </form>
     @if(app()->environment(['local', 'testing']))<p class="form-help admin-verification-help">Untuk akun dummy, admin dapat memverifikasi email langsung tanpa mengirim email.</p>@endif
     <div class="table-wrap"><table class="admin-table"><caption class="visually-hidden">Daftar akun pelanggan</caption>

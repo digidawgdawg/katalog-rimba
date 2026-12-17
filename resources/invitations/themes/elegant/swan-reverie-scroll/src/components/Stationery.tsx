@@ -1,5 +1,22 @@
-import type {ReactNode} from 'react';
-export function Botanical({position='top'}:{position?:'top'|'bottom'}){return <svg className={`sr-botanical sr-botanical-${position}`} viewBox="0 0 360 110" fill="none" aria-hidden="true"><g stroke="currentColor" strokeWidth=".8"><path d="M4 108C20 54 55 20 110 8M356 108C340 54 305 20 250 8"/><path d="M20 74C-3 45 11 31 29 56M37 49C23 19 40 10 49 33M65 25C62 4 78-1 82 15M26 68C55 69 66 51 43 49M49 39C76 40 89 23 68 23M340 74C363 45 349 31 331 56M323 49C337 19 320 10 311 33M295 25C298 4 282-1 278 15M334 68C305 69 294 51 317 49M311 39C284 40 271 23 292 23"/></g></svg>;}
+import type {CSSProperties,ReactNode} from 'react';
+import {asset} from '../lib/presentation.mjs';
+
+type LakeDecorKind='bough'|'lilies'|'swans';
+/**
+ * The cover's painted lake carried through the reader: an olive bough, floating lilies or a pair of swans.
+ * Scroll position drives each arrival in CSS; the shared entrance engine leaves these layers alone.
+ */
+export function LakeDecor({kind,side='left'}:{kind:LakeDecorKind;side?:'left'|'right'}){
+  if(kind==='swans')return <div className="sr-decor sr-decor-swans" data-motion-authored aria-hidden="true">
+    <span className="sr-decor-swan sr-decor-swan-left"><img src={asset('refresh/swan-left-v2')} width="600" height="340" alt="" loading="lazy" decoding="async"/></span>
+    <span className="sr-decor-swan sr-decor-swan-right"><img src={asset('refresh/swan-right-v2')} width="600" height="318" alt="" loading="lazy" decoding="async"/></span>
+    <span className="sr-decor-water"/>
+  </div>;
+  const source=kind==='bough'?asset('refresh/olive-crown-v2'):asset('refresh/lilies-v2');
+  return <div className={`sr-decor sr-decor-${kind} sr-decor-${side}`} data-motion-authored aria-hidden="true"><span className="sr-decor-art"><img src={source} width="900" height={kind==='bough'?540:576} alt="" loading="lazy" decoding="async"/></span></div>;
+}
+/** Image layers that CSS paints as a section backdrop, kept as variables so the bundle resolves their URLs. */
+export function lakeBackdrop(name:string):CSSProperties{return {['--sr-backdrop' as string]:`url(${asset(name)})`};}
 export function SwanDivider(){return <svg className="sr-swans" viewBox="0 0 240 90" fill="none" aria-hidden="true" data-sr-reveal="draw"><g stroke="currentColor" strokeWidth="1.2" strokeLinecap="round">
   <path className="sr-ink-stroke sr-swan-left" d="M13 67c17 15 43 14 56-1 5-6 14-8 21-9-11-9-20-6-30-1 17-16 14-33 21-41 11-13 27 2 14 14l-7 6 13 2-9-7" pathLength="1"/>
   <path className="sr-ink-stroke sr-swan-right" d="M227 67c-17 15-43 14-56-1-5-6-14-8-21-9 11-9 20-6 30-1-17-16-14-33-21-41-11-13-27 2-14 14l7 6-13 2 9-7" pathLength="1"/>

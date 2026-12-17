@@ -17,7 +17,7 @@ class WarmNarrativeRefreshTest extends TestCase
         $response->assertOk()->assertSee('data-adat-cover="warm-narrative"', false)
             ->assertSee('warm-refresh.css', false)->assertSee('refresh/warm-portal-v2.webp', false)
             ->assertSee('refresh/warm-sakura-v2.webp', false)->assertSee('Keluarga &lt;Tercinta&gt;', false)
-            ->assertSee('data-opening-button disabled', false)->assertSee('data-opening-effects', false);
+            ->assertSee('data-opening-button disabled', false)->assertDontSee('data-opening-effects', false);
         foreach (['images/refresh/warm-portal-v2.webp', 'images/refresh/warm-sakura-v2.webp', 'warm-refresh.css'] as $file) {
             $this->assertFileExists(public_path('assets/renderers/warm-narrative/'.$file));
         }

@@ -2,10 +2,11 @@
 
 // Bingkai lengkung botani (BingkaiAtas) di puncak section — seperti gerbang taman.
 // Bergoyang sangat halus dari puncak. Fallback aman.
+// Lukisan utuh, bukan empat tangkai tunggal yang digantung terbalik: tangkai
+// tunggal (BloomStems) terbaca sebagai bunga berserakan di tiap puncak section.
 
 import { asset } from "@/lib/assets";
 import { hideBrokenImage } from "@/lib/image-fallback";
-import BloomStems from "./BloomStems";
 
 export default function TopFrame({
   file = "BingkaiAtas.webp",
@@ -22,9 +23,6 @@ export default function TopFrame({
   maxWidth?: number | string;
   zIndex?: number;
 }) {
-  if (file === "BingkaiAtas.webp") {
-    return <BloomStems arrangement="crown" style={{ position: "absolute", top: 0, left: 0, right: 0, marginInline: "auto", width: "100%", maxWidth, opacity, zIndex }} />;
-  }
   return (
     <div
       aria-hidden="true"

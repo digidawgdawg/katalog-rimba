@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "templateId": "eternal-harmony",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Dengan restu keluarga",
+    "text": "Dengan restu keluarga, kami melangkah menuju kehidupan bersama. Dengan sukacita, kami mengundang Anda untuk menyaksikan awal perjalanan kami."
+  },
+  "closing": {
+    "heading": "Terima kasih",
+    "text": "Terima kasih atas doa, restu, dan kehadiran Anda. Semoga kebahagiaan hari ini menjadi kenangan yang selalu hangat.",
+    "source": "#AdrianDanClara"
+  },
+  "couple": {
+    "bride": {
+      "name": "Clara",
+      "fullName": "Clara Wijaya",
+      "parents": "Putri dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Adrian",
+      "fullName": "Adrian Tanoto",
+      "parents": "Putra dari Bapak dan Ibu tercinta",
+      "photo": "",
+      "instagram": ""
+    },
+    "hashtag": "#AdrianDanClara",
+    "quote": "Keharmonisan tumbuh ketika dua hati memilih untuk saling menjaga, hari demi hari."
+  },
+  "events": {
+    "akad": {
+      "title": "Tea Pai",
+      "day": "Minggu",
+      "date": "27 Juni 2027",
+      "time": "10:00 WIB",
+      "venue": "Kediaman Keluarga Mempelai",
+      "address": "Kota Contoh",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pontianak",
+      "embedUrl": "",
+      "startISO": "2027-06-27T10:00:00+07:00",
+      "endISO": "2027-06-27T12:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "27 Juni 2027",
+      "time": "18:00 WIB",
+      "venue": "Balai Harmoni",
+      "address": "Kota Contoh",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pontianak",
+      "embedUrl": "",
+      "startISO": "2027-06-27T18:00:00+07:00",
+      "endISO": "2027-06-27T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-27T10:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/eternal-harmony/images/demo-couple.webp",
+      "alt": "Pasangan fiktif di gerbang bulan"
+    },
+    {
+      "src": "/assets/renderers/eternal-harmony/images/demo-garden.webp",
+      "alt": "Pasangan fiktif di taman berlampion"
+    },
+    {
+      "src": "/assets/renderers/eternal-harmony/images/demo-garden.webp",
+      "alt": "Pasangan fiktif berjalan di taman"
+    },
+    {
+      "src": "/assets/renderers/eternal-harmony/images/demo-couple.webp",
+      "alt": "Pasangan fiktif tersenyum di gerbang"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/eternal-harmony/audio/harmony-serenade.wav",
+    "file": "",
+    "title": "Harmony Serenade",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan",
+      "year": "2021",
+      "description": "Sebuah sapaan sederhana menjadi awal cerita.",
+      "image": "/assets/renderers/eternal-harmony/images/demo-garden.webp"
+    },
+    {
+      "chapter": "Bertumbuh bersama",
+      "year": "2024",
+      "description": "Kami belajar saling memahami dalam setiap musim.",
+      "image": ""
+    },
+    {
+      "chapter": "Janji",
+      "year": "2027",
+      "description": "Kini kami memilih melangkah bersama.",
+      "image": "/assets/renderers/eternal-harmony/images/demo-couple.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Formal bernuansa hangat",
+    "description": "Kami mengundang Anda hadir dengan busana sesuai panduan berikut.",
+    "colors": [
+      {
+        "name": "Imperial Red",
+        "hex": "#781E2C"
+      },
+      {
+        "name": "Antique Gold",
+        "hex": "#C4A36B"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#F6EFE1"
+      },
+      {
+        "name": "Jade",
+        "hex": "#637568"
+      }
+    ],
+    "avoid": []
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "10:00",
+        "title": "Penyambutan keluarga"
+      },
+      {
+        "time": "10:30",
+        "title": "Tea Pai bersama keluarga"
+      },
+      {
+        "time": "11:30",
+        "title": "Foto keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "19:00",
+        "title": "Jamuan malam"
+      },
+      {
+        "time": "20:30",
+        "title": "Doa dan ucapan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Kedua Mempelai",
+      "note": ""
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "gallery",
+      "video",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "extras",
+      "lovestory",
+      "gift",
+      "guestinfo",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "gallery": true,
+      "video": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "extras": true,
+      "lovestory": true,
+      "gift": true,
+      "guestinfo": true,
+      "rsvp": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FBF8EF",
+      "surface": "#FFFDF7",
+      "surface2": "#EFE7D5",
+      "text": "#1D2342",
+      "textMuted": "#5B5F75",
+      "textDim": "#5B5F75",
+      "accent": "#17245A",
+      "dark": "#0E1640",
+      "gold": "#B8955A",
+      "goldDeep": "#8A6A35",
+      "red": "#A3242E",
+      "jade": "#637568",
+      "border": "#DCCFB4",
+      "success": "#38634B",
+      "error": "#A12C35"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Jost",
+      "scriptFont": "Cormorant Garamond"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/eternal-harmony/video/harmony-film.webm",
+  "guestInfo": {
+    "transport": "",
+    "accommodation": "",
+    "note": ""
+  },
+  "rsvpDeadline": "2027-06-15",
+  "shareMessage": "Dengan sukacita, kami mengundang Anda merayakan hari bahagia Adrian dan Clara. Kehadiran dan doa Anda sangat berarti bagi kami."
+}

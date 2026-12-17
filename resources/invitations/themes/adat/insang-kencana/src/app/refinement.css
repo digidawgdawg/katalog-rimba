@@ -1,7 +1,7 @@
 /* One forest-green ground lets the independent gold textiles connect each scene. */
-.ik-warisan-master .ik-section { --ik-reveal-duration:1600ms; --ik-art-duration:2000ms; --ik-ease:cubic-bezier(.22,1,.36,1); background:var(--bg); isolation:isolate; }
+.ik-warisan-master .ik-section { --ik-reveal-duration:1100ms; --ik-art-duration:1400ms; --ik-ease:cubic-bezier(.22,1,.36,1); background:var(--bg); isolation:isolate; }
 .ik-warisan-master [data-continuous-sections] .master-slide:has(.ik-composition) { animation:none!important; opacity:1!important; transform:none!important; }
-.ik-warisan-master .rimba-slideshow { --slide-duration:1600ms; }
+.ik-warisan-master .rimba-slideshow { --slide-duration:900ms; }
 .ik-warisan-master .ik-composition { gap:32px; }
 .ik-cover-seal { position:relative; display:flex; align-items:center; justify-content:center; gap:10px; width:124px; height:124px; margin:6px auto; border:1px solid var(--ik-line); font:36px/1 var(--font-display); color:var(--accent-soft); }
 .ik-cover-seal i { font:italic 23px/1 Georgia,serif; }
@@ -108,7 +108,6 @@
 .ik-rsvp-success svg { display:block; margin:0 auto 20px; color:var(--accent-soft); }
 .ik-rsvp-success h3 { font:30px/1.4 var(--font-display); margin:0 0 12px; }
 .ik-rsvp-success p { font:16px/1.8 var(--font-body); color:var(--text-muted); }
-.ik-cinema-frame { box-shadow:12px 12px 0 color-mix(in srgb,var(--surface) 85%,transparent); }
 .ik-warisan-master .ik-cinema-caption { padding-top:34px; }
 .ik-warisan-master .ik-cinema-caption .ik-eyebrow { color:var(--accent-soft); font:11px/1.7 var(--font-body); letter-spacing:.17em; margin-bottom:14px; }
 .ik-warisan-master .ik-section [data-kencana-state="shown"] { animation-duration:var(--ik-reveal-duration); animation-delay:var(--ik-delay,0ms); animation-timing-function:var(--ik-ease); animation-fill-mode:backwards; }
@@ -128,3 +127,41 @@
 @media (prefers-reduced-motion:reduce) {
   .ik-warisan-master .ik-section [data-kencana-reveal] { opacity:1!important; transform:none!important; animation:none!important; }
 }
+
+/* Sections size to their content: a full screen of empty forest green after a short block read as a dead page. */
+.ik-warisan-master [data-continuous-sections] .master-slide:not([data-slide-id=cover]),
+.ik-warisan-master [data-continuous-sections] .master-slide:not([data-slide-id=cover])>.snap-section{min-height:0}
+
+/* Each heading hangs from a small songket pendant under a soft lamp glow, so every chapter opens with gold. */
+.ik-warisan-master .ik-heading{position:relative;isolation:isolate}
+.ik-warisan-master .ik-heading::before{content:"";position:absolute;z-index:-1;left:50%;top:-40px;width:min(120%,420px);aspect-ratio:1.6;translate:-50% 0;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 16%,transparent),transparent);pointer-events:none}
+.ik-heading-pendant{display:block;width:36px;margin:-22px auto 12px;transform-origin:50% 0;pointer-events:none}
+.ik-heading-pendant img{display:block;width:100%;height:auto;opacity:.9}
+
+/* Arrivals: the pendant drops on its chain, the tenun band is woven out from its centre,
+   and photo corners are set into place from their own corner. */
+.ik-warisan-master .ik-section [data-kencana-state=pending] .ik-heading-pendant{opacity:0;transform:translateY(-14px)}
+.ik-warisan-master .ik-section [data-kencana-state=shown] .ik-heading-pendant{animation:ik-pendant-drop 1300ms cubic-bezier(.34,1.4,.5,1) var(--ik-delay,0ms) both,ik-pendant-sway 6s ease-in-out calc(1300ms + var(--ik-delay,0ms)) infinite alternate}
+.ik-warisan-master .ik-section [data-kencana-state=pending] .ik-tenun-band{clip-path:inset(0 50% 0 50%)}
+.ik-warisan-master .ik-section [data-kencana-state=shown] .ik-tenun-band{animation:ik-band-weave 1100ms cubic-bezier(.22,1,.36,1) calc(var(--ik-delay,0ms) + 250ms) both}
+.ik-warisan-master .ik-section [data-kencana-state=pending] .ik-corners img{opacity:0}
+/* The corner is drawn outward from its own point with a clip, never a transform: the second corner is turned
+   180deg with rotate, and moving its origin would swing it into the frame. The clip runs in the image's own
+   coordinates, so the same keyframes open both corners from their visual point. */
+.ik-warisan-master .ik-section [data-kencana-state=shown] .ik-corners img{animation:ik-corner-set 1000ms cubic-bezier(.22,1,.36,1) calc(var(--ik-delay,0ms) + 350ms) both}
+.ik-warisan-master .ik-section [data-kencana-state=shown] .ik-corners img:last-child{animation-delay:calc(var(--ik-delay,0ms) + 480ms)}
+@keyframes ik-pendant-drop{from{opacity:0;transform:translateY(-14px) rotate(-4deg)}to{opacity:1;transform:none}}
+@keyframes ik-pendant-sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes ik-band-weave{from{clip-path:inset(0 50% 0 50%);opacity:.4}to{clip-path:inset(0 0 0 0);opacity:.8}}
+@keyframes ik-corner-set{from{opacity:0;clip-path:inset(0 100% 100% 0)}to{opacity:.82;clip-path:inset(0 0 0 0)}}
+
+/* Photos come into focus as they rise. */
+.ik-warisan-master .ik-section [data-kencana-reveal=photo][data-kencana-state=shown] img,
+.ik-warisan-master .ik-section [data-kencana-reveal=portrait][data-kencana-state=shown] img:not(.ik-corners img){animation:ik-photo-focus 1200ms cubic-bezier(.22,1,.36,1) var(--ik-delay,0ms) both}
+@keyframes ik-photo-focus{from{filter:blur(6px)}to{filter:none}}
+
+/* The gold effects toggle becomes a quiet round spark instead of a label over every screen. */
+
+/* The edge pendants were too faint to register on phones. */
+@media(max-width:600px){.ik-warisan-master .ik-gold-pendant{width:40px;opacity:.62}}
+

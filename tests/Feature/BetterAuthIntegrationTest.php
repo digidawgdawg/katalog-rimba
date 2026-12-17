@@ -8,9 +8,13 @@ use App\Models\User;
 use Illuminate\Auth\Notifications\VerifyEmail;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Notification;
+use Illuminate\Support\Str;
 use PDO;
+use PHPUnit\Framework\Attributes\TestWith;
 use Tests\TestCase;
 
 class BetterAuthIntegrationTest extends TestCase
@@ -66,6 +70,44 @@ class BetterAuthIntegrationTest extends TestCase
         $this->assertTrue(Hash::check('password', $credential['password']));
         $this->assertSame($user->id, $order->fresh()->user_id);
         $this->assertDatabaseCount('users', 1);
+    }
+
+    public function test_logins_still_work_when_the_existing_password_uses_a_previous_hash_driver(): void
+    {
+        config(['hashing.driver' => 'bcrypt']);
+        $user = User::factory()->create();
+        $previousHash = Hash::driver('argon2id')->make('password');
+        DB::table('users')->where('id', $user->id)->update(['password' => $previousHash]);
+
+        $this->post('/login', ['email' => $user->email, 'password' => 'wrong-password'])
+            ->assertSessionHasErrors(['email' => 'Email atau kata sandi tidak sesuai.']);
+        $this->assertGuest('web');
+        $this->assertSame($previousHash, $user->fresh()->password);
+
+        $ticket = $this->loginCustomer($user->fresh());
+        $this->assertTrue(Hash::check('password', $user->fresh()->password));
+        $this->assertTrue(app(BetterAuthStore::class)->validFor($user->fresh(), $ticket));
+    }
+
+    #[TestWith([false])]
+    #[TestWith([true])]
+    public function test_a_stale_install_marker_does_not_prevent_login_if_the_schema_is_missing(bool $storeExists): void
+    {
+        $database = storage_path('framework/testing/better-auth/lost-store-'.Str::uuid().'.sqlite');
+        config(['better_auth.database' => $database]);
+        File::ensureDirectoryExists(dirname($database));
+        File::put($database.'.ready', 'better-auth:1.7.27');
+
+        try {
+            if ($storeExists) {
+                (new PDO('sqlite:'.$database))->exec('CREATE TABLE fixture_metadata (version TEXT)');
+            }
+            $user = User::factory()->create();
+            $ticket = $this->loginCustomer($user);
+            $this->assertTrue(app(BetterAuthStore::class)->validFor($user, $ticket));
+        } finally {
+            File::delete([$database, $database.'-wal', $database.'-shm', $database.'.ready', $database.'.lock']);
+        }
     }
 
     public function test_windows_registration_creates_a_customer_when_request_globals_omit_system_variables(): void
@@ -147,6 +189,24 @@ class BetterAuthIntegrationTest extends TestCase
         $this->assertFalse(app(BetterAuthStore::class)->validFor($user->fresh(), $ticket));
         $this->get('/dashboard')->assertRedirect('/login');
         $this->assertGuest('web');
+    }
+
+    public function test_changing_the_password_from_the_account_page_keeps_this_device_and_signs_out_others(): void
+    {
+        $user = User::factory()->create();
+        $otherDevice = $this->loginCustomer($user);
+        $this->flushSession();
+        Auth::forgetGuards();
+        $thisDevice = $this->loginCustomer($user);
+        $this->assertNotSame($otherDevice, $thisDevice);
+
+        $this->put(route('account.password'), ['current_password' => 'password', 'password' => 'ChangedPassword123', 'password_confirmation' => 'ChangedPassword123'])
+            ->assertRedirect(route('account'))->assertSessionHasNoErrors();
+
+        $this->get('/dashboard')->assertOk();
+        $this->assertAuthenticatedAs($user, 'web');
+        $this->assertTrue(app(BetterAuthStore::class)->validFor($user->fresh(), $thisDevice));
+        $this->assertFalse(app(BetterAuthStore::class)->validFor($user->fresh(), $otherDevice));
     }
 
     public function test_expired_sdk_session_requires_login_again(): void

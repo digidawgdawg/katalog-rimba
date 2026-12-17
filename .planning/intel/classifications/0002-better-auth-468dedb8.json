@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/decisions/0002-better-auth.md",
+  "type": "ADR",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "ADR-002: Better Auth untuk pelanggan",
+  "summary": "Adopts Better Auth 1.7.27 for customer login, signup, and session issuance while Laravel keeps Blade views, orders, and admin guard.",
+  "scope": ["Better Auth", "customer authentication", "login/password", "signup", "session issuance", "Laravel", "Google OAuth callback", "SQLite session storage", "Node stdio worker", "admin guard"],
+  "cross_refs": ["../better-auth.md"],
+  "locked": true,
+  "precedence": null,
+  "notes": ""
+}

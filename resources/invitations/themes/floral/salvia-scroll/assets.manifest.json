@@ -1,0 +1,237 @@
+{
+  "templateId": "salvia-scroll",
+  "version": "1.0.0",
+  "basePath": "/assets/renderers/salvia-scroll",
+  "reference": "assets/katsudoto-chitra-sage/design.md",
+  "referenceLimit": "Palette, type roles, layout rhythm and AOS timing were measured from the reference. No reference file, photograph, font or music is used: the reference has no ornaments of its own, so the botanical slots are new to Salvia and hold Rimba-owned placeholders until the commissioned renders arrive.",
+  "replaceableSlots": "Every botanical WebP keeps its role in its name (sv-vine, sv-crown, sv-blossom…). A new render with the same name, a transparent background and similar proportions replaces it without code changes; entries marked placeholder-library are waiting for one.",
+  "assets": {
+    "images/sv-blossom.webp": {
+      "width": 1200,
+      "height": 400,
+      "bytes": 181368,
+      "sha256": "95cc8dffd4b258f04a1b855066dcfba96aa11137a93f1d3c51e8fd4316f0a4a3",
+      "source": "resources/invitations/themes/floral/fleur-de-givre/public/images/givre-floral-garland-v3.webp",
+      "licenseStatus": "rimba-owned",
+      "status": "placeholder-library",
+      "purpose": "Garland mawar putih, baby's breath, dan eucalyptus (3:1) untuk tepi atas kartu RSVP, acara, dan alamat"
+    },
+    "images/sv-branch.webp": {
+      "width": 480,
+      "height": 733,
+      "bytes": 77222,
+      "sha256": "9abc90310c163c60e60c20004e898089fe2f1245d7659912324760b7bd24e8ad",
+      "source": "resources/invitations/themes/elegant/villa-serene-scroll/public/images/villa-olive-v2.webp",
+      "licenseStatus": "rimba-owned",
+      "status": "placeholder-library",
+      "purpose": "Ranting zaitun tegak, samar di sudut kartu rekening"
+    },
+    "images/sv-crown.webp": {
+      "width": 900,
+      "height": 540,
+      "bytes": 156088,
+      "sha256": "7e06599ebcb4aa5917e161868189d0e4dcb1cbad94ddb8339b3eb26e33f3182b",
+      "source": "resources/invitations/themes/elegant/swan-reverie-scroll/public/images/refresh/olive-crown-v2.webp",
+      "licenseStatus": "rimba-owned",
+      "status": "placeholder-library",
+      "purpose": "Lengkung daun zaitun/eucalyptus yang memahkotai foto bulat mempelai (lebar 5:3, tengah bawah kosong)"
+    },
+    "images/sv-demo-bride.webp": {
+      "width": 800,
+      "height": 1000,
+      "bytes": 72798,
+      "sha256": "4497c9928005b82b06f69d82372df5aa4bcf4f24f03820a55e3fc58810e74355",
+      "source": "resources/invitations/themes/floral/bleuet-jardin-scroll/public/images/bleuet-bride-v1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-cover.webp": {
+      "width": 1000,
+      "height": 1500,
+      "bytes": 107088,
+      "sha256": "120e418124109b9dcc8eb1be1f233b8c74a5e71d595f8747113cbf956b987de5",
+      "source": "resources/invitations/themes/floral/bleuet-jardin-scroll/public/images/bleuet-couple-v1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-gallery-1.webp": {
+      "width": 1000,
+      "height": 1500,
+      "bytes": 107088,
+      "sha256": "120e418124109b9dcc8eb1be1f233b8c74a5e71d595f8747113cbf956b987de5",
+      "source": "resources/invitations/themes/floral/bleuet-jardin-scroll/public/images/bleuet-couple-v1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-gallery-2.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 95398,
+      "sha256": "6e8d415e2a530e371c88d2439c625bbfbd1f0098faf96b9427e076696db58475",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-gallery-1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-gallery-3.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 51696,
+      "sha256": "738e98845602f4b4f67d052f84660cf8e00f9c062d8c0b2775b42e3cb182e09c",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-gallery-2.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-gallery-4.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 87344,
+      "sha256": "5545197f9c2746d8d9ec618d2c4f9fbd246a4b0a8c3557496e8c28fb670274e8",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-gallery-3.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-gallery-5.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 39446,
+      "sha256": "d6d6ba47b155fa166649df0c856ba759c6f2816944a03534e7e5a09b600befa6",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-gallery-5.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-gallery-6.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 66542,
+      "sha256": "268d12c6ee1353b22136403e921fe6cbe0781331deca4ce975a50b459ff5c6c9",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-gallery-7.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-groom.webp": {
+      "width": 800,
+      "height": 1000,
+      "bytes": 67652,
+      "sha256": "b91c1e6c9b96162f63f307cc7e88779cf70f1a1e7ae13619a7b3965c2ad71e7c",
+      "source": "resources/invitations/themes/floral/bleuet-jardin-scroll/public/images/bleuet-groom-v1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-poster.webp": {
+      "width": 1080,
+      "height": 608,
+      "bytes": 85600,
+      "sha256": "c3218b7c2fe0080febb03842e1028610cd19d19129add58ab2162ba35f3250ed",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-poster.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-story-1.webp": {
+      "width": 1080,
+      "height": 720,
+      "bytes": 90064,
+      "sha256": "b1556fb686bb6f910061a4679235b157588f413933c7322520074060ee05b851",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-story-1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-demo-story-2.webp": {
+      "width": 1080,
+      "height": 720,
+      "bytes": 64860,
+      "sha256": "7b1345758c6171d3f027ba81abeb688e48c25bec94547840894c20ed87a28f4b",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/images/or-demo-story-2.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/sv-eucalyptus.webp": {
+      "width": 720,
+      "height": 480,
+      "bytes": 74248,
+      "sha256": "62eef6ea627189c15f79e81123467fed957c6065f0b5cf1351b9cc7c7371a285",
+      "source": "resources/invitations/themes/elegant/sage-amour-scroll/public/images/eucalyptus.webp",
+      "licenseStatus": "rimba-owned",
+      "status": "placeholder-library",
+      "purpose": "Ranting eucalyptus horizontal di atas judul sapaan"
+    },
+    "images/sv-fern.webp": {
+      "width": 1200,
+      "height": 400,
+      "bytes": 202474,
+      "sha256": "0fd1ed89af72b4dd2d49af92fef13a7e1711215176763d7247c3f2fed44d69ad",
+      "source": "resources/invitations/themes/floral/fleur-de-givre/public/images/givre-sprig.webp (hue shifted to sage)",
+      "licenseStatus": "rimba-owned",
+      "status": "placeholder-library",
+      "purpose": "Daun pakis/eucalyptus horizontal bernada sage sebagai pembatas Save the Date"
+    },
+    "images/sv-leaf.webp": {
+      "width": 128,
+      "height": 85,
+      "bytes": 1904,
+      "sha256": "ddc9d1e8ab5f7ea9927c97b53604c260db062908a076c1e498852c3c999408a9",
+      "source": "resources/invitations/themes/floral/roseraie-scroll/public/images/leaf-sage.webp",
+      "licenseStatus": "rimba-owned",
+      "status": "placeholder-library",
+      "purpose": "Satu daun sage kecil yang melayang jatuh di footnote"
+    },
+    "images/sv-vine.webp": {
+      "width": 600,
+      "height": 900,
+      "bytes": 86500,
+      "sha256": "18e472233de8057e02c1d5be909773e897baba8e2b3f81929d8ea7e9ae3cb252",
+      "source": "resources/invitations/themes/floral/conte-fleuri-scroll/public/images/cf-willow.webp",
+      "licenseStatus": "rimba-owned",
+      "status": "placeholder-library",
+      "purpose": "Sulur willow/ivy menjuntai dari atas (tegak 2:3, pangkal di tepi atas, transparan). Sudut sampul, pembuka, dan footnote; dicerminkan untuk sisi kanan"
+    },
+    "audio/sv-spring-path.wav": {
+      "bytes": 6467412,
+      "sha256": "b9b8cbeb57a38c49e3bcbef0e2b50d845d825438adef56877d60fc9233619332",
+      "source": "resources/invitations/themes/floral/flower-garden/public/audio/fg-spring-path.wav",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "video/sv-pre-wedding.webm": {
+      "bytes": 6108450,
+      "sha256": "2cf8e4fc72b602003171464edf0c6694bb8923e06f97ebf15fa218b3bb27dce9",
+      "source": "resources/invitations/themes/floral/flower-garden/public/video/fg-pre-wedding.webm",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "icon.png": {
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "resources/invitations/themes/floral/orangerie-scroll/public/icon.png",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Renderer icon"
+    },
+    "opening.css": {
+      "bytes": 4611,
+      "sha256": "71d4a31f231f9dff7ba08f11a1617d8233f944deb2644f20ac2953ec9371a955",
+      "source": "Written for Salvia",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Opening scene styles"
+    },
+    "type/InstrumentSerif-normal-latin.woff2": {
+      "bytes": 21032,
+      "sha256": "5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31",
+      "source": "resources/invitations/themes/elegant/arum-velours/public/fonts/InstrumentSerif-normal-latin.woff2",
+      "licenseStatus": "ofl-1.1",
+      "purpose": "Instrument Serif headings (SIL OFL 1.1, see type/OFL.txt)"
+    },
+    "type/InstrumentSerif-italic-latin.woff2": {
+      "bytes": 22128,
+      "sha256": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+      "source": "resources/invitations/themes/elegant/arum-velours/public/fonts/InstrumentSerif-italic-latin.woff2",
+      "licenseStatus": "ofl-1.1",
+      "purpose": "Instrument Serif italic (SIL OFL 1.1)"
+    },
+    "type/OFL.txt": {
+      "bytes": 162,
+      "sha256": "c9d5318e9d0fc8e4ccde33c7e944722bc08dc83ff9a8bdc7e9a64c6fd9fe5fe3",
+      "source": "resources/invitations/themes/elegant/arum-velours/public/fonts/OFL.txt",
+      "licenseStatus": "ofl-1.1",
+      "purpose": "Font licence"
+    }
+  }
+}

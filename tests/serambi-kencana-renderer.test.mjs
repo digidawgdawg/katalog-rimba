@@ -97,10 +97,10 @@ test('the itinerary draws one SVG stroke with timed markers rather than moving t
   wrapped.delays.forEach((delay,i)=>{assert.equal(delay,Math.round([13.5,205.5,390.5][i]/wrapped.height*wrapped.duration));});
 });
 
-test('closing is complete without unavailable share controls and keeps the Rimba logo',()=>{
+test('closing keeps its layout when no sharing URL is configured',()=>{
   const Closing=modules().component('components/sections/ClosingSection.tsx'),c=example();c.shareUrl='';
   const html=renderToStaticMarkup(React.createElement(Closing,{config:c,locale:'id',mode:'catalog'}));
-  assert.match(html,/Rimba Digital/);assert.match(html,/sk-closing-copy/);assert.doesNotMatch(html,/<button[^>]*disabled/);
+  assert.match(html,/Rimba Digital/);assert.match(html,/sk-closing-copy/);assert.doesNotMatch(html,/<button\b|<a\b/);
   assert.ok(fs.existsSync(path.join(source,'public/icon.png')),'The Rimba mark must ship with the standalone master');
 });
 
@@ -362,24 +362,19 @@ test('edited ceremony names are rendered safely without changing the invitation 
 });
 
 
-test('sharing links use the real invitation address and stay unavailable in the private editor',async()=>{
-  const config=example();config.shareUrl='https://rimba.example/u/meilin-adrian';config.shareMessage='Mari rayakan hari kami & keluarga tercinta.';
+test('the closing keeps its message and logo without sharing controls',()=>{
   const Closing=modules().component('components/sections/ClosingSection.tsx');
-  const html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'public'}));
-  const href=/href="(https:\/\/wa\.me\/[^\"]+)"/.exec(html)?.[1];assert.ok(href);
-  assert.ok(new URL(href).searchParams.get('text').includes(config.shareUrl));
-  assert.ok(new URL(href).searchParams.get('text').startsWith(config.shareMessage));
-  config.entitlements.customStyle=false;
-  const basicHtml=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'public'}));
-  const basicHref=/href="(https:\/\/wa\.me\/[^\"]+)"/.exec(basicHtml)?.[1];
-  assert.equal(new URL(basicHref).searchParams.get('text').includes(config.shareMessage),false);
-  config.entitlements.customStyle=true;
-  assert.doesNotMatch(renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'private'})),/href="https:\/\/wa.me/);
-  const changes=[],copied=[];
-  const fakeReact={...React,useState:initial=>[initial,value=>changes.push(value)]};
-  const Interactive=modules({react:fakeReact},{navigator:{clipboard:{writeText:async value=>copied.push(value)}}}).component('components/sections/ClosingSection.tsx');
-  const tree=Interactive({config,locale:'id',mode:'public'}),copy=find(tree,node=>node.type==='button'&&node.props.children==='Salin tautan');
-  await copy.props.onClick();assert.deepEqual(copied,[config.shareUrl]);assert.ok(changes.some(value=>value.includes('disalin')));
+  const config=example();
+  config.closing.text='Sampai bertemu bersama keluarga.';
+  config.shareUrl='https://rimba.example/u/our-wedding';
+  config.shareMessage='Salam dari kedua mempelai.';
+
+  for(const mode of ['catalog','private','public']){
+    const html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode}));
+    assert.match(html,/Sampai bertemu bersama keluarga/);
+    assert.match(html,/aria-label="Rimba Digital"/);
+    assert.doesNotMatch(html,/<button\b|<a\b|our-wedding|Salam dari kedua mempelai/);
+  }
 });
 
 

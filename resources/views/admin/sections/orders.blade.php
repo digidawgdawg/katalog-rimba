@@ -1,9 +1,14 @@
 <section id="orders" class="admin-section">
+    @php($presetCounts ??= [])
     <nav class="admin-order-presets" aria-label="Filter cepat pesanan">
-        <a href="{{ route('admin.section', ['section' => 'orders', 'q' => $filters['q']]) }}" @if(!$filters['payment'] && !$filters['publication']) aria-current="page" @endif>Semua</a>
-        <a href="{{ route('admin.section', ['section' => 'orders', 'q' => $filters['q'], 'payment' => 'awaiting_confirmation']) }}" @if($filters['payment'] === 'awaiting_confirmation' && !$filters['publication']) aria-current="page" @endif>Periksa pembayaran</a>
-        <a href="{{ route('admin.section', ['section' => 'orders', 'q' => $filters['q'], 'publication' => 'published']) }}" @if($filters['publication'] === 'published' && !$filters['payment']) aria-current="page" @endif>Terbit</a>
-        <a href="{{ route('admin.section', ['section' => 'orders', 'q' => $filters['q'], 'publication' => 'draft']) }}" @if($filters['publication'] === 'draft' && !$filters['payment']) aria-current="page" @endif>Draf</a>
+        @foreach([
+            'all' => ['Semua', [], !$filters['payment'] && !$filters['publication']],
+            'awaiting_confirmation' => ['Periksa pembayaran', ['payment' => 'awaiting_confirmation'], $filters['payment'] === 'awaiting_confirmation' && !$filters['publication']],
+            'published' => ['Terbit', ['publication' => 'published'], $filters['publication'] === 'published' && !$filters['payment']],
+            'draft' => ['Draf', ['publication' => 'draft'], $filters['publication'] === 'draft' && !$filters['payment']],
+        ] as $preset => [$label, $query, $current])
+            <a href="{{ route('admin.section', ['section' => 'orders', 'q' => $filters['q'], ...$query]) }}" @if($current) aria-current="page" @endif data-preset="{{ $preset }}">{{ $label }}@isset($presetCounts[$preset])<span class="admin-preset-count" @if($preset === 'awaiting_confirmation' && $presetCounts[$preset] > 0) data-pending="true" @endif><span class="visually-hidden">, </span>{{ number_format($presetCounts[$preset], 0, ',', '.') }}@if($preset === 'awaiting_confirmation')<span class="visually-hidden"> menunggu</span>@endif</span>@endisset</a>
+        @endforeach
     </nav>
     <form method="GET" action="{{ route('admin.section', 'orders') }}" class="admin-search admin-order-search">
         <label for="order-search">Cari pesanan<input id="order-search" type="search" name="q" value="{{ $filters['q'] }}" placeholder="Nama, email, kode pesanan, atau tautan" maxlength="100"></label>

@@ -5,14 +5,9 @@
 .catalog-page .theme-card-cover{transition:transform var(--rimba-ui-swap) var(--rimba-ui-ease-out)}
 .catalog-page .theme-card-cover:is(:active,[data-ui-pressed]){transform:scale(.985)}
 .rimba-action-arrow,.catalog-action>span,.catalog-page .preview-link>span{transition:transform var(--rimba-ui-menu) var(--rimba-ui-ease-out)}
-.minimal-header .main-nav a{position:relative;border-bottom-color:transparent}
-.minimal-header .main-nav a::after{content:"";position:absolute;inset:auto 0 4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform var(--rimba-ui-menu) var(--rimba-ui-ease-out)}
-.minimal-header .main-nav a[aria-current=location]::after{transform:scaleX(1)}
 .minimal-header .main-nav.is-open{animation:none;opacity:1;transform:none}
 .minimal-header .menu-toggle svg path{transition:transform var(--rimba-ui-menu) var(--rimba-ui-ease-soft)}
-@media(hover:hover) and (pointer:fine){.minimal-header .main-nav a:hover::after{transform:scaleX(1)}.rimba-action-button:hover .rimba-action-arrow{transform:translateX(3px)}.catalog-action:hover>span,.catalog-page .preview-link:hover>span{transform:translate(2px,-2px)}}
-.minimal-header .main-nav a:focus-visible::after{transform:scaleX(1)}
-@media(max-width:1023px){.minimal-header .main-nav a::after{right:auto;width:24px;bottom:7px}}
+@media(hover:hover) and (pointer:fine){.rimba-action-button:hover .rimba-action-arrow{transform:translateX(3px)}.catalog-action:hover>span,.catalog-page .preview-link:hover>span{transform:translate(2px,-2px)}}
 .design-hero.cinematic-hero .hero-inner{display:grid;align-items:stretch;justify-content:stretch;width:min(1280px,calc(100% - 96px));min-height:clamp(700px,100svh,1080px);padding-block:160px 64px}
 .cinematic-hero .hero-copy{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto;align-items:end;gap:72px;max-width:none;width:100%}
 .cinematic-hero .hero-copy h1{grid-column:1/-1;align-self:start;max-width:1000px;font-size:clamp(48px,5.3vw,76px);line-height:1.1;text-wrap:balance;letter-spacing:-.025em}
@@ -106,5 +101,5 @@
 @media(prefers-reduced-motion:reduce){
  :is(.photo-hero,#package,#catalog,.catalog-page,.package-navigation,.minimal-header) :is(.button,.filter,.preview-link,.theme-card-cover,.menu-toggle,.nav-account,button):is(:active,[data-ui-pressed]){transform:none!important}
  .rimba-action-arrow,.rimba-action-button:active,.catalog-action>span,.catalog-page .preview-link>span{transform:none!important;transition:none}
- .package-current-indicator,.minimal-header .main-nav a::after,.minimal-header .menu-toggle svg path{transition:none}
+ .package-current-indicator,.minimal-header .menu-toggle svg path{transition:none}
 }

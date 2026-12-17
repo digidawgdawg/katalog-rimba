@@ -1,0 +1,250 @@
+{
+  "templateId": "timeless-romance",
+  "basePath": "/assets/renderers/timeless-romance",
+  "sourceSheet": "assets/timeless-romance/asset-sheet.png",
+  "imageTreatment": "ImageGen refinement of the supplied atlas, followed by aperture and alpha cleanup, responsive resizing and WebP export.",
+  "imagePrompt": "Use case: background-extraction. Edit the supplied RIMBA Timeless Romance decorative wedding asset sheet as one refined high-resolution production sprite atlas. KEEP EXACT layout, positions and silhouette of the nine isolated originals: two ivory Rococo gate leaves at left, upright arch and oval gold frames at upper right, long gold divider, two botanical rose sprays, sealed envelope and gold corner. Retain all original ivory/antique gold palette, very fine engraving and visible paper/rose texture. Improve edge clarity and detail at the same composition. Remove the entire blurred mottled backdrop including the open INSIDE portions of the arch and oval frames. All space around/between assets and frame apertures must have genuine alpha. Keep all nine fully visible, maintain spacing like the original so each one can be cropped separately. Flat orthographic front view. Maximum available fidelity and resolution. No new objects, shadows outside silhouettes, labels or text.",
+  "assets": {
+    "images/floral-left.webp": {
+      "width": 704,
+      "height": 570,
+      "source": "assets/timeless-romance/floral-left.png"
+    },
+    "images/floral-right.webp": {
+      "width": 724,
+      "height": 569,
+      "source": "assets/timeless-romance/floral-right.png"
+    },
+    "images/gate-left-small.webp": {
+      "width": 288,
+      "height": 719,
+      "source": "assets/timeless-romance/gate-left.png"
+    },
+    "images/gate-left.webp": {
+      "width": 576,
+      "height": 1439,
+      "source": "assets/timeless-romance/gate-left.png"
+    },
+    "images/gate-right-small.webp": {
+      "width": 290,
+      "height": 719,
+      "source": "assets/timeless-romance/gate-right.png"
+    },
+    "images/gate-right.webp": {
+      "width": 580,
+      "height": 1438,
+      "source": "assets/timeless-romance/gate-right.png"
+    },
+    "images/gift-envelope.webp": {
+      "width": 840,
+      "height": 519,
+      "source": "assets/timeless-romance/gift-envelope.png"
+    },
+    "images/hero-arch.webp": {
+      "width": 848,
+      "height": 1201,
+      "source": "assets/timeless-romance/hero-arch.png"
+    },
+    "images/orn-corner.webp": {
+      "width": 470,
+      "height": 530,
+      "source": "assets/timeless-romance/orn-corner.png"
+    },
+    "images/orn-divider.webp": {
+      "width": 830,
+      "height": 140,
+      "source": "assets/timeless-romance/orn-divider.png"
+    },
+    "images/portrait-frame.webp": {
+      "width": 888,
+      "height": 1140,
+      "source": "assets/timeless-romance/portrait-frame.png"
+    },
+    "images/tr-velvet-drape.webp": {
+      "width": 312,
+      "height": 900,
+      "source": "assets/timeless-romance/ornaments/tr-velvet-drape.png (trimmed, resized)"
+    },
+    "images/tr-chandelier.webp": {
+      "width": 614,
+      "height": 720,
+      "source": "assets/timeless-romance/ornaments/tr-chandelier.png (trimmed, resized)"
+    },
+    "images/tr-candelabra.webp": {
+      "width": 425,
+      "height": 640,
+      "source": "assets/timeless-romance/ornaments/tr-candelabra.png (trimmed, resized)"
+    },
+    "images/tr-satin.webp": {
+      "width": 1600,
+      "height": 151,
+      "source": "assets/timeless-romance/ornaments/tr-satin.png (trimmed, resized)"
+    },
+    "images/tr-parchment.webp": {
+      "width": 601,
+      "height": 900,
+      "source": "assets/timeless-romance/ornaments/tr-parchment.png (trimmed, resized)"
+    },
+    "images/tr-wax-seal.webp": {
+      "width": 297,
+      "height": 300,
+      "source": "assets/timeless-romance/ornaments/tr-wax-seal.png (trimmed, resized)"
+    },
+    "images/tr-frame-landscape.webp": {
+      "width": 1100,
+      "height": 819,
+      "source": "assets/timeless-romance/ornaments/tr-frame-landscape.png (trimmed, resized)"
+    },
+    "images/tr-frame-portrait.webp": {
+      "width": 802,
+      "height": 1000,
+      "source": "assets/timeless-romance/ornaments/tr-frame-portrait.png (trimmed, resized)"
+    },
+    "images/ornaments/tr-velvet-drape.webp": {
+      "width": 533,
+      "height": 1500,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-velvet-drape.png"
+    },
+    "images/ornaments/tr-chandelier.webp": {
+      "width": 801,
+      "height": 940,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-chandelier.png"
+    },
+    "images/ornaments/tr-candelabra.webp": {
+      "width": 572,
+      "height": 900,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-candelabra.png"
+    },
+    "images/ornaments/tr-satin.webp": {
+      "width": 1500,
+      "height": 150,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-satin.png"
+    },
+    "images/ornaments/tr-frame-portrait.webp": {
+      "width": 900,
+      "height": 1119,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-frame-portrait.png"
+    },
+    "images/ornaments/tr-frame-landscape.webp": {
+      "width": 1200,
+      "height": 894,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-frame-landscape.png"
+    },
+    "images/ornaments/tr-parchment.webp": {
+      "width": 810,
+      "height": 1200,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-parchment.png"
+    },
+    "images/ornaments/tr-wax-seal.webp": {
+      "width": 634,
+      "height": 640,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-wax-seal.png"
+    },
+    "images/ornaments/tr-roses-maroon.webp": {
+      "width": 889,
+      "height": 896,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-roses-maroon.png"
+    },
+    "images/ornaments/tr-classical-pillar.webp": {
+      "width": 355,
+      "height": 1500,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-classical-pillar.png"
+    },
+    "images/tr-demo-couple.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-couple.webp"
+    },
+    "images/tr-demo-bride.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-bride.webp"
+    },
+    "images/tr-demo-groom.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-groom.webp"
+    },
+    "images/tr-demo-walk.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-walk.webp"
+    },
+    "images/tr-demo-rings.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-rings.webp"
+    },
+    "audio/tr-waltz.wav": {
+      "source": "assets/timeless-romance/demo/tr-waltz.wav",
+      "title": "Timeless Waltz",
+      "durationSeconds": 31.4,
+      "sampleRateHz": 24000,
+      "channels": 1,
+      "provenance": "Original 16-bar 3/4 score at 96 bpm, synthesized locally for Timeless Romance."
+    },
+    "video/tr-film.webm": {
+      "source": "assets/timeless-romance/demo/tr-film.webm",
+      "width": 1280,
+      "height": 720,
+      "soundtrack": "audio/tr-waltz.wav",
+      "provenance": "Original editorial montage of the Timeless Romance demo photographs with its original waltz.",
+      "durationSeconds": 14.93,
+      "framesPerSecond": 24,
+      "bytes": 2971334
+    },
+    "images/tr-classical-pillar.webp": {
+      "width": 207,
+      "height": 900,
+      "source": "assets/timeless-romance/ornaments/tr-classical-pillar.png (trimmed, resized)"
+    },
+    "images/tr-roses-maroon.webp": {
+      "width": 750,
+      "height": 760,
+      "source": "assets/timeless-romance/ornaments/tr-roses-maroon.png (trimmed, resized)"
+    },
+    "images/tr-red-carpet-stairs.webp": {
+      "width": 1000,
+      "height": 847,
+      "source": "assets/timeless-romance/ornaments/tr-red-carpet-stairs.png (trimmed, resized)"
+    },
+    "images/tr-damask-woven.webp": {
+      "width": 600,
+      "height": 600,
+      "source": "assets/timeless-romance/ornaments/tr-damask-woven.png (resized, seamless tile)"
+    },
+    "images/tr-ring-marker.webp": {
+      "width": 240,
+      "height": 195,
+      "source": "assets/timeless-romance/ornaments/tr-ring-marker.png (trimmed, resized)"
+    }
+  },
+  "sourceRoot": "resources/invitations/themes/elegant/timeless-romance/public",
+  "demoMedia": {
+    "note": "Demo photographs, music (audio/tr-waltz.wav) and film (video/tr-film.webm) are the template's own, supplied in assets/timeless-romance/demo."
+  },
+  "additionalRenderPreview": "assets/timeless-romance/pratinjau-aset.jpg",
+  "generatedArtwork": {
+    "tool": "ImageGen built-in",
+    "prompts": {
+      "images/ornaments/tr-velvet-drape.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. Vertical left-side theatre curtain as a game-ready cutout. Rich deep oxblood-maroon velvet, perfectly believable long folds, narrow antique-gold embroidered fringe and a braided rope tying it to the left with two antique gold tassels near mid-height. Rectilinear top, left edge full height, the tied contour recedes on its right so open stage canvas sits to the right. Show one curtain only, full cloth including hem, narrow tall format. No rail or other props.",
+      "images/ornaments/tr-chandelier.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One antique French Rococo chandelier, warm patinated carved gold and cascading neutral clear-cut crystals. Symmetric straight-on view, 6 graceful arms and warm candle bulbs, short hanging chain fully inside frame, highlights physically internal to crystal. Show whole shape, including lowest finial; wide square silhouette. No reflected scenery, no white outline or illuminating halo.",
+      "images/ornaments/tr-candelabra.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One complete Rococo tabletop candelabrum, restrained finely cast antique gold with three lit slender ivory wax taper candles at subtly offset heights. Controlled small natural flames without atmosphere or halo. A central ornate pedestal and broad foot, straight-on frontal balanced silhouette, isolated from everything including the ground plane.",
+      "images/ornaments/tr-satin.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One long, very wide swathe of burgundy-maroon woven satin for the bottom edge of a wedding stage. Landscape crop, about 3:1 composition. Ripples, deep wine shadow, real silky highlights and careful natural folds, antique European wedding style. Fabric pools horizontally, mostly low with a few shallow crests, thin enough to lay across the bottom of a mobile page. Complete silhouette with natural untrimmed edge, no props, no tassel, no visible floor.",
+      "images/ornaments/tr-frame-portrait.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. Create a PORTRAIT upright rectangular 4:5 Rococo picture frame, photographic antique gold similar to patinated gilt French 18th-century acanthus moulding, refined botanical scrolls in all four corners, fine double lip, detailed highlights and warm metallic shadows. Closed straight-sided rectangle, symmetrical, no arch or oval. Border only, with a large perfectly empty RECTANGULAR genuine transparent center aperture, occupying at least 75 percent of the area. Exact orthographic view; all four edges visible, no backing.",
+      "images/ornaments/tr-frame-landscape.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. Create a LANDSCAPE horizontal rectangular 4:3 Rococo picture frame, antique patinated gilt with finely cast acanthus ornaments mainly in the four corners and a fine gold double lip. Closed straight-sided rectangle, symmetrical, no arch or oval. Border only, with a large perfectly empty RECTANGULAR genuinely transparent center aperture occupying at least 75 percent of the area. Exact orthographic front view; all four edges and corners visible, no solid backing.",
+      "images/ornaments/tr-parchment.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One upright ivory parchment sheet with naturally deckled torn edges, subtle soft champagne stains near the border, fine paper grain, large clear pale neutral writing area. One small functional gilded vintage metal pen clip clamps at top center, attached to paper, visually legible gold. Aspect 3:4, front-facing flat lay, no printed text, no calligraphy, no wax seal; the separate seal can be layered later. No extra paper, table, objects or cast shadow outside cutout.",
+      "images/ornaments/tr-wax-seal.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One hand pressed vintage dark burgundy-red wax seal in top-down view. Uneven organic circular wax rim around an impressively real embossed miniature botanical rose and leaves. Rich ruby shading and wax highlights, great tactile detail. Show the complete seal alone. No text, letters, envelope, attachment or ground.",
+      "images/ornaments/tr-roses-maroon.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One isolated diagonal botanical wedding floral corner spray, like an antique French oil study rendered as a realistic layered asset. Tightly layered full blooms of deep wine-red garden roses (#621B2A), one quieter ivory rose and two ivory buds that connect to an existing ivory floral kit, muted olive leaves and a few fine brushed antique-gold ornamental stems. Slightly curved shape flowing upward and inwards from lower-left corner. Whole composition, every petal visible, no background, pot, lettering or cast shadow.",
+      "images/ornaments/tr-classical-pillar.webp": "Generate a single polished isolated raster asset for RIMBA Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One elegant classical stage pillar for a save-the-date card, a full isolated tall freestanding antique ivory fluted stone column in perfectly straight-on view, lightly sculpted warm antique-gold Corinthian capital and a stable small ivory pedestal base with thin gold edges. Architectural scale, upright, narrow without background or perspective vanishing lines. Whole capital, shaft and base fully in view. No wall, floor, people, shadows beyond the shape, flowers or text.",
+      "images/tr-demo-couple.webp": "Use case: photorealistic-natural. Make an editorial wedding photograph of one fictional Indonesian couple, to be used consistently throughout a demo invitation. Clara: round-oval face, expressive almond-shaped dark eyes, medium warm complexion, clean dark center-part low bun with a soft loose tendril at each temple, ivory off-shoulder silk mikado wedding dress with clean folds and long simple ivory veil. Adrian: warm medium complexion, side-part swept back dark hair, slightly squared clean-shaven jaw, charcoal black tuxedo with a black bow tie and small burgundy rose boutonniere. In an understated vintage ivory courtyard with antique stone arches and olive leaves, they stand close, looking gently at one another and holding a bouquet of ivory and dark burgundy roses low in frame. Calm candid expressions. Vertical 3:4 medium-full portrait, centered couple with clear headroom, shoulders and hands visible, realistic warm late-afternoon light and film grain. Real fabric details, restrained antique-gold color grade. Keep this a legitimate photographic composition. No lettering, no graphic frame, no watermark.",
+      "images/tr-demo-bride.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. The exact same fictional bride from the reference, alone in the same ivory stone courtyard. A vertical 4:5 medium-close portrait of Clara framed from waist to head, body angled slightly toward the light, looking gently toward camera, wearing the identical ivory silk off-shoulder dress, earrings, low chignon and veil. Headroom for ornamented oval frame crop. Same skin tone, face proportions, eyes and nose.",
+      "images/tr-demo-groom.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. The exact same fictional groom from the reference, alone in the same ivory stone courtyard. A vertical 4:5 medium-close portrait of Adrian framed from waist to head, leaning casually next to a stone pillar without blocking his face, looking quietly toward camera. Maintain same swept-back side part, facial structure, skin tone, black tuxedo and small burgundy rose boutonniere. Headroom for ornamented oval frame crop.",
+      "images/tr-demo-walk.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. Create a wide 16:9 landscape wedding photograph of exactly the same fictional Clara and Adrian, walking hand in hand across this same stepped ivory arched courtyard. Wide full-length composition with feet, flowing veil and clothing visible, couple near the middle 50 percent of the frame and visually large enough for a portrait crop. Late afternoon light softly falls across the stone floor. Slightly candid mid-step. Keep both identities, hair, gown, tuxedo and flowers consistent.",
+      "images/tr-demo-rings.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. Create a 4:3 landscape meeting of details from the same photo story, no people. Two plain fine yellow-gold wedding bands arranged near the deep wine-red and ivory roses of that bride's bouquet on a warm ivory limestone sill. Subject is clear in the center, with a little sage olive foliage, realistic depth of field and mellow textured film grain. Use gentle lateral natural light; quiet wedding detail, not a jewelry advertisement.",
+      "images/tr-red-carpet-stairs.webp": "Use case: product-mockup. Create ONE isolated freestanding grand staircase decorated for the closing section of the RIMBA Timeless Romance wedding invitation. The silhouette is wide at the foot, slightly narrower at the top, and wholly visible from straight ahead. Viewed at the foot from a gentle eye-level perspective, 8 to 10 wide ivory limestone treads climb up and away. A deep true burgundy-red velvet carpet runner with a narrow antique-gold woven bound edge follows the exact physical bend of each step, reading clearly as a staircase at small mobile scale. Two short elegant matching carved stone side rails and simple urn-like finials, discreet antique-gold carving. Warm natural chiaroscuro: illuminated edge detail with restrained shadows, realistic velvet pile and carved stone, low saturation outside the red carpet. Art direction antique European wedding, Rococo, quiet luxury. Centered square-ish composition, frame complete and generous safety margins. Real transparent background around the entire staircase, especially above the top landing and outside the balusters. No background, walls, doorway, other decor, floor beyond the bottom step, fog or text. It's a modular raster cutout.",
+      "images/tr-damask-woven.webp": "Use case: product-mockup. Generate an original production-quality seamless square texture tile of true-to-life traditional ivory jacquard damask fabric, as if photographed straight from above with neutral diffuse studio illumination. The near-monochrome tone-on-tone botanical motif uses a classic symmetric damask ogee with acanthus and petals, created visibly from alternating satin and matte woven threads, all-ivory with understated champagne relief. Set the base very pale warm ivory, the pattern muted and low contrast in the same hue so overlaid dark invitation text is easy to read. At least two complete repeat cells in each direction; the identical motif and the thread grain continue precisely on all four opposite edges for a 2D tiled website panel. Thread detail and weave structure are crisp but no high-contrast seams, creases, objects, watermark, text, lettering, perspective, framing, directional hotspots, artificial glow or vignette. Entire image is flat woven fabric cropped to one square periodic tile, no transparent background.",
+      "images/tr-ring-marker.webp": "Use case: product-mockup. Isolated miniature wedding ring bearer cushion icon for the RIMBA Timeless Romance ceremony card. Two unmistakable thick, polished antique-yellow-gold wedding bands sit lightly interlocked, tilted upright, on a small shallow square ivory velvet ring pillow trimmed with a single narrow burgundy silk cord and two miniature gold tassels. Front three-quarter view just enough to show pillow surface and round ring openings. Sculptural realistic craft, simple bold silhouette to read at 48–64 px, restrained antique gold and burgundy on ivory. One compact symmetrical grouping, square composition with safety margin, every edge fully visible. Soft studio lighting. Genuine transparent raster alpha all around the silhouette and within the exposed ring holes, no extra flowers, scene, external shadows, borders, text, or watermark."
+    }
+  }
+}

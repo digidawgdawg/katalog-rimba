@@ -1,0 +1,248 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Salvia — a photograph-led wedding in quiet sage. Pages alternate in blocks of colour instead of
+ * transitions: mist (#EEF3F1) for most of the story, sage (#919B8D) for the gallery and film, deep sage
+ * (#53594A) for the greeting and the closing footnote. The couple's own photographs carry the page;
+ * eucalyptus, olive and a hanging willow add the garden around them.
+ * Type: Mrs Saint Delafield script for names and titles, Instrument Serif headings, Jost body copy with
+ * wide-tracked capitals for dates.
+ * Motion follows the reference's AOS: fade-up 60px over 1–1.2s on `ease`, headings zoom in from 60%,
+ * the cover photograph settles from 120% over 2s, thumbnails slide in from the right one after another.
+ * Ambient (Warisan): vines swing ±2° from their tops and a few leaves drift down the dark footnote.
+ */
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url('/assets/renderers/salvia-scroll/type/InstrumentSerif-normal-latin.woff2') format('woff2')}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url('/assets/renderers/salvia-scroll/type/InstrumentSerif-italic-latin.woff2') format('woff2')}
+:root{--bg:#EEF3F1;--surface:#FFFFFF;--surface2:#919B8D;--text:#3F3F3F;--textMuted:#5E6359;--textDim:#8C9288;--accent:#53594A;--gold:#919B8D;--goldLight:#D5DCD3;--goldDim:#3E4337;--font-display:'Instrument Serif',Georgia,serif;--font-body:'Jost','Helvetica Neue',Arial,sans-serif;--font-script:'Mrs Saint Delafield','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.45}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol{margin:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--deep,#53594A);outline-offset:4px}
+.sv-tone-deep :is(button,a,[tabindex]):focus-visible,.sv-tone-sage :is(button,a,[tabindex]):focus-visible,.sv-cover :focus-visible{outline-color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.sv-master{--deep:var(--accent);--sage:var(--surface2);--mist:var(--bg);--mist-2:#E7EBE9;--card:var(--surface);--sv-ease:ease;position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--mist);color:var(--text);font:300 16px/1.6 var(--font-body)}
+.sv-master .rimba-slideshow{position:relative;z-index:1;height:100%;width:100%}
+.sv-master [data-scroll-reader]{scrollbar-width:none;background:transparent}.sv-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.sv-master [data-continuous-sections] .master-slide{min-height:0}
+.sv-master .master-slide{overflow:clip;background:var(--mist)}
+
+/* ——— Desktop: the cover photograph, softened, fills the screen behind the reading column ——— */
+.sv-backdrop{display:none}
+@media (min-width:700px){
+  .sv-master .master-slide{max-width:560px;margin-inline:auto;box-shadow:0 0 60px -20px #1E221A80}
+  .sv-backdrop{display:block;position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--deep)}
+  .sv-backdrop img{width:100%;height:100%;object-fit:cover;filter:blur(18px) saturate(.75);scale:1.08;opacity:.7}
+  .sv-backdrop::after{content:"";position:absolute;inset:0;background:#53594A73}
+  .sv-sec{padding-inline:40px}
+}
+
+/* ——— Pages and type ——— */
+.sv-sec{position:relative;padding:72px 24px;text-align:center;isolation:isolate;overflow:clip;background:var(--mist)}
+.sv-tone-sage{background:var(--sage);color:#fff}
+.sv-tone-deep{background:linear-gradient(153deg,var(--sage) 12%,var(--deep) 111%);color:#fff}
+.sv-script{font:400 clamp(44px,13cqw,58px)/1.25 var(--font-script);color:var(--text);overflow-wrap:anywhere;text-wrap:balance;padding-inline:.2em}
+.sv-tone-sage .sv-script,.sv-tone-deep .sv-script{color:#fff}
+.sv-heading{font:400 clamp(34px,10cqw,42px)/1.15 var(--font-display);color:var(--text);text-wrap:balance}
+.sv-tone-sage .sv-heading,.sv-tone-deep .sv-heading{color:#fff}
+.sv-tracked{font:400 15px/1.6 var(--font-body);letter-spacing:.3em;text-transform:uppercase}
+.sv-lede{max-width:320px;margin:8px auto 28px;font-size:14px;line-height:1.55;color:var(--textMuted)}
+.sv-italic{font-style:italic}
+.sv-tone-sage .sv-lede,.sv-tone-deep .sv-lede{color:#fff}
+.sv-prose{max-width:330px;margin-inline:auto;text-wrap:pretty}
+.sv-note{font-size:14px;line-height:1.55;color:var(--textMuted);margin-bottom:12px}
+.sv-art{position:absolute;display:block;pointer-events:none}.sv-art>img{display:block;width:100%;height:auto}
+.sv-art[data-mirror]>img{scale:-1 1}
+.sv-amp{padding-inline:.1em}
+.sv-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 26px;border:1px solid var(--deep);border-radius:999px;background:var(--deep);color:var(--accent-ink,#fff);font:400 15px/1 var(--font-body);text-decoration:none;transition:background-color .3s,color .3s}
+.sv-button-line{background:transparent;color:var(--text);border-color:var(--text)}
+.sv-button-line:hover{background:var(--deep);border-color:var(--deep);color:#fff}
+.sv-button-wide{width:100%}
+.sv-text-button{background:none;border:0;color:inherit;text-decoration:underline;min-height:44px}
+.sv-copy{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:999px;background:none;color:var(--deep);font-size:14px}
+.sv-copy svg{width:16px;height:16px}.sv-copy-dark{color:#fff}
+.sv-feedback{display:block;min-height:1.4em;margin-top:4px;font-size:14px}
+.sv-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.sv-hashtag{font:400 15px/1.5 var(--font-body);letter-spacing:.06em}
+.sv-pill{display:inline-block;margin:8px auto 4px;padding:4px 16px;border:1px solid var(--textMuted);border-radius:999px;font-size:13px;letter-spacing:.04em;font-variant-numeric:lining-nums}
+.sv-photo-fallback{display:grid;place-items:center;width:100%;height:100%;font:400 80px/1 var(--font-script);color:#fff;background:linear-gradient(153deg,var(--sage),var(--deep))}
+
+/* ——— Cover: full-bleed photograph under a dark veil, white type ——— */
+.sv-cover{position:relative;display:grid;align-content:start;min-height:100dvh;padding:clamp(64px,9dvh,96px) 24px 64px;text-align:center;color:#fff;overflow:clip;isolation:isolate;background:var(--deep)}
+.sv-cover-photo{position:absolute;inset:clamp(96px,15dvh,150px) 0 0;z-index:-2;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}
+.sv-cover-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.sv-cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#1C1F1866,#1C1F1826 45%,#1C1F1859)}
+.sv-cover-copy{position:relative;z-index:2;display:grid;justify-items:center;gap:10px}
+.sv-cover-title{font-size:14px;letter-spacing:.32em}
+.sv-names{font-size:clamp(40px,15cqw,72px);line-height:1.2;color:#fff;text-shadow:0 2px 18px #0006}
+.sv-cover-date{font-size:16px}
+.sv-guest{display:grid;gap:2px;margin-top:4px;padding:8px 20px;border:1px solid #fffc;border-radius:6px;background:#1C1F1833;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.sv-guest small{font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+.sv-guest strong{font-weight:500;font-size:17px;overflow-wrap:anywhere}
+@media (max-height:700px){.sv-cover{padding-top:52px}.sv-cover-copy{gap:6px}.sv-cover-photo{inset:124px 0 0}.sv-guest{display:flex;align-items:baseline;gap:8px;margin-top:2px;padding:5px 14px}.sv-guest strong{font-size:15px}}
+.sv-vine{top:-6px;width:clamp(110px,30%,180px);z-index:1}.sv-vine-left{left:-9%}.sv-vine-right{right:-9%}
+.sv-vine>img{opacity:.92}
+
+/* ——— Greeting: verse on the sage gradient, a eucalyptus sprig above ——— */
+.sv-greeting{padding-top:96px}
+.sv-greeting-sprig{top:16px;left:50%;width:150px;translate:-50% 0}
+.sv-greeting .sv-prose{margin-top:12px;color:#fff;font-size:16px;line-height:1.7}
+.sv-greeting blockquote{max-width:320px;margin:18px auto 0;font-size:15px}
+
+/* ——— Couple: a white card per person, round portrait crowned with olive leaves ——— */
+.sv-couple header{margin-bottom:8px}
+.sv-person-card{position:relative;max-width:340px;margin:0 auto;padding:36px 22px 28px;border-radius:14px;background:var(--card);box-shadow:0 16px 34px -22px #2D332699}
+.sv-portrait-stage{position:relative;width:min(56%,200px);margin:0 auto 16px;padding-top:14%}
+.sv-portrait-crown{top:-8%;left:-24%;width:148%;z-index:1}
+.sv-portrait{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--mist-2);box-shadow:0 0 0 6px var(--card),0 0 0 7px var(--goldLight)}
+.sv-portrait img{width:100%;height:100%;object-fit:cover}
+.sv-role{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--textMuted)}
+.sv-person-name{margin-top:4px;font-size:clamp(34px,10cqw,40px)}
+.sv-parents{max-width:280px;margin:8px auto 0;font-size:13px;line-height:1.5}
+.sv-ig{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin-top:14px;padding:6px 14px;border:1px solid var(--text);border-radius:6px;font-size:13px;text-decoration:none}.sv-ig svg{width:15px;height:15px}
+.sv-separator{margin:14px 0 10px;font-size:88px;line-height:1;opacity:.28}
+
+/* ——— Save the date and agenda ——— */
+.sv-savedate .sv-tracked{margin-top:6px}
+.sv-fern{position:relative;display:block;width:200px;margin:14px auto 0}
+.sv-countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:360px;margin:22px auto 28px}
+.sv-countdown div{display:grid;justify-items:center;padding:12px 2px 10px;border:1px solid var(--text);border-radius:8px;background:var(--card);box-shadow:0 10px 18px -14px #2D3326B3}
+.sv-countdown dd{font:500 30px/1.1 var(--font-body);font-variant-numeric:lining-nums tabular-nums}
+.sv-countdown dt{font-size:12px;color:var(--textMuted)}
+.sv-agenda{padding-top:56px}
+.sv-agenda-second{padding-top:8px}.sv-agenda-solo{padding-top:56px}
+.sv-day-band{display:grid;justify-items:center;gap:2px;max-width:340px;margin:0 auto 26px;padding:20px 16px 18px;border-radius:12px;background:linear-gradient(98deg,var(--deep) 0,var(--sage) 55%,var(--mist) 100%);color:#fff}
+.sv-weekday{font-size:48px;line-height:1.15;color:#fff}
+.sv-day-band .sv-tracked{font-size:13px}
+.sv-event{position:relative;max-width:340px;margin:28px auto 18px;padding:36px 22px 26px;border-radius:14px;background:var(--card);box-shadow:0 16px 34px -22px #2D332699}
+.sv-event-blossom{top:-14px;right:-22px;width:170px;rotate:14deg}
+.sv-event-icon{display:inline-grid;color:var(--deep)}.sv-event-icon .sv-icon{width:40px;height:40px}
+.sv-event .sv-heading{font-size:30px;margin-top:6px}
+.sv-venue{margin-top:10px;font-weight:500;font-size:15px}
+.sv-address{max-width:280px;margin:4px auto 0;font-size:13px;color:var(--textMuted)}
+
+/* ——— Dress code ——— */
+.sv-dress-theme{margin:6px 0 22px;font-style:italic;color:var(--textMuted)}
+.sv-attire{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;max-width:340px;margin:0 auto 16px}
+.sv-attire-gentlemen{grid-template-columns:auto 1fr}
+.sv-attire-card{display:grid;place-items:center;width:112px;height:104px;border:1px solid var(--goldLight);border-radius:12px;background:var(--card);color:var(--deep)}.sv-attire-card .sv-icon{width:62px;height:62px}
+.sv-attire-side{display:grid;gap:8px}.sv-attire-ladies .sv-attire-side{justify-items:end}.sv-attire-gentlemen .sv-attire-side{justify-items:start}
+.sv-attire-label{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--textMuted)}
+.sv-swatches{display:flex;flex-wrap:wrap;gap:8px}
+.sv-swatch-item{display:grid;justify-items:center;gap:2px}.sv-swatch-item small{font-size:11px;color:var(--textMuted);max-width:56px}
+.sv-swatch{display:block;width:30px;height:30px;border-radius:50%;background:var(--sv-swatch);border:2px solid var(--card);box-shadow:0 0 0 1px var(--goldLight)}
+.sv-dress-note{max-width:320px;margin:20px auto 0;font-size:14px}
+.sv-attire-avoid{max-width:300px;margin:14px auto 0;padding:10px 18px;border:1px dashed var(--textMuted);border-radius:10px}
+.sv-attire-avoid h4{font-size:11px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--textMuted)}
+
+/* ——— Rundown: dashed rail with filled sage stops, no card ——— */
+.sv-rundown-card{max-width:330px;margin:16px auto 0;text-align:left}
+.sv-itinerary+.sv-itinerary{margin-top:18px}
+.sv-itinerary h3{text-align:center;font-size:22px}
+.sv-itinerary ol{list-style:none;padding:0;margin:10px 0}
+.sv-itinerary li{position:relative;display:grid;grid-template-columns:74px 1fr;gap:30px;padding:11px 0;font-size:15px}
+.sv-itinerary li::before{content:"";position:absolute;left:88px;top:0;bottom:0;border-left:1.5px dashed var(--text)}
+.sv-itinerary li::after{content:"";position:absolute;left:82px;top:17px;width:13px;height:13px;border:1.5px solid var(--deep);border-radius:50%;background:var(--sage)}
+.sv-itinerary time{font-variant-numeric:lining-nums tabular-nums}
+
+/* ——— Gallery: one round-cornered photograph, a strip of thumbnails beneath ——— */
+.sv-carousel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;scrollbar-width:none;overscroll-behavior-x:contain;box-shadow:0 22px 34px -24px #1E221A}.sv-carousel::-webkit-scrollbar{display:none}
+.sv-slide{flex:0 0 100%;aspect-ratio:350/427;padding:0;border:0;background:var(--deep);overflow:hidden;scroll-snap-align:center}
+.sv-slide img{display:block;width:100%;height:100%;object-fit:cover}
+.sv-thumbs{display:flex;gap:10px;overflow-x:auto;margin-top:18px;padding:6px 4px;scrollbar-width:none}.sv-thumbs::-webkit-scrollbar{display:none}
+.sv-thumb{flex:0 0 74px;aspect-ratio:3/4;padding:0;border:0;border-radius:12px;overflow:hidden;background:var(--deep);opacity:.75;transition:opacity .3s,scale .3s}
+.sv-thumb[aria-current=true]{opacity:1;scale:1.08;box-shadow:0 0 0 2px #fff,0 8px 14px -8px #1E221A}
+.sv-thumb img{width:100%;height:100%;object-fit:cover}
+.sv-master [data-gallery-dialog]{background:#1E221AF2!important;color:#fff!important}
+.sv-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.sv-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Video ——— */
+.sv-footage{max-width:380px;margin:4px auto 16px;border-radius:16px;overflow:hidden;box-shadow:0 22px 34px -24px #1E221A}
+.sv-film video{display:block;width:100%;background:#1E221A}
+.sv-film [role=alert]{padding:12px;background:var(--deep)}
+
+/* ——— Love story: words laid over a tall photograph, cross-fading chapters ——— */
+.sv-story .sv-heading{margin-bottom:26px}
+.sv-book{position:relative;display:grid;max-width:360px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 22px 34px -24px #1E221A;background:var(--deep)}
+.sv-page{grid-area:1/1;position:relative;aspect-ratio:350/467;opacity:0;visibility:hidden;transition:opacity .3s cubic-bezier(.77,0,.18,1),visibility 0s .3s}
+.sv-page[data-active=true]{opacity:1;visibility:visible;transition-delay:0s}
+.sv-page-photo{position:absolute;inset:0}.sv-page-photo img{width:100%;height:100%;object-fit:cover}
+.sv-page-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#1C1F1859,#1C1F18A6)}
+.sv-page-copy{position:absolute;inset:16% 14% 16%;display:grid;align-content:center;gap:6px;overflow-y:auto;color:#fff;scrollbar-width:thin}
+.sv-page-copy .sv-script{font-size:46px;color:#fff}
+.sv-page-year{font-size:12px}
+.sv-page-copy>p:last-child{font-size:14px;line-height:1.6;text-wrap:pretty}
+.sv-arrow{position:absolute;top:50%;z-index:2;display:grid;place-items:center;width:44px;height:44px;translate:0 -50%;border:0;background:none;color:#fff}
+.sv-arrow svg{width:24px;height:24px}.sv-arrow-prev{left:0}.sv-arrow-next{right:0}
+.sv-lines{position:absolute;left:0;right:0;bottom:22px;z-index:2;display:flex;justify-content:center;gap:8px}
+.sv-lines i{width:52px;height:2px;background:#ffffff73}.sv-lines i[data-active=true]{background:#fff}
+
+/* ——— RSVP: a deep sage card holding a white form, white roses at its top ——— */
+.sv-rsvp-card{position:relative;max-width:360px;margin:0 auto;padding:48px 16px 16px;border-radius:18px;background:linear-gradient(153deg,var(--sage) 12%,var(--deep) 111%)}
+.sv-rsvp-blossom{top:-34px;left:8%;width:84%}
+.sv-card{position:relative;padding:18px 18px 8px;border-radius:12px;background:var(--card);text-align:left}
+.sv-rsvp label{display:block;margin:12px 0 4px;font-size:14px;font-weight:500}
+.sv-rsvp input:not([type=radio]),.sv-rsvp textarea{width:100%;min-height:46px;padding:10px 14px;border:1px solid var(--text);border-radius:8px;background:var(--card);color:var(--text);font-size:16px}
+.sv-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.sv-attendance{margin-top:12px!important}.sv-attendance legend{font-size:14px;font-weight:500;margin-bottom:6px}
+.sv-attendance label{display:flex!important;align-items:center;gap:10px;min-height:46px;margin:6px 0!important;padding:8px 14px;border:1px solid var(--goldLight);border-radius:8px;font-weight:400!important}
+.sv-attendance label:has(input:checked){border-color:var(--deep);background:var(--mist)}
+.sv-attendance input{accent-color:var(--deep);width:18px;height:18px}
+.sv-rsvp .sv-button-wide{margin-top:18px}
+.sv-deadline{margin-bottom:0}
+
+/* ——— Gift: gradient account cards, a white address card ——— */
+.sv-account{position:relative;display:grid;justify-items:start;max-width:340px;margin:0 auto 16px;padding:20px 22px 16px;border-radius:14px;background:linear-gradient(110deg,var(--deep),var(--sage));color:#fff;text-align:left;overflow:hidden}
+.sv-account h3{font:600 15px/1.3 var(--font-body);letter-spacing:.06em;margin-bottom:10px}
+.sv-account-label{font-size:11px;letter-spacing:.08em;opacity:.85}
+.sv-account-number{font-size:20px;font-weight:500;letter-spacing:.08em;font-variant-numeric:lining-nums;margin-bottom:6px}
+.sv-account-name{font-weight:500;margin-bottom:8px}
+.sv-account-branch{right:-34px;bottom:-60px;width:150px;opacity:.38;z-index:-0}
+.sv-shipping{position:relative;max-width:340px;margin:28px auto 0;padding:44px 22px 22px;border-radius:14px;background:var(--card);box-shadow:0 16px 34px -22px #2D332699}
+.sv-shipping-blossom{top:-30px;left:10%;width:80%}
+.sv-shipping .sv-heading{font-size:28px;margin-bottom:6px}
+.sv-shipping-name{font-weight:500;margin-bottom:4px}
+
+/* ——— Families, thanks, footnote, brand ——— */
+.sv-family{margin-top:16px}.sv-family h3{font:400 24px/1.3 var(--font-display)}.sv-family p{font-size:14px;color:var(--textMuted)}
+.sv-thanks .sv-prose{margin-top:14px}
+.sv-signoff{display:grid;gap:2px;margin-top:20px;font-weight:500}.sv-signoff span{font-weight:300;font-style:italic;color:var(--textMuted)}
+.sv-footnote{display:grid;justify-items:center;gap:12px;min-height:min(560px,80dvh);align-content:center;background:var(--deep)}
+.sv-footnote .sv-vine{top:-10px}
+.sv-footnote-names{font-size:clamp(58px,17cqw,76px);line-height:1.15}
+.sv-leaves{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.sv-leaves i{position:absolute;top:-40px;left:var(--sv-leaf-x);width:26px;opacity:0}
+.sv-leaves img{display:block;width:100%}
+.sv-brand{position:relative;display:flex;justify-content:center;padding:28px 0 32px;background:var(--sage);color:#fff}
+.sv-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.sv-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px}
+
+/* ——— Reveal (AOS grammar): pending poses; shown = rest. Individual translate/scale keep layout transforms ——— */
+.sv-master[data-animation=on] [data-sv-reveal]{transition:opacity 1s var(--sv-ease) var(--sv-delay,0ms),translate 1s var(--sv-ease) var(--sv-delay,0ms),scale 1s var(--sv-ease) var(--sv-delay,0ms),clip-path 1.4s var(--sv-ease) var(--sv-delay,0ms)}
+.sv-master[data-animation=on] [data-sv-role=ornament]{transition-duration:1.2s}
+.sv-master[data-animation=on] .sv-cover-photo[data-sv-reveal]{transition-duration:2s}
+.sv-master[data-animation=on] [data-sv-state=pending]{opacity:0}
+.sv-master[data-animation=on] [data-sv-reveal=rise][data-sv-state=pending]{translate:0 60px}
+.sv-master[data-animation=on] [data-sv-reveal=fall][data-sv-state=pending]{translate:0 -60px}
+.sv-master[data-animation=on] [data-sv-reveal=left][data-sv-state=pending]{translate:60px 0}
+.sv-master[data-animation=on] [data-sv-reveal=right][data-sv-state=pending]{translate:-60px 0}
+.sv-master[data-animation=on] [data-sv-reveal=zoom-in][data-sv-state=pending]{scale:.6}
+.sv-master[data-animation=on] [data-sv-reveal=zoom-out][data-sv-state=pending]{scale:1.2}
+.sv-master[data-animation=on] [data-sv-reveal=drop][data-sv-state=pending]{clip-path:inset(0 0 100% 0)}
+.sv-master[data-animation=on] [data-sv-reveal=drop]{clip-path:inset(0 0 0 0)}
+.sv-master[data-animation=on] [data-sv-reveal=fade][data-sv-state=pending]{opacity:0}
+
+/* ——— Ambient (Warisan): vines swing ±2° from their tops, leaves drift down the footnote ——— */
+@keyframes sv-sway{from{rotate:-2deg}to{rotate:2deg}}
+@keyframes sv-leaf-fall{0%{opacity:0;translate:0 0;rotate:0deg}10%{opacity:.85}50%{translate:-30px 320px;rotate:140deg}90%{opacity:.7}100%{opacity:0;translate:24px 680px;rotate:300deg}}
+.sv-master[data-ambient=on] .sv-sway>img{transform-origin:var(--sv-origin,50% 0%);animation:sv-sway var(--sv-sway-time,6s) ease-in-out var(--sv-beat,0s) infinite alternate}
+.sv-master[data-ambient=on] .sv-leaves i{animation:sv-leaf-fall var(--sv-leaf-time,14s) linear var(--sv-leaf-delay,0s) infinite}
+.sv-master [data-sv-visible=false] :is(.sv-sway>img,.sv-leaves i),.sv-master:has(dialog[open]) :is(.sv-sway>img,.sv-leaves i){animation-play-state:paused}
+
+@media (prefers-reduced-motion:reduce){
+  .sv-master *,.sv-master *::before,.sv-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .sv-master [data-sv-state]{opacity:1!important;translate:none!important;scale:none!important;clip-path:none!important}
+  .sv-carousel,.sv-thumbs{scroll-behavior:auto}
+}
+.sv-master[data-animation=off] [data-sv-state]{opacity:1!important;translate:none!important;scale:none!important;clip-path:none!important;transition:none!important}

@@ -55,21 +55,29 @@ export function buildCatalogCover({ key, source, output, config, cdn, localAsset
     const Cover = load(path.join(source, file)).default;
     const providerPath = path.join(source, 'src/components/shared/MotionProvider.tsx');
     const Provider = fs.existsSync(providerPath) ? load(providerPath).default : ({ children }) => children;
-    const Backdrop = key === 'noir-vow' ? load(path.join(source, 'src/components/shared/VideoBackdrop.tsx')).default : null;
+    const noir = key === 'noir-vow';
     let markup = renderToStaticMarkup(React.createElement(Provider, { animation: false },
-        Backdrop && React.createElement(Backdrop, { video: config.coverVideo }),
         React.createElement(Cover, { couple: config.couple, weddingDate: config.weddingDate, title: config.coverTitle, master: true,
-            ...(['elan-noir', 'celeste-amour', 'sienna-tapestry', 'bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'linen-letter', 'dayak', 'olive-vow-scroll', 'sage-amour-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll', 'roseraie-scroll'].includes(key) ? { heroSrc: config.gallery?.[0]?.src, music: config.music } : {}),
+            ...(noir ? { coverVideo: config.coverVideo } : {}),
+            ...(['elan-noir', 'celeste-amour', 'sienna-tapestry', 'bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'linen-letter', 'dayak', 'olive-vow-scroll', 'sage-amour-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll', 'roseraie-scroll'].includes(key) ? { heroSrc: config.gallery?.[0]?.src, music: config.music } : {}),
         }),
     ));
     markup = markup.replaceAll('loading="lazy"', 'loading="eager"').replace(/<link\b[^>]*rel="preload"[^>]*>/g, '')
-        .replace(/<video\b[^>]*>/g, tag => tag.replace(/ (?:autoPlay|autoplay|loop)=""/g, '').replace(/src="([^"]+)"/, 'preload="metadata" src="$1#t=0.1"'));
+        .replace(/<video\b[^>]*>/g, tag => {
+            const video = noir ? tag.replace(/\s+(?:hidden=""|preload="[^"]*")/g, '') : tag;
+            return video.replace(/ (?:autoPlay|autoplay|loop)=""/g, '').replace(/src="([^"]+)"/, 'preload="metadata" src="$1#t=0.1"');
+        });
     const css = `html,body{margin:0;width:390px;height:844px;overflow:hidden;pointer-events:none}body{background:var(--bg);color:var(--text)}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}[data-enter]{opacity:1!important;translate:0 0!important;scale:1!important}.snap-section,.cover-in-scroll{display:flex!important;min-height:844px!important;height:844px!important;max-height:none!important;overflow:hidden!important}.royal-gate{height:844px!important}.scroll-hint,.cover-scroll-hint{visibility:hidden}button,a{pointer-events:none}`;
     const fontLink = fonts ? '<link rel="stylesheet" href="' + fonts.replaceAll('&', '&amp;') + '">' : '';
     const slideshow = ['prada-melati', 'insang-kencana', 'twilight-castle', 'modern-editorial-slideshow', 'minimalis-burgundy'].includes(key);
-    const content = slideshow
-        ? '<div class="app-shell master-shell" data-animation="off"><div class="rimba-slideshow"><div class="master-stage"><section class="master-slide" data-slide-id="cover">' + markup + '</section></div></div></div>'
-        : '<div class="app-shell"><main class="content-scroll"><div class="snap-container">' + markup + '</div></main></div>';
+    let content;
+    if (key === 'eternal-harmony') {
+        content = '<main class="eh-master app-shell" data-animation="off"><div class="eh-deck"><div class="eh-paper" aria-hidden="true"></div><div class="eh-scroll"><div class="eh-content"><section class="eh-section eh-section-cover">' + markup + '</section></div></div></div></main>';
+    } else if (slideshow) {
+        content = '<div class="app-shell master-shell" data-animation="off"><div class="rimba-slideshow"><div class="master-stage"><section class="master-slide" data-slide-id="cover">' + markup + '</section></div></div></div>';
+    } else {
+        content = '<div class="app-shell' + (noir ? ' noir-edition' : '') + '"><main class="content-scroll"><div class="snap-container">' + markup + '</div></main></div>';
+    }
     const frame = '.app-shell,.content-scroll,.snap-container,.rimba-slideshow,.master-stage,.master-slide{width:390px!important;height:844px!important;min-height:844px!important;max-height:844px!important;margin:0!important;overflow:hidden!important}';
     const html = '<!doctype html><html lang="id" data-rimba-animation="off" data-invitation-motion="reduced"><head><meta charset="utf-8"><meta name="viewport" content="width=390,initial-scale=1"><title>' + key + ' - Rimba</title><link rel="stylesheet" href="/assets/renderers/' + key + '/renderer.css">' + fontLink + '<style>' + css + frame + '</style></head><body data-catalog-template="' + key + '">' + content + '</body></html>';
     if (/<script\b|<audio\b|<iframe\b/i.test(html)) throw new Error('Catalog cover must be a static presentation');

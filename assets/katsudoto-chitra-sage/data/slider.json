@@ -1,0 +1,107 @@
+[
+ {
+  "id": "cover-opening",
+  "slides": 1,
+  "opts": {
+   "autoplay": true,
+   "autoplaySpeed": 3000,
+   "speed": 500,
+   "fade": true,
+   "cssEase": "linear",
+   "infinite": true,
+   "arrows": false,
+   "dots": false,
+   "slidesToShow": 1,
+   "vertical": false,
+   "centerMode": false,
+   "asNavFor": null,
+   "pauseOnHover": false,
+   "swipe": true
+  }
+ },
+ {
+  "id": "cover-main",
+  "slides": 1,
+  "opts": {
+   "autoplay": true,
+   "autoplaySpeed": 3000,
+   "speed": 500,
+   "fade": true,
+   "cssEase": "linear",
+   "infinite": true,
+   "arrows": false,
+   "dots": false,
+   "slidesToShow": 1,
+   "vertical": false,
+   "centerMode": false,
+   "asNavFor": null,
+   "pauseOnHover": false,
+   "swipe": true
+  }
+ },
+ {
+  "id": "story-chitra__slider-for slick-initialized slick-s",
+  "slides": 2,
+  "opts": {
+   "autoplay": false,
+   "autoplaySpeed": 3000,
+   "speed": 300,
+   "fade": true,
+   "cssEase": "cubic-bezier(0.77, 0, 0.18, 1)",
+   "infinite": false,
+   "arrows": true,
+   "dots": false,
+   "slidesToShow": 1,
+   "vertical": false,
+   "centerMode": false,
+   "asNavFor": null,
+   "pauseOnHover": true,
+   "swipe": true
+  }
+ },
+ {
+  "id": "story-chitra__slider-nav aos-init",
+  "slides": 0,
+  "opts": null
+ },
+ {
+  "id": "gallery-chitra__slider-for slick-initialized slick",
+  "slides": 5,
+  "opts": {
+   "autoplay": false,
+   "autoplaySpeed": 3000,
+   "speed": 300,
+   "fade": true,
+   "cssEase": "cubic-bezier(0.77, 0, 0.18, 1)",
+   "infinite": true,
+   "arrows": false,
+   "dots": false,
+   "slidesToShow": 1,
+   "vertical": false,
+   "centerMode": false,
+   "asNavFor": null,
+   "pauseOnHover": true,
+   "swipe": false
+  }
+ },
+ {
+  "id": "gallery-chitra__slider-nav slick-initialized slick",
+  "slides": 5,
+  "opts": {
+   "autoplay": false,
+   "autoplaySpeed": 3000,
+   "speed": 300,
+   "fade": false,
+   "cssEase": "ease",
+   "infinite": false,
+   "arrows": false,
+   "dots": false,
+   "slidesToShow": 1,
+   "vertical": false,
+   "centerMode": false,
+   "asNavFor": null,
+   "pauseOnHover": true,
+   "swipe": true
+  }
+ }
+]

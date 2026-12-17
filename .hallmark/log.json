@@ -1,0 +1,63 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "brand",
+  "axes": "light/high-contrast-serif/chromatic-green",
+  "hero": "none (app)",
+  "nav": "kept sidebar, fixed on wide screens, live queue counts",
+  "footer": "none (app)",
+  "imagery": "none",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "queue-lead-record-glance",
+  "sections": [
+   "Overview: follow-up queue",
+   "Overview: recent orders and glance",
+   "Orders: counted tabs and payment check",
+   "Shared system: tokens, type, states"
+  ],
+  "signature": "the follow-up queue leading the overview, mirrored as counts in the sidebar and on the order tabs",
+  "waived": [
+   "49b"
+  ],
+  "prompt": "Rimba admins processing wedding invitation orders, payment checks and review moderation",
+  "date": "2026-12-16"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Narrative Workflow",
+  "theme": "brand",
+  "axes": "light/high-contrast-serif/chromatic-green",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "screenshots 2 (capture.mjs), owner hero photo, catalog thumbnails",
+  "photos": [],
+  "entry": "rise",
+  "fingerprint": "stage-split-rows-band-bento-offer-rows-statement",
+  "sections": [
+   "Stage hero",
+   "Split benefit with product",
+   "Rows process on well",
+   "Statement review band",
+   "Bento showcase",
+   "Offer packages",
+   "Rows FAQ",
+   "Statement footer"
+  ],
+  "signature": "a real Rimba invitation captured from /preview laid over the couple photo",
+  "waived": [
+   "78",
+   "83",
+   "44c",
+   "77"
+  ],
+  "prompt": "Indonesian couples choosing and paying for a self-serve digital wedding invitation",
+  "date": "2026-12-15"
+ }
+]

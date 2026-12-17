@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "templateId": "flower-garden",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Sebuah Undangan",
+    "text": "Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Terima kasih telah menjadi bagian dari hari bahagia kami.",
+    "source": "#KisahNaraDanDimas"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nara",
+      "fullName": "Nara Kirana",
+      "parents": "Putri dari Bapak Hendra Wijaya dan Ibu Ratna Sari",
+      "photo": "/assets/renderers/flower-garden/images/fg-demo-bride.webp",
+      "instagram": "@nara.contoh"
+    },
+    "groom": {
+      "name": "Dimas",
+      "fullName": "Dimas Prasetya",
+      "parents": "Putra dari Bapak Agus Prasetya dan Ibu Wulan Dewi",
+      "photo": "/assets/renderers/flower-garden/images/fg-demo-groom.webp",
+      "instagram": "@dimas.contoh"
+    },
+    "hashtag": "#KisahNaraDanDimas",
+    "quote": "Seperti bunga yang mekar pada musimnya, cinta kami tumbuh perlahan dan menemukan waktunya."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "09:00 WIB",
+      "venue": "Taman Kencana Ballroom",
+      "address": "Jl. Contoh Raya No. 12, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T09:00:00+07:00",
+      "endISO": "2027-04-10T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "11:00 – 14:00 WIB",
+      "venue": "Taman Kencana Ballroom",
+      "address": "Jl. Contoh Raya No. 12, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T11:00:00+07:00",
+      "endISO": "2027-04-10T14:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-04-10T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-1.webp",
+      "alt": "Foto ilustratif: berjalan di taman"
+    },
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-2.webp",
+      "alt": "Foto ilustratif: potret di bangku batu"
+    },
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-3.webp",
+      "alt": "Foto ilustratif: di depan rumah kaca"
+    },
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-4.webp",
+      "alt": "Foto ilustratif: detail genggaman tangan"
+    },
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-5.webp",
+      "alt": "Foto ilustratif: tertawa dengan buket"
+    },
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-6.webp",
+      "alt": "Foto ilustratif: di tepi pagar batu"
+    },
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-7.webp",
+      "alt": "Foto ilustratif: menari di bawah wisteria"
+    },
+    {
+      "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-8.webp",
+      "alt": "Foto ilustratif: bersandar di bahu"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/flower-garden/audio/fg-spring-path.wav",
+    "file": "",
+    "title": "Spring Path",
+    "artist": "Rimba · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan Pertama",
+      "year": "2021",
+      "description": "Secangkir kopi di teras kafe menjadi awal percakapan yang tak pernah selesai.",
+      "image": "/assets/renderers/flower-garden/images/fg-demo-story-1.webp"
+    },
+    {
+      "chapter": "Berjalan Bersama",
+      "year": "2025",
+      "description": "Kami belajar melangkah seirama, melewati musim demi musim bersama.",
+      "image": "/assets/renderers/flower-garden/images/fg-demo-story-2.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Garden Pastel",
+    "description": "Kami akan berbahagia bila Anda hadir dengan busana bernuansa taman berikut.",
+    "colors": [
+      {
+        "hex": "#723D4C",
+        "name": "Plum"
+      },
+      {
+        "hex": "#D9A7B0",
+        "name": "Dusty rose"
+      },
+      {
+        "hex": "#B7C9A8",
+        "name": "Sage"
+      },
+      {
+        "hex": "#F4EDDE",
+        "name": "Krem"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "11.30",
+        "title": "Potong kue dan sambutan"
+      },
+      {
+        "time": "12.00",
+        "title": "Sesi foto"
+      },
+      {
+        "time": "13.00",
+        "title": "Dansa pertama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Hendra Wijaya",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Agus Prasetya",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "lovestory",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#EAF1E6",
+      "surface": "#F4EDDE",
+      "surface2": "#723D4C",
+      "text": "#3B5D3B",
+      "textMuted": "#5E7560",
+      "textDim": "#8A9B87",
+      "accent": "#723D4C",
+      "gold": "#B89A5E",
+      "goldLight": "#DED19D",
+      "goldDim": "#8E7A4F"
+    },
+    "typography": {
+      "displayFont": "Halant",
+      "bodyFont": "Halant",
+      "scriptFont": "Imperial Script"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/flower-garden/video/fg-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Nara dan Dimas.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/flower-garden/images/fg-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan di taman"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/flower-garden/images/fg-demo-poster.webp",
+        "alt": "Poster video pre-wedding ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/flower-garden/images/fg-demo-gallery-7.webp",
+        "alt": "Foto ilustratif menari di bawah wisteria"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-04-03"
+}

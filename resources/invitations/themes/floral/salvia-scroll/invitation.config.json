@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "templateId": "salvia-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Sepatah Kata",
+    "text": "Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. (QS. Ar-Rum: 21)"
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Dari lubuk hati terdalam, terima kasih telah menjadi bagian dari hari bahagia kami. Kami sungguh beruntung memiliki Anda dan merasa terhormat bila Anda dapat hadir bersama kami.",
+    "source": "#ArunaBimaSelamanya"
+  },
+  "couple": {
+    "bride": {
+      "name": "Aruna",
+      "fullName": "Aruna Kinanti",
+      "parents": "Putri dari Bapak Hadi Santoso dan Ibu Laras Wening",
+      "photo": "/assets/renderers/salvia-scroll/images/sv-demo-bride.webp",
+      "instagram": "@aruna.contoh"
+    },
+    "groom": {
+      "name": "Bima",
+      "fullName": "Bima Adiwangsa",
+      "parents": "Putra dari Bapak Rangga Adiwangsa dan Ibu Sekar Ayu",
+      "photo": "/assets/renderers/salvia-scroll/images/sv-demo-groom.webp",
+      "instagram": "@bima.contoh"
+    },
+    "hashtag": "#ArunaBimaSelamanya",
+    "quote": ""
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "09:00 WIB",
+      "venue": "Paviliun Salvia",
+      "address": "Jl. Contoh Kebun Raya No. 8, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T09:00:00+07:00",
+      "endISO": "2027-04-10T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "11:00 – 14:00 WIB",
+      "venue": "Paviliun Salvia",
+      "address": "Jl. Contoh Kebun Raya No. 8, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T11:00:00+07:00",
+      "endISO": "2027-04-10T14:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-04-10T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/salvia-scroll/images/sv-demo-gallery-1.webp",
+      "alt": "Foto ilustratif: berdua di taman hortensia"
+    },
+    {
+      "src": "/assets/renderers/salvia-scroll/images/sv-demo-gallery-2.webp",
+      "alt": "Foto ilustratif: berjalan di taman"
+    },
+    {
+      "src": "/assets/renderers/salvia-scroll/images/sv-demo-gallery-3.webp",
+      "alt": "Foto ilustratif: potret di bangku batu"
+    },
+    {
+      "src": "/assets/renderers/salvia-scroll/images/sv-demo-gallery-4.webp",
+      "alt": "Foto ilustratif: di depan rumah kaca"
+    },
+    {
+      "src": "/assets/renderers/salvia-scroll/images/sv-demo-gallery-5.webp",
+      "alt": "Foto ilustratif: tertawa dengan buket"
+    },
+    {
+      "src": "/assets/renderers/salvia-scroll/images/sv-demo-gallery-6.webp",
+      "alt": "Foto ilustratif: menari di bawah wisteria"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/salvia-scroll/audio/sv-spring-path.wav",
+    "file": "",
+    "title": "Spring Path",
+    "artist": "Rimba · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Kenangan Kami",
+      "year": "2021",
+      "description": "Kami bertemu lewat sahabat yang sama di sebuah pameran tanaman. Obrolan kecil tentang pot daun sage berubah menjadi janji minum kopi minggu berikutnya, lalu minggu-minggu sesudahnya.",
+      "image": "/assets/renderers/salvia-scroll/images/sv-demo-story-1.webp"
+    },
+    {
+      "chapter": "Perjalanan Kami",
+      "year": "2026",
+      "description": "Yang paling kami nantikan, selain menghabiskan sisa hidup bersama, adalah berkumpul dengan semua orang yang kami sayangi di tempat yang sama indahnya. Kami tidak sabar menyambut Anda.",
+      "image": "/assets/renderers/salvia-scroll/images/sv-demo-story-2.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Sage & Ivory",
+    "description": "Kami akan berbahagia bila Anda hadir dalam nuansa hijau sage dan netral lembut.",
+    "colors": [
+      {
+        "hex": "#919B8D",
+        "name": "Sage"
+      },
+      {
+        "hex": "#53594A",
+        "name": "Hijau lumut"
+      },
+      {
+        "hex": "#E7EBE9",
+        "name": "Kabut"
+      },
+      {
+        "hex": "#D8CFC4",
+        "name": "Pasir"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "11.30",
+        "title": "Potong kue dan sambutan"
+      },
+      {
+        "time": "12.00",
+        "title": "Sesi foto"
+      },
+      {
+        "time": "13.00",
+        "title": "Dansa pertama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Hadi Santoso",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Rangga Adiwangsa",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "lovestory",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#EEF3F1",
+      "surface": "#FFFFFF",
+      "surface2": "#919B8D",
+      "text": "#3F3F3F",
+      "textMuted": "#5E6359",
+      "textDim": "#8C9288",
+      "accent": "#53594A",
+      "gold": "#919B8D",
+      "goldLight": "#D5DCD3",
+      "goldDim": "#3E4337"
+    },
+    "typography": {
+      "displayFont": "Instrument Serif",
+      "bodyFont": "Jost",
+      "scriptFont": "Mrs Saint Delafield"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/salvia-scroll/video/sv-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda merayakan hari bahagia Aruna dan Bima di taman kaca.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/salvia-scroll/images/sv-demo-cover.webp",
+        "alt": "Foto ilustratif pasangan di taman"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/salvia-scroll/images/sv-demo-poster.webp",
+        "alt": "Poster video pre-wedding ilustratif"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-04-03"
+}

@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/admin-dashboard.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Dashboard admin Rimba",
+  "summary": "Describes the Rimba admin dashboard layout, summary cards, order search, responsive behavior, and test approach for managing orders, customers, catalog and content.",
+  "scope": ["admin dashboard", "orders", "invitations", "customers", "catalog", "website content", "topbar search", "summary cards", "sidebar", "invitation distribution", "payment queue", "reviews", "customer verification"],
+  "cross_refs": ["Rimba/components/watermelon/library-dashboard", "Rimba/components/ui", "storage/framework/testing/admin-library-refresh/", "/admin/orders"],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

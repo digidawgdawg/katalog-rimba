@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "templateId": "timeless-romance",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Sebuah Undangan",
+    "text": "Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Kehadiran, doa, dan kasih Anda adalah hadiah terindah bagi kami. Terima kasih telah menjadi bagian dari kisah kami.",
+    "source": "#ClaraDanAdrian"
+  },
+  "couple": {
+    "bride": {
+      "name": "Clara",
+      "fullName": "Clara Anindita",
+      "parents": "Putri dari Bapak Hartono dan Ibu Melati",
+      "photo": "/assets/renderers/timeless-romance/images/tr-demo-bride.webp",
+      "instagram": "@clara.contoh"
+    },
+    "groom": {
+      "name": "Adrian",
+      "fullName": "Adrian Wiradi",
+      "parents": "Putra dari Bapak Wiradi dan Ibu Laras",
+      "photo": "/assets/renderers/timeless-romance/images/tr-demo-groom.webp",
+      "instagram": "@adrian.contoh"
+    },
+    "hashtag": "#ClaraDanAdrian",
+    "quote": "Di antara begitu banyak kemungkinan, kami menemukan satu sama lain dan memilih untuk berjalan bersama."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "09:00 WIB",
+      "venue": "Gedung Serbaguna Taman Rimba",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-06-20T09:00:00+07:00",
+      "endISO": "2027-06-20T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "17:00 WIB",
+      "venue": "Gedung Serbaguna Taman Rimba",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-06-20T17:00:00+07:00",
+      "endISO": "2027-06-20T20:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/timeless-romance/images/tr-demo-couple.webp",
+      "alt": "Foto ilustratif pasangan di serambi berpilar"
+    },
+    {
+      "src": "/assets/renderers/timeless-romance/images/tr-demo-walk.webp",
+      "alt": "Foto ilustratif pasangan berjalan di pelataran"
+    },
+    {
+      "src": "/assets/renderers/timeless-romance/images/tr-demo-rings.webp",
+      "alt": "Foto ilustratif cincin emas dan buket mawar marun"
+    },
+    {
+      "src": "/assets/renderers/timeless-romance/images/tr-demo-bride.webp",
+      "alt": "Foto ilustratif mempelai wanita"
+    },
+    {
+      "src": "/assets/renderers/timeless-romance/images/tr-demo-groom.webp",
+      "alt": "Foto ilustratif mempelai pria"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/timeless-romance/audio/tr-waltz.wav",
+    "file": "",
+    "title": "Timeless Waltz",
+    "artist": "Rimba · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Sebuah Pertemuan",
+      "year": "2021",
+      "description": "Sebuah percakapan singkat menjadi awal kisah kami.",
+      "image": "/assets/renderers/timeless-romance/images/tr-demo-couple.webp"
+    },
+    {
+      "chapter": "Langkah Bersama",
+      "year": "2024",
+      "description": "Kami belajar merayakan hal kecil dan saling menemani dalam langkah-langkah besar.",
+      "image": "/assets/renderers/timeless-romance/images/tr-demo-walk.webp"
+    },
+    {
+      "chapter": "Sebuah Janji",
+      "year": "2027",
+      "description": "Kami memilih untuk melanjutkan perjalanan ini bersama.",
+      "image": "/assets/renderers/timeless-romance/images/tr-demo-rings.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Ivory & Gold",
+    "description": "Kami akan sangat berbahagia jika Anda hadir dengan busana bernuansa lembut berikut.",
+    "colors": [
+      {
+        "hex": "#EFE6D6",
+        "name": "Ivory"
+      },
+      {
+        "hex": "#D8C3A0",
+        "name": "Champagne"
+      },
+      {
+        "hex": "#B49A69",
+        "name": "Antique gold"
+      },
+      {
+        "hex": "#6F5B45",
+        "name": "Mocha"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "17.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18.00",
+        "title": "Santap malam"
+      },
+      {
+        "time": "19.30",
+        "title": "Dansa pertama dan potong kue"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Hartono",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Wiradi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "lovestory",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#17130E",
+      "surface": "#E7E4DB",
+      "surface2": "#48110C",
+      "text": "#E7E4DB",
+      "textMuted": "#BDB29A",
+      "textDim": "#8E8370",
+      "accent": "#A29166",
+      "gold": "#B8A274",
+      "goldLight": "#E3D3A6",
+      "goldDim": "#7E6E4C"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Jost",
+      "scriptFont": "Great Vibes"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/timeless-romance/video/tr-film.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Clara dan Adrian.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/timeless-romance/images/tr-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/timeless-romance/images/tr-demo-walk.webp",
+        "alt": "Foto ilustratif pasangan berjalan di pelataran"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/timeless-romance/images/tr-demo-walk.webp",
+        "alt": "Foto ilustratif pasangan berjalan di pelataran"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-06-13"
+}

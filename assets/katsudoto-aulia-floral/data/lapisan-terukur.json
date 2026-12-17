@@ -1,0 +1,2504 @@
+{
+  "cover": [
+    {
+      "asset": "bg-cover.png",
+      "role": "orn-cover-center",
+      "x": -106,
+      "y": 0,
+      "width": 602,
+      "height": 549,
+      "stack": "auto",
+      "ratio": [
+        365,
+        333
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-08.png",
+      "role": "orn-cover-6 right",
+      "x": 291,
+      "y": 0,
+      "width": 207,
+      "height": 373,
+      "stack": "auto",
+      "ratio": [
+        600,
+        1084
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-08.png",
+      "role": "orn-cover-6 left",
+      "x": -107,
+      "y": 0,
+      "width": 207,
+      "height": 373,
+      "stack": "auto",
+      "ratio": [
+        600,
+        1084
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-07.png",
+      "role": "orn-cover-5 right",
+      "x": 293,
+      "y": 143,
+      "width": 203,
+      "height": 304,
+      "stack": "auto",
+      "ratio": [
+        406,
+        608
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-07.png",
+      "role": "orn-cover-5 left",
+      "x": -106,
+      "y": 143,
+      "width": 203,
+      "height": 304,
+      "stack": "auto",
+      "ratio": [
+        406,
+        608
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc1OTktMjAwMC0yMDAwLTE3NjI4Mzk0NDktNzQ3OWVjMGFjMDI1YzQyNzE4YTUzNzE0LmpwZWc.webp",
+      "role": "orn-cover-frame",
+      "x": 62,
+      "y": 190,
+      "width": 265,
+      "height": 337,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1620
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "frame-cover.png",
+      "role": "orn-cover-frame",
+      "x": 25,
+      "y": 143,
+      "width": 340,
+      "height": 428,
+      "stack": "auto",
+      "ratio": [
+        681,
+        858
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-05.png",
+      "role": "orn-cover-3-1",
+      "x": 297,
+      "y": 325,
+      "width": 40,
+      "height": 87,
+      "stack": "auto",
+      "ratio": [
+        160,
+        348
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-cover-3 right",
+      "x": 298,
+      "y": 312,
+      "width": 67,
+      "height": 134,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-05.png",
+      "role": "orn-cover-3-1",
+      "x": 53,
+      "y": 325,
+      "width": 40,
+      "height": 87,
+      "stack": "auto",
+      "ratio": [
+        160,
+        348
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-cover-3 left",
+      "x": 25,
+      "y": 312,
+      "width": 67,
+      "height": 134,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-03.png",
+      "role": "orn-cover-2 right",
+      "x": 275,
+      "y": 393,
+      "width": 86,
+      "height": 118,
+      "stack": "auto",
+      "ratio": [
+        344,
+        472
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-03.png",
+      "role": "orn-cover-2 left",
+      "x": 29,
+      "y": 393,
+      "width": 86,
+      "height": 118,
+      "stack": "auto",
+      "ratio": [
+        344,
+        472
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-02.png",
+      "role": "orn-cover-1-1",
+      "x": 231,
+      "y": 494,
+      "width": 68,
+      "height": 102,
+      "stack": "auto",
+      "ratio": [
+        268,
+        405
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-01.png",
+      "role": "orn-cover-1 right",
+      "x": 202,
+      "y": 417,
+      "width": 144,
+      "height": 143,
+      "stack": "auto",
+      "ratio": [
+        584,
+        580
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-02.png",
+      "role": "orn-cover-1-1",
+      "x": 91,
+      "y": 494,
+      "width": 68,
+      "height": 102,
+      "stack": "auto",
+      "ratio": [
+        268,
+        405
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-01.png",
+      "role": "orn-cover-1 left",
+      "x": 44,
+      "y": 417,
+      "width": 144,
+      "height": 143,
+      "stack": "auto",
+      "ratio": [
+        584,
+        580
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-kupu-1.png",
+      "role": "orn-cover-kp1 kupu-1",
+      "x": 12,
+      "y": 473,
+      "width": 25,
+      "height": 32,
+      "stack": "auto",
+      "ratio": [
+        118,
+        128
+      ],
+      "flip": "matrix(0.825057, 0, 0, 1, -23.3664, 25.3441)"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-cover-4 right",
+      "x": 269,
+      "y": 139,
+      "width": 223,
+      "height": 264,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "matrix(0.998961, 0.0455679, -0.0455679, 0.998961, 0, 0)"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-cover-4 left",
+      "x": -102,
+      "y": 139,
+      "width": 223,
+      "height": 264,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "matrix(0.998961, 0.0455679, -0.0455679, 0.998961, 0, 0)"
+    },
+    {
+      "asset": "Orn-kupu-2.png",
+      "role": "orn-cover-kp2 kupu-2",
+      "x": 363,
+      "y": 321,
+      "width": 32,
+      "height": 46,
+      "stack": "auto",
+      "ratio": [
+        155,
+        184
+      ],
+      "flip": "matrix(0.825057, 0, 0, 1, 30.1663, 35.8065)"
+    }
+  ],
+  "quote": [
+    {
+      "asset": "frame-quote.png",
+      "role": "Quote Frame",
+      "x": 24,
+      "y": 20,
+      "width": 342,
+      "height": 317,
+      "stack": "auto",
+      "ratio": [
+        1200,
+        1112
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-quote-1-3",
+      "x": 306,
+      "y": 355,
+      "width": 31,
+      "height": 62,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-quote-1-2",
+      "x": 281,
+      "y": 356,
+      "width": 13,
+      "height": 48,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "matrix(0.998795, 0.0490755, -0.0490755, 0.998795, 0, 0)"
+    },
+    {
+      "asset": "Orn-11.png",
+      "role": "orn-quote-1-1",
+      "x": 246,
+      "y": 375,
+      "width": 24,
+      "height": 43,
+      "stack": "auto",
+      "ratio": [
+        160,
+        284
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-09.png",
+      "role": "orn-quote-1 right",
+      "x": 221,
+      "y": 379,
+      "width": 78,
+      "height": 42,
+      "stack": "auto",
+      "ratio": [
+        937,
+        502
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-quote-1-3",
+      "x": 53,
+      "y": 355,
+      "width": 31,
+      "height": 62,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-quote-1-2",
+      "x": 96,
+      "y": 356,
+      "width": 13,
+      "height": 48,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "matrix(0.998795, 0.0490755, -0.0490755, 0.998795, 0, 0)"
+    },
+    {
+      "asset": "Orn-11.png",
+      "role": "orn-quote-1-1",
+      "x": 120,
+      "y": 375,
+      "width": 24,
+      "height": 43,
+      "stack": "auto",
+      "ratio": [
+        160,
+        284
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-09.png",
+      "role": "orn-quote-1 left",
+      "x": 91,
+      "y": 379,
+      "width": 78,
+      "height": 42,
+      "stack": "auto",
+      "ratio": [
+        937,
+        502
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-quote-2-1",
+      "x": 318,
+      "y": 390,
+      "width": 17,
+      "height": 35,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-14.png",
+      "role": "orn-quote-2 right",
+      "x": 303,
+      "y": 418,
+      "width": 32,
+      "height": 21,
+      "stack": "auto",
+      "ratio": [
+        212,
+        136
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-quote-2-1",
+      "x": 55,
+      "y": 390,
+      "width": 17,
+      "height": 35,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-14.png",
+      "role": "orn-quote-2 left",
+      "x": 55,
+      "y": 418,
+      "width": 32,
+      "height": 21,
+      "stack": "auto",
+      "ratio": [
+        212,
+        136
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-18.png",
+      "role": "orn-quote-4 right",
+      "x": 318,
+      "y": 65,
+      "width": 45,
+      "height": 89,
+      "stack": "auto",
+      "ratio": [
+        316,
+        676
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-18.png",
+      "role": "orn-quote-4 left",
+      "x": 27,
+      "y": 65,
+      "width": 45,
+      "height": 89,
+      "stack": "auto",
+      "ratio": [
+        316,
+        676
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-16.png",
+      "role": "orn-quote-3 right",
+      "x": 291,
+      "y": 35,
+      "width": 78,
+      "height": 74,
+      "stack": "auto",
+      "ratio": [
+        296,
+        280
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-16.png",
+      "role": "orn-quote-3 left",
+      "x": 21,
+      "y": 35,
+      "width": 78,
+      "height": 74,
+      "stack": "auto",
+      "ratio": [
+        296,
+        280
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-10.png",
+      "role": "orn-quote-1 center",
+      "x": 170,
+      "y": 381,
+      "width": 50,
+      "height": 40,
+      "stack": "auto",
+      "ratio": [
+        332,
+        268
+      ],
+      "flip": "none"
+    }
+  ],
+  "couple": [
+    {
+      "asset": "Orn-08.png",
+      "role": "orn-cp-5",
+      "x": -102,
+      "y": 419,
+      "width": 143,
+      "height": 258,
+      "stack": "auto",
+      "ratio": [
+        600,
+        1084
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-cp-4",
+      "x": 329,
+      "y": 295,
+      "width": 115,
+      "height": 180,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "matrix(0.999246, 0.0388205, -0.0388205, 0.999246, 0, 0)"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-cp-4-1",
+      "x": 382,
+      "y": 340,
+      "width": 61,
+      "height": 96,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-02.png",
+      "role": "orn-cp-3",
+      "x": 88,
+      "y": 328,
+      "width": 75,
+      "height": 93,
+      "stack": "auto",
+      "ratio": [
+        268,
+        405
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-23.png",
+      "role": "orn-cp-2",
+      "x": 165,
+      "y": 327,
+      "width": 41,
+      "height": 118,
+      "stack": "auto",
+      "ratio": [
+        264,
+        788
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-cp-2-1",
+      "x": 197,
+      "y": 303,
+      "width": 44,
+      "height": 89,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc1NDUtMTIwMC0xMjAwLTE3NjI4MzgxMDctZTY0YjViMTM4ZWM3YzVlZGMzZDZjYzViLmpwZWc.webp",
+      "role": "img-wrap",
+      "x": 101,
+      "y": 254,
+      "width": 294,
+      "height": 382,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1080
+      ],
+      "flip": "matrix(-1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "asset": "frame-couple.png",
+      "role": "Frame",
+      "x": 140,
+      "y": 312,
+      "width": 216,
+      "height": 263,
+      "stack": "auto",
+      "ratio": [
+        600,
+        730
+      ],
+      "flip": "matrix(-1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "asset": "Orn-22.png",
+      "role": "orn-cp-1-4",
+      "x": 316,
+      "y": 599,
+      "width": 65,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        296,
+        452
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-18.png",
+      "role": "orn-cp-1-3-1",
+      "x": 182,
+      "y": 606,
+      "width": 127,
+      "height": 101,
+      "stack": "auto",
+      "ratio": [
+        316,
+        676
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-20.png",
+      "role": "orn-cp-1-3",
+      "x": 265,
+      "y": 576,
+      "width": 85,
+      "height": 42,
+      "stack": "auto",
+      "ratio": [
+        308,
+        152
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-19.png",
+      "role": "orn-cp-1-1",
+      "x": 301,
+      "y": 582,
+      "width": 120,
+      "height": 44,
+      "stack": "auto",
+      "ratio": [
+        596,
+        220
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-cp-1-2",
+      "x": 287,
+      "y": 608,
+      "width": 68,
+      "height": 22,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-17.png",
+      "role": "orn-cp-1",
+      "x": 272,
+      "y": 576,
+      "width": 76,
+      "height": 61,
+      "stack": "auto",
+      "ratio": [
+        520,
+        416
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-24.png",
+      "role": "orn-cp-6",
+      "x": -13,
+      "y": 538,
+      "width": 72,
+      "height": 168,
+      "stack": "auto",
+      "ratio": [
+        483,
+        1124
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-08.png",
+      "role": "orn-cp-5",
+      "x": 350,
+      "y": 1188,
+      "width": 143,
+      "height": 258,
+      "stack": "auto",
+      "ratio": [
+        600,
+        1084
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-cp-4",
+      "x": -54,
+      "y": 1065,
+      "width": 115,
+      "height": 180,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "matrix(0.999246, 0.0388205, -0.0388205, 0.999246, 0, 0)"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-cp-4-1",
+      "x": -53,
+      "y": 1110,
+      "width": 61,
+      "height": 96,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-02.png",
+      "role": "orn-cp-3",
+      "x": 227,
+      "y": 1098,
+      "width": 75,
+      "height": 93,
+      "stack": "auto",
+      "ratio": [
+        268,
+        405
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-23.png",
+      "role": "orn-cp-2",
+      "x": 184,
+      "y": 1097,
+      "width": 41,
+      "height": 118,
+      "stack": "auto",
+      "ratio": [
+        264,
+        788
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-cp-2-1",
+      "x": 149,
+      "y": 1073,
+      "width": 44,
+      "height": 89,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc1NDMtMTIwMC0xMjAwLTE3NjI4MzgwODEtM2ZlNDJlZTJhNmJkZGJhYjcwNGYwMzVmLmpwZWc.webp",
+      "role": "img-wrap",
+      "x": -5,
+      "y": 1024,
+      "width": 294,
+      "height": 382,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1080
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "frame-couple.png",
+      "role": "Frame",
+      "x": 34,
+      "y": 1082,
+      "width": 216,
+      "height": 263,
+      "stack": "auto",
+      "ratio": [
+        600,
+        730
+      ],
+      "flip": "matrix(-1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "asset": "Orn-22.png",
+      "role": "orn-cp-1-4",
+      "x": 9,
+      "y": 1369,
+      "width": 65,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        296,
+        452
+      ],
+      "flip": "matrix(0.998866, 0.0476106, -0.0476106, 0.998866, 0, 0)"
+    },
+    {
+      "asset": "Orn-18.png",
+      "role": "orn-cp-1-3-1",
+      "x": 80,
+      "y": 1376,
+      "width": 127,
+      "height": 101,
+      "stack": "auto",
+      "ratio": [
+        316,
+        676
+      ],
+      "flip": "matrix(0.999937, 0.0111833, -0.0111833, 0.999937, 0, 0)"
+    },
+    {
+      "asset": "Orn-20.png",
+      "role": "orn-cp-1-3",
+      "x": 39,
+      "y": 1346,
+      "width": 85,
+      "height": 42,
+      "stack": "auto",
+      "ratio": [
+        308,
+        152
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-19.png",
+      "role": "orn-cp-1-1",
+      "x": -31,
+      "y": 1352,
+      "width": 120,
+      "height": 44,
+      "stack": "auto",
+      "ratio": [
+        596,
+        220
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-cp-1-2",
+      "x": 35,
+      "y": 1378,
+      "width": 68,
+      "height": 22,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-17.png",
+      "role": "orn-cp-1",
+      "x": 42,
+      "y": 1346,
+      "width": 76,
+      "height": 61,
+      "stack": "auto",
+      "ratio": [
+        520,
+        416
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-24.png",
+      "role": "orn-cp-6",
+      "x": 330,
+      "y": 1308,
+      "width": 72,
+      "height": 168,
+      "stack": "auto",
+      "ratio": [
+        483,
+        1124
+      ],
+      "flip": "none"
+    }
+  ],
+  "event": [
+    {
+      "asset": "Orn-34.png",
+      "role": "orn-agenda-cb",
+      "x": -75,
+      "y": 670,
+      "width": 540,
+      "height": 244,
+      "stack": "auto",
+      "ratio": [
+        862,
+        390
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-33.png",
+      "role": "orn-agenda-center",
+      "x": -39,
+      "y": 640,
+      "width": 468,
+      "height": 202,
+      "stack": "auto",
+      "ratio": [
+        780,
+        336
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-27.png",
+      "role": "orn-agenda-1 right",
+      "x": 324,
+      "y": 563,
+      "width": 166,
+      "height": 174,
+      "stack": "auto",
+      "ratio": [
+        456,
+        477
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-27.png",
+      "role": "orn-agenda-1 left",
+      "x": -100,
+      "y": 563,
+      "width": 166,
+      "height": 174,
+      "stack": "auto",
+      "ratio": [
+        456,
+        477
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-agenda-5 right",
+      "x": 319,
+      "y": 466,
+      "width": 139,
+      "height": 227,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-agenda-5 left",
+      "x": -68,
+      "y": 466,
+      "width": 139,
+      "height": 227,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-24.png",
+      "role": "orn-agenda-6 right",
+      "x": 322,
+      "y": 337,
+      "width": 122,
+      "height": 284,
+      "stack": "auto",
+      "ratio": [
+        483,
+        1124
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-24.png",
+      "role": "orn-agenda-6 left",
+      "x": -54,
+      "y": 337,
+      "width": 122,
+      "height": 284,
+      "stack": "auto",
+      "ratio": [
+        483,
+        1124
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-07.png",
+      "role": "orn-agenda-2 left",
+      "x": 23,
+      "y": 741,
+      "width": 92,
+      "height": 138,
+      "stack": "auto",
+      "ratio": [
+        406,
+        608
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-07.png",
+      "role": "orn-agenda-2 right",
+      "x": 275,
+      "y": 741,
+      "width": 92,
+      "height": 138,
+      "stack": "auto",
+      "ratio": [
+        406,
+        608
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-35.png",
+      "role": "orn-agenda-2-1 right",
+      "x": 277,
+      "y": 749,
+      "width": 115,
+      "height": 114,
+      "stack": "auto",
+      "ratio": [
+        487,
+        481
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-35.png",
+      "role": "orn-agenda-2-1 left",
+      "x": -2,
+      "y": 749,
+      "width": 115,
+      "height": 114,
+      "stack": "auto",
+      "ratio": [
+        487,
+        481
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-38.png",
+      "role": "orn-agenda-4",
+      "x": 160,
+      "y": 770,
+      "width": 69,
+      "height": 41,
+      "stack": "auto",
+      "ratio": [
+        776,
+        464
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-agenda-3-3",
+      "x": -74,
+      "y": 739,
+      "width": 46,
+      "height": 93,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-41.png",
+      "role": "orn-agenda-3-4",
+      "x": -60,
+      "y": 751,
+      "width": 61,
+      "height": 79,
+      "stack": "auto",
+      "ratio": [
+        244,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-40.png",
+      "role": "orn-agenda-3-2",
+      "x": -113,
+      "y": 742,
+      "width": 62,
+      "height": 86,
+      "stack": "auto",
+      "ratio": [
+        340,
+        488
+      ],
+      "flip": "matrix(0.998692, 0.0511335, -0.0511335, 0.998692, 0, 0)"
+    },
+    {
+      "asset": "Orn-36.png",
+      "role": "orn-agenda-3 left",
+      "x": -75,
+      "y": 781,
+      "width": 126,
+      "height": 38,
+      "stack": "auto",
+      "ratio": [
+        600,
+        183
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-39.png",
+      "role": "orn-agenda-3-1",
+      "x": -97,
+      "y": 798,
+      "width": 45,
+      "height": 29,
+      "stack": "auto",
+      "ratio": [
+        302,
+        195
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-agenda-3-3",
+      "x": 418,
+      "y": 739,
+      "width": 46,
+      "height": 93,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-41.png",
+      "role": "orn-agenda-3-4",
+      "x": 389,
+      "y": 751,
+      "width": 61,
+      "height": 79,
+      "stack": "auto",
+      "ratio": [
+        244,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-40.png",
+      "role": "orn-agenda-3-2",
+      "x": 441,
+      "y": 742,
+      "width": 62,
+      "height": 86,
+      "stack": "auto",
+      "ratio": [
+        340,
+        488
+      ],
+      "flip": "matrix(0.998692, 0.0511335, -0.0511335, 0.998692, 0, 0)"
+    },
+    {
+      "asset": "Orn-36.png",
+      "role": "orn-agenda-3 right",
+      "x": 339,
+      "y": 781,
+      "width": 126,
+      "height": 38,
+      "stack": "auto",
+      "ratio": [
+        600,
+        183
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-39.png",
+      "role": "orn-agenda-3-1",
+      "x": 442,
+      "y": 798,
+      "width": 45,
+      "height": 29,
+      "stack": "auto",
+      "ratio": [
+        302,
+        195
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-37.png",
+      "role": "orn-agenda-3 center",
+      "x": 162,
+      "y": 783,
+      "width": 66,
+      "height": 33,
+      "stack": "auto",
+      "ratio": [
+        440,
+        220
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "frame-event.png",
+      "role": "Ornament",
+      "x": 15,
+      "y": 195,
+      "width": 360,
+      "height": 547,
+      "stack": "auto",
+      "ratio": [
+        1202,
+        1828
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-frame-ev-6-1",
+      "x": 34,
+      "y": 421,
+      "width": 35,
+      "height": 67,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-46.png",
+      "role": "orn-frame-ev-6",
+      "x": 33,
+      "y": 428,
+      "width": 40,
+      "height": 168,
+      "stack": "auto",
+      "ratio": [
+        268,
+        1120
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-frame-ev-7",
+      "x": 26,
+      "y": 335,
+      "width": 44,
+      "height": 82,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "matrix(0.998635, 0.0522277, -0.0522277, 0.998635, 0, 0)"
+    },
+    {
+      "asset": "Orn-45.png",
+      "role": "orn-frame-ev-5",
+      "x": 31,
+      "y": 480,
+      "width": 46,
+      "height": 81,
+      "stack": "auto",
+      "ratio": [
+        304,
+        540
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-frame-ev-4",
+      "x": 48,
+      "y": 569,
+      "width": 14,
+      "height": 64,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-43.png",
+      "role": "orn-frame-ev-2",
+      "x": 98,
+      "y": 633,
+      "width": 82,
+      "height": 65,
+      "stack": "auto",
+      "ratio": [
+        549,
+        436
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-44.png",
+      "role": "orn-frame-ev-3",
+      "x": 113,
+      "y": 635,
+      "width": 107,
+      "height": 63,
+      "stack": "auto",
+      "ratio": [
+        677,
+        241
+      ],
+      "flip": "matrix(0.999329, 0.0366276, -0.0366276, 0.999329, 0, 0)"
+    },
+    {
+      "asset": "Orn-42.png",
+      "role": "orn-frame-ev-1",
+      "x": 45,
+      "y": 607,
+      "width": 64,
+      "height": 49,
+      "stack": "auto",
+      "ratio": [
+        430,
+        330
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-frame-ev-6-1",
+      "x": 321,
+      "y": 421,
+      "width": 35,
+      "height": 67,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-46.png",
+      "role": "orn-frame-ev-6",
+      "x": 317,
+      "y": 428,
+      "width": 40,
+      "height": 168,
+      "stack": "auto",
+      "ratio": [
+        268,
+        1120
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-frame-ev-7",
+      "x": 320,
+      "y": 335,
+      "width": 44,
+      "height": 82,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "matrix(0.998635, 0.0522277, -0.0522277, 0.998635, 0, 0)"
+    },
+    {
+      "asset": "Orn-45.png",
+      "role": "orn-frame-ev-5",
+      "x": 314,
+      "y": 480,
+      "width": 46,
+      "height": 81,
+      "stack": "auto",
+      "ratio": [
+        304,
+        540
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-frame-ev-4",
+      "x": 329,
+      "y": 569,
+      "width": 14,
+      "height": 64,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-42.png",
+      "role": "orn-frame-ev-1",
+      "x": 281,
+      "y": 607,
+      "width": 64,
+      "height": 49,
+      "stack": "auto",
+      "ratio": [
+        430,
+        330
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-burung.png",
+      "role": "orn-agenda-6-burung bird",
+      "x": 291,
+      "y": 259,
+      "width": 33,
+      "height": 24,
+      "stack": "auto",
+      "ratio": [
+        208,
+        152
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-34.png",
+      "role": "orn-agenda-cb",
+      "x": -75,
+      "y": 1320,
+      "width": 540,
+      "height": 244,
+      "stack": "auto",
+      "ratio": [
+        862,
+        390
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-33.png",
+      "role": "orn-agenda-center",
+      "x": -39,
+      "y": 1291,
+      "width": 468,
+      "height": 202,
+      "stack": "auto",
+      "ratio": [
+        780,
+        336
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-27.png",
+      "role": "orn-agenda-1 right",
+      "x": 324,
+      "y": 1213,
+      "width": 166,
+      "height": 174,
+      "stack": "auto",
+      "ratio": [
+        456,
+        477
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-27.png",
+      "role": "orn-agenda-1 left",
+      "x": -100,
+      "y": 1213,
+      "width": 166,
+      "height": 174,
+      "stack": "auto",
+      "ratio": [
+        456,
+        477
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-agenda-5 right",
+      "x": 319,
+      "y": 1117,
+      "width": 139,
+      "height": 227,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-06.png",
+      "role": "orn-agenda-5 left",
+      "x": -68,
+      "y": 1117,
+      "width": 139,
+      "height": 227,
+      "stack": "auto",
+      "ratio": [
+        600,
+        979
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-24.png",
+      "role": "orn-agenda-6 right",
+      "x": 322,
+      "y": 987,
+      "width": 122,
+      "height": 284,
+      "stack": "auto",
+      "ratio": [
+        483,
+        1124
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-24.png",
+      "role": "orn-agenda-6 left",
+      "x": -54,
+      "y": 987,
+      "width": 122,
+      "height": 284,
+      "stack": "auto",
+      "ratio": [
+        483,
+        1124
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-07.png",
+      "role": "orn-agenda-2 left",
+      "x": 23,
+      "y": 1392,
+      "width": 92,
+      "height": 138,
+      "stack": "auto",
+      "ratio": [
+        406,
+        608
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-07.png",
+      "role": "orn-agenda-2 right",
+      "x": 275,
+      "y": 1392,
+      "width": 92,
+      "height": 138,
+      "stack": "auto",
+      "ratio": [
+        406,
+        608
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-35.png",
+      "role": "orn-agenda-2-1 right",
+      "x": 277,
+      "y": 1400,
+      "width": 115,
+      "height": 114,
+      "stack": "auto",
+      "ratio": [
+        487,
+        481
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-35.png",
+      "role": "orn-agenda-2-1 left",
+      "x": -2,
+      "y": 1400,
+      "width": 115,
+      "height": 114,
+      "stack": "auto",
+      "ratio": [
+        487,
+        481
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-38.png",
+      "role": "orn-agenda-4",
+      "x": 160,
+      "y": 1421,
+      "width": 69,
+      "height": 41,
+      "stack": "auto",
+      "ratio": [
+        776,
+        464
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-agenda-3-3",
+      "x": -74,
+      "y": 1389,
+      "width": 46,
+      "height": 93,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-41.png",
+      "role": "orn-agenda-3-4",
+      "x": -60,
+      "y": 1402,
+      "width": 61,
+      "height": 79,
+      "stack": "auto",
+      "ratio": [
+        244,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-40.png",
+      "role": "orn-agenda-3-2",
+      "x": -113,
+      "y": 1393,
+      "width": 62,
+      "height": 86,
+      "stack": "auto",
+      "ratio": [
+        340,
+        488
+      ],
+      "flip": "matrix(0.998692, 0.0511335, -0.0511335, 0.998692, 0, 0)"
+    },
+    {
+      "asset": "Orn-36.png",
+      "role": "orn-agenda-3 left",
+      "x": -75,
+      "y": 1432,
+      "width": 126,
+      "height": 38,
+      "stack": "auto",
+      "ratio": [
+        600,
+        183
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-39.png",
+      "role": "orn-agenda-3-1",
+      "x": -97,
+      "y": 1449,
+      "width": 45,
+      "height": 29,
+      "stack": "auto",
+      "ratio": [
+        302,
+        195
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-agenda-3-3",
+      "x": 418,
+      "y": 1389,
+      "width": 46,
+      "height": 93,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-41.png",
+      "role": "orn-agenda-3-4",
+      "x": 389,
+      "y": 1402,
+      "width": 61,
+      "height": 79,
+      "stack": "auto",
+      "ratio": [
+        244,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-40.png",
+      "role": "orn-agenda-3-2",
+      "x": 441,
+      "y": 1393,
+      "width": 62,
+      "height": 86,
+      "stack": "auto",
+      "ratio": [
+        340,
+        488
+      ],
+      "flip": "matrix(0.998692, 0.0511335, -0.0511335, 0.998692, 0, 0)"
+    },
+    {
+      "asset": "Orn-36.png",
+      "role": "orn-agenda-3 right",
+      "x": 339,
+      "y": 1432,
+      "width": 126,
+      "height": 38,
+      "stack": "auto",
+      "ratio": [
+        600,
+        183
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-39.png",
+      "role": "orn-agenda-3-1",
+      "x": 442,
+      "y": 1449,
+      "width": 45,
+      "height": 29,
+      "stack": "auto",
+      "ratio": [
+        302,
+        195
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-37.png",
+      "role": "orn-agenda-3 center",
+      "x": 162,
+      "y": 1434,
+      "width": 66,
+      "height": 33,
+      "stack": "auto",
+      "ratio": [
+        440,
+        220
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "frame-event.png",
+      "role": "Ornament",
+      "x": 15,
+      "y": 845,
+      "width": 360,
+      "height": 547,
+      "stack": "auto",
+      "ratio": [
+        1202,
+        1828
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-frame-ev-6-1",
+      "x": 34,
+      "y": 1072,
+      "width": 35,
+      "height": 67,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-46.png",
+      "role": "orn-frame-ev-6",
+      "x": 33,
+      "y": 1078,
+      "width": 40,
+      "height": 168,
+      "stack": "auto",
+      "ratio": [
+        268,
+        1120
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-frame-ev-7",
+      "x": 26,
+      "y": 986,
+      "width": 44,
+      "height": 82,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "matrix(0.998635, 0.0522277, -0.0522277, 0.998635, 0, 0)"
+    },
+    {
+      "asset": "Orn-45.png",
+      "role": "orn-frame-ev-5",
+      "x": 31,
+      "y": 1131,
+      "width": 46,
+      "height": 81,
+      "stack": "auto",
+      "ratio": [
+        304,
+        540
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-frame-ev-4",
+      "x": 48,
+      "y": 1220,
+      "width": 14,
+      "height": 64,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-43.png",
+      "role": "orn-frame-ev-2",
+      "x": 98,
+      "y": 1284,
+      "width": 82,
+      "height": 65,
+      "stack": "auto",
+      "ratio": [
+        549,
+        436
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-44.png",
+      "role": "orn-frame-ev-3",
+      "x": 113,
+      "y": 1286,
+      "width": 107,
+      "height": 63,
+      "stack": "auto",
+      "ratio": [
+        677,
+        241
+      ],
+      "flip": "matrix(0.999329, 0.0366276, -0.0366276, 0.999329, 0, 0)"
+    },
+    {
+      "asset": "Orn-42.png",
+      "role": "orn-frame-ev-1",
+      "x": 45,
+      "y": 1258,
+      "width": 64,
+      "height": 49,
+      "stack": "auto",
+      "ratio": [
+        430,
+        330
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-frame-ev-6-1",
+      "x": 321,
+      "y": 1072,
+      "width": 35,
+      "height": 67,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "matrix(0.999373, 0.035409, -0.035409, 0.999373, 0, 0)"
+    },
+    {
+      "asset": "Orn-46.png",
+      "role": "orn-frame-ev-6",
+      "x": 317,
+      "y": 1078,
+      "width": 40,
+      "height": 168,
+      "stack": "auto",
+      "ratio": [
+        268,
+        1120
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-04.png",
+      "role": "orn-frame-ev-7",
+      "x": 320,
+      "y": 986,
+      "width": 44,
+      "height": 82,
+      "stack": "auto",
+      "ratio": [
+        264,
+        532
+      ],
+      "flip": "matrix(0.998635, 0.0522277, -0.0522277, 0.998635, 0, 0)"
+    },
+    {
+      "asset": "Orn-45.png",
+      "role": "orn-frame-ev-5",
+      "x": 314,
+      "y": 1131,
+      "width": 46,
+      "height": 81,
+      "stack": "auto",
+      "ratio": [
+        304,
+        540
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-frame-ev-4",
+      "x": 329,
+      "y": 1220,
+      "width": 14,
+      "height": 64,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-42.png",
+      "role": "orn-frame-ev-1",
+      "x": 281,
+      "y": 1258,
+      "width": 64,
+      "height": 49,
+      "stack": "auto",
+      "ratio": [
+        430,
+        330
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-burung.png",
+      "role": "orn-agenda-6-burung bird",
+      "x": 291,
+      "y": 910,
+      "width": 33,
+      "height": 24,
+      "stack": "auto",
+      "ratio": [
+        208,
+        152
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-quote-1-3",
+      "x": 340,
+      "y": 1902,
+      "width": 41,
+      "height": 81,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.998635, 0.0522277, -0.0522277, 0.998635, 0, 0)"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-quote-1-2",
+      "x": 311,
+      "y": 1904,
+      "width": 14,
+      "height": 63,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "matrix(0.999946, 0.0104201, -0.0104201, 0.999946, 0, 0)"
+    },
+    {
+      "asset": "Orn-11.png",
+      "role": "orn-quote-1-1",
+      "x": 262,
+      "y": 1929,
+      "width": 32,
+      "height": 57,
+      "stack": "auto",
+      "ratio": [
+        160,
+        284
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-09.png",
+      "role": "orn-quote-1 right",
+      "x": 229,
+      "y": 1934,
+      "width": 103,
+      "height": 55,
+      "stack": "auto",
+      "ratio": [
+        937,
+        502
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-13.png",
+      "role": "orn-quote-1-3",
+      "x": 9,
+      "y": 1902,
+      "width": 41,
+      "height": 81,
+      "stack": "auto",
+      "ratio": [
+        276,
+        588
+      ],
+      "flip": "matrix(0.998635, 0.0522277, -0.0522277, 0.998635, 0, 0)"
+    },
+    {
+      "asset": "Orn-12.png",
+      "role": "orn-quote-1-2",
+      "x": 65,
+      "y": 1904,
+      "width": 14,
+      "height": 63,
+      "stack": "auto",
+      "ratio": [
+        68,
+        316
+      ],
+      "flip": "matrix(0.999946, 0.0104201, -0.0104201, 0.999946, 0, 0)"
+    },
+    {
+      "asset": "Orn-11.png",
+      "role": "orn-quote-1-1",
+      "x": 96,
+      "y": 1929,
+      "width": 32,
+      "height": 57,
+      "stack": "auto",
+      "ratio": [
+        160,
+        284
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-09.png",
+      "role": "orn-quote-1 left",
+      "x": 58,
+      "y": 1934,
+      "width": 103,
+      "height": 55,
+      "stack": "auto",
+      "ratio": [
+        937,
+        502
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-quote-2-1",
+      "x": 356,
+      "y": 1947,
+      "width": 22,
+      "height": 45,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-14.png",
+      "role": "orn-quote-2 right",
+      "x": 337,
+      "y": 1985,
+      "width": 42,
+      "height": 27,
+      "stack": "auto",
+      "ratio": [
+        212,
+        136
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-15.png",
+      "role": "orn-quote-2-1",
+      "x": 11,
+      "y": 1947,
+      "width": 22,
+      "height": 45,
+      "stack": "auto",
+      "ratio": [
+        114,
+        232
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-14.png",
+      "role": "orn-quote-2 left",
+      "x": 11,
+      "y": 1985,
+      "width": 42,
+      "height": 27,
+      "stack": "auto",
+      "ratio": [
+        212,
+        136
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-10.png",
+      "role": "orn-quote-1 center",
+      "x": 162,
+      "y": 1937,
+      "width": 65,
+      "height": 53,
+      "stack": "auto",
+      "ratio": [
+        332,
+        268
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "ic-dress-man-elegant.png",
+      "role": "Dress Man Elegant",
+      "x": 60,
+      "y": 1779,
+      "width": 80,
+      "height": 80,
+      "stack": "auto",
+      "ratio": [
+        96,
+        96
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "ic-dress-woman-elegant.png",
+      "role": "Dress Woman Elegant",
+      "x": 256,
+      "y": 1779,
+      "width": 80,
+      "height": 80,
+      "stack": "auto",
+      "ratio": [
+        96,
+        96
+      ],
+      "flip": "none"
+    }
+  ],
+  "photo": [
+    {
+      "asset": "Orn-46.png",
+      "role": "orn-ph-1 left",
+      "x": -29,
+      "y": 109,
+      "width": 60,
+      "height": 172,
+      "stack": "auto",
+      "ratio": [
+        268,
+        1120
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-46.png",
+      "role": "orn-ph-1 right",
+      "x": 358,
+      "y": 109,
+      "width": 60,
+      "height": 172,
+      "stack": "auto",
+      "ratio": [
+        268,
+        1120
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-48.png",
+      "role": "orn-ph-2 left",
+      "x": -10,
+      "y": 160,
+      "width": 65,
+      "height": 102,
+      "stack": "auto",
+      "ratio": [
+        436,
+        678
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "Orn-48.png",
+      "role": "orn-ph-2 right",
+      "x": 335,
+      "y": 160,
+      "width": 65,
+      "height": 102,
+      "stack": "auto",
+      "ratio": [
+        436,
+        678
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODUtMjAwMC0yMDAwLWRiNmFhOWRkNWI3NjFiOGViMDMzNTZiNS00NDc5NzguanBn.webp",
+      "role": "young-couple-bride-groom-white-short-dress (4).jpg",
+      "x": 95,
+      "y": 200,
+      "width": 199,
+      "height": 141,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        721
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODMtMjAwMC0yMDAwLWY4NzdhMmFjNTE5ZTNlZWIxNDZlYjEzMi0xMzc2Y2YuanBn.webp",
+      "role": "young-couple-bride-groom-white-short-dress (2).jpg",
+      "x": 51,
+      "y": 423,
+      "width": 66,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1618
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODEtMjAwMC0yMDAwLTBhMWJjZjEwZThkMTljNjg3Y2U5NmE4Yy1lMTk5OWMuanBn.webp",
+      "role": "young-couple-bride-groom-white-short-dress (1).jpg",
+      "x": 187,
+      "y": 423,
+      "width": 131,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1618
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NzktMjAwMC0yMDAwLTE2Yzc2MjFhNzFiMjJhODA3NjZhMTk3Ny1hMWIyYzUuanBn.webp",
+      "role": "young-couple-bride-groom-white-short-dress.jpg",
+      "x": 72,
+      "y": 586,
+      "width": 131,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        721
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2MzktMjAwMC0yMDAwLTc3MDA5YmY0NjY1MDAxMjAwNDc2ZWNjYS00NjVlZDEuanBn.webp",
+      "role": "bridegroom-standing-outdoors (1).jpg",
+      "x": 273,
+      "y": 586,
+      "width": 67,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1620
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDUtMjAwMC0yMDAwLThlM2MwN2VlMmMxMzQ2ZTA5MjJkOWFhZi1mYTg3OWYuanBn.webp",
+      "role": "midsection-bride-holding-bouquet.jpg",
+      "x": 50,
+      "y": 748,
+      "width": 65,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1620
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NTUtMjAwMC0yMDAwLWNlNWE2YmMxNjA2YjEzOTBkZDAzNGU2Ni00MTExMjIuanBn.webp",
+      "role": "portrait-bridegroom-standing-outdoors.jpg",
+      "x": 162,
+      "y": 748,
+      "width": 65,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1620
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDEtMjAwMC0yMDAwLWNkMTdhZDViNTM5ZDJkNDE2MzRiYzE0ZC04OWY5NmYuanBn.webp",
+      "role": "bridegroom-standing-outdoors.jpg",
+      "x": 274,
+      "y": 748,
+      "width": 65,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        1620
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2MzctMjAwMC0yMDAwLWMzMmY4YWZjYjNkN2FhMTVlZjQwODAyNS1mMjY2NjcuanBn.webp",
+      "role": "happy-friends-standing-against-wall.jpg",
+      "x": 95,
+      "y": 926,
+      "width": 199,
+      "height": 141,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        720
+      ],
+      "flip": "none"
+    },
+    {
+      "asset": "aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDMtMjAwMC0yMDAwLTBlZTU1MjY1YjJiNGY5YjJhZTNmNTVjMy02NjMzYTkuanBn.webp",
+      "role": "portrait-happy-friends-standing-against-wall.jpg",
+      "x": 95,
+      "y": 1149,
+      "width": 199,
+      "height": 95,
+      "stack": "auto",
+      "ratio": [
+        1080,
+        720
+      ],
+      "flip": "none"
+    }
+  ]
+}

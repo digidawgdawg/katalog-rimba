@@ -32,15 +32,13 @@ function harness(mode = 'public', responseStatus = 201, origin = 'http://127.0.0
     const retry = { addEventListener(_type,handler) { retryClick=handler; } };
     let openClick;
     const openButton={disabled:true,addEventListener:(_type,handler)=>{openClick=handler;}};
-    let effectsClick;
-    const effectsButton={attributes:{},setAttribute(name,value){this.attributes[name]=value;},addEventListener:(_type,handler)=>{effectsClick=handler;}};
     const artNotice = { hidden: true };
     const remoteArt = { complete: !!options.failedArt, naturalWidth: options.failedArt ? 0 : 1024, hidden: false, addEventListener(type, handler) { this[type] = handler; } };
     const desktopRemoteArt = { ...remoteArt };
     const minimalistArt = { ...remoteArt };
     const elegantArt = { ...remoteArt };
     const doorImage={complete:!options.pendingDoor,naturalWidth:1086,addEventListener(type,handler){this[type]=handler;}};
-    const opening={hasAttribute:name=>name==='data-letter-cover'&&!!options.letterCover,dataset:{openingScene:options.scene,doorArt:options.doorArt,openingStyle:options.openingStyle,adatCover:options.adatCover},inert:false,setAttribute(){},querySelectorAll:selector=>selector.includes('data-minimalist-cover-art')||selector.includes('data-elegant-cover-art')?[...(options.minimalistArt&&selector.includes('data-minimalist-cover-art')?[minimalistArt]:[]),...(options.elegantArt&&selector.includes('data-elegant-cover-art')?[elegantArt]:[])]:options.remoteArt?[remoteArt]:[],querySelector:selector=>({'[data-opening-button]':openButton,'[data-opening-art-notice]':artNotice,'[data-opening-effects]':options.effects?effectsButton:null,'[data-door-frame] img':options.doorArt?doorImage:null})[selector]??null};
+    const opening={hasAttribute:name=>name==='data-letter-cover'&&!!options.letterCover,dataset:{openingScene:options.scene,doorArt:options.doorArt,openingStyle:options.openingStyle,adatCover:options.adatCover},inert:false,setAttribute(){},querySelectorAll:selector=>selector.includes('data-minimalist-cover-art')||selector.includes('data-elegant-cover-art')?[...(options.minimalistArt&&selector.includes('data-minimalist-cover-art')?[minimalistArt]:[]),...(options.elegantArt&&selector.includes('data-elegant-cover-art')?[elegantArt]:[])]:options.remoteArt?[remoteArt]:[],querySelector:selector=>({'[data-opening-button]':openButton,'[data-opening-art-notice]':artNotice,'[data-door-frame] img':options.doorArt?doorImage:null})[selector]??null};
     opening.listeners={};
     opening.addEventListener=(type,listener)=>opening.listeners[type]=listener;
     opening.removeEventListener=(type,listener)=>{if(opening.listeners[type]===listener)delete opening.listeners[type];};
@@ -51,7 +49,8 @@ function harness(mode = 'public', responseStatus = 201, origin = 'http://127.0.0
     const parent = {};
     if(options.locale)settings.config.locale=options.locale;
     if(options.loadingText)settings.loadingText=options.loadingText;
-    const motionMedia = {matches:!!options.reduced,addEventListener:(type,handler)=>{handlers['motion-'+type]=handler;}};
+    const motionListeners = [];
+    const motionMedia = {matches:!!options.reduced,addEventListener:(_type,handler)=>motionListeners.push(handler)};
     const window = { parent, requestAnimationFrame:handler=>options.deferPaint?animationFrames.push(handler):handler(), matchMedia:()=>motionMedia,addEventListener: (type, handler) => { handlers[type] = handler; } };
     if(options.cherieMotion)window.RimbaCherieOpening=options.cherieMotion;
     if(options.vellumMotion)window.RimbaVellumOpening=options.vellumMotion;
@@ -59,7 +58,7 @@ function harness(mode = 'public', responseStatus = 201, origin = 'http://127.0.0
     vm.runInNewContext(source, { window, document, JSON, Set, Object, setTimeout: (handler, delay) => { timers.push({ handler, delay }); return timers.length; }, clearTimeout() {}, AbortSignal,
         fetch: async (url, options) => { requests.push({ url, options }); return { status: responseStatus, json: async () => responseStatus === 422 ? { errors: { guests: ['Jumlah tamu tidak valid.'] } } : { message: 'Tersimpan.' } }; },
     });
-    return { settings, document, messages, requests, loading, status, retry, retryClick:()=>retryClick?.(), parent, frame,frameEvents,container,opening,openButton,effectsButton,remoteArt,desktopRemoteArt,minimalistArt,elegantArt,artNotice,timers,animationFrames,desktop,desktopFields,desktopPanels,childDocument,childEvents,scrollCalls,doorImage,child,pane,wheel:event=>handlers['desktop-wheel']?.(event),toggleEffects:()=>effectsClick?.(),reduceMotion:value=>{motionMedia.matches=value;handlers['motion-change']?.({matches:value});},hide:()=>{document.hidden=true;handlers.visibilitychange?.();},open:()=>openClick?.(),send:(data, overrides = {})=>handlers.message({source:child,origin:settings.origin,data:{channel:settings.channel,...data},...overrides}) };
+    return { settings, document, messages, requests, loading, status, retry, retryClick:()=>retryClick?.(), parent, frame,frameEvents,container,opening,openButton,remoteArt,desktopRemoteArt,minimalistArt,elegantArt,artNotice,timers,animationFrames,desktop,desktopFields,desktopPanels,childDocument,childEvents,scrollCalls,doorImage,child,pane,wheel:event=>handlers['desktop-wheel']?.(event),reduceMotion:value=>{motionMedia.matches=value;motionListeners.forEach(handler=>handler({matches:value}));},hide:()=>{document.hidden=true;handlers.visibilitychange?.();},open:()=>openClick?.(),send:(data, overrides = {})=>handlers.message({source:child,origin:settings.origin,data:{channel:settings.channel,...data},...overrides}) };
 }
 
 test('the shared branded loader stops immediately on a trusted render and retains its retry lifecycle',async()=>{
@@ -178,8 +177,8 @@ test('Vellum stays accessible if paper geometry fails or reduced motion is enabl
 });
 
 test('Jardin opens its gate once and hands off to the hero while the gate is still opening',async()=>{
-    const app=harness('catalog',201,'http://127.0.0.1:8000',true,{templateId:'jardin-reverie-scroll',openingStyle:'elegant',childDocument:true,hash:'#jr-gallery',nodes:['jr-cover','jr-gallery'],sections:['cover','gallery'],effects:true});
-    await app.send({type:'RIMBA_RENDERER_RENDERED'});app.toggleEffects();app.open();app.open();
+    const app=harness('catalog',201,'http://127.0.0.1:8000',true,{templateId:'jardin-reverie-scroll',openingStyle:'elegant',childDocument:true,hash:'#jr-gallery',nodes:['jr-cover','jr-gallery'],sections:['cover','gallery']});
+    await app.send({type:'RIMBA_RENDERER_RENDERED'});app.open();app.open();
     assert.equal(app.frame.inert,false);
     assert.equal(app.opening.dataset.state,'leaving');
     assert.equal(app.messages.some(entry=>entry.message.type==='RIMBA_RENDERER_OPEN'),false);
@@ -189,7 +188,7 @@ test('Jardin opens its gate once and hands off to the hero while the gate is sti
     assert.equal(app.child.location.hash,'#jr-cover');
     assert.equal(app.scrollCalls.at(-1).top,0);
     assert.notEqual(app.opening.hidden,true);
-    assert.equal(app.messages.find(entry=>entry.message.type==='RIMBA_RENDERER_OPEN').message.ambientEnabled,false);
+    assert.equal(app.messages.find(entry=>entry.message.type==='RIMBA_RENDERER_OPEN').message.ambientEnabled,true);
     const finish=app.timers.filter(timer=>timer.delay===1450);
     assert.equal(finish.length,1);finish[0].handler();app.open();
     assert.equal(app.opening.hidden,true);
@@ -208,9 +207,9 @@ test('Jardin reduced motion and disabled animation expose the hero without a gat
 });
 
 test('lower package covers cannot enable decorative effects while their section handoff stays animated',async()=>{
-    const app=harness('public',201,'http://127.0.0.1:8000',true,{decorations:false,effects:true,adatCover:'lentera-xi-scroll'});
+    const app=harness('public',201,'http://127.0.0.1:8000',true,{decorations:false,adatCover:'lentera-xi-scroll'});
     assert.equal(app.document.documentElement.dataset.rimbaDecorations,'off');
-    app.toggleEffects();assert.equal(app.opening.dataset.ambient,'off');
+    assert.equal(app.opening.dataset.ambient,'off');
     await app.send({type:'RIMBA_RENDERER_RENDERED'});app.open();
     assert.equal(app.opening.dataset.openingMotion,'full');
     const handoff=app.messages.find(entry=>entry.message.type==='RIMBA_RENDERER_OPEN').message;
@@ -585,15 +584,15 @@ test('Celeste finishes its handoff once when reduced motion is enabled during th
 
 test('all six Adat covers preserve trusted readiness, opening audio and the cover scroll target',async()=>{
     for(const templateId of ['dayak','melayu','lentera-xi-scroll','warm-narrative','prada-melati','insang-kencana']) {
-        const app=harness('catalog',201,'http://127.0.0.1:8000',true,{templateId,adatCover:templateId,effects:true,childDocument:true,nodes:['greeting','cover','couple']});
+        const app=harness('catalog',201,'http://127.0.0.1:8000',true,{templateId,adatCover:templateId,childDocument:true,nodes:['greeting','cover','couple']});
         app.open();assert.equal(app.frame.inert,true);
         await app.send({type:'RIMBA_RENDERER_RENDERED',channel:'forged'});assert.equal(app.openButton.disabled,true);
         await app.send({type:'RIMBA_RENDERER_RENDERED'});
-        app.toggleEffects();assert.equal(app.opening.dataset.ambient,'off');
+        assert.equal(app.opening.dataset.ambient,'on');
         app.open();assert.equal(app.frame.inert,false);assert.equal(app.opening.inert,true);
         assert.equal(app.childEvents.filter(event=>event==='invitation-open').length,1);
         assert.equal(app.scrollCalls[0].top,800);
-        assert.equal(app.messages.at(-1).message.ambientEnabled,false);
+        assert.equal(app.messages.at(-1).message.ambientEnabled,true);
         assert.equal(app.timers.at(-1).delay,480);
         app.open();assert.equal(app.childEvents.filter(event=>event==='invitation-open').length,1);
         app.timers.at(-1).handler();assert.equal(app.opening.hidden,true);
@@ -602,28 +601,25 @@ test('all six Adat covers preserve trusted readiness, opening audio and the cove
 
 test('Adat motion follows device and disabled animation settings, including a live preference change',async()=>{
     for(const options of [{reduced:true},{animation:false}]) {
-        const app=harness('catalog',201,'http://127.0.0.1:8000',true,{...options,adatCover:'dayak',effects:true});
-        assert.equal(app.effectsButton.disabled,true);
-        assert.equal(app.effectsButton.attributes['aria-pressed'],'false');
-        app.toggleEffects();assert.equal(app.opening.dataset.ambient,'off');
+        const app=harness('catalog',201,'http://127.0.0.1:8000',true,{...options,adatCover:'dayak'});
+        assert.equal(app.opening.dataset.ambient,'off');
         await app.send({type:'RIMBA_RENDERER_RENDERED'});app.open();
         assert.equal(app.timers.at(-1).delay,180);
         assert.equal(app.opening.dataset.openingMotion,'reduced');
     }
-    const app=harness('catalog',201,'http://127.0.0.1:8000',true,{adatCover:'melayu',effects:true});
+    const app=harness('catalog',201,'http://127.0.0.1:8000',true,{adatCover:'melayu'});
     assert.equal(app.opening.dataset.ambient,'on');
-    app.reduceMotion(true);assert.equal(app.opening.dataset.ambient,'off');assert.equal(app.effectsButton.disabled,true);
-    app.reduceMotion(false);assert.equal(app.effectsButton.disabled,false);assert.equal(app.opening.dataset.ambient,'off');
-    app.toggleEffects();assert.equal(app.opening.dataset.ambient,'on');
+    app.reduceMotion(true);assert.equal(app.opening.dataset.ambient,'off');
+    app.reduceMotion(false);assert.equal(app.opening.dataset.ambient,'on');
     app.hide();assert.equal(app.opening.dataset.ambientHidden,'true');
 });
 
-test('cover particles honor reduced motion, explicit opt-in, visibility and pause before opening',async()=>{
-    const app=harness('catalog',201,'http://127.0.0.1:8000',true,{effects:true,reduced:true});
-    assert.equal(app.effectsButton.attributes['aria-pressed'],'false');assert.equal(app.opening.dataset.ambient,'off');
-    app.toggleEffects();assert.equal(app.effectsButton.attributes['aria-pressed'],'true');assert.equal(app.opening.dataset.motion,'full');
+test('cover particles follow device motion preferences and pause in a hidden tab',async()=>{
+    const app=harness('catalog',201,'http://127.0.0.1:8000',true,{reduced:true});
+    assert.equal(app.opening.dataset.ambient,'off');
+    app.reduceMotion(false);assert.equal(app.opening.dataset.ambient,'on');
     app.hide();assert.equal(app.opening.dataset.ambientHidden,'true');
-    app.toggleEffects();assert.equal(app.opening.dataset.ambient,'off');
+    app.reduceMotion(true);assert.equal(app.opening.dataset.ambient,'off');
     await app.send({type:'RIMBA_RENDERER_RENDERED'});app.open();
     assert.equal(app.messages.at(-1).message.ambientEnabled,false);assert.equal(app.messages.at(-1).message.motionFull,false);
 });
@@ -825,12 +821,22 @@ test('enabling reduced motion during reader preparation or zoom reveals full siz
 });
 
 test('Jardin Reverie, other masters and editor previews without an opening retain their existing reader',async()=>{
- for(const options of [{templateId:'jardin-reverie-scroll',scene:'floral-gate'},{templateId:'forma-vow-scroll'},{templateId:'noir-vow'}]){
+ for(const options of [{templateId:'jardin-reverie-scroll',scene:'floral-gate'},{templateId:'forma-vow-scroll'}]){
   const app=harness('catalog',201,'http://127.0.0.1:8000',true,options);await app.send({type:'RIMBA_RENDERER_RENDERED'});app.open();
   app.timers.filter(t=>t.delay<2000).forEach(t=>t.handler());assert.equal(app.frame.dataset.contentMotion,undefined);
  }
  const editor=harness('private',201,'http://127.0.0.1:8000',false,{templateId:'warm-narrative'});
  await editor.send({type:'RIMBA_RENDERER_RENDERED'});assert.equal(editor.frame.dataset.contentMotion,undefined);
+});
+
+test('Noir Vow opens immediately and unlocks the reader even with animations enabled',async()=>{
+ const app=harness('catalog',201,'http://127.0.0.1:8000',true,{templateId:'noir-vow',animation:true});
+ await app.send({type:'RIMBA_RENDERER_RENDERED'});
+ app.open();
+ assert.equal(app.opening.hidden,true);
+ assert.equal(app.frame.inert,false);
+ assert.equal(app.frame.dataset.contentMotion,undefined);
+ assert.equal(app.messages.filter(m=>m.message.type==='RIMBA_RENDERER_OPEN').length,1);
 });
 
 test('the three refined floral covers reveal the hero during their own departure',async()=>{

@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/decisions/0001-customer-authentication-library.md",
+  "type": "ADR",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "ADR-001: Library autentikasi pelanggan",
+  "summary": "Chose Fortify as the customer login backend on the Laravel web guard with a customers provider; superseded by ADR-002 (Better Auth) on 24 November 2026.",
+  "scope": ["Fortify", "customer authentication", "Laravel web guard", "customers provider", "admin guard session separation", "password reset broker", "login rate limiter"],
+  "cross_refs": ["0002-better-auth.md", "../security/login-pelanggan-2026-11-23.md"],
+  "locked": false,
+  "precedence": null,
+  "notes": "Manifest declared ADR. Status section reads superseded (Digantikan oleh ADR-002: Better Auth, 24 Nov 2026), so locked is false although the body uses decision/consequences sections. Content is in Indonesian; summary is in English. External reference URLs omitted from cross_refs."
+}

@@ -45,6 +45,7 @@ function mountAdminNotifications(inbox) {
     const toggle = inbox.querySelector('[data-inbox-toggle]'), badge = inbox.querySelector('[data-inbox-count]');
     const list = inbox.querySelector('[data-inbox-list]'), status = inbox.querySelector('[data-inbox-status]');
     const login = inbox.querySelector('[data-inbox-login]');
+    const actionDot = inbox.querySelector('[data-inbox-action-dot]'), followUps = inbox.querySelector('[data-inbox-follow-ups]');
     const toast = document.querySelector('[data-admin-order-toast]');
     const workspace = document.querySelector('.admin-workspace');
     const section = document.querySelector('[data-admin-feed-section]')?.dataset.adminFeedSection;
@@ -58,17 +59,32 @@ function mountAdminNotifications(inbox) {
     const openInbox = () => { inbox.open = true; toggle.focus(); toast.hidden = true; clearTimeout(toastTimer); };
     function showToast(items) {
         if (toast.contains(document.activeElement)) return;
+        // Work that waits on an admin leads the toast and stays until it is opened; plain activity fades away.
+        const urgent = items.filter(item => item.priority === 'action' && item.follow_up === 'pending');
+        const shown = urgent.length ? urgent : items;
         const button = document.createElement('button');
         button.type = 'button';
         const title = document.createElement('strong'), copy = document.createElement('span'), action = document.createElement('small');
-        title.textContent = items.length === 1 ? [items[0].label, items[0].title].filter(Boolean).join(' · ') : `${items.length} aktivitas baru`;
-        copy.textContent = items.length === 1 ? items[0].description : 'Pembaruan pesanan dan aktivitas pelanggan sudah masuk.';
-        action.textContent = 'Lihat notifikasi';
+        title.textContent = shown.length === 1
+            ? [urgent.length ? 'Perlu tindakan' : shown[0].label, shown[0].title].filter(Boolean).join(' · ')
+            : urgent.length ? `${shown.length} hal perlu tindakan` : `${shown.length} aktivitas baru`;
+        copy.textContent = shown.length === 1 ? shown[0].description : [...new Set(shown.map(item => item.title))].slice(0, 3).join(' · ');
+        action.textContent = urgent.length === 1 ? shown[0].action : 'Lihat notifikasi';
         button.append(title, copy, action);
         button.addEventListener('click', openInbox);
         toast.replaceChildren(button);
+        toast.dataset.priority = urgent.length ? 'action' : 'info';
         toast.hidden = false;
-        delayToast();
+        clearTimeout(toastTimer);
+        if (!urgent.length) delayToast();
+    }
+    function updateNavFollowUps(queues) {
+        document.querySelectorAll('[data-nav-follow-up]').forEach(badge => {
+            const count = queues.find(queue => queue.key === badge.dataset.navFollowUp)?.count ?? 0;
+            const label = badge.querySelector('[data-nav-follow-up-count]');
+            if (label) label.textContent = count.toLocaleString('id-ID');
+            badge.hidden = !count;
+        });
     }
     function updateFragment(html) {
         if (!html || !section) return;
@@ -99,7 +115,13 @@ function mountAdminNotifications(inbox) {
             const unread = data.unread_count;
             badge.textContent = unread > 99 ? '99+' : String(unread);
             badge.hidden = !unread;
-            toggle.setAttribute('aria-label', unread ? `Notifikasi, ${unread} belum dibaca` : 'Notifikasi');
+            const pending = data.action_count ?? 0;
+            toggle.setAttribute('aria-label', ['Notifikasi', unread && `${unread} belum dibaca`, pending && `${pending} perlu tindakan`].filter(Boolean).join(', '));
+            if (actionDot) actionDot.hidden = !pending;
+            updateNavFollowUps(data.follow_ups ?? []);
+            if (followUps && data.follow_ups_html !== undefined && followUps.innerHTML.trim() !== data.follow_ups_html.trim() && !followUps.contains(document.activeElement)) {
+                followUps.replaceChildren(...parser.parseFromString(data.follow_ups_html, 'text/html').body.childNodes);
+            }
             const incoming = data.items.filter(item => !seen.has(item.id));
             data.items.forEach(item => seen.add(item.id));
             while (seen.size > 500) seen.delete(seen.values().next().value);
@@ -131,9 +153,10 @@ function mountAdminNotifications(inbox) {
         if (event.key === 'Escape' && inbox.open) { inbox.open = false; toggle.focus(); }
     });
     toast.addEventListener('pointerenter', () => clearTimeout(toastTimer));
-    toast.addEventListener('pointerleave', delayToast);
+    const fadeInfoToast = () => { if (toast.dataset.priority !== 'action') delayToast(); };
+    toast.addEventListener('pointerleave', fadeInfoToast);
     toast.addEventListener('focusin', () => clearTimeout(toastTimer));
-    toast.addEventListener('focusout', delayToast);
+    toast.addEventListener('focusout', fadeInfoToast);
     poller.start();
 }
 

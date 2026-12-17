@@ -40,7 +40,7 @@ function Person({ person }: { person: PersonConfig }) {
           }}
         >
           <span className="photo-initial">{person.name[0]}</span>
-          <img
+          <img loading="lazy" decoding="async"
             src={person.photo || undefined}
             alt=""
             onError={hideBrokenImage}
@@ -49,7 +49,7 @@ function Person({ person }: { person: PersonConfig }) {
         </div>
 
         {/* Wreath di atas foto */}
-        <img
+        <img loading="lazy" decoding="async"
           src={asset("BingkaiFoto.webp")}
           alt=""
           aria-hidden="true"
@@ -76,7 +76,7 @@ export default function CoupleSection({ couple }: { couple: InvitationConfig["co
       className="snap-section flow-section reveal-scope"
       style={rhythmVars("couple")}
     >
-      <SceneBackground file="LatarDaun.webp" scrim={0.5} edgeFade />
+      <SceneBackground file="LatarPadang.webp" scrim={0.5} edgeFade />
       <TopFrame opacity={0.92} zIndex={1} />
       <SectionDecor corners={["bl", "br"]} size="clamp(124px, 32vw, 220px)" opacity={0.9} />
       <Bird size="clamp(78px, 21vw, 124px)" style={{ top: "13%", left: "5%" }} zIndex={3} />

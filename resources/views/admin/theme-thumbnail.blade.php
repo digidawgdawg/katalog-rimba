@@ -1,4 +1,5 @@
 @php($thumbnailUrl = $theme->catalogPreviewUrl())
+<x-photo-crop-dialog />
 <section class="theme-thumbnail-panel" aria-labelledby="theme-thumbnail-title">
     <h2 id="theme-thumbnail-title">Thumbnail katalog</h2>
     <p class="form-help">Atur gambar preview yang tampil pada kartu desain di katalog.</p>
@@ -18,9 +19,10 @@
             <form method="POST" action="{{ route('admin.themes.thumbnail.store', $theme) }}" enctype="multipart/form-data" class="form-stack" data-submit-once data-pending-label="Menyimpan…">
                 @csrf
                 <input type="hidden" name="return_to" value="{{ $themeReturnUrl }}">
-                <div class="theme-field">
+                <div class="theme-field" data-photo-crop-field>
                     <label for="theme-thumbnail">{{ $thumbnailUrl ? 'Ganti thumbnail' : 'Tambah thumbnail' }}</label>
-                    <input id="theme-thumbnail" name="thumbnail" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" required aria-describedby="thumbnail-help{{ $errors->has('thumbnail') ? ' thumbnail-error' : '' }}" @error('thumbnail') aria-invalid="true" @enderror>
+                    <input id="theme-thumbnail" name="thumbnail" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" required data-photo-crop-ratio="4:5" aria-describedby="thumbnail-help{{ $errors->has('thumbnail') ? ' thumbnail-error' : '' }}" @error('thumbnail') aria-invalid="true" @enderror>
+                    <x-photo-crop-trigger />
                     <p id="thumbnail-help" class="form-help">Disarankan 1080 × 1350 piksel (4:5). Gambar memenuhi kartu; rasio lain dipotong dari tengah. JPG, PNG, atau WebP; maksimal 2 MB dan 6000 × 6000 piksel.</p>
                     @error('thumbnail')<p id="thumbnail-error" class="field-error" role="alert">{{ $message }}</p><p class="form-help">Pilih kembali gambar setelah diperbaiki.</p>@enderror
                 </div>

@@ -10,8 +10,8 @@
         "height": 1200
       },
       "transparent": false,
-      "bytes": 257152,
-      "sha256": "8154929ed5b2fde0a78d59407f3307f34edc2e433863fc2fbdef262ed90796a7",
+      "bytes": 212870,
+      "sha256": "ff613628f9f66f4932f7947b662d3fb19ef30874cca520fcce113ac9de60620a",
       "source": "Original built-in imagegen asset for Lentera Xi",
       "licenseStatus": "generated"
     },
@@ -23,8 +23,8 @@
         "height": 1200
       },
       "transparent": false,
-      "bytes": 269658,
-      "sha256": "f8b24d08023eca8898393f45307b93174ff2a3a67c9d0ffabac9701c8bd05def",
+      "bytes": 229034,
+      "sha256": "4a65513e854af3afeed86d114e6f6f5d8278acdd76cb5526552e134bc24e8dd4",
       "source": "Original built-in imagegen asset for Lentera Xi",
       "licenseStatus": "generated"
     },

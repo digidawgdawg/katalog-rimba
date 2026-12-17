@@ -5,7 +5,6 @@ import {BotanicalBand} from "./BotanicalSpray";
 // Hanya tampil di >= 1024px (dikontrol CSS .desktop-cover). Di HP tidak dirender.
 
 import { Suspense } from "react";
-import SceneBackground from "./SceneBackground";
 import TopFrame from "./TopFrame";
 import Meadow from "./Meadow";
 import EdgeGarden from "./EdgeGarden";
@@ -37,7 +36,6 @@ export default function DesktopCover({
     // kluster) butuh pemicu entrance sendiri — tanpa ini mereka tertahan
     // transparan selamanya karena berada di luar section mana pun.
     <aside className="desktop-cover reveal-scope">
-      <SceneBackground file="LatarPavilionGarden.webp" scrim={0.42} priority />
       {/* Bingkai dari potongan tepi (tidak diregangkan) → tak penyok di panel lebar */}
       <TopFrame maxWidth={760} zIndex={2} />
       {/* Dinding bunga rimbun sepanjang kedua tepi panel — mengisi pojok

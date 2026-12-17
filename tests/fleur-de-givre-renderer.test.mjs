@@ -304,7 +304,7 @@ test('Warisan flowers sway only on a visible cover and pause behind the opening,
   const lower=motionHarness();assert.equal(lower.pane.dataset.givreGarden,'paused');assert.equal(lower.observers[0].observed.has(lower.cover),false);lower.cleanup();
 });
 
-test('Warisan shows twelve real petal sprites and a pause control while lower packages and disabled effects remain still',()=>{
+test('Warisan shows twelve petal sprites without a separate motion button, and inactive effects stay hidden',()=>{
   const Master=modules().component('components/MasterInvitation.tsx'),config=example();
   const render=(mode='catalog',style={})=>renderToStaticMarkup(React.createElement(Master,{config,mode,style,guest:'Sahabat',submitResponse:async()=>{}}));
   for(const mode of ['catalog','private','public']){
@@ -312,26 +312,13 @@ test('Warisan shows twelve real petal sprites and a pause control while lower pa
     assert.equal((html.match(/class="fg-petal-flight"/g)||[]).length,12);
     assert.match(html,/class="fg-petal-rain" aria-hidden="true"/);
     for(const name of ['givre-ivory-petal-v3.webp','givre-blue-petal-v3.webp','givre-ivory-posy-v3.webp','givre-floral-garland-v3.webp'])assert.ok(html.includes(name));
-    assert.match(html,/aria-label="Jeda animasi bunga"/);
+    assert.doesNotMatch(html,/fg-floral-control|Jeda animasi bunga/);
   }
   for(const style of [{animation:false},{decorations:false}]){
     const html=render('public',style);assert.doesNotMatch(html,/fg-petal-rain|fg-floral-control|givre-(?:ivory|blue)-petal/);
   }
   config.entitlements.customStyle=false;
   assert.doesNotMatch(render(),/fg-petal-rain|fg-floral-control|givre-(?:ivory|blue)-petal/);
-});
-
-test('the flower pause control changes only ambient motion and can resume without disabling section entrances',()=>{
-  const values=[];let cursor=0;
-  const react={...React,useState:initial=>{const index=cursor++;if(!(index in values))values[index]=typeof initial==='function'?initial():initial;return[values[index],value=>{values[index]=typeof value==='function'?value(values[index]):value;}];},useRef:()=>({current:null}),useEffect(){}};
-  const Master=modules({react}).component('components/MasterInvitation.tsx'),config=example();
-  const render=()=>{cursor=0;return Master({config,mode:'catalog',guest:'Keluarga',submitResponse:async()=>{}});};
-  let tree=render(),button=find(tree,node=>node.type==='button'&&node.props.className==='fg-floral-control');
-  assert.ok(button);assert.equal(button.props['aria-pressed'],false);
-  button.props.onClick();tree=render();button=find(tree,node=>node.props?.className==='fg-floral-control');
-  assert.equal(tree.props['data-florals-paused'],'true');assert.equal(tree.props['data-animation'],'on');assert.equal(button.props['aria-pressed'],true);
-  assert.equal(button.props['aria-label'],'Lanjutkan animasi bunga');
-  button.props.onClick();tree=render();assert.equal(tree.props['data-florals-paused'],'false');
 });
 
 test('the ambient layer waits for viewport visibility and follows bridge consent without disabling text entrances',()=>{

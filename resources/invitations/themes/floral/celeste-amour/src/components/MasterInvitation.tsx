@@ -15,12 +15,10 @@ import GiftSection from "./sections/GiftSection";
 import DressCodeSection from "./sections/DressCodeSection";
 import VideoSection from "./sections/VideoSection";
 import MusicPlayer from "./MusicPlayer";
-import InvitationSettings from "./InvitationSettings";
 import EventSection from "./sections/EventSection";
 import AgendaSection from "./sections/AgendaSection";
 import LoveStorySection from "./sections/LoveStorySection";
 
-const palettes:Record<string,Record<string,string>>={original:{},sage:{"--bg":"#F2F4ED","--surface":"#FFFFF9","--surface2":"#DDE3D4","--text":"#344330","--textMuted":"#5C6954","--accent":"#516A46","--goldDim":"#A5B28D","--ca-lavender":"#526545"},stone:{"--bg":"#F4F1EE","--surface":"#FFFDFA","--surface2":"#E3DBD5","--text":"#433A35","--textMuted":"#6A5E55","--accent":"#756350","--goldDim":"#B9AA97","--ca-lavender":"#756350"}};
 
 function Countdown({date,locale}:{date:string;locale:Locale}){
   const [now,setNow]=useState(()=>Date.now());
@@ -39,18 +37,16 @@ function WeddingCalendar({date,locale}:{date:string;locale:Locale}){
 }
 
 export default function MasterInvitation({config,mode,guest,style,videoUrl,submitResponse}:{config:InvitationConfig;mode:Mode;guest:string;style?:Appearance;videoUrl?:string|null;submitResponse:(data:ResponseData)=>Promise<void>}){
-  const [locale,setLocale]=useState<Locale>(config.locale),[palette,setPalette]=useState("original"),[font,setFont]=useState("original"),[shareFeedback,setShareFeedback]=useState(""),[decorationsPaused,setDecorationsPaused]=useState(false);
+  const locale=config.locale;
   const reader=useRef<HTMLDivElement>(null);
   const motionSeen=useRef(new WeakSet<Element>());
-  useEffect(()=>setLocale(config.locale),[config.locale]);
   const t=getCopy(locale),en=locale==="en",ids=visibleSections(manifest,config,videoUrl),rights=config.entitlements;
-  const variables=mode==="catalog"?{...(palettes[palette]??{}),...(font!=="original"?{"--font-display":font}:{})}:rights.customStyle?appearanceVariables(style):{};
+  const variables=mode==="catalog"?{}:rights.customStyle?appearanceVariables(style):{};
   useEffect(()=>{
     if(!reader.current)return;
     return observeSectionMotion(reader.current,{enabled:style?.animation!==false,seen:motionSeen.current});
   },[mode,style?.animation,rights.customStyle,ids.join(',')]);
 
-  async function share(){const url=safeUrl(config.shareUrl);if(!url||mode==="private")return;try{if(navigator.share)await navigator.share({title:config.coverTitle,url});else{await navigator.clipboard.writeText(url);setShareFeedback(t.shareCopied);}}catch(error){if(error instanceof DOMException&&error.name==="AbortError")return;setShareFeedback(t.shareFailed);}}
 
   function section(id:string){
     const c=withSectionPhotos(config,id),couple=c.couple,photo=safeUrl(c.gallery[0]?.src,true);
@@ -70,10 +66,10 @@ export default function MasterInvitation({config,mode,guest,style,videoUrl,submi
     if(id==="rsvp")return <RSVPSection locale={locale} mode={mode} guest={guest} deadline={c.rsvpDeadline} artwork={c.gallery!==config.gallery?photo:undefined} submitResponse={submitResponse}/>;
     if(id==="extras")return <AgendaSection config={c} locale={locale}/>;
     if(id==="guestinfo")return <div className="ca-letter ca-guestinfo"><Flourish/><h2>{en?"A little guidance":"Untuk kenyamanan Anda"}</h2><div className="ca-guest-guide">{[[en?"Getting here":"Menuju perayaan",c.guestInfo.transport,"transport"],[en?"Where to stay":"Tempat beristirahat",c.guestInfo.accommodation,"stay"],[en?"A note from us":"Catatan dari kami",c.guestInfo.note,"note"]].filter(([,text])=>text).map(([heading,text,kind])=><article key={heading}><svg className="ca-guide-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true"><path d={kind==="transport"?"M16 28S5 18 5 12a11 11 0 0 1 22 0c0 6-11 16-11 16Z M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z":kind==="stay"?"M4 26V7m24 19V7M4 21h24M8 17v-7h16v7M4 17h24":"M7 4h18v24H7V4Zm4 7h10m-10 5h10m-10 5h6"}/></svg><div><h3>{heading}</h3><p>{text}</p></div></article>)}</div></div>;
-    if(id==="closing")return <div className="ca-letter ca-closing"><Garland/><h2>{c.closing.heading}</h2><p className="ca-countdown-heading">{en?"Until our wedding day":"Menuju hari bahagia"}</p><Countdown date={c.weddingDate} locale={locale}/><p>{c.closing.text}</p><p className="ca-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}<div className="ca-share-actions"><button className="ca-button ca-button-outline" type="button" onClick={share} disabled={!safeUrl(c.shareUrl)||mode==="private"}>{t.share}</button>{safeUrl(c.shareUrl)&&mode!=="private"&&<a className="ca-text-link" href={`https://wa.me/?text=${encodeURIComponent((c.shareMessage||c.coverTitle)+"\n"+c.shareUrl)}`} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>}</div><p role="status" className="ca-feedback">{shareFeedback}</p>{photo&&<figure className="ca-torn-photo ca-closing-photo"><img src={photo} width={1024} height={1536} alt={en?"Together, always":"Bersama, selamanya"} loading="lazy"/></figure>}<footer className="ca-brand-footer"><RimbaLogo size={48} className="ca-rimba-mark"/></footer></div>;
+    if(id==="closing")return <div className="ca-letter ca-closing"><Garland/><h2>{c.closing.heading}</h2><p className="ca-countdown-heading">{en?"Until our wedding day":"Menuju hari bahagia"}</p><Countdown date={c.weddingDate} locale={locale}/><p>{c.closing.text}</p><p className="ca-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}{photo&&<figure className="ca-torn-photo ca-closing-photo"><img src={photo} width={1024} height={1536} alt={en?"Together, always":"Bersama, selamanya"} loading="lazy"/></figure>}<footer className="ca-brand-footer"><RimbaLogo size={48} className="ca-rimba-mark"/></footer></div>;
     return null;
   }
   if(!ids.length)return <main className="ca-loading" role="status">{t.empty}</main>;
-  return <main className="ca-master" lang={locale} data-mode={mode} data-animation={style?.animation!==false?"on":"off"} data-decorations={style?.animation!==false&&(style?.decorations??rights.customStyle)?"on":"off"} data-decorations-paused={decorationsPaused?"true":"false"} style={variables as CSSProperties}><div className="ca-reader" data-scroll-reader tabIndex={0} aria-label={en?'Invitation contents':'Isi undangan'} ref={reader}>{ids.map(id=><section id={`ca-${id}`} key={id} className={`ca-section ca-section-${id} ${["extras","dresscode","rsvp"].includes(id)?"ca-panel-lavender":"ca-panel-paper"}`} data-celeste-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}</section>)}<InvitationSettings locale={locale} setLocale={setLocale} demo={mode==="catalog"} palette={palette} font={font} onPalette={setPalette} onFont={setFont}/></div>{style?.animation!==false&&(style?.decorations??rights.customStyle)&&<button className="ca-motion-toggle" type="button" onClick={()=>setDecorationsPaused(value=>!value)} aria-pressed={decorationsPaused} aria-label={en?decorationsPaused?"Resume decorative motion":"Pause decorative motion":decorationsPaused?"Lanjutkan animasi dekorasi":"Jeda animasi dekorasi"}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true"><path d="M12 8C6-2 0 7 8 11-3 14 5 24 11 16c4 11 15 3 7-4 11-5 1-14-5-5C17-3 6-2 12 8Z"/><circle cx="12" cy="12" r="2"/>{decorationsPaused&&<path d="m4 20 16-16"/>}</svg></button>}<MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
+  return <main className="ca-master" lang={locale} data-mode={mode} data-animation={style?.animation!==false?"on":"off"} data-decorations={style?.animation!==false&&(style?.decorations??rights.customStyle)?"on":"off"} style={variables as CSSProperties}><div className="ca-reader" data-scroll-reader tabIndex={0} aria-label={en?'Invitation contents':'Isi undangan'} ref={reader}>{ids.map(id=><section id={`ca-${id}`} key={id} className={`ca-section ca-section-${id} ${["extras","dresscode","rsvp"].includes(id)?"ca-panel-lavender":"ca-panel-paper"}`} data-celeste-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}</section>)}</div><MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
 }
 

@@ -1,18 +1,33 @@
 <x-layout :title="__('Katalog Undangan')" :text-morph="false">
-    @push('metadata')
-        <link rel="stylesheet" href="{{ asset('assets/marketing-refinement.css') }}?v={{ app(\App\Services\InvitationAssetVersion::class)->file(public_path('assets/marketing-refinement.css')) }}">
-        <link rel="stylesheet" href="{{ asset('assets/catalog-cards.css') }}?v={{ filemtime(public_path('assets/catalog-cards.css')) }}">
-    @endpush
     @inject('thumbnailDelivery', 'App\Services\ThemeThumbnail')
-    <div class="container section catalog-page" data-catalog-page>
-        <div class="page-heading">
+    @push('metadata')
+        {{-- Phones and tablets page through six designs (two columns, three rows); desktops through eight (four columns, two rows). --}}
+        <script nonce="{{ request()->attributes->get('csp_nonce') }}" data-per-page="{{ $themes->perPage() }}" data-first-item="{{ $themes->firstItem() ?? 1 }}">
+            (function (script) {
+                var query = window.matchMedia('(max-width: 63.99rem)');
+                var remember = function () { document.cookie = 'rimba_catalog_density=' + (query.matches ? 'compact' : 'regular') + '; path=/; max-age=31536000; samesite=lax'; };
+                remember();
+                if (query.addEventListener) { query.addEventListener('change', remember); }
+                var wanted = query.matches ? 6 : 8;
+                var drawn = Number(script.dataset.perPage);
+                if (wanted === drawn || document.cookie.indexOf('rimba_catalog_density=') === -1) { return; }
+                try { if (sessionStorage.getItem('rimba_catalog_density_reload') === location.href) { return; } sessionStorage.setItem('rimba_catalog_density_reload', location.href); } catch (error) { return; }
+                var url = new URL(location.href);
+                var page = Math.ceil(Number(script.dataset.firstItem) / wanted);
+                if (page > 1) { url.searchParams.set('page', page); } else { url.searchParams.delete('page'); }
+                location.replace(url.toString());
+            })(document.currentScript);
+        </script>
+    @endpush
+    <div class="container catalog-page" data-catalog-page>
+        <div class="catalog-head">
             <h1>{{ __('Katalog Undangan') }}</h1>
-        </div>
         <ol class="catalog-ordering-path" role="list" aria-label="{{ __('Alur membuat undangan') }}">
             <li aria-current="step"><span class="catalog-step-number" aria-hidden="true">01</span><span class="catalog-step-label">{{ __('Pilih desain') }}</span></li>
             <li><span class="catalog-step-number" aria-hidden="true">02</span><span class="catalog-step-label">{{ __('Pilih paket & pesan') }}</span></li>
             <li><span class="catalog-step-number" aria-hidden="true">03</span><span class="catalog-step-label">{{ __('Isi, terbitkan & bagikan') }}</span></li>
         </ol>
+        </div>
 
         <nav class="filter-bar" aria-label="{{ __('Kategori tema') }}">
             <div class="filters">
@@ -48,7 +63,7 @@
                     </div>
                     <div class="theme-card-actions">
                         <a class="button catalog-choose" href="{{ route('home', ['tema' => $theme->slug]) }}#package" data-catalog-choose aria-label="{{ __('Pilih desain :name', ['name' => $theme->name]) }}">{{ __('Pilih desain') }}</a>
-                        <a class="preview-link" id="preview-{{ $theme->slug }}" href="{{ $previewUrl }}" target="_blank" rel="noopener" data-catalog-preview aria-label="{{ __('Lihat undangan :name', ['name' => $theme->name]) }} — {{ __('Terbuka di tab baru') }}">{{ __('Lihat Undangan') }} <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
+                        <a class="preview-link" id="preview-{{ $theme->slug }}" href="{{ $previewUrl }}" target="_blank" rel="noopener" data-catalog-preview aria-label="{{ __('Lihat undangan :name', ['name' => $theme->name]) }} — {{ __('Terbuka di tab baru') }}">{{ __('Lihat Undangan') }}</a>
                     </div>
                 </article>
             @empty

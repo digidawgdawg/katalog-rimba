@@ -6,12 +6,12 @@
                 @php($invitation = $order->invitation)
                 @php($isPublic = $invitation?->published_at && !$invitation->isExpired() && $order->allowsInvitationAccess())
                 <tr>
-                    <td data-label="Pelanggan"><strong>{{ $order->user->name }}</strong><small>{{ $order->user->email }}</small><small>{{ $order->created_at->format('d/m/Y') }}</small><small class="admin-reference">Kode {{ $order->reference }}</small></td>
+                    <td data-label="Pelanggan"><strong>{{ $order->user->name }}</strong><small>{{ $order->user->email }}</small><small>{{ $order->created_at->format('d/m/Y') }}</small><small class="admin-reference" title="{{ $order->reference }}">Kode {{ $order->reference }}</small></td>
                     <td data-label="Undangan"><strong>{{ $invitation?->details['title'] ?? 'Belum dibuat' }}</strong>
                         @if($invitation)<small>{{ !$invitation->published_at ? 'Belum terbit' : ($invitation->isExpired() ? 'Masa aktif berakhir' : ($isPublic ? 'Terbit' : 'Akses belum aktif')) }}</small><small class="admin-reference">/u/{{ $invitation->slug }}</small>@endif
-                        <small>{{ $order->plan_snapshot['name'] }} · Rp{{ number_format($order->total, 0, ',', '.') }}</small>
+                        <small class="admin-meta"><span>{{ $order->plan_snapshot['name'] }}</span><span>Rp{{ number_format($order->total, 0, ',', '.') }}</span></small>
                     </td>
-                    <td data-label="Pembayaran"><span class="admin-status" data-status="{{ $order->status }}">@if($order->is_demo) Simulasi · @endif{{ !config('rimba.payments_enabled') && in_array($order->status, ['pending', 'preview']) ? 'Akses langsung' : config('rimba.admin_order_labels.'.$order->status, 'Status lainnya') }}</span></td>
+                    <td data-label="Pembayaran"><span class="admin-status-group">@if($order->is_demo)<span class="admin-status" data-status="demo">Simulasi</span>@endif<span class="admin-status" data-status="{{ $order->status }}">{{ !config('rimba.payments_enabled') && in_array($order->status, ['pending', 'preview']) ? 'Akses langsung' : config('rimba.admin_order_labels.'.$order->status, 'Status lainnya') }}</span></span></td>
                     <td data-label="Tindakan">
                         @if($isPublic)<a class="text-link" href="{{ route('invitations.show', $invitation->slug) }}" target="_blank" rel="noopener">Lihat undangan</a>@endif
                         @if($invitation?->published_at)

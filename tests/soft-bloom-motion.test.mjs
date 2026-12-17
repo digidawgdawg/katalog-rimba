@@ -13,7 +13,7 @@ test('Soft Bloom gives each scene a bounded entrance and caps stagger so content
     const profiles = new Set();
     for (const scene of scenes) {
         const recipe = motion.sceneEntrance(scene, 20);
-        assert.ok(recipe.options.duration >= 2400 && recipe.options.duration <= 3400);
+        assert.ok(recipe.options.duration >= 1000 && recipe.options.duration <= 1400);
         assert.equal(recipe.options.delay, 195);
         assert.equal(recipe.options.easing, motion.SCENE_EASE);
         assert.deepEqual(Object.keys(recipe.keyframes[0]), ['opacity', 'transform']);
@@ -36,9 +36,9 @@ test('Soft Bloom scroll depth stays within background overscan and foreground la
     assert.ok(Number.isFinite(motion.sceneDrift(0, 0, 0, 'background')));
 });
 
-test('floral and landscape reveals stay slow without extending the sequence delay', () => {
-    assert.equal(motion.sceneEntrance('dresscode', 50, 'arch').options.duration, 3600);
-    assert.equal(motion.sceneEntrance('cover', 50, 'landscape').options.duration, 4000);
+test('floral and landscape reveals stay unhurried yet brief without extending the sequence delay', () => {
+    assert.equal(motion.sceneEntrance('dresscode', 50, 'arch').options.duration, 1400);
+    assert.equal(motion.sceneEntrance('cover', 50, 'landscape').options.duration, 1500);
     assert.equal(motion.sceneEntrance('dresscode', 50, 'arch').options.delay, 195);
 });
 
@@ -132,5 +132,5 @@ test('Soft Bloom starts an already visible cover before a delayed observer callb
     h.cleanup();
     const camera = motion.sceneEntrance('cover', 0, 'landscape');
     assert.match(camera.keyframes[0].transform, /scale\(1.08\)/);
-    assert.equal(camera.options.duration, 4000);
+    assert.equal(camera.options.duration, 1500);
 });

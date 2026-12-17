@@ -40,7 +40,7 @@ function RenderSection({id,config,locale,mode,guest,videoUrl,submitResponse,navi
     const info=sectionConfig.entitlements.customStyle?sectionConfig.guestInfo:null;
     return <div className="ov-section-inner ov-guest-info"><h2 data-ol-reveal="type">{t.guestinfo}</h2><Flourish/>{info?.transport&&<article><LineIcon kind="transport"/><div><h3 data-ol-reveal="type">{locale==="id"?"Transportasi":"Transportation"}</h3><p data-ol-reveal="type">{info.transport}</p></div></article>}{info?.accommodation&&<article><LineIcon kind="hotel"/><div><h3 data-ol-reveal="type">{locale==="id"?"Penginapan":"Accommodation"}</h3><p data-ol-reveal="type">{info.accommodation}</p></div></article>}{couple.hashtag&&<article><LineIcon kind="camera"/><div><h3 data-ol-reveal="type">{locale==="id"?"Abadikan momen":"Capture the moment"}</h3><p data-ol-reveal="type">{locale==="id"?"Bagikan kenangan Anda bersama kami.":"Share your memories with us."}</p><strong data-ol-reveal="type">{couple.hashtag}</strong></div></article>}{couple.quote&&<blockquote className="ov-guest-caption"><p data-ol-reveal="type">{couple.quote}</p></blockquote>}</div>;
   }
-  if(id==="closing")return <ClosingSection config={sectionConfig} locale={locale} mode={mode}/>;
+  if(id==="closing")return <ClosingSection config={sectionConfig} locale={locale}/>;
   return null;
 }
 export default memo(RenderSection);

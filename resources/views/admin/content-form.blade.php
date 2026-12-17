@@ -3,6 +3,9 @@
     $selected = $sections[$contentSection];
     $fieldLabels = ['hero_title' => 'Kalimat utama', 'benefit_title' => 'Judul manfaat', 'benefit_description' => 'Deskripsi manfaat', 'catalog_title' => 'Judul katalog', 'catalog_description' => 'Deskripsi katalog', 'package_title' => 'Judul bagian paket', 'package_description' => 'Deskripsi bagian paket', 'footer_description' => 'Deskripsi Rimba'];
 @endphp
+@if($contentSection === 'hero')
+    <x-photo-crop-dialog />
+@endif
 <div class="content-workspace">
     <nav class="content-section-nav" aria-label="Bagian beranda">
         @foreach($sections as $key => $sectionCopy)
@@ -31,9 +34,10 @@
                 <div class="content-hero-image">
                     <p class="content-field-label">Gambar pembuka saat ini</p>
                     <img src="{{ $heroImageUrl ?? asset('assets/hero-couple.webp') }}" alt="Gambar pembuka saat ini" width="800" height="450">
-                    <div class="content-field">
+                    <div class="content-field" data-photo-crop-field>
                         <label for="hero-image">Ganti gambar pembuka</label>
-                        <input id="hero-image" type="file" name="hero_image" accept="image/jpeg,image/png,image/webp" aria-describedby="hero-image-help{{ $errors->has('hero_image') ? ' hero-image-error' : '' }}" @error('hero_image') aria-invalid="true" @enderror>
+                        <input id="hero-image" type="file" name="hero_image" accept="image/jpeg,image/png,image/webp" data-photo-crop-ratio="16:9" aria-describedby="hero-image-help{{ $errors->has('hero_image') ? ' hero-image-error' : '' }}" @error('hero_image') aria-invalid="true" @enderror>
+                        <x-photo-crop-trigger />
                         <p id="hero-image-help" class="form-help">JPG, PNG, atau WebP, maksimal 2 MB dan 6000 × 6000 piksel. Disarankan foto mendatar 1600 × 900 piksel. Gambar baru digunakan di desktop dan mobile setelah disimpan. Kosongkan jika hanya mengubah judul.</p>
                         @error('hero_image')<p id="hero-image-error" class="field-error" role="alert">{{ $message }} Pilih kembali file sebelum menyimpan.</p>@enderror
                         <p class="form-help">Gambar unggahan sebelumnya akan dihapus setelah penggantian berhasil.</p>

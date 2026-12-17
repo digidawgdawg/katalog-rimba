@@ -103,7 +103,10 @@ class AppServiceProvider extends ServiceProvider
                 : Limit::none();
         });
         View::composer(['components.layout', 'order', 'order-manual'], function (\Illuminate\View\View $view): void {
-            $view->with('contacts', SiteSetting::getValue('contacts', ['whatsapp' => config('rimba.whatsapp'), 'instagram' => config('rimba.instagram'), 'tiktok' => config('rimba.tiktok')]));
+            $contacts = SiteSetting::getValue('contacts', ['whatsapp' => config('rimba.whatsapp'), 'instagram' => config('rimba.instagram'), 'tiktok' => config('rimba.tiktok')]);
+            $whatsappDigits = preg_replace('/\D/', '', (string) ($contacts['whatsapp'] ?? ''));
+            $view->with('contacts', $contacts);
+            $view->with('whatsappUrl', $whatsappDigits === '' ? null : 'https://wa.me/'.preg_replace('/^0/', '62', $whatsappDigits));
             $view->with('siteCopy', SiteSetting::getValue('homepage', config('rimba.copy')));
         });
     }

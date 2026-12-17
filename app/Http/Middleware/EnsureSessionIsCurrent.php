@@ -2,6 +2,7 @@
 
 namespace App\Http\Middleware;
 
+use App\Auth\AdminTotp;
 use App\Auth\BetterAuthService;
 use App\Auth\BetterAuthStore;
 use Closure;
@@ -53,7 +54,7 @@ class EnsureSessionIsCurrent extends AuthenticateSession
         $this->guard()->logoutCurrentDevice();
         $request->session()->forget('password_hash_'.$guard);
         if ($guard === 'admin') {
-            $request->session()->forget(['admin_last_activity', 'admin_mfa_pending', 'admin_mfa_verified', 'admin_mfa_recovery_codes']);
+            $request->session()->forget(['admin_last_activity', 'admin_mfa_pending', 'admin_mfa_verified', 'admin_mfa_recovery_codes', AdminTotp::SessionKey]);
         }
         $request->session()->regenerate(true);
 

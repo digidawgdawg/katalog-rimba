@@ -1,40 +1,4 @@
 {
-  "tdbc74a36d8e7439c": {
-    "original": "Indonesia",
-    "section": "copy"
-  },
-  "tba118bf7fc9c1aed": {
-    "original": "English",
-    "section": "copy"
-  },
-  "t6ffa6b8b1c9fa11c": {
-    "original": "Stone",
-    "section": "copy"
-  },
-  "t1c7c374253193646": {
-    "original": "Jardin script",
-    "section": "copy"
-  },
-  "t4691492179d22089": {
-    "original": "Georgia",
-    "section": "copy"
-  },
-  "t2848377ecf3d7e29": {
-    "original": "Palatino",
-    "section": "copy"
-  },
-  "t3d866a9aa04276bc": {
-    "original": "#596A52",
-    "section": "copy"
-  },
-  "t35b10d663c12e227": {
-    "original": "#493D35",
-    "section": "copy"
-  },
-  "t89b9c912a18455d0": {
-    "original": "#6A5D53",
-    "section": "copy"
-  },
   "t7ae44f0193792a49": {
     "original": "Save our date",
     "section": "copy"
@@ -119,10 +83,6 @@
     "original": "Menuju hari bahagia",
     "section": "copy"
   },
-  "t4206ac3f16eff8ee": {
-    "original": "WhatsApp ↗",
-    "section": "copy"
-  },
   "t93b47b002988e618": {
     "original": "Together, always",
     "section": "copy"
@@ -137,22 +97,6 @@
   },
   "tde0c43e3561c2e8b": {
     "original": "Isi undangan",
-    "section": "copy"
-  },
-  "t1e9c798bc84b1bf2": {
-    "original": "Resume garden motion",
-    "section": "copy"
-  },
-  "ta50ca8a20452c3ea": {
-    "original": "Pause garden motion",
-    "section": "copy"
-  },
-  "td130409e80b9b1d0": {
-    "original": "Lanjutkan animasi bunga",
-    "section": "copy"
-  },
-  "tcd6c1cb8064aedd5": {
-    "original": "Jeda animasi bunga",
     "section": "copy"
   },
   "t27b4f2d1f5e425fc": {
@@ -544,26 +488,6 @@
   "t411e1726334e1e6c": {
     "original": "Turut mengundang",
     "section": "inviting",
-    "locale": "id"
-  },
-  "t3311e89315c8a868": {
-    "original": "Bagikan undangan",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t1995064c32a7b5cb": {
-    "original": "Tautan undangan disalin.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "tb38e37680554d20a": {
-    "original": "Belum dapat membagikan tautan. Salin alamat undangan dari browser.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t64b898e42fa9f870": {
-    "original": "Tautan tersedia setelah undangan dipublikasikan.",
-    "section": "closing",
     "locale": "id"
   },
   "tc5e880cf8003dffa": {
@@ -975,26 +899,6 @@
   "tf334eff242a7f6a5": {
     "original": "Together with our families",
     "section": "inviting",
-    "locale": "en"
-  },
-  "t82bdb5c811838b5e": {
-    "original": "Share invitation",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t332973ec330a8787": {
-    "original": "Invitation link copied.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t6653d28ce3ed0c3a": {
-    "original": "Unable to share. Copy the invitation address from your browser.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t5274a35768ec932c": {
-    "original": "A link will be available after publication.",
-    "section": "closing",
     "locale": "en"
   },
   "tbceeefe2b21c189d": {

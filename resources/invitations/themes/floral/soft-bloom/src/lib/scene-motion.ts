@@ -1,20 +1,20 @@
 export const SCENE_EASE = "cubic-bezier(0.23, 1, 0.32, 1)";
 
 const SCENES: Record<string, { x: number; y: number; scale: number; duration: number }> = {
-  cover: { x: 0, y: 28, scale: 0.96, duration: 3200 },
-  greeting: { x: 0, y: 24, scale: 0.98, duration: 2800 },
-  couple: { x: -32, y: 14, scale: 0.97, duration: 3100 },
-  lovestory: { x: -24, y: 18, scale: 1, duration: 3000 },
-  akad: { x: 0, y: 30, scale: 0.97, duration: 2900 },
-  resepsi: { x: -28, y: 12, scale: 0.98, duration: 3000 },
-  dresscode: { x: 20, y: 16, scale: 0.985, duration: 3200 },
-  gallery: { x: 0, y: 24, scale: 0.98, duration: 3100 },
-  video: { x: 0, y: 24, scale: 1.035, duration: 3300 },
-  rsvp: { x: 0, y: 14, scale: 1, duration: 2400 },
-  gift: { x: 0, y: 18, scale: 1, duration: 2600 },
-  rundown: { x: 0, y: 22, scale: 1, duration: 2800 },
-  turut: { x: 0, y: 18, scale: 1, duration: 2700 },
-  closing: { x: 0, y: 24, scale: 0.96, duration: 3400 },
+  cover: { x: 0, y: 28, scale: 0.96, duration: 1350 },
+  greeting: { x: 0, y: 24, scale: 0.98, duration: 1200 },
+  couple: { x: -32, y: 14, scale: 0.97, duration: 1300 },
+  lovestory: { x: -24, y: 18, scale: 1, duration: 1250 },
+  akad: { x: 0, y: 30, scale: 0.97, duration: 1250 },
+  resepsi: { x: -28, y: 12, scale: 0.98, duration: 1250 },
+  dresscode: { x: 20, y: 16, scale: 0.985, duration: 1350 },
+  gallery: { x: 0, y: 24, scale: 0.98, duration: 1300 },
+  video: { x: 0, y: 24, scale: 1.035, duration: 1400 },
+  rsvp: { x: 0, y: 14, scale: 1, duration: 1000 },
+  gift: { x: 0, y: 18, scale: 1, duration: 1100 },
+  rundown: { x: 0, y: 22, scale: 1, duration: 1200 },
+  turut: { x: 0, y: 18, scale: 1, duration: 1150 },
+  closing: { x: 0, y: 24, scale: 0.96, duration: 1400 },
 };
 
 export function sceneEntrance(scene: string, index: number, role = "content", base = "") {
@@ -30,7 +30,7 @@ export function sceneEntrance(scene: string, index: number, role = "content", ba
       { opacity: landscape ? 0.6 : decoration ? 0 : 0.18, transform: `translate3d(${x}px, ${y}px, 0) scale(${scale}) ${base}`.trim() },
       { opacity: 1, transform: `translate3d(0, 0, 0) scale(1) ${base}`.trim() },
     ],
-    options: { duration: landscape ? 4000 : decoration ? 3600 : recipe.duration, delay: Math.min(index, 3) * 65, easing: SCENE_EASE, fill: "backwards" as FillMode },
+    options: { duration: landscape ? 1500 : decoration ? 1400 : recipe.duration, delay: Math.min(index, 3) * 65, easing: SCENE_EASE, fill: "backwards" as FillMode },
   };
 }
 

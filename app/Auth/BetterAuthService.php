@@ -110,7 +110,7 @@ class BetterAuthService
             throw new BetterAuthUnavailable;
         }
         try {
-            if (! is_file($this->store->path().'.ready')) {
+            if (! $this->store->isInstalled()) {
                 $result = $this->install();
                 if (($result['ok'] ?? false) !== true) {
                     throw new BetterAuthUnavailable;
@@ -134,7 +134,12 @@ class BetterAuthService
 
     public function authenticate(string $operation, ?User $user, Request $request, #[\SensitiveParameter] ?string $password = null): ?string
     {
-        $this->ensureInstalled();
+        try {
+            $this->ensureInstalled();
+        } catch (\PDOException) {
+            Log::warning('rimba.auth.better_auth_store_unavailable');
+            throw new BetterAuthUnavailable;
+        }
         $customer = $user ? $this->customer($user) : null;
         if ($operation === 'google' && $customer) {
             $customer['googleVerified'] = true;

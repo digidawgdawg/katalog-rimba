@@ -1,0 +1,45 @@
+/* Salvia opening, after the reference's timing: the dark veil and the photograph settle from 120% over
+   1s, the names zoom out from 120% over 1.2s, the greeting rises 100ms later and the button 400ms later
+   (1s each, ease). The willow then unrolls from both top corners. Opening lifts the page like a curtain
+   (1.8s, −120%). Without a cover photograph the page is deep sage. */
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url('/assets/renderers/salvia-scroll/type/InstrumentSerif-normal-latin.woff2') format('woff2')}
+.rimba-opening[data-cover=salvia-scroll]{--svo-deep:#53594A;--svo-sage:#919B8D;--svo-lift:cubic-bezier(.23,.56,.38,.78);background:var(--svo-deep)!important;color:#fff;overflow:hidden;opacity:1;transition:transform 1.8s var(--svo-lift),visibility 0s linear 1.8s}
+.rimba-opening[data-cover=salvia-scroll]::before,.rimba-opening[data-cover=salvia-scroll]::after{display:none!important}
+.rimba-opening[data-cover=salvia-scroll][data-state=leaving]{transform:translate3d(0,-120%,0);opacity:1!important;pointer-events:none}
+.svo-scene{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:100dvh;margin:0 auto;box-sizing:border-box;text-align:center;overflow:hidden;isolation:isolate}
+.svo-photo,.svo-veil{position:absolute;inset:0;z-index:-1}
+.svo-photo{background:linear-gradient(153deg,var(--svo-sage),var(--svo-deep))}
+.svo-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.svo-veil{background:linear-gradient(#1C1F1880,#1C1F1859 45%,#1C1F18A6)}
+.svo-copy{display:grid;justify-items:center;gap:clamp(10px,2dvh,18px);width:min(86%,420px);margin-top:4dvh}
+.rimba-opening[data-cover=salvia-scroll] .svo-copy h1{display:grid;margin:0;max-width:none;font:400 clamp(3.6rem,18vw,5rem)/1.05 'Mrs Saint Delafield',cursive!important;letter-spacing:0!important;text-transform:none!important;color:#fff!important;text-shadow:0 2px 20px #0007}
+.svo-amp{font-size:.8em}
+.rimba-opening[data-cover=salvia-scroll] .svo-guest{display:grid;gap:4px;margin:6px 0 0;font:300 .8rem/1.4 Jost,'Helvetica Neue',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#fff}
+.svo-guest strong{font-weight:400;font-size:1.2rem;letter-spacing:.24em;overflow-wrap:anywhere}
+.svo-date{font:300 .85rem/1.4 Jost,'Helvetica Neue',sans-serif;letter-spacing:.3em;text-transform:uppercase}
+.rimba-opening[data-cover=salvia-scroll] .svo-button{min-height:48px;margin-top:clamp(8px,4dvh,40px);padding:12px 34px;border:0;border-radius:999px;background:var(--svo-deep);color:#fff;font:400 1.05rem/1 Jost,'Helvetica Neue',sans-serif;box-shadow:0 12px 26px -12px #0009;cursor:pointer}
+.rimba-opening[data-cover=salvia-scroll] .svo-button:disabled{opacity:.65;cursor:progress}
+.rimba-opening[data-cover=salvia-scroll] .svo-button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.rimba-opening[data-cover=salvia-scroll] .svo-demo{margin:0;font:300 .78rem/1.4 Jost,'Helvetica Neue',sans-serif;color:#ffffffd9}
+.svo-vine{position:absolute;top:-6px;z-index:1;width:clamp(120px,34vw,210px);pointer-events:none}
+.svo-vine img{display:block;width:100%;height:auto}
+.svo-vine-left{left:-5%;transform-origin:20% 0}.svo-vine-right{right:-5%;transform-origin:80% 0}.svo-vine-right img{scale:-1 1}
+
+@keyframes svo-zoom-out{from{opacity:0;scale:1.2}to{opacity:1;scale:1}}
+@keyframes svo-rise{from{opacity:0;translate:0 100px}to{opacity:1;translate:0 0}}
+@keyframes svo-drop{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes svo-sway{from{rotate:-2deg}to{rotate:2deg}}
+.svo-photo{animation:svo-zoom-out 1s ease both}
+.svo-veil{animation:svo-zoom-out 1s ease both}
+.rimba-opening[data-cover=salvia-scroll] .svo-copy h1{animation:svo-zoom-out 1.2s ease both}
+.rimba-opening[data-cover=salvia-scroll] .svo-guest,.svo-date{animation:svo-rise 1s ease 100ms both}
+.rimba-opening[data-cover=salvia-scroll] .svo-button,.rimba-opening[data-cover=salvia-scroll] .svo-demo{animation:svo-rise 1s ease 400ms both}
+.svo-vine-left{animation:svo-drop 1.4s ease 600ms both,svo-sway 6s ease-in-out 2s infinite alternate}
+.svo-vine-right{animation:svo-drop 1.4s ease 800ms both,svo-sway 7s ease-in-out 2.2s infinite alternate}
+
+@media (max-height:640px){.svo-copy{gap:8px;margin-top:0}.rimba-opening[data-cover=salvia-scroll] .svo-copy h1{font-size:3.2rem!important}}
+@media (min-width:700px){.svo-copy{width:min(60%,480px)}}
+@media (prefers-reduced-motion:reduce){
+  .svo-scene *,.svo-scene{animation:none!important}
+  .rimba-opening[data-cover=salvia-scroll]{transition:none}
+}

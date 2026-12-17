@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Auth\AdminTotp;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Notification;
@@ -75,9 +76,11 @@ class AdminCustomerVerificationTest extends TestCase
     public function test_manual_verification_is_disabled_in_production_even_for_admins(): void
     {
         $customer = User::factory()->unverified()->create();
-        $this->asAdmin(User::factory()->create(['is_admin' => true]));
+        $totp = app(AdminTotp::class);
+        $admin = User::factory()->create(['is_admin' => true, 'admin_two_factor_secret' => $totp->generateSecret(), 'admin_two_factor_confirmed_at' => now()]);
+        $this->asAdmin($admin);
         $this->app['env'] = 'production';
-        $this->withSession(['_token' => 'admin-verification-test-token'])->patch('/admin/customers/'.$customer->id.'/email-verification', [
+        $this->withSession(['_token' => 'admin-verification-test-token', AdminTotp::SessionKey => $totp->sessionFingerprint($admin)])->patch('/admin/customers/'.$customer->id.'/email-verification', [
             '_token' => 'admin-verification-test-token',
         ])->assertNotFound();
         $this->get('/admin/customers')->assertOk()->assertDontSee('Verifikasi Email');

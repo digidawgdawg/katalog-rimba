@@ -1,0 +1,380 @@
+{
+  "templateId": "orangerie-scroll",
+  "version": "1.0.0",
+  "basePath": "/assets/renderers/orangerie-scroll",
+  "reference": "assets/katsudoto-eleanor-floral/design.md",
+  "referenceLimit": "Layout, palette and motion were measured from the reference. No reference file is copied; every painted slot is an original ImageGen render made for Orangerie.",
+  "replaceableSlots": "Every painted WebP keeps its role in its name (or-backdrop, or-stem-lily, or-trellis…). A new render with the same name, a transparent background and the same proportions replaces it without code changes.",
+  "assets": {
+    "images/or-backdrop.webp": {
+      "width": 1080,
+      "height": 2340,
+      "bytes": 225342,
+      "sha256": "8809e5a1ef7d1531f886f90f815b2c3a1c0c147ba83259b89fdfa679f8d19bd2",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 3f584b)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Lukisan taman kaca (orangery): jendela lengkung, kursi santai, semak mawar; tetap di belakang semua halaman. Potret ≥1080×2340, tengah lebih terang"
+    },
+    "images/or-bed-center.webp": {
+      "width": 612,
+      "height": 312,
+      "bytes": 76270,
+      "sha256": "0d493a530b3a65a51b063671e86062564bc6c2acc5615f5a76c340658c91728a",
+      "source": "Original ImageGen illustration for Orangerie (Codex render c78598)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Hamparan bunga dasar tengah (tulip, magnolia)"
+    },
+    "images/or-bed-left.webp": {
+      "width": 532,
+      "height": 560,
+      "bytes": 109318,
+      "sha256": "cd637596a55e476a699118ccf0fb033b429011a999bc0bc5d891b3e2a2423635",
+      "source": "Original ImageGen illustration for Orangerie (Codex render b2c975)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Hamparan bunga dasar kiri (tulip, krisan burgundy, lili putih)"
+    },
+    "images/or-bed-right.webp": {
+      "width": 532,
+      "height": 560,
+      "bytes": 98722,
+      "sha256": "8e10d9387ebd165631d338cef7ce528c1a246093855d0f55911b991d2e576698",
+      "source": "Original ImageGen illustration for Orangerie (Codex render ab4019)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Hamparan bunga dasar kanan"
+    },
+    "images/or-butterfly-blue.webp": {
+      "width": 294,
+      "height": 208,
+      "bytes": 19202,
+      "sha256": "3b0749779ad52297372481c42422a4a1b4cf2ea12d528ee720c0dbb6d2eb2f72",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 06af36, butterfly cut from scene)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Kupu-kupu biru"
+    },
+    "images/or-butterfly-pink.webp": {
+      "width": 320,
+      "height": 226,
+      "bytes": 22016,
+      "sha256": "386e62d32411827280bc4078731f2e086f7f4be6eff9d4800f62638f217df52d",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 0cacc4, butterfly cut from scene)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Kupu-kupu merah muda"
+    },
+    "images/or-corner-blossom.webp": {
+      "width": 880,
+      "height": 880,
+      "bytes": 156192,
+      "sha256": "bb7f698ab4b860529b5fa73fb3a5512ca196294ba8a6a6a3a223badb7ba95ef3",
+      "source": "Original ImageGen illustration for Orangerie (Codex render c8b340)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Sudut bunga merah kecil untuk kartu alamat"
+    },
+    "images/or-couple-spray.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 352184,
+      "sha256": "517946d946f060a233d873c10a4c2da24c8594301e772da4ba30d25a4a896890",
+      "source": "Original ImageGen illustration for Orangerie (Codex render bacf64)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Rangkaian satu sisi (dahlia merah, lili, daun) untuk foto oval mempelai; dicerminkan untuk mempelai kedua"
+    },
+    "images/or-cover-cluster.webp": {
+      "width": 596,
+      "height": 248,
+      "bytes": 55002,
+      "sha256": "0c6ccc6bf7ceed905949b15ed2e8a7712c5d5346d37d97b58abc20941d67a2c1",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 96a9e6)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Rangkaian dahlia, lili putih dan alstroemeria melengkung di dasar foto kapsul"
+    },
+    "images/or-demo-bride.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-bride.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-couple.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-couple.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-1.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-2.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-2.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-3.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-3.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-4.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-4.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-5.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-5.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-6.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-6.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-7.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-7.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-gallery-8.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-8.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-groom.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-groom.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-poster.webp": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-poster.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-story-1.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-1.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-demo-story-2.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-2.webp",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/or-gallery-carnation.webp": {
+      "width": 920,
+      "height": 1380,
+      "bytes": 240202,
+      "sha256": "dd5d899d810c072abb69e9f571355a9ac17fe4911b822a6211327f00dfbab842",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 99ae88)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Tangkai anyelir merah muda di sisi galeri"
+    },
+    "images/or-gallery-rose.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 262424,
+      "sha256": "8237b82e7532d05f9ba333380759a84373ba0b47ca834ca23839636d8833c56c",
+      "source": "Original ImageGen illustration for Orangerie (Codex render fffd98)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Mawar burgundy di sudut bawah foto galeri"
+    },
+    "images/or-leaf.webp": {
+      "width": 526,
+      "height": 542,
+      "bytes": 71568,
+      "sha256": "0899ffcf3ec26c363a31c7a9f906d97eae479903210dbde964dc2107ba2f6118",
+      "source": "Original ImageGen illustration for Orangerie (Codex render c88dd7)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Daun hosta/akantus di kaki teralis"
+    },
+    "images/or-rsvp-garland.webp": {
+      "width": 2172,
+      "height": 724,
+      "bytes": 418292,
+      "sha256": "dc97fd09c3337f933184a5e99872bae63c74010972a94f5e4124b71dcf7e4642",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 89852b)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Garland lengkung lili, dahlia dan nerine untuk tutup kartu RSVP"
+    },
+    "images/or-stem-alstroemeria.webp": {
+      "width": 292,
+      "height": 588,
+      "bytes": 51708,
+      "sha256": "24535ba003bbc41cd179f9a6f5592cf481d3136d7e3578673c17bc8dd5d238a5",
+      "source": "Original ImageGen illustration for Orangerie (Codex render e9c322)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Batang alstroemeria"
+    },
+    "images/or-stem-crown.webp": {
+      "width": 800,
+      "height": 1200,
+      "bytes": 220462,
+      "sha256": "7d55d450d2bc462d8c8b7d7787dec40554ea11af05abebf613c152441e783a72",
+      "source": "Original ImageGen illustration for Orangerie (Codex render b7a83f)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Batang puncak tertinggi (lili putih/magnolia)"
+    },
+    "images/or-stem-dahlia.webp": {
+      "width": 536,
+      "height": 588,
+      "bytes": 92176,
+      "sha256": "fb1a1480fa83ec6bf90de45affc22693b7bb0aca39f31b536f2423f13665f5fd",
+      "source": "Original ImageGen illustration for Orangerie (Codex render bbe12e)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Batang dahlia/krisan burgundy"
+    },
+    "images/or-stem-lily.webp": {
+      "width": 348,
+      "height": 610,
+      "bytes": 72282,
+      "sha256": "005d09376549beb610f22653a491ce223006071a7277358a9b7ac259cff417d7",
+      "source": "Original ImageGen illustration for Orangerie (Codex render c04179)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Batang lili stargazer merah muda, tegak, pangkal di bawah"
+    },
+    "images/or-stem-nerine.webp": {
+      "width": 300,
+      "height": 610,
+      "bytes": 57188,
+      "sha256": "3e9b9b18eda7e8b0829e0d735ea0effe529088f8f2828c1f8c804ecf05b8af62",
+      "source": "Original ImageGen illustration for Orangerie (Codex render cb17e4)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Batang nerine kuning-merah muda"
+    },
+    "images/or-stem-ranunculus.webp": {
+      "width": 376,
+      "height": 608,
+      "bytes": 71268,
+      "sha256": "acba910ea688750aedba220f09a0215b6cb023afa8cc33cd8207c2005896d95f",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 16a60a)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Batang ranunculus merah kecil"
+    },
+    "images/or-stem-wild.webp": {
+      "width": 232,
+      "height": 604,
+      "bytes": 44050,
+      "sha256": "bcb9a88e1d0c33ef06585b9318ffefc4d8c5d0872207217499ca2577fd87da2e",
+      "source": "Original ImageGen illustration for Orangerie (Codex render cb3290)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Batang daun dan kuncup liar"
+    },
+    "images/or-trellis-foot.webp": {
+      "width": 546,
+      "height": 554,
+      "bytes": 88450,
+      "sha256": "4b1f39eebe18529c974ac668d385c4e2ee707a5bdd9e5cf2f35183e7de97cf43",
+      "source": "Original ImageGen illustration for Orangerie (Codex render ea62f4)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Rangkaian bunga dan daun hosta di kaki teralis"
+    },
+    "images/or-trellis.webp": {
+      "width": 1154,
+      "height": 1446,
+      "bytes": 351152,
+      "sha256": "6462a2a4453569828954065a0acf45edcda530a2f19eb60e92df5737cbbea886",
+      "source": "Original ImageGen illustration for Orangerie (Codex render 77af9d)",
+      "licenseStatus": "rimba-owned",
+      "status": "rendered",
+      "purpose": "Lengkung teralis kayu hijau untuk kartu acara (bagian dalam transparan)"
+    },
+    "audio/or-spring-path.wav": {
+      "bytes": 6467412,
+      "source": "resources/invitations/themes/floral/flower-garden/public/audio/fg-spring-path.wav",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "video/or-pre-wedding.webm": {
+      "bytes": 6108450,
+      "source": "resources/invitations/themes/floral/flower-garden/public/video/fg-pre-wedding.webm",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "icon.png": {
+      "bytes": 153187,
+      "source": "resources/invitations/themes/floral/conte-fleuri-scroll/public/icon.png",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Renderer icon"
+    },
+    "opening.css": {
+      "bytes": 5810,
+      "source": "Written for Orangerie",
+      "licenseStatus": "rimba-owned",
+      "purpose": "Opening scene styles"
+    }
+  }
+}

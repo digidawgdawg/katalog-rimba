@@ -81,6 +81,19 @@
       "source": "Built-in imagegen",
       "licenseStatus": "generated",
       "prompt": "ONE individual graceful eucalyptus sprig with one slender arching stem and 8 to 10 small rounded sage grey-green leaves, full stem from cut bottom end to tip, airy branching natural silhouette, no flowers. Original refined botanical gouache and watercolor painting, muted sage and pale olive, elegant fine grain. Genuine fully transparent background, no halo, no haze, no shadow, no surface, no text, no border. Vertical 2:3 canvas with wide transparent margins; one isolated branch for independent movement in a premium garden wedding invitation."
+    },
+    {
+      "path": "public/images/painted/rose-crescent.webp",
+      "dimensions": {
+        "width": 1600,
+        "height": 594
+      },
+      "transparent": true,
+      "bytes": 221636,
+      "sha256": "45946a26ff5056dd5917d5830749ffe363fbf411cccda2aa24a0389c6c55a311",
+      "source": "Rendered locally (sharp) from the theme's painted rose set: PillarTopBouquet, SwayRoseCluster, TallSwayBloom1, TallSwayBloom2, SwayLeafBranch",
+      "licenseStatus": "derived",
+      "prompt": "Composited rose crescent: central rose dome, rose clusters and tall rose heads along a shallow arc, leaf sweeps at both tips; cropped stems faded to transparent."
     }
   ],
   "preview": {

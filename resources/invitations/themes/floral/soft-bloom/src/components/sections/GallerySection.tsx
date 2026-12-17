@@ -23,7 +23,7 @@ export default function GallerySection({ gallery }: { gallery: InvitationConfig[
       className="snap-section flow-section reveal-scope"
       style={rhythmVars("gallery")}
     >
-      <SceneBackground file="LatarBokeh.webp" scrim={0.5} edgeFade />
+      <SceneBackground file="LatarLangit.webp" scrim={0.42} edgeFade />
       <TopFrame opacity={0.85} zIndex={1} />
       <Butterflies count={2} zIndex={2} />
       <FallingFlowers count={6} zIndex={3} />

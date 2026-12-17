@@ -1,0 +1,46 @@
+/* Paon Bordeaux opening: the couple's photograph fills the screen and settles from 1.1× (2s) while
+   it washes into cream at the foot. Dried branches lean in from both top corners (300ms), the
+   line-drawn garden rises along the bottom (400ms), the two bouquets open (600/700ms) and sway ±4°.
+   Then the names open (900ms), the guest line and the mauve pill follow (1100/1300ms).
+   Opening lifts the page like a curtain (1.8s, −120%). */
+.rimba-opening[data-cover=paon-bordeaux-scroll]{--pbo-mauve:#89565C;--pbo-cream:#EAE2DC;--pbo-text:#404040;--pbo-lift:cubic-bezier(.23,.56,.38,.78);background:#EAE2DC!important;color:var(--pbo-text);overflow:hidden;opacity:1;transition:transform 1.8s var(--pbo-lift),visibility 0s linear 1.8s}
+.rimba-opening[data-cover=paon-bordeaux-scroll]::before,.rimba-opening[data-cover=paon-bordeaux-scroll]::after{display:none!important}
+.rimba-opening[data-cover=paon-bordeaux-scroll][data-state=leaving]{transform:translate3d(0,-120%,0);opacity:1!important;pointer-events:none}
+.pbo-scene{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;width:100%;height:100%;min-height:100dvh;max-width:520px;margin:0 auto;box-sizing:border-box;text-align:center;overflow:hidden}
+.pbo-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:pbo-settle 2s ease both}
+.pbo-wash{position:absolute;inset:0;background:linear-gradient(#EAE2DC00 38%,#EAE2DCE6 66%,#EAE2DC 82%);pointer-events:none}
+.pbo-art{position:absolute;display:block;pointer-events:none}.pbo-art img{display:block;width:100%;height:auto}
+.pbo-crown{position:absolute;inset:0 0 auto;height:0;z-index:2}
+.pbo-branch{top:-2%;width:48%}.pbo-branch-left{left:-10%}.pbo-branch-right{right:-10%}.pbo-branch-right img{scale:-1 1}
+.pbo-foot{position:absolute;left:0;right:0;bottom:0;height:0;z-index:2}
+.pbo-lineart{left:-4%;right:-4%;bottom:0;width:108%}
+.pbo-bouquet{bottom:-2%;width:36%}.pbo-bouquet-left{left:-8%;transform-origin:0 100%}.pbo-bouquet-right{right:-8%;transform-origin:100% 100%}
+.pbo-copy{position:relative;z-index:3;display:grid;justify-items:center;gap:clamp(4px,1.2dvh,10px);width:min(80%,340px);margin-bottom:clamp(36px,9dvh,90px)}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-copy h1{margin:0 0 6px;max-width:none;font:400 clamp(2.6rem,12.5vw,3.5rem)/1.1 Marcellus,Georgia,serif!important;letter-spacing:0!important;text-transform:none!important;color:var(--pbo-mauve)!important;text-wrap:balance}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-label{margin:0;font:400 1rem/1.4 'Playfair Display',Georgia,serif;color:var(--pbo-text)}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-guest{margin:0;font:400 1.15rem/1.35 'Playfair Display',Georgia,serif;color:var(--pbo-text);overflow-wrap:anywhere}
+.pbo-date{font:400 .95rem/1.4 'Playfair Display',Georgia,serif;color:var(--pbo-text);letter-spacing:.06em}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-button{min-height:48px;margin-top:8px;padding:12px 34px;border:0;border-radius:999px;background:var(--pbo-mauve);color:var(--pbo-cream);font:400 1.05rem/1 'Playfair Display',Georgia,serif;box-shadow:0 14px 24px -16px #4A1F24;cursor:pointer}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-button:disabled{opacity:.6;cursor:progress}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-button:focus-visible{outline:2px solid var(--pbo-mauve);outline-offset:4px}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-demo{margin:0;font:400 .8rem/1.4 'Playfair Display',Georgia,serif;color:#5F5552}
+
+@keyframes pbo-settle{from{scale:1.1}to{scale:1}}
+@keyframes pbo-from-left{from{opacity:0;translate:-40px 0}to{opacity:1;translate:0 0}}
+@keyframes pbo-from-right{from{opacity:0;translate:40px 0}to{opacity:1;translate:0 0}}
+@keyframes pbo-rise{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes pbo-zoom{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+@keyframes pbo-sway{from{rotate:-4deg}to{rotate:4deg}}
+.pbo-branch-left{animation:pbo-from-left 1.5s ease 300ms both}.pbo-branch-right{animation:pbo-from-right 1.5s ease 300ms both}
+.pbo-lineart{animation:pbo-rise 1.5s ease 400ms both}
+.pbo-bouquet{animation:pbo-zoom 1.2s ease var(--d) both,pbo-sway 5s ease-in-out calc(var(--d) + 1.2s) infinite alternate}
+.pbo-bouquet-left{--d:600ms}.pbo-bouquet-right{--d:700ms}
+.pbo-copy>*{animation:pbo-rise 1.2s ease 1100ms both}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-copy h1{animation:pbo-zoom 1.2s ease 900ms both}
+.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-button,.rimba-opening[data-cover=paon-bordeaux-scroll] .pbo-demo{animation:pbo-rise 1.2s ease 1300ms both}
+
+@media (max-height:640px){.pbo-copy{margin-bottom:24px}.pbo-bouquet{width:30%}}
+@media (prefers-reduced-motion:reduce){
+  .pbo-scene *{animation:none!important}
+  .rimba-opening[data-cover=paon-bordeaux-scroll]{transition:none}
+}

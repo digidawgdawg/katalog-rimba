@@ -21,7 +21,7 @@ class TemplatePackage
 
     private const MaxTotalBytes = 20971520;
 
-    public function __construct(private PrivateFilePath $paths, private WordPressTemplateConverter $wordpress, private MasterTemplatePackage $masters) {}
+    public function __construct(private PrivateFilePath $paths, private MasterTemplatePackage $masters) {}
 
     /** @return array{manifest: array<string, mixed>, files: array<string, string>} */
     public function prepare(UploadedFile $upload): array
@@ -97,16 +97,6 @@ class TemplatePackage
         if ($master) {
             return $this->masters->prepare($files);
         }
-        if (! isset($files['template.json']) && count(array_filter(array_keys($files), fn (string $name): bool => str_contains($name, 'wp-content/') || in_array(strtolower(basename($name)), ['functions.php', 'index.php', 'theme.json'], true))) > 0) {
-            $this->reject('ZIP masih berupa sumber WordPress. Siapkan ekspor HTML statis beserta template.json sesuai Contoh WordPress sebelum mengimpor.');
-        }
-        if (isset($files['template.json']) && strlen($files['template.json']) <= 16384) {
-            $files['template.json'] = preg_replace('/^\xEF\xBB\xBF/', '', $files['template.json']);
-            $metadata = json_decode($files['template.json'], true);
-            if (is_array($metadata) && ($metadata['format'] ?? '') === 'rimba-wordpress-export') {
-                $files = $this->wordpress->convert($files);
-            }
-        }
         $requiredFiles = ['template.json', 'cover.html', 'style.css'];
         $missingFiles = array_diff($requiredFiles, array_keys($files));
         if ($missingFiles !== []) {
@@ -155,7 +145,7 @@ class TemplatePackage
             'category' => ['required', 'in:Minimalis,Floral,Elegan,Adat'],
             'design' => ['required', 'in:'.implode(',', array_keys(config('rimba.base_designs')))],
             'thumbnail' => ['required', 'string', 'max:200'],
-            'source' => ['sometimes', 'in:rimba,wordpress'],
+            'source' => ['sometimes', 'in:rimba'],
         ]);
         if ($validator->fails()) {
             $this->reject('Identitas di template.json belum lengkap atau bukan format Rimba versi 1.');

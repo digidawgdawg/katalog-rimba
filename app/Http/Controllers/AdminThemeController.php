@@ -29,7 +29,7 @@ class AdminThemeController extends Controller
         Gate::authorize('admin');
         $input = $request->validate(['source' => ['nullable', 'in:builtin,zip']]);
 
-        return view('admin.theme-editor', ['theme' => null, 'source' => $input['source'] ?? 'builtin', 'maxZipMb' => min(10, round(UploadedFile::getMaxFilesize() / 1048576, 1)), 'masterChoices' => app(WorkspaceThemeCatalog::class)->choices(), 'themeReturnUrl' => $this->navigation->returnUrl($request)]);
+        return view('admin.theme-editor', ['theme' => null, 'source' => $input['source'] ?? 'builtin', 'maxZipMb' => min(10, round(UploadedFile::getMaxFilesize() / 1048576, 1)), 'masterChoices' => app(MasterTemplatePackage::class)->exampleChoices(), 'themeReturnUrl' => $this->navigation->returnUrl($request)]);
     }
 
     public function edit(Request $request, Theme $theme): View
@@ -115,17 +115,16 @@ class AdminThemeController extends Controller
     public function example(Request $request): BinaryFileResponse
     {
         Gate::authorize('admin');
-        $input = $request->validate(['format' => ['nullable', 'in:master,rimba,wordpress'], 'theme' => ['nullable', Rule::in(array_keys(app(WorkspaceThemeCatalog::class)->choices()))]]);
+        $input = $request->validate(['format' => ['nullable', 'in:master,rimba'], 'theme' => ['nullable', Rule::in(array_keys(app(WorkspaceThemeCatalog::class)->choices()))]]);
         if (($input['format'] ?? null) === 'master') {
             $key = $input['theme'] ?? 'minimalis-burgundy';
 
             return response()->download(app(MasterTemplatePackage::class)->example($key), 'rimba-master-'.$key.'.zip')->deleteFileAfterSend(true);
         }
-        $wordpress = ($input['format'] ?? 'rimba') === 'wordpress';
-        $path = resource_path('template-starter/'.($wordpress ? 'wordpress-example.zip' : 'example.zip'));
+        $path = resource_path('template-starter/example.zip');
         abort_unless(is_file($path), 503, 'Contoh template belum tersedia.');
 
-        return response()->download($path, $wordpress ? 'rimba-wordpress-contoh.zip' : 'rimba-template-contoh.zip');
+        return response()->download($path, 'rimba-template-contoh.zip');
     }
 
     public function import(Request $request, TemplatePackage $packages): RedirectResponse

@@ -10,7 +10,7 @@ import type { InvitationConfig } from "@/lib/config-types";
 
 export default function GallerySection({gallery}:{gallery:InvitationConfig["gallery"]}){
   return <section id="gallery" className="snap-section flow-section reveal-scope twilight-royal-scene twilight-album-scene">
-    <SceneBackground file="LatarSenja.webp" scrim={0.5} edgeFade/>
+    <SceneBackground file="DuniaIstana.webp" scrim={0.5} edgeFade/>
     <Stardust count={22}/>
     <SectionCastleDecor/>
     <div className="twilight-album-content">

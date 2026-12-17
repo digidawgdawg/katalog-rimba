@@ -4,7 +4,7 @@ import { SlideScrollContext } from "../../../../../../_shared/components/Slidesh
 import { safeUrl } from "../../../../../../_shared/lib/invitation-presentation.mjs";
 import { invitationPhoto } from "@/lib/invitation-media";
 import { hideBrokenImage } from "@/lib/image-fallback";
-import { KencanaBand, KencanaCorners } from "@/components/shared/KencanaArt";
+import { KencanaBand, KencanaCorners, KencanaPendant } from "@/components/shared/KencanaArt";
 import { installKencanaMotion } from "@/lib/kencana-motion";
 
 export function KencanaMotion({ children }: { children: ReactNode }) {
@@ -19,6 +19,7 @@ export function KencanaMotion({ children }: { children: ReactNode }) {
 
 export function KencanaHeading({ children, eyebrow }: { children: ReactNode; eyebrow: string }) {
   return <header className="ik-heading" data-kencana-reveal="heading">
+    <KencanaPendant />
     <p className="ik-eyebrow">{eyebrow}</p><h2>{children}</h2>
     <KencanaBand />
   </header>;

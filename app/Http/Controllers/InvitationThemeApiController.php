@@ -23,8 +23,8 @@ class InvitationThemeApiController extends Controller
 
     public function store(StoreGuestResponseRequest $request, Invitation $invitation): JsonResponse
     {
-        $invitation->responses()->create($request->validated());
+        $response = $invitation->responses()->create($request->validated());
 
-        return response()->json(['message' => 'Konfirmasi kehadiran berhasil disimpan.'], 201);
+        return response()->json(['message' => $response->attendance === 'wish' ? 'Ucapan berhasil disimpan.' : 'Konfirmasi kehadiran berhasil disimpan.'], 201);
     }
 }

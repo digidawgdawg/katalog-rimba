@@ -105,11 +105,12 @@ class GoogleLoginTest extends TestCase
 
     public function test_new_google_customer_is_verified_and_the_token_exchange_uses_the_same_verifier(): void
     {
+        $admin = User::factory()->create(['is_admin' => true]);
         $parameters = $this->start();
         $verifier = session('google_code_verifier');
         $this->provider();
         $this->get(route('google.callback', ['state' => $parameters['state'], 'code' => 'valid-code']))->assertRedirect('/dashboard');
-        $user = User::sole();
+        $user = User::where('is_admin', false)->sole();
         $this->assertAuthenticatedAs($user, 'web');
         $this->assertGuest('admin');
         $this->assertFalse($user->is_admin);
@@ -119,6 +120,7 @@ class GoogleLoginTest extends TestCase
         $this->assertNull(session('google_state'));
         $this->assertNull(session('google_code_verifier'));
         $this->assertNull(session('google_started_at'));
+        $this->assertSame(['customer_registered', 'customer_logged_in'], $admin->notifications()->reorder()->orderBy('id')->get()->pluck('data.event')->all());
     }
 
     public function test_returning_google_customer_reuses_their_account_and_preserves_an_existing_admin_session(): void
@@ -134,6 +136,7 @@ class GoogleLoginTest extends TestCase
         $this->assertAuthenticatedAs($admin, 'admin');
         $this->assertSame($stored, $customer->fresh()->getAttributes());
         $this->assertDatabaseCount('users', 2);
+        $this->assertSame('customer_logged_in', $admin->notifications()->sole()->data['event']);
     }
 
     public function test_expired_or_replayed_authorization_is_rejected_before_any_provider_request(): void

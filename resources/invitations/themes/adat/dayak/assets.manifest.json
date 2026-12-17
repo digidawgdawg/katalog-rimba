@@ -10,8 +10,8 @@
         "height": 800
       },
       "transparent": true,
-      "bytes": 249466,
-      "sha256": "6c6ff52430e66cc7b7062caaf7b679131179f3c56b9eeb2e58f7233182dda9df",
+      "bytes": 199724,
+      "sha256": "5e122891d1b6f2d337b3904745dc9925bfd02704a6234dbcfd51d2b965a28842",
       "source": "Original PNG artwork supplied in this Dayak folder",
       "licenseStatus": "user-provided",
       "purpose": "Dayak invitation ornament and framing"
@@ -24,8 +24,8 @@
         "height": 1100
       },
       "transparent": true,
-      "bytes": 406158,
-      "sha256": "df35ef2a7ca3d4421d4193058872a4f59f39c78737ba66cc429f9749b4f2762b",
+      "bytes": 337378,
+      "sha256": "22748b37695beb1ce339038f33179fd0eed58efc2e87a1a785245866a931a471",
       "source": "Original PNG artwork supplied in this Dayak folder",
       "licenseStatus": "user-provided",
       "purpose": "Dayak invitation ornament and framing"
@@ -38,8 +38,8 @@
         "height": 467
       },
       "transparent": true,
-      "bytes": 263290,
-      "sha256": "077290307bc870ac7910015f1d25f96fee11e9bc7bc9e1305e733e028c2851b7",
+      "bytes": 217060,
+      "sha256": "26107da8407e3855fb64f16583910b9ba42d2646789991b4ff11a49e3016b96a",
       "source": "Original PNG artwork supplied in this Dayak folder",
       "licenseStatus": "user-provided",
       "purpose": "Dayak invitation ornament and framing"
@@ -52,8 +52,8 @@
         "height": 1448
       },
       "transparent": true,
-      "bytes": 427480,
-      "sha256": "4341b273542bfeddba1b79e1c609e7656442cd40362f188681c6da57049d4d3c",
+      "bytes": 340470,
+      "sha256": "40c3e5d9884b8ec6966dcff1c47194fb1ae6c658e47108f04b2e0cb5ef0df57c",
       "source": "Original PNG artwork supplied in this Dayak folder",
       "licenseStatus": "user-provided",
       "purpose": "Dayak invitation ornament and framing"
@@ -177,8 +177,8 @@
         "height": 1536
       },
       "transparent": false,
-      "bytes": 240120,
-      "sha256": "c2a646ae5a9b309643bf21ca59902c64ed4b161eac9cf2940656330ec6576317",
+      "bytes": 180418,
+      "sha256": "b15a018d63a8e50d90e26877b3e0d9a545cdc9db6c05dd549608c8d8d6b4945d",
       "source": "Generated with built-in image_gen for the Dayak master refinement",
       "sourcePath": "assets/generated/dayak-riverside.png",
       "licenseStatus": "generated",
@@ -209,8 +209,8 @@
         "height": 867
       },
       "transparent": true,
-      "bytes": 334442,
-      "sha256": "3c62ab9f5f54ab898105952706a682bb588a0ca554626b48f325aa795a1eaa25",
+      "bytes": 280148,
+      "sha256": "0210a9cea234a866a65d69ffe4d6dfec66c0721fd41994c8b69c1b111ce6761b",
       "source": "Generated with built-in image_gen for the Dayak master refinement",
       "sourcePath": "assets/generated/dayak-betang.png",
       "licenseStatus": "generated",

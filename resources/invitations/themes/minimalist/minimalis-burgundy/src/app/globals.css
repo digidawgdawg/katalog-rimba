@@ -17,6 +17,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .mb-master{--mb-ivory:#FFF9F1;position:relative;isolation:isolate;width:100%;height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,480px);background:var(--accent)}
 .mb-cinematic-backdrop{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;background:var(--accent)}
 .mb-cinematic-backdrop>img,.mb-cinematic-backdrop>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.mb-cinematic-backdrop>[hidden],.mb-cinematic-backdrop>video:not([hidden])+img{display:none}
 .mb-cinematic-scrim{position:absolute;inset:0;background:#1A0F17;opacity:.6}
 .mb-atmosphere{position:relative;min-width:0;z-index:1;color:var(--mb-ivory)}
 .mb-atmosphere>div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:48px}

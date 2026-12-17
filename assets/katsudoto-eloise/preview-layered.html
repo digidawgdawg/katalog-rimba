@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pratinjau Layering · Eloise</title>
+  <style>
+    @font-face {
+      font-family: Cormorant;
+      src: url("../../public/assets/fonts/CormorantGaramond-latin.woff2") format("woff2");
+      font-weight: 400 700;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: light;
+      color: #49382d;
+      background: #faf7f2;
+      font: 1rem/1.55 system-ui, sans-serif;
+      --ink: #49382d;
+      --brown: #5c4738;
+      --quiet: #6d5849;
+      --line: #d6c6b4;
+      --ivory: #faf7f2;
+      --gold: #c5a059;
+      --display: Cormorant, Baskerville, Georgia, serif;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; }
+    img { display: block; max-inline-size: 100%; }
+    a { color: inherit; text-underline-offset: 0.25em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:active { color: #715125; }
+    a:focus-visible, input:focus-visible { outline: 2px solid #6d522a; outline-offset: 4px; }
+    ::selection { color: var(--ink); background: #ecd3a5; }
+
+    main {
+      max-inline-size: 74rem;
+      margin-inline: auto;
+      padding: clamp(1.25rem, 4vw, 3.75rem) clamp(1rem, 4vw, 3rem) 4rem;
+    }
+
+    .intro {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem 2rem;
+      margin-block-end: 1.35rem;
+      border-block-end: 1px solid var(--line);
+      padding-block-end: 1.1rem;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--display);
+      font-weight: 500;
+      line-height: 1.02;
+    }
+
+    h1 { margin: 0; font-size: clamp(2.85rem, 6.8vw, 5.35rem); letter-spacing: -0.038em; }
+    h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.1rem); letter-spacing: -0.025em; }
+    h3 { margin: 0; font-size: 1.65rem; }
+    p { margin: 0; }
+    .intro p { margin-block-start: 0.45rem; color: var(--quiet); }
+    .intro a { display: inline-flex; align-items: center; min-block-size: 2.75rem; font-size: 0.875rem; }
+
+    .demo {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(16.75rem, 1fr);
+      gap: clamp(1.25rem, 4vw, 3.75rem);
+      align-items: start;
+    }
+
+    .board {
+      display: grid;
+      justify-items: center;
+      align-content: center;
+      padding: clamp(0.75rem, 2.5vw, 1.6rem);
+      margin: 0;
+      border: 1px solid var(--line);
+    }
+
+    .backdrop { background: #f4ede3 url("./bg-paper-texture.webp") repeat; background-size: 52rem; }
+    [data-backdrop="dark"] .backdrop { background: #423a30; }
+    [data-backdrop="alpha"] .backdrop {
+      background: conic-gradient(#fbf8f1 0 25%, #e3d9ca 0 50%, #fbf8f1 0 75%, #e3d9ca 0)
+        0 0 / 1.25rem 1.25rem repeat;
+    }
+
+    .cover {
+      isolation: isolate;
+      position: relative;
+      inline-size: min(100%, 20.125rem);
+      aspect-ratio: 9 / 16;
+    }
+
+    .photo {
+      position: absolute;
+      z-index: 1;
+      inset: 11.63% 9.69% 7.34%;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border-radius: 50% 50% 5% 5% / 28% 28% 3% 3%;
+      background: linear-gradient(168deg, #62745b, #4f5e4b 66%, #43513e);
+      color: #faf7f2;
+    }
+
+    .photo img { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; }
+    .photo p {
+      margin-inline: 0.5rem;
+      font: 500 clamp(1.25rem, 3.7vw, 2rem)/1.12 var(--display);
+      text-align: center;
+    }
+
+    .cover-frame, .corner {
+      position: absolute;
+      block-size: auto;
+      pointer-events: none;
+    }
+
+    .cover-frame { z-index: 2; inset: 0; inline-size: 100%; }
+    .corner { inline-size: 54%; z-index: 3; }
+    .corner-tl { inset: 2% auto auto 0; }
+    .corner-br { inset: auto 0 1.4% auto; }
+
+    .seal {
+      position: absolute;
+      z-index: 4;
+      inset: auto auto 13.2% 50%;
+      display: grid;
+      justify-items: center;
+      gap: 0.25rem;
+      transform: translateX(-50%);
+      inline-size: max-content;
+      max-inline-size: 69%;
+      color: var(--ivory);
+      font-size: 0.78rem;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .seal img { inline-size: clamp(3.6rem, 17.5vw, 5.15rem); block-size: auto; }
+    .seal span { background: #4d3b2f; padding: 0.28rem 0.72rem; }
+    .seal:hover span { text-decoration: underline; text-underline-offset: 0.18em; }
+    .seal:active span { background: #39291e; }
+    .seal:focus-visible { outline-color: #f7e2b6; }
+    #cover[data-photo-hidden="true"] .seal:focus-visible { outline-color: var(--gold); }
+
+    .controls { padding-block: 0.25rem; }
+    .controls h2 { margin-block-end: 0.9rem; }
+    fieldset { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+    legend, .photo-label { padding: 0; font-weight: 650; }
+    .layer-row {
+      display: flex;
+      align-items: center;
+      gap: 0.57rem;
+      min-block-size: 2.75rem;
+      padding: 0.2rem 0.4rem;
+      border-block-end: 1px solid var(--line);
+      cursor: pointer;
+    }
+
+    input[type="checkbox"], input[type="radio"] {
+      margin: 0;
+      inline-size: 1rem;
+      block-size: 1rem;
+      flex: none;
+      accent-color: #77592e;
+      cursor: pointer;
+    }
+
+    .layer-row:hover, .swatches label:hover { background: #f0e6d9; }
+    .layer-row:active, .swatches label:active { background: #e9dbc9; }
+    .layer-file { margin-inline-start: auto; color: var(--quiet); font-size: 0.75rem; overflow-wrap: anywhere; }
+    .control-group { margin-block-start: 1.3rem; }
+    .swatches { display: flex; flex-wrap: wrap; gap: 0 0.75rem; }
+    .swatches label {
+      display: inline-flex;
+      gap: 0.375rem;
+      align-items: center;
+      padding-inline: 0.33rem;
+      min-block-size: 2.75rem;
+      cursor: pointer;
+      font-size: 0.875rem;
+    }
+
+    .photo-field { display: grid; gap: 0.35rem; }
+    .photo-field input { min-inline-size: 0; max-inline-size: 100%; font: inherit; font-size: 0.83rem; }
+    .photo-field input::file-selector-button {
+      margin-inline-end: 0.47rem;
+      min-block-size: 2.75rem;
+      padding-inline: 0.65rem;
+      border: 1px solid #a48d76;
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      cursor: pointer;
+    }
+    .photo-field input::file-selector-button:hover { background: #f0e6d9; }
+    .photo-field input::file-selector-button:active { background: #e9dbc9; }
+
+    .status { font-size: 0.8rem; color: var(--quiet); }
+    .status:empty { display: none; }
+
+    .catalog { margin-block-start: clamp(2.75rem, 7vw, 5rem); }
+    .catalog > h2 { padding-block-end: 0.7rem; border-block-end: 1px solid var(--line); }
+    .asset-group { margin-block-start: 1.35rem; }
+    .asset-group h3 { margin-block-end: 0.65rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.8rem;
+    }
+    .grid figure { margin: 0; min-inline-size: 0; }
+    .grid figcaption a {
+      display: flex;
+      min-block-size: 2.75rem;
+      align-items: center;
+      font-size: 0.8rem;
+      overflow-wrap: anywhere;
+    }
+
+    .sample {
+      display: grid;
+      place-items: center;
+      block-size: clamp(9rem, 24vw, 14rem);
+      border: 1px solid var(--line);
+      padding: 0.55rem;
+    }
+    .sample img { inline-size: 100%; block-size: 100%; min-block-size: 0; object-fit: contain; }
+    .sample--texture { padding: 0; }
+    .sample--texture img { object-fit: cover; }
+    .sample--icon img { max-inline-size: 8rem; max-block-size: 8rem; }
+    .wide { grid-column: span 2; }
+
+    @media (max-width: 48rem) {
+      .demo { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cover { inline-size: min(100%, 18.5rem); }
+    }
+
+    @media (max-width: 26rem) {
+      .layer-file { font-size: 0.69rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div>
+        <h1>Pratinjau Eloise</h1>
+        <p>Coba susunan lapisan dan periksa transparansi aset undangan.</p>
+      </div>
+      <a href="#aset">Lihat semua aset</a>
+    </header>
+
+    <section class="demo" aria-labelledby="demo-title">
+      <figure class="board backdrop" aria-label="Komposisi cover undangan">
+        <div class="cover" id="cover">
+          <div class="photo" id="photo">
+            <p id="photo-placeholder">Foto mempelai</p>
+          </div>
+          <img class="cover-frame" id="cover-frame" src="frame-cover.png" width="1080" height="1920" alt="" fetchpriority="high">
+          <img class="corner corner-tl" id="corner-top" src="orn-corner-tl.png" width="1299" height="1307" alt="">
+          <img class="corner corner-br" id="corner-bottom" src="orn-corner-br.png" width="1299" height="1307" alt="">
+          <a class="seal" id="cover-seal" href="#aset">
+            <img src="orn-click-badge.png" width="1166" height="1188" alt="">
+            <span>Open Invitation</span>
+          </a>
+        </div>
+      </figure>
+
+      <div class="controls">
+        <h2 id="demo-title">Komposisi cover</h2>
+        <fieldset id="layers">
+          <legend>Lapisan dari atas ke bawah</legend>
+          <label class="layer-row"><input type="checkbox" value="cover-seal" checked> Segel <span class="layer-file">orn-click-badge.png</span></label>
+          <label class="layer-row"><input type="checkbox" value="corner-bottom" checked> Sudut kanan bawah <span class="layer-file">orn-corner-br.png</span></label>
+          <label class="layer-row"><input type="checkbox" value="corner-top" checked> Sudut kiri atas <span class="layer-file">orn-corner-tl.png</span></label>
+          <label class="layer-row"><input type="checkbox" value="cover-frame" checked> Bingkai lengkung <span class="layer-file">frame-cover.png</span></label>
+          <label class="layer-row"><input type="checkbox" value="photo" checked> Foto mempelai</label>
+        </fieldset>
+
+        <fieldset class="control-group" id="backdrops">
+          <legend>Alas pratinjau</legend>
+          <div class="swatches">
+            <label><input type="radio" name="backdrop" value="paper" checked> Kertas</label>
+            <label><input type="radio" name="backdrop" value="dark"> Gelap</label>
+            <label><input type="radio" name="backdrop" value="alpha"> Pola alfa</label>
+          </div>
+        </fieldset>
+
+        <div class="control-group photo-field">
+          <label class="photo-label" for="photo-file">Coba foto sendiri</label>
+          <input type="file" id="photo-file" accept="image/*" aria-describedby="photo-status">
+          <p class="status" id="photo-status" role="status"></p>
+          <p class="status" id="asset-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="aset" aria-labelledby="asset-title" tabindex="-1">
+      <h2 id="asset-title">Koleksi aset</h2>
+      <section class="asset-group" aria-labelledby="frames-title">
+        <h3 id="frames-title">Bingkai</h3>
+        <div class="grid">
+          <figure>
+            <div class="sample backdrop"><img src="frame-cover.png" width="1080" height="1920" alt="Bingkai lengkung dengan filigri emas di puncak dan sudut bawah" loading="lazy"></div>
+            <figcaption><a href="frame-cover.png">frame-cover.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample backdrop"><img src="frame-couple.png" width="900" height="1160" alt="Bingkai oval dengan ranting zaitun dan mawar kecil" loading="lazy"></div>
+            <figcaption><a href="frame-couple.png">frame-couple.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample backdrop"><img src="frame-event.png" width="960" height="1320" alt="Bingkai vertikal bersudut melengkung dengan filigri tipis" loading="lazy"></div>
+            <figcaption><a href="frame-event.png">frame-event.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample backdrop"><img src="frame-sd.png" width="1600" height="560" alt="Bingkai horizontal dengan ranting bunga liar di kedua sisi" loading="lazy"></div>
+            <figcaption><a href="frame-sd.png">frame-sd.png</a></figcaption>
+          </figure>
+          <figure class="wide">
+            <div class="sample backdrop"><img src="frame-landscape.png" width="1440" height="960" alt="Bingkai foto lanskap dengan dua garis emas dan filigri di setiap sudut" loading="lazy"></div>
+            <figcaption><a href="frame-landscape.png">frame-landscape.png</a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="asset-group" aria-labelledby="ornaments-title">
+        <h3 id="ornaments-title">Ornamen</h3>
+        <div class="grid">
+          <figure>
+            <div class="sample backdrop"><img src="orn-corner-tl.png" width="1299" height="1307" alt="Mawar gading, eucalyptus, dan baby's breath untuk sudut kiri atas" loading="lazy"></div>
+            <figcaption><a href="orn-corner-tl.png">orn-corner-tl.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample backdrop"><img src="orn-corner-br.png" width="1299" height="1307" alt="Rangkaian mawar yang diputar untuk sudut kanan bawah" loading="lazy"></div>
+            <figcaption><a href="orn-corner-br.png">orn-corner-br.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample backdrop"><img src="orn-floral-cluster-1.png" width="1816" height="734" alt="Buket cat air dengan daun emas" loading="lazy"></div>
+            <figcaption><a href="orn-floral-cluster-1.png">orn-floral-cluster-1.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample backdrop"><img src="orn-floral-spray.png" width="939" height="1539" alt="Setangkai mawar gading dan kuncup dengan dedaunan sage dan emas" loading="lazy"></div>
+            <figcaption><a href="orn-floral-spray.png">orn-floral-spray.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample backdrop"><img src="orn-gold-swirl.png" width="1520" height="176" alt="Garis emas dengan simpul kaligrafi di bagian tengah" loading="lazy"></div>
+            <figcaption><a href="orn-gold-swirl.png">orn-gold-swirl.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="orn-click-badge.png" width="1166" height="1188" alt="Segel lilin dengan monogram bunga" loading="lazy"></div>
+            <figcaption><a href="orn-click-badge.png">orn-click-badge.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="orn-plain-seal.png" width="1238" height="1242" alt="Segel lilin emas polos dengan tepian bertekstur" loading="lazy"></div>
+            <figcaption><a href="orn-plain-seal.png">orn-plain-seal.png</a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="asset-group" aria-labelledby="icons-title">
+        <h3 id="icons-title">Ikon</h3>
+        <div class="grid">
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-dress-man.png" width="512" height="512" alt="Ilustrasi garis jas pria dengan dasi emas" loading="lazy"></div>
+            <figcaption><a href="ic-dress-man.png">ic-dress-man.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-dress-woman.png" width="512" height="512" alt="Ilustrasi garis gaun pesta dengan aksen emas" loading="lazy"></div>
+            <figcaption><a href="ic-dress-woman.png">ic-dress-woman.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-gift-box.png" width="512" height="512" alt="Ilustrasi garis kotak kado dengan pita emas" loading="lazy"></div>
+            <figcaption><a href="ic-gift-box.png">ic-gift-box.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-map.png" width="512" height="512" alt="Peta lipat dengan penanda lokasi emas" loading="lazy"></div>
+            <figcaption><a href="ic-map.png">ic-map.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-calendar.png" width="512" height="512" alt="Kalender dengan tanggal yang dilingkari emas" loading="lazy"></div>
+            <figcaption><a href="ic-calendar.png">ic-calendar.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-clock.png" width="512" height="512" alt="Jam analog dengan jarum emas" loading="lazy"></div>
+            <figcaption><a href="ic-clock.png">ic-clock.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-car.png" width="512" height="512" alt="Mobil tampak depan dengan lampu beraksen emas" loading="lazy"></div>
+            <figcaption><a href="ic-car.png">ic-car.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-hotel.png" width="512" height="512" alt="Fasad hotel dengan papan huruf H berwarna emas" loading="lazy"></div>
+            <figcaption><a href="ic-hotel.png">ic-hotel.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-note.png" width="512" height="512" alt="Lembar catatan dengan tanda centang emas" loading="lazy"></div>
+            <figcaption><a href="ic-note.png">ic-note.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-camera.png" width="512" height="512" alt="Kamera dengan lingkar lensa emas" loading="lazy"></div>
+            <figcaption><a href="ic-camera.png">ic-camera.png</a></figcaption>
+          </figure>
+          <figure>
+            <div class="sample sample--icon backdrop"><img src="ic-envelope.png" width="512" height="512" alt="Amplop tertutup dengan lipatan emas" loading="lazy"></div>
+            <figcaption><a href="ic-envelope.png">ic-envelope.png</a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="asset-group" aria-labelledby="texture-title">
+        <h3 id="texture-title">Tekstur</h3>
+        <div class="grid">
+          <figure class="wide">
+            <div class="sample sample--texture"><img src="bg-paper-texture.webp" width="2048" height="2048" alt="Tekstur kertas katun krem gading dengan serat halus" loading="lazy"></div>
+            <figcaption><a href="bg-paper-texture.webp">bg-paper-texture.webp</a></figcaption>
+          </figure>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script>
+    const cover = document.getElementById("cover");
+    const layers = document.getElementById("layers");
+    const backdrops = document.getElementById("backdrops");
+    const photo = document.getElementById("photo");
+    const photoFile = document.getElementById("photo-file");
+    const photoStatus = document.getElementById("photo-status");
+    const photoPlaceholder = document.getElementById("photo-placeholder");
+    let uploadedPhoto;
+    let photoSelection = 0;
+
+    function updateLayers() {
+      for (const control of layers.querySelectorAll("input")) {
+        document.getElementById(control.value).hidden = !control.checked;
+      }
+      cover.dataset.photoHidden = String(photo.hidden);
+    }
+
+    function updateBackdrop() {
+      document.body.dataset.backdrop = backdrops.querySelector("input:checked").value;
+    }
+
+    layers.addEventListener("change", updateLayers);
+    backdrops.addEventListener("change", updateBackdrop);
+    updateLayers();
+    updateBackdrop();
+
+    photoFile.addEventListener("change", async () => {
+      const file = photoFile.files[0];
+      if (!file) return;
+      const selection = ++photoSelection;
+
+      const candidate = new Image();
+      const url = URL.createObjectURL(file);
+      candidate.src = url;
+      photoStatus.textContent = "Membaca foto…";
+
+      try {
+        await candidate.decode();
+      } catch {
+        URL.revokeObjectURL(url);
+        if (selection === photoSelection) {
+          photoStatus.textContent = "Foto gagal dibuka. Pilih berkas JPG, PNG, atau WebP.";
+        }
+        return;
+      }
+
+      if (selection !== photoSelection) {
+        URL.revokeObjectURL(url);
+        return;
+      }
+
+      candidate.id = "uploaded-photo";
+      candidate.alt = "Foto mempelai yang dipilih";
+      candidate.width = candidate.naturalWidth;
+      candidate.height = candidate.naturalHeight;
+      if (uploadedPhoto) {
+        uploadedPhoto.replaceWith(candidate);
+        URL.revokeObjectURL(uploadedPhoto.src);
+      } else {
+        photo.append(candidate);
+      }
+      uploadedPhoto = candidate;
+      photoPlaceholder.hidden = true;
+      const photoLayer = layers.querySelector('[value="photo"]');
+      photoLayer.checked = true;
+      updateLayers();
+      photoStatus.textContent = "Foto ditampilkan di dalam bingkai.";
+    });
+
+    function reportMissingAsset(image) {
+      const filename = image.getAttribute("src").split("/").pop();
+      document.getElementById("asset-status").textContent =
+        `Gagal memuat ${filename}. Simpan aset di folder yang sama dengan halaman ini.`;
+    }
+
+    for (const image of document.querySelectorAll("img[src]")) {
+      image.addEventListener("error", () => reportMissingAsset(image), { once: true });
+      if (image.complete && image.naturalWidth === 0) reportMissingAsset(image);
+    }
+  </script>
+</body>
+</html>

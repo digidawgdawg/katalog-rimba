@@ -1,44 +1,4 @@
 {
-  "tdbc74a36d8e7439c": {
-    "original": "Indonesia",
-    "section": "copy"
-  },
-  "tba118bf7fc9c1aed": {
-    "original": "English",
-    "section": "copy"
-  },
-  "t6ffa6b8b1c9fa11c": {
-    "original": "Stone",
-    "section": "copy"
-  },
-  "tcb2d50a03ef2493f": {
-    "original": "Linen serif",
-    "section": "copy"
-  },
-  "t4691492179d22089": {
-    "original": "Georgia",
-    "section": "copy"
-  },
-  "t2848377ecf3d7e29": {
-    "original": "Palatino",
-    "section": "copy"
-  },
-  "t9b456e6684c264bb": {
-    "original": "#35402E",
-    "section": "copy"
-  },
-  "t3dc7bd8f02120641": {
-    "original": "#5B6552",
-    "section": "copy"
-  },
-  "t280fcd33fa5f2be4": {
-    "original": "#3F3A35",
-    "section": "copy"
-  },
-  "t50455553b8ed1c8c": {
-    "original": "#69615A",
-    "section": "copy"
-  },
   "t03332e5b05b6a8c3": {
     "original": "A letter for you",
     "section": "copy"
@@ -105,10 +65,6 @@
   },
   "tff46ba355370b6b6": {
     "original": "Rangkaian hari bahagia",
-    "section": "copy"
-  },
-  "t4206ac3f16eff8ee": {
-    "original": "WhatsApp ↗",
     "section": "copy"
   },
   "t27b4f2d1f5e425fc": {
@@ -476,26 +432,6 @@
   "t411e1726334e1e6c": {
     "original": "Turut mengundang",
     "section": "inviting",
-    "locale": "id"
-  },
-  "t3311e89315c8a868": {
-    "original": "Bagikan undangan",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t1995064c32a7b5cb": {
-    "original": "Tautan undangan disalin.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "tb38e37680554d20a": {
-    "original": "Belum dapat membagikan tautan. Salin alamat undangan dari browser.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t64b898e42fa9f870": {
-    "original": "Tautan tersedia setelah undangan dipublikasikan.",
-    "section": "closing",
     "locale": "id"
   },
   "tc5e880cf8003dffa": {
@@ -907,26 +843,6 @@
   "tf334eff242a7f6a5": {
     "original": "Together with our families",
     "section": "inviting",
-    "locale": "en"
-  },
-  "t82bdb5c811838b5e": {
-    "original": "Share invitation",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t332973ec330a8787": {
-    "original": "Invitation link copied.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t6653d28ce3ed0c3a": {
-    "original": "Unable to share. Copy the invitation address from your browser.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t5274a35768ec932c": {
-    "original": "A link will be available after publication.",
-    "section": "closing",
     "locale": "en"
   },
   "tbceeefe2b21c189d": {

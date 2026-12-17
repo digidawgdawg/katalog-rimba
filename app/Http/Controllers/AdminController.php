@@ -38,8 +38,12 @@ class AdminController extends Controller
         $feed = app(AdminOrderFeed::class);
         $filters = in_array($section, ['orders', 'customers'], true) ? $feed->filters($request) : ['q' => '', 'publication' => '', 'payment' => ''];
         if ($section === 'customers') {
-            $customerInput = $request->validate(['verification' => ['nullable', Rule::in(['pending', 'verified'])]]);
+            $customerInput = $request->validate([
+                'verification' => ['nullable', Rule::in(['pending', 'verified'])],
+                'customer' => ['nullable', 'integer', 'min:1'],
+            ]);
             $filters['verification'] = $customerInput['verification'] ?? '';
+            $filters['customer'] = $customerInput['customer'] ?? null;
         }
         if ($section === 'reviews') {
             $reviewInput = $request->validate(['q' => ['nullable', 'string', 'max:100'], 'status' => ['nullable', Rule::in(array_keys(CustomerReview::STATUSES))]]);
@@ -58,7 +62,7 @@ class AdminController extends Controller
             : null;
         $data = match ($section) {
             'overview' => $feed->overview(),
-            'orders' => ['orders' => $feed->orders($filters)],
+            'orders' => ['orders' => $feed->orders($filters), 'presetCounts' => $feed->presetCounts()],
             'plans' => ['plans' => Plan::orderBy('price')->get(), 'orderingGuide' => array_replace(config('rimba.ordering_guide'), SiteSetting::getValue('ordering_guide'))],
             'themes' => ['themes' => Theme::withCount('invitations')
                 ->when($filters['q'] !== '', fn (Builder $query) => $query->where(fn (Builder $query) => $query->where('name', 'like', '%'.$filters['q'].'%')->orWhere('slug', 'like', '%'.$filters['q'].'%')))
@@ -75,6 +79,7 @@ class AdminController extends Controller
                 ->when($filters['q'] !== '', fn (Builder $query) => $query->where(fn (Builder $query) => $query->where('display_name', 'like', '%'.$filters['q'].'%')->orWhere('text', 'like', '%'.$filters['q'].'%')))
                 ->latest('updated_at')->orderByDesc('id')->paginate(15)->withQueryString()],
             'customers' => ['customers' => User::where('is_admin', false)->withCount('orders')
+                ->when($filters['customer'], fn (Builder $query, $customer) => $query->whereKey($customer))
                 ->when($filters['verification'] === 'pending', fn (Builder $query) => $query->whereNull('email_verified_at'))
                 ->when($filters['verification'] === 'verified', fn (Builder $query) => $query->whereNotNull('email_verified_at'))
                 ->when($filters['q'] !== '', fn (Builder $query) => $query->where(fn (Builder $customer) => $customer->where('name', 'like', '%'.$filters['q'].'%')->orWhere('email', 'like', '%'.$filters['q'].'%')))

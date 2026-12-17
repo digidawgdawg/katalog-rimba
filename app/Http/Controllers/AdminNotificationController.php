@@ -40,6 +40,7 @@ class AdminNotificationController extends Controller
 
         return response()->json($data + [
             'inbox_html' => view('admin.partials.notification-items', ['items' => $data['items']])->render(),
+            'follow_ups_html' => view('admin.partials.notification-follow-ups', ['followUps' => $data['follow_ups']])->render(),
             'fragment_html' => $fragment,
         ]);
     }
@@ -49,6 +50,10 @@ class AdminNotificationController extends Controller
         Gate::authorize('admin');
         $item = $inbox->query($request->user('admin'))->findOrFail($notification);
         $item->markAsRead();
+
+        if (in_array($item->data['event'] ?? '', ['customer_registered', 'customer_logged_in'], true)) {
+            return redirect()->route('admin.section', ['section' => 'customers', 'customer' => $item->data['customer_id']]);
+        }
 
         if (in_array($item->data['event'] ?? '', ['review_submitted', 'review_updated'], true)) {
             return redirect()->route('admin.section', ['section' => 'reviews', 'status' => '']);

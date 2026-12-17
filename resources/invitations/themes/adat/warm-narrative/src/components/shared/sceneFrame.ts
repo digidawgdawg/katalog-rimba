@@ -51,22 +51,6 @@ export interface SceneFrameOptions {
 }
 
 /**
- * Deterministic scatter placements — no randomness, so SSR and client match.
- * `depth: 0` → no scroll parallax (perf); ambient wind still animates them.
- * First 4 are used at "full" density, first 3 at "light".
- */
-const SCATTER: ReadonlyArray<{
-  asset: "SakuraFloretA" | "SakuraFloretB" | "SakuraBudTwig" | "SakuraLeafSprig";
-  box: NonNullable<ParallaxLayer["box"]>;
-  opacity: number;
-}> = [
-  { asset: "SakuraFloretA", opacity: 0.8, box: { top: "22%", left: "2%", width: "13%" } },
-  { asset: "SakuraLeafSprig", opacity: 0.7, box: { top: "34%", right: "3%", width: "12%", flipX: true } },
-  { asset: "SakuraFloretB", opacity: 0.82, box: { bottom: "32%", right: "4%", width: "14%" } },
-  { asset: "SakuraBudTwig", opacity: 0.75, box: { bottom: "26%", left: "4%", width: "11%", flipX: true } },
-];
-
-/**
  * Skala global untuk semua enterDelay koreografi frame. 1 = timeline asli
  * (piece terakhir masuk ~1.66s); makin kecil makin cepat semua piece muncul
  * begitu user tiba di section-nya. Durasi animasinya sendiri tidak berubah.
@@ -105,7 +89,6 @@ export function sceneFrame({
   const light = density === "light";
   const cornerL = variant === 1 ? "SakuraCornerL2" : "SakuraCornerL";
   const cornerR = variant === 1 ? "SakuraCornerR2" : "SakuraCornerR";
-  const scatterCount = light ? 3 : 4;
   // Overhang: the bottom band escapes the scene's clipping and straddles the
   // seam — pushed further past the edge so a real chunk hangs into the next
   // section, reading as one garland lying over the boundary. Offsets use svh,
@@ -122,8 +105,9 @@ export function sceneFrame({
       : []),
 
     // 2 — side columns (flank the content)
-    { src: src("SakuraColumnL"), depth: 0.08, opacity: light ? 0.6 : 0.8, zIndex: 1, enterDelay: frameDelay(0.15), box: { top: "-1%", left: "-14%", height: "102svh", enterY: 0 } },
-    { src: src("SakuraColumnR"), depth: 0.08, opacity: light ? 0.6 : 0.8, zIndex: 1, enterDelay: frameDelay(0.25), box: { top: "-1%", right: "-14%", height: "102svh", enterY: 0 } },
+    // Columns stay still and pushed toward the edge; only the corner sprays carry the breeze.
+    { src: src("SakuraColumnL"), depth: 0.08, opacity: light ? 0.45 : 0.6, zIndex: 1, wind: false, enterDelay: frameDelay(0.15), box: { top: "-1%", left: "-19%", height: "102svh", enterY: 0 } },
+    { src: src("SakuraColumnR"), depth: 0.08, opacity: light ? 0.45 : 0.6, zIndex: 1, wind: false, enterDelay: frameDelay(0.25), box: { top: "-1%", right: "-19%", height: "102svh", enterY: 0 } },
 
     // 3 — top corners (drape inward; skipped under an overhang seam from above).
     // Overhang like the bottom band: they cross the top boundary, so keeping
@@ -140,30 +124,12 @@ export function sceneFrame({
     { src: src(cornerR), depth: 0.12, opacity: 0.85 * bo, zIndex: 2, enterDelay: frameDelay(0.78), overhang: over, box: { bottom: over ? "-2svh" : "0%", right: "-7%", width: "42%" } },
   ];
 
-  // 5 — grounding base band (static + vertical bob; large images, no parallax)
+  // 5 — one grounding spray. The side clusters and scattered florets that used to follow sat over the
+  // reading column on phones, so the frame now stops at the edges and leaves the copy on clean paper.
   if (base_clusters) {
     layers.push(
       { src: src("SakuraBaseCenter"), depth: 0, opacity: 0.85 * bo, zIndex: 2, enterDelay: frameDelay(0.95), wind: { motion: "float" }, overhang: over, box: { bottom: over ? "-4svh" : "0%", left: "18%", width: "64%", enterY: 40 } },
     );
-    if (!light) {
-      layers.push(
-        { src: src("SakuraBaseClusterL"), depth: 0, opacity: 0.9 * bo, zIndex: 3, enterDelay: frameDelay(1.05), wind: { motion: "float" }, overhang: over, box: { bottom: over ? "-5svh" : "0%", left: "-8%", width: "60%", enterY: 40 } },
-        { src: src("SakuraBaseClusterR"), depth: 0, opacity: 0.9 * bo, zIndex: 3, enterDelay: frameDelay(1.15), wind: { motion: "float" }, overhang: over, box: { bottom: over ? "-5svh" : "0%", right: "-8%", width: "60%", enterY: 40 } },
-      );
-    }
-  }
-
-  // 6 — scattered small pieces (lock in the density, revealed last; static + ambient)
-  for (let i = 0; i < scatterCount; i++) {
-    const s = SCATTER[i];
-    layers.push({
-      src: src(s.asset),
-      depth: 0,
-      opacity: (light ? s.opacity * 0.7 : s.opacity) * bo,
-      zIndex: 2,
-      enterDelay: frameDelay(1.3 + i * 0.12),
-      box: s.box,
-    });
   }
 
   return layers;

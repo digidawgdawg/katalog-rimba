@@ -181,8 +181,8 @@
       "path": "public/images/givre-orchid-canopy-v2.webp",
       "original": "assets/source/givre-orchid-canopy-v2.png",
       "format": "webp",
-      "bytes": 296368,
-      "sha256": "9005b2d5831996e16fe3a0edbd66721c2692287a8d9cd316320c8e4dd5fc2104",
+      "bytes": 244188,
+      "sha256": "378bff5bdbf7c2730e6cb2fc14752feafd8bd9be7a7a9ca8015bcf736067fe4d",
       "originalSha256": "676b0b854f02e613d510eda51246406f760686e1b4dcf219a69769b4739d814b",
       "dimensions": {
         "width": 1200,
@@ -197,8 +197,8 @@
       "path": "public/images/givre-orchid-garden-v2.webp",
       "original": "assets/source/givre-orchid-garden-v2.png",
       "format": "webp",
-      "bytes": 269182,
-      "sha256": "36856ee729dd875883b6f6e3ee1ca0e0a18d6fb42c867ab2527deab0e6e19398",
+      "bytes": 222658,
+      "sha256": "07c38a61556d1ec01381c3cd2d9c4c8f813afb5eb923b90e5f48ad8cae23d106",
       "originalSha256": "56912aeda9f26c42580aa2c9464ab0a35444e62e86ce4c294cf835ec1f997e58",
       "dimensions": {
         "width": 1200,

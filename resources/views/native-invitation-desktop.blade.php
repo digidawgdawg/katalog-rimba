@@ -17,7 +17,7 @@
             </nav>
         @endif
         <div @class(['react-invitation-stage', 'invitation-phone-stage' => $demo && !($embeddedPreview ?? false)])>
-            <x-invitation-preview-phone :enabled="$demo && !($embeddedPreview ?? false)" :palette="$desktopPalette">
+            <x-invitation-preview-phone :enabled="$demo && !($embeddedPreview ?? false)" :showroom="($adminPreview ?? false) ? null : ($showroom ?? null)" :theme="$theme" :guest="$guest ?? ''" :palette="$desktopPalette">
             <x-invitation-desktop-layout :details="$details" :guest="$guest ?? ''" :palette="$desktopPalette" :font-family="$desktopAppearance['fontFamily']">
                 <iframe data-native-reader src="{{ request()->fullUrlWithQuery(['_rimba_reader' => '1']) }}" title="Undangan {{ $theme->name }}" allow="autoplay" referrerpolicy="strict-origin"></iframe>
             </x-invitation-desktop-layout>

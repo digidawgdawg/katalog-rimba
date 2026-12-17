@@ -1,0 +1,9 @@
+{
+  "name": "rimba-paon-bordeaux-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs paon-bordeaux-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

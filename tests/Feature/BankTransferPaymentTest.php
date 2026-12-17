@@ -112,6 +112,8 @@ class BankTransferPaymentTest extends TestCase
     {
         return [
             'wrong amount' => [['gross_amount' => '1.00']],
+            'wrong currency' => [['currency' => 'USD']],
+            'invalid explicit currency' => [['currency' => null]],
             'wrong reference' => [['order_id' => 'another-order']],
             'wrong method' => [['payment_type' => 'qris']],
             'wrong transaction' => [['transaction_id' => 'another-transaction']],
@@ -372,7 +374,7 @@ class BankTransferPaymentTest extends TestCase
     private function provider(Order $order, array $changes = []): array
     {
         return $changes + [
-            'order_id' => $order->reference, 'gross_amount' => '150000.00', 'payment_type' => 'bank_transfer',
+            'order_id' => $order->reference, 'gross_amount' => '150000.00', 'currency' => 'IDR', 'payment_type' => 'bank_transfer',
             'transaction_status' => 'pending', 'transaction_id' => 'transfer-1', 'fraud_status' => 'accept',
             'va_numbers' => [['bank' => 'bca', 'va_number' => '1234567890123456']],
         ];

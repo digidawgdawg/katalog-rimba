@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useInView } from "framer-motion";
-import { Pause, Play } from "lucide-react";
 import type { GalleryTrackProps } from "../../../../../../_shared/components/PhotoLightbox";
 import { useDecorativeReducedMotion } from "../../../../../../_shared/lib/useInvitationReducedMotion";
 import PhotoFrameBlooms from "@/components/shared/PhotoFrameBlooms";
@@ -74,11 +73,5 @@ export default function PavilionPhotoRows({ photos, openPhoto, isOpen }: Gallery
         </div>
       </div>)}
     </div>
-    {!reducedMotion && photos.length > 2 && <div className="pavilion-gallery-footer">
-      <button type="button" className="pavilion-motion-toggle" aria-pressed={paused} onClick={() => setPaused(value => !value)}>
-        {paused ? <Play size={14} aria-hidden="true" /> : <Pause size={14} aria-hidden="true" />}
-        {paused ? "Putar gerak" : "Jeda gerak"}
-      </button>
-    </div>}
   </div>;
 }

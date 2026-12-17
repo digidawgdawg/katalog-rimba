@@ -1,0 +1,22 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/security/prelaunch-security-2026-11-28.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Laporan Akhir Keamanan Pra-Launching — Rimba",
+  "summary": "Pre-launch security audit of the Rimba invitation website: conditional go decision, one failed admin-MFA control, and pending hosting, dependency, backup, monitoring and privacy evidence.",
+  "scope": ["Rimba website", "customer authentication (Better Auth)", "admin authentication", "manual transfer payments", "file uploads", "dependency audit", "hosting and database readiness", "backup and restore", "logging and monitoring", "privacy and data retention"],
+  "cross_refs": [
+    "../../../cek keamanan pra launching.md",
+    "../../storage/framework/testing/security-20261128-tests.log",
+    "../../storage/framework/testing/security-20261128-http.json",
+    "../../storage/framework/testing/security-20261128-source-scan.json",
+    "../../storage/framework/testing/security-20261128-git-scan.json",
+    "README.md",
+    "docs/admin-mfa.md",
+    "docs/better-auth.md"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

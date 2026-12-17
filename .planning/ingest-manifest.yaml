@@ -1,0 +1,43 @@
+docs:
+  - path: docs/decisions/0001-customer-authentication-library.md
+    type: ADR
+  - path: docs/decisions/0002-better-auth.md
+    type: ADR
+  - path: SPEC.md
+    type: SPEC
+  - path: docs/specs/admin-mfa.md
+    type: SPEC
+  - path: docs/specs/auth-page-photos.md
+    type: SPEC
+  - path: docs/specs/better-auth.md
+    type: SPEC
+  - path: docs/specs/customer-guidance.md
+    type: SPEC
+  - path: docs/admin-dashboard-design.md
+    type: DOC
+  - path: docs/admin-dashboard.md
+    type: DOC
+  - path: docs/admin-mfa.md
+    type: DOC
+  - path: docs/anti-slop/audit-001-2026-12-05.md
+    type: DOC
+  - path: docs/anti-slop/follow-up-001-2026-12-05.md
+    type: DOC
+  - path: docs/better-auth.md
+    type: DOC
+  - path: docs/e2e-pembelian-2026-12-08/README.md
+    type: DOC
+  - path: docs/google-login.md
+    type: DOC
+  - path: docs/security/login-pelanggan-2026-11-23.md
+    type: DOC
+  - path: docs/security/prelaunch-security-2026-11-24.md
+    type: DOC
+  - path: docs/security/prelaunch-security-2026-11-25.md
+    type: DOC
+  - path: docs/security/prelaunch-security-2026-11-28.md
+    type: DOC
+  - path: docs/ui/customer-auth-library.md
+    type: DOC
+  - path: docs/ui/watermelon-faq-06.md
+    type: DOC

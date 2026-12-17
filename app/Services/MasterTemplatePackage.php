@@ -15,14 +15,25 @@ class MasterTemplatePackage
 {
     public function __construct(private WorkspaceThemeCatalog $catalog, private PrivateFilePath $paths) {}
 
+    /** @return array<string, string> */
+    public function exampleChoices(): array
+    {
+        return array_filter($this->catalog->choices(), $this->hasRuntime(...), ARRAY_FILTER_USE_KEY);
+    }
+
+    private function hasRuntime(string $key): bool
+    {
+        $root = public_path('assets/renderers/'.$key);
+
+        return is_file($root.'/renderer.json') && is_file($root.'/renderer.js') && is_file($root.'/renderer.css');
+    }
+
     public function example(string $key): string
     {
         abort_unless($this->catalog->contains($key), 404);
+        abort_unless($this->hasRuntime($key), 503, 'Renderer master belum dibuild.');
         $definition = $this->catalog->definition($key);
         $root = public_path('assets/renderers/'.$key);
-        foreach (['renderer.json', 'renderer.js', 'renderer.css'] as $filename) {
-            abort_unless(is_file($root.'/'.$filename), 503, 'Renderer master belum dibuild.');
-        }
         $manifest = array_replace($definition['manifest'] ?? [], [
             'format' => 'rimba-master', 'templateId' => $key.'-baru', 'rendererId' => $key,
             'version' => $definition['manifest']['version'] ?? '1.0.0',

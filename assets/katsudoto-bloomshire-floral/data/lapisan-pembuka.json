@@ -1,0 +1,834 @@
+{
+ "top": [
+  {
+   "sel": "div.inner",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.ornaments-wrapper",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.corner-botanical.top-left.aos-animate",
+   "x": 0,
+   "y": 0,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0s",
+   "aos": {
+    "aos": "fade-down-right",
+    "dur": "1500",
+    "delay": "350"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 0,
+   "y": 0,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+  },
+  {
+   "sel": "div.corner-botanical.top-right.aos-animate",
+   "x": 196,
+   "y": 0,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.15s",
+   "aos": {
+    "aos": "fade-down-left",
+    "dur": "1500",
+    "delay": "400"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 196,
+   "y": 0,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+  },
+  {
+   "sel": "div.corner-botanical.bottom-left.aos-animate",
+   "x": 0,
+   "y": 512,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.3s",
+   "aos": {
+    "aos": "fade-up-right",
+    "dur": "1500",
+    "delay": "450"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 0,
+   "y": 512,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+  },
+  {
+   "sel": "div.corner-botanical.bottom-right.aos-animate",
+   "x": 196,
+   "y": 512,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.45s",
+   "aos": {
+    "aos": "fade-up-left",
+    "dur": "1500",
+    "delay": "500"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 196,
+   "y": 512,
+   "w": 194,
+   "h": 332,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+  },
+  {
+   "sel": "div.flank-bouquet.flank-left",
+   "x": 0,
+   "y": 180,
+   "w": 406,
+   "h": 673,
+   "anim": "floralSwayLeft 5.2s ease-in-out 0s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.flank-flower.fl-myrtle.aos-animate",
+   "x": -41,
+   "y": 511,
+   "w": 115,
+   "h": 169,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.25s",
+   "aos": {
+    "aos": "fade-right",
+    "dur": "1400",
+    "delay": "350"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": -41,
+   "y": 511,
+   "w": 118,
+   "h": 171,
+   "anim": "floralSwayLeft 5.2s ease-in-out 0s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-56.png"
+  },
+  {
+   "sel": "div.flank-flower.fl-bluebell.aos-animate",
+   "x": -12,
+   "y": 569,
+   "w": 86,
+   "h": 193,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.45s",
+   "aos": {
+    "aos": "fade-right",
+    "dur": "1400",
+    "delay": "400"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": -12,
+   "y": 569,
+   "w": 85,
+   "h": 193,
+   "anim": "floralSwayLeft 4.6s ease-in-out 0.5s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+  },
+  {
+   "sel": "div.flank-flower.fl-tallstem.aos-animate",
+   "x": -64,
+   "y": 601,
+   "w": 96,
+   "h": 242,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.65s",
+   "aos": {
+    "aos": "fade-up-right",
+    "dur": "1400",
+    "delay": "450"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": -69,
+   "y": 601,
+   "w": 95,
+   "h": 242,
+   "anim": "floralSwayLeft 5.8s ease-in-out 0.9s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-18.png"
+  },
+  {
+   "sel": "div.flank-flower.fl-anemone-tall.aos-animate",
+   "x": -35,
+   "y": 691,
+   "w": 127,
+   "h": 168,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.85s",
+   "aos": {
+    "aos": "zoom-in-right",
+    "dur": "1400",
+    "delay": "500"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": -35,
+   "y": 693,
+   "w": 123,
+   "h": 164,
+   "anim": "floralSwaySoft 4.2s ease-in-out 0.3s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-07.png"
+  },
+  {
+   "sel": "div.flank-flower.fl-blossom.aos-animate",
+   "x": -22,
+   "y": 757,
+   "w": 98,
+   "h": 99,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 1.05s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1400",
+    "delay": "550"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": -23,
+   "y": 755,
+   "w": 102,
+   "h": 103,
+   "anim": "floralSwayLeft 4.8s ease-in-out 1.2s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-55.png"
+  },
+  {
+   "sel": "div.flank-bouquet.flank-right",
+   "x": 0,
+   "y": 178,
+   "w": 393,
+   "h": 666,
+   "anim": "floralSwayRight 5.4s ease-in-out 0s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.flank-flower.fr-myrtle.aos-animate",
+   "x": 323,
+   "y": 512,
+   "w": 111,
+   "h": 166,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.25s",
+   "aos": {
+    "aos": "fade-left",
+    "dur": "1400",
+    "delay": "350"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 323,
+   "y": 511,
+   "w": 112,
+   "h": 167,
+   "anim": "floralSwayRight 5.4s ease-in-out 0s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-56.png"
+  },
+  {
+   "sel": "div.flank-flower.fr-bluebell.aos-animate",
+   "x": 263,
+   "y": 568,
+   "w": 82,
+   "h": 191,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.45s",
+   "aos": {
+    "aos": "fade-left",
+    "dur": "1400",
+    "delay": "400"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 303,
+   "y": 568,
+   "w": 85,
+   "h": 193,
+   "anim": "floralSwayRightFlipped 4.5s ease-in-out 0.6s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+  },
+  {
+   "sel": "div.flank-flower.fr-tallstem.aos-animate",
+   "x": 311,
+   "y": 603,
+   "w": 91,
+   "h": 240,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.65s",
+   "aos": {
+    "aos": "fade-up-left",
+    "dur": "1400",
+    "delay": "450"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 347,
+   "y": 602,
+   "w": 101,
+   "h": 244,
+   "anim": "floralSwayRightFlipped 5.6s ease-in-out 1.1s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-18.png"
+  },
+  {
+   "sel": "div.flank-flower.fr-paintedlady.aos-animate",
+   "x": 280,
+   "y": 622,
+   "w": 179,
+   "h": 245,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.85s",
+   "aos": {
+    "aos": "zoom-in-left",
+    "dur": "1400",
+    "delay": "500"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 275,
+   "y": 622,
+   "w": 183,
+   "h": 247,
+   "anim": "floralSwaySoft 4.4s ease-in-out 0.4s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-51.png"
+  },
+  {
+   "sel": "div.flank-flower.fr-leaves.aos-animate",
+   "x": 231,
+   "y": 766,
+   "w": 180,
+   "h": 129,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 1.05s",
+   "aos": {
+    "aos": "fade-up-left",
+    "dur": "1400",
+    "delay": "550"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 227,
+   "y": 766,
+   "w": 183,
+   "h": 134,
+   "anim": "floralSwayRight 5s ease-in-out 0.8s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+  },
+  {
+   "sel": "div.flank-flower.fr-peony.aos-animate",
+   "x": 312,
+   "y": 756,
+   "w": 93,
+   "h": 129,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 1.2s",
+   "aos": {
+    "aos": "zoom-in-left",
+    "dur": "1400",
+    "delay": "600"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 311,
+   "y": 753,
+   "w": 97,
+   "h": 133,
+   "anim": "floralSwaySoft 4.8s ease-in-out 1.4s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-52.png"
+  },
+  {
+   "sel": "div.fairy-butterfly.butterfly-yellow.aos-animate",
+   "x": 17,
+   "y": 318,
+   "w": 30,
+   "h": 31,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 1.35s",
+   "aos": {
+    "aos": "fade-right",
+    "dur": "1400",
+    "delay": "650"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 18,
+   "y": 316,
+   "w": 29,
+   "h": 31,
+   "anim": "butterflyFlapYellow 2.6s ease-in-out 0s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-50.png"
+  },
+  {
+   "sel": "div.fairy-butterfly.butterfly-purple.aos-animate",
+   "x": 325,
+   "y": 275,
+   "w": 26,
+   "h": 25,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 1.5s",
+   "aos": {
+    "aos": "fade-left",
+    "dur": "1400",
+    "delay": "700"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 324,
+   "y": 272,
+   "w": 28,
+   "h": 27,
+   "anim": "butterflyFlapPurple 2.8s ease-in-out 0s infinite",
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-49.png"
+  },
+  {
+   "sel": "div.tc-head",
+   "x": 24,
+   "y": 105,
+   "w": 342,
+   "h": 461,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.baroque-frame-wrap.has-opening-cover",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.painting-wrap.aos-animate.aos-init",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1800",
+    "delay": "0"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.opening-cover-photo-wrap.aos-animate.aos-init",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1600",
+    "delay": "200"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div#cover-opening.cover-show.cover-prerendered.slick-initialized",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.slick-list",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.slick-track",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.picture.mobile.is-first",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "img",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": "https://img.katsudoto.id/-nwKNgmhWIPseQPveao1AiXbnv2AdCstuiKNdCajdP4/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzk1LTIwMDAtMjAwMC0xNzk1Nzc5OTUwLTQxMzEzYWExZDc5OGVmZjAyZmU3ZTQ3NC5wbmc.webp"
+  },
+  {
+   "sel": "img.frame-border-svg.aos-animate.aos-init",
+   "x": 48,
+   "y": 181,
+   "w": 294,
+   "h": 385,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.25s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1500",
+    "delay": "450"
+   },
+   "bg": null,
+   "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/mask-04.svg"
+  },
+  {
+   "sel": "div.couple-title-wrap",
+   "x": 40,
+   "y": 110,
+   "w": 310,
+   "h": 61,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "h1.top-cover-title.aos-animate.aos-init",
+   "x": 48,
+   "y": 110,
+   "w": 294,
+   "h": 61,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 0.5s",
+   "aos": {
+    "aos": "fade-down",
+    "dur": "1400",
+    "delay": "250"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.details.aos-animate.aos-init",
+   "x": 35,
+   "y": 600,
+   "w": 320,
+   "h": 140,
+   "anim": null,
+   "transition": "opacity, transform 1.6s, 1.6s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1) 1.1s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1400",
+    "delay": "750"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.guest-category-badge",
+   "x": 175,
+   "y": 600,
+   "w": 41,
+   "h": 16,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.invitation-category.vip",
+   "x": 175,
+   "y": 600,
+   "w": 41,
+   "h": 16,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.category-icon.aos-animate.aos-init",
+   "x": 175,
+   "y": 600,
+   "w": 16,
+   "h": 16,
+   "anim": null,
+   "transition": "opacity, transform 1s ease 0s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1000"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "svg",
+   "x": 175,
+   "y": 600,
+   "w": 16,
+   "h": 16,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "path",
+   "x": 176,
+   "y": 601,
+   "w": 14,
+   "h": 13,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "p.category-label.aos-animate.aos-init",
+   "x": 195,
+   "y": 601,
+   "w": 21,
+   "h": 14,
+   "anim": null,
+   "transition": "opacity, transform 1s ease 0.1s",
+   "aos": {
+    "aos": "fade-up",
+    "dur": "1000",
+    "delay": "100"
+   },
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.guest-greeting",
+   "x": 35,
+   "y": 624,
+   "w": 320,
+   "h": 48,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "p",
+   "x": 35,
+   "y": 624,
+   "w": 320,
+   "h": 48,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "div.link-wrap",
+   "x": 35,
+   "y": 695,
+   "w": 320,
+   "h": 44,
+   "anim": null,
+   "transition": null,
+   "aos": null,
+   "bg": null,
+   "src": null
+  },
+  {
+   "sel": "a#startToExplore.link",
+   "x": 116,
+   "y": 695,
+   "w": 158,
+   "h": 44,
+   "anim": null,
+   "transition": "all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) 0s",
+   "aos": null,
+   "bg": null,
+   "src": null
+  }
+ ],
+ "btn": [
+  "<a href=\"javascript:;\" onclick=\"startTheJourney()\" class=\"link\" id=\"startToExplore\">\n                            Open Invitation                        </a>"
+ ]
+}

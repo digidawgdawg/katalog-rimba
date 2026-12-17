@@ -1,49 +1,52 @@
 @props(['reviews'])
-@push('metadata')
-    <link rel="stylesheet" href="{{ asset('assets/review-stream.css') }}?v={{ app(\App\Services\InvitationAssetVersion::class)->file(public_path('assets/review-stream.css')) }}">
-    <script src="{{ asset('assets/review-stream.js') }}?v={{ app(\App\Services\InvitationAssetVersion::class)->file(public_path('assets/review-stream.js')) }}" defer></script>
-@endpush
-{{-- Watermelon Testimonials 4 composition, with moderated Rimba customer reviews. --}}
-<section id="review" class="section editorial-reviews watermelon-reviews" data-review-source="watermelon-testimonials-4" @if(count($reviews)) data-review-carousel @endif aria-labelledby="review-heading">
-    <div class="container wm-reviews-layout">
-        <div class="section-heading wm-reviews-intro">
-            <span class="eyebrow">03 / THE REVIEW</span>
-            <h2 id="review-heading">{{ count($reviews) ? __('Kisah yang telah dibagikan.') : __('Ulasan pelanggan') }}</h2>
-            @if(count($reviews))<p>{{ __('Pengalaman pasangan setelah merangkai undangan bersama Rimba.') }}</p>@endif
-        </div>
-        @if(count($reviews))
-            <div class="review-stage wm-reviews-stage">
-                <div class="wm-reviews-viewport" data-review-stream data-review-loop="{{ count($reviews) > 1 ? 'true' : 'false' }}" data-review-interval="3500" @if(count($reviews) > 1) tabindex="0" @endif role="region" aria-label="{{ __('Ulasan pelanggan') }}" aria-live="off">
-                    <div class="wm-reviews-track" data-review-track>
-                        @foreach($reviews as $review)
-                            @php
-                                $initials = collect(preg_split('/[\s&+]+/u', trim($review['name']), -1, PREG_SPLIT_NO_EMPTY))
-                                    ->take(2)->map(fn ($part) => mb_strtoupper(mb_substr($part, 0, 1)))->implode('');
-                            @endphp
-                            <figure class="wm-review-card" data-review-card>
-                                <figcaption>
-                                    <span class="wm-review-avatar" aria-hidden="true">{{ $initials }}</span>
-                                    <div class="wm-review-identity">
-                                        <strong>{{ $review['name'] }}</strong>
-                                        @if(isset($review['rating']) && is_numeric($review['rating']) && (int) $review['rating'] >= 1 && (int) $review['rating'] <= 5)
-                                            <span class="review-stars" role="img" aria-label="{{ __(':rating dari 5 bintang', ['rating' => (int) $review['rating']]) }}"><span aria-hidden="true">{{ str_repeat('★', (int) $review['rating']) }}{{ str_repeat('☆', 5 - (int) $review['rating']) }}</span></span>
-                                        @else
-                                            <span class="visually-hidden">{{ __('Belum ada penilaian') }}</span>
-                                        @endif
-                                        @if(!empty($review['theme']))<span class="wm-review-context">{{ __('Desain :name', ['name' => $review['theme']]) }}</span>@endif
-                                    </div>
-                                    <svg class="wm-review-quote" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 6H4v7h5c0 3-1 4-3 5m14-12h-6v7h5c0 3-1 4-3 5"/></svg>
-                                </figcaption>
+@php($shownReviews = array_values(array_slice($reviews, 0, 10)))
+@php($reviewCount = count($shownReviews))
+<section id="review" class="site-review" aria-labelledby="review-heading">
+    <div class="container">
+        @if($reviewCount > 0)
+            @push('metadata')
+                <script src="{{ asset('assets/review-carousel.js') }}?v={{ filemtime(public_path('assets/review-carousel.js')) }}" defer></script>
+            @endpush
+            <div class="site-review-head">
+                <p class="site-review-eyebrow">{{ __('Ulasan pelanggan') }}</p>
+                <h2 id="review-heading">{{ __('Kisah yang telah dibagikan.') }}</h2>
+                <a class="site-link" href="{{ route('dashboard') }}">{{ __('Bagikan pengalaman Anda') }}</a>
+            </div>
+            <div class="site-review-carousel" data-review-carousel data-review-interval="7000" role="region" aria-roledescription="{{ __('carousel') }}" aria-label="{{ __('Ulasan pelanggan') }}">
+                <div class="site-review-stage" aria-live="polite">
+                    @foreach($shownReviews as $review)
+                        <figure @class(['site-review-plate', 'has-picture' => !empty($review['theme_image']), 'is-active' => $loop->first]) data-review-card aria-roledescription="{{ __('slide') }}" aria-label="{{ __(':current dari :total', ['current' => $loop->iteration, 'total' => $reviewCount]) }}">
+                            @if(!empty($review['theme_image']))
+                                <div class="site-review-print">
+                                    <img src="{{ $review['theme_image'] }}" alt="{{ !empty($review['theme']) ? __('Tampilan undangan :name', ['name' => $review['theme']]) : '' }}" width="1080" height="1350" loading="lazy" decoding="async">
+                                </div>
+                            @endif
+                            <div class="site-review-words">
+                                <span class="site-review-mark" aria-hidden="true">&ldquo;</span>
                                 <blockquote><p>{{ $review['text'] }}</p></blockquote>
-                            </figure>
-                        @endforeach
-                    </div>
+                                <figcaption>
+                                    <span class="site-review-signature">
+                                        <span class="site-review-monogram" aria-hidden="true">{{ collect(preg_split('/\s*&\s*/u', (string) $review['name']))->filter()->take(2)->map(fn (string $part): string => mb_strtoupper(mb_substr(trim($part), 0, 1)))->implode('&') }}</span>
+                                        <x-review-byline :review="$review" />
+                                    </span>
+                                    @if(!empty($review['theme']))<span class="site-review-theme">{{ $review['theme'] }}</span>@endif
+                                </figcaption>
+                            </div>
+                        </figure>
+                    @endforeach
                 </div>
+                @if($reviewCount > 1)
+                    <div class="site-review-controls" data-review-controls hidden>
+                        <p class="site-review-count"><span data-review-current>01</span><span aria-hidden="true"> / </span><span class="visually-hidden">{{ __('dari') }}</span><span>{{ str_pad((string) $reviewCount, 2, '0', STR_PAD_LEFT) }}</span></p>
+                        <span class="site-review-progress" aria-hidden="true"><span data-review-progress></span></span>
+                    </div>
+                @endif
             </div>
         @else
-            <div class="wm-reviews-empty">
+            <div class="site-review-empty">
+                <h2 id="review-heading">{{ __('Ulasan pelanggan') }}</h2>
                 <p>{{ __('Ulasan pelanggan akan tampil di sini setelah disetujui.') }}</p>
-                <a class="text-link" href="{{ route('dashboard') }}">{{ __('Bagikan pengalaman Anda') }}</a>
+                <a class="site-link" href="{{ route('dashboard') }}">{{ __('Bagikan pengalaman Anda') }}</a>
             </div>
         @endif
     </div>

@@ -1,0 +1,130 @@
+@font-face{font-family:"Arum Vibes";font-style:normal;font-weight:400;font-display:swap;src:url('/assets/renderers/arum-velours/fonts/GreatVibes-normal-latin.woff2') format('woff2')}
+@font-face{font-family:"Arum Instrument";font-style:normal;font-weight:400;font-display:swap;src:url('/assets/renderers/arum-velours/fonts/InstrumentSerif-normal-latin.woff2') format('woff2')}
+@font-face{font-family:"Arum Instrument";font-style:italic;font-weight:400;font-display:swap;src:url('/assets/renderers/arum-velours/fonts/InstrumentSerif-italic-latin.woff2') format('woff2')}
+
+/* Arum Velours (Eloise): laid ivory paper dressed with rose corners, an ivory envelope holding a rose
+   cluster, closed by a flower wax seal. Opening floats the envelope to centre, breaks the seal, opens
+   the flap, draws out the couple's letter and carries it to the reader before the cover builds. */
+.rimba-opening[data-cover="arum-velours"]{isolation:isolate;color:#49382D;background:#FAF7F2;overflow-y:auto;overflow-x:hidden}
+.rimba-opening[data-cover="arum-velours"]::before,.rimba-opening[data-cover="arum-velours"]::after,.rimba-opening[data-cover="arum-velours"] .rimba-opening-art{display:none}
+.arum-opening{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;max-width:520px;margin-inline:auto;background:url('/assets/renderers/arum-velours/images/arum/paper.webp') 0 0/520px repeat,#FAF7F2}
+.arum-opening-corner{position:absolute;width:min(54%,250px);z-index:1;animation:arum-fade-in 1600ms ease 200ms both}
+.arum-opening-corner img{display:block;width:100%;height:auto;animation:arum-goyang-soft 9s ease-in-out 2s infinite alternate}
+.arum-opening-corner-tl{top:-12px;left:-12px}
+.arum-opening-corner-tr{top:-12px;right:-12px;width:min(40%,180px);opacity:.9;animation-delay:500ms}
+.arum-opening-corner-tr img{scale:-1 1;animation-duration:11s;animation-delay:-3s}
+.arum-opening-petals{position:absolute;inset:0;z-index:4}
+.arum-opening-petals i{position:absolute;top:-24px;width:11px;height:15px;border-radius:80% 0 80% 0;background:radial-gradient(120% 120% at 30% 20%,#FFF8F0 0 35%,#E9D5C4 100%);box-shadow:0 2px 4px #49382D26;opacity:0;animation:arum-petal 13s linear infinite}
+.arum-opening-petals i:nth-child(3n){border-radius:0 80% 0 80%;background:linear-gradient(135deg,#9AA88F,#6F7F68)}
+.arum-opening-petals i:nth-child(1){left:7%;animation-duration:11.0s;animation-delay:-0.0s;--r:-160deg;scale:0.70}
+.arum-opening-petals i:nth-child(2){left:48%;animation-duration:13.4s;animation-delay:-1.9s;--r:183deg;scale:0.85}
+.arum-opening-petals i:nth-child(3){left:89%;animation-duration:15.8s;animation-delay:-3.8s;--r:-206deg;scale:1.00}
+.arum-opening-petals i:nth-child(4){left:30%;animation-duration:18.2s;animation-delay:-5.7s;--r:229deg;scale:1.15}
+.arum-opening-petals i:nth-child(5){left:71%;animation-duration:20.6s;animation-delay:-7.6s;--r:-252deg;scale:0.70}
+.arum-opening-petals i:nth-child(6){left:12%;animation-duration:11.0s;animation-delay:-9.5s;--r:275deg;scale:0.85}
+.arum-opening-petals i:nth-child(7){left:53%;animation-duration:13.4s;animation-delay:-11.4s;--r:-298deg;scale:1.00}
+.arum-opening-petals i:nth-child(8){left:94%;animation-duration:15.8s;animation-delay:-13.3s;--r:321deg;scale:1.15}
+.arum-opening-petals i:nth-child(9){left:35%;animation-duration:18.2s;animation-delay:-15.2s;--r:-344deg;scale:0.70}
+.arum-opening-petals i:nth-child(10){left:76%;animation-duration:20.6s;animation-delay:-17.1s;--r:367deg;scale:0.85}
+.arum-opening-petals i:nth-child(11){left:17%;animation-duration:11.0s;animation-delay:-19.0s;--r:-390deg;scale:1.00}
+.arum-opening-petals i:nth-child(12){left:58%;animation-duration:13.4s;animation-delay:-20.9s;--r:413deg;scale:1.15}
+.arum-envelope{--arum-env-h:400px;position:absolute;left:50%;bottom:-20px;width:min(112%,470px);height:var(--arum-env-h);translate:-50% 0;z-index:2;filter:drop-shadow(0 -6px 24px #49382D26);animation:arum-zoom-in-up 1600ms cubic-bezier(.25,.1,.25,1) 200ms both}
+.arum-envelope-back{position:absolute;inset:0;z-index:0;border-radius:6px;background:linear-gradient(180deg,#E3D6C2,#EADFCF)}
+.arum-envelope-front{position:absolute;inset:0;z-index:3;clip-path:polygon(0 18%,50% 36%,100% 18%,100% 100%,0 100%);background:url('/assets/renderers/arum-velours/images/arum/paper.webp') 0 0/420px,linear-gradient(180deg,#F7F1E7 0%,#EFE6D8 60%,#E7DCCB 100%);background-blend-mode:multiply}
+.arum-envelope-front::after{content:"";position:absolute;inset:0;clip-path:inherit;background:linear-gradient(160deg,transparent 30%,#C5A05914 30.4%,transparent 31%),linear-gradient(200deg,transparent 30%,#C5A05914 30.4%,transparent 31%)}
+.arum-envelope-flap{position:absolute;left:0;right:0;top:0;height:34%;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(180deg,#EADFCF,#F4ECE0 70%,#E8DCC9);transform-origin:50% 0;z-index:4;backface-visibility:visible}
+.arum-envelope-flap::after{content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%,50% calc(100% - 3px),calc(100% - 6px) 2px,6px 2px,50% calc(100% - 3px),50% 100%);background:#C5A059aa}
+.arum-envelope-spray{position:absolute;z-index:1;right:5%;top:-215px;width:31%;max-width:150px;rotate:8deg;animation:arum-rise 1800ms cubic-bezier(.23,1,.32,1) 700ms both}
+.arum-envelope-spray img{display:block;width:100%;height:auto;transform-origin:50% 100%;animation:arum-goyang-soft 8s ease-in-out 2.5s infinite alternate}
+@keyframes arum-rise{from{opacity:0;transform:translate3d(0,120px,0)}to{opacity:1;transform:none}}
+.arum-envelope-cluster{position:absolute;left:-10%;top:-96px;width:80%;z-index:5;rotate:-7deg;animation:arum-zoom-in 1600ms ease 900ms both}
+.arum-envelope-cluster img{display:block;width:100%;height:auto;transform-origin:30% 80%;animation:arum-goyang-soft 7s ease-in-out 2.5s infinite alternate}
+.arum-envelope-seal{position:absolute;left:50%;top:calc(34% - 40px);width:78px;aspect-ratio:360/367;translate:-50% 0;z-index:6;filter:drop-shadow(0 6px 8px #49382D4d);animation:arum-seal-stamp 900ms cubic-bezier(.34,1.56,.64,1) 1400ms both}
+/* Two copies of the seal, each clipped to one half, so it can crack down the middle. */
+.arum-seal-half{position:absolute;inset:0;display:block;width:100%;height:100%}
+.arum-seal-half-left{clip-path:polygon(0 0,54% 0,46% 38%,55% 62%,47% 100%,0 100%)}
+.arum-seal-half-right{clip-path:polygon(54% 0,100% 0,100% 100%,47% 100%,55% 62%,46% 38%)}
+.arum-seal-glint{position:absolute;inset:7%;border-radius:50%;overflow:hidden;mix-blend-mode:screen}
+.arum-seal-glint::before{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 38%,#FFF4D6e6 50%,transparent 62%);transform:translateX(-120%);animation:arum-glint 1100ms ease-in-out 2500ms both}
+/* The letter inside the pocket: ivory card, gold double rule, the couple's initials. */
+.arum-envelope-letter{position:absolute;left:9%;right:9%;top:6%;height:76%;z-index:2;opacity:0}
+.arum-letter-card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:30px 18px 0;border-radius:4px;background:url('/assets/renderers/arum-velours/images/arum/paper.webp') 0 0/360px,#FFFDF8;background-blend-mode:multiply;box-shadow:inset 0 0 0 7px #FFFDF8,inset 0 0 0 8px #C5A059,inset 0 0 0 11px #FFFDF8,inset 0 0 0 12px #C5A05999,0 -6px 18px #49382D1f;transform-origin:50% 38%}
+.arum-letter-card small{font:italic 400 13px/1.4 "Arum Instrument",Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#6D5849}
+.arum-letter-card b{display:flex;align-items:baseline;gap:6px;font:400 66px/1.1 "Arum Vibes","Great Vibes",cursive;color:#49382D}
+.arum-letter-card b i{font:italic 400 26px "Arum Instrument",Georgia,serif;color:#8E6B33}
+.arum-letter-card img{width:150px;height:auto}
+.arum-opening-flood{position:absolute;inset:0;z-index:9;opacity:0;pointer-events:none;background:url('/assets/renderers/arum-velours/images/arum/paper.webp') 0 0/520px repeat,#FAF7F2}
+.rimba-opening[data-cover="arum-velours"][data-react-opening] .rimba-opening-layout{position:relative;min-height:100%;display:flex;align-items:stretch;justify-content:center;padding:70px 26px 26px;background:transparent;z-index:3}
+.rimba-opening[data-cover="arum-velours"][data-react-opening] .rimba-opening-copy{position:relative;width:100%;max-width:340px;min-height:max(calc(100svh - 96px),640px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:0;border:0;background:none;box-shadow:none;color:#49382D}
+.rimba-opening[data-cover="arum-velours"] .rimba-opening-copy>p:first-child{margin:0;font:italic 400 15px/1.6 "Arum Instrument","Instrument Serif",Georgia,serif;letter-spacing:.22em;text-transform:uppercase;color:#6D5849;animation:arum-fade-down 1600ms ease 300ms both}
+.rimba-opening[data-cover="arum-velours"] h1{display:flex;flex-direction:column;align-items:center;gap:0;max-width:100%;margin:0;font:400 clamp(58px,17cqw,76px)/1.04 "Arum Vibes","Great Vibes",cursive;letter-spacing:0;overflow-wrap:anywhere;color:#49382D;animation:arum-zoom-out 2000ms ease 500ms both}
+.rimba-opening[data-cover="arum-velours"] h1 em{font:italic 400 .44em/1.3 "Arum Instrument",Georgia,serif;color:#8E6B33}
+.rimba-opening[data-cover="arum-velours"] h1::after{content:"";display:block;width:190px;height:13px;margin:12px auto 0;background:url('/assets/renderers/arum-velours/images/arum/gold-swirl.webp') center/contain no-repeat}
+.rimba-opening[data-cover="arum-velours"] .rimba-opening-date{color:#5C4738;font:400 16px/1.6 "Arum Instrument",Georgia,serif;letter-spacing:.18em;padding:0;border:0;animation:arum-fade-up 1600ms ease 900ms both}
+.rimba-opening[data-cover="arum-velours"] .rimba-opening-guest{color:#49382D;width:100%;max-width:270px;margin:auto 0 0;gap:2px;padding:8px 16px 4px;background:none;border:0;border-radius:0;outline:0;box-shadow:none;position:relative;z-index:5;animation:arum-fade-up 1600ms ease 1700ms both}
+.rimba-opening[data-cover="arum-velours"] .rimba-opening-guest>span{font:italic 15px/1.5 "Arum Instrument",Georgia,serif;color:#6D5849}
+.rimba-opening[data-cover="arum-velours"] .rimba-opening-guest>strong{color:#49382D;font:400 32px/1.15 "Arum Vibes","Great Vibes",cursive;overflow-wrap:anywhere}
+.rimba-opening[data-cover="arum-velours"] .rimba-opening-button{position:relative;z-index:5;margin-top:12px;background:#5C4738;color:#FFF9EE;min-height:46px;border-radius:999px;border:1px solid #5C4738;box-shadow:inset 0 0 0 3px #5C4738,inset 0 0 0 4px #E3CC9799,0 12px 24px -14px #49382D;font:italic 400 17px/1 "Arum Instrument",Georgia,serif;letter-spacing:.04em;text-transform:none;padding:12px 28px;max-width:100%;animation:arum-fade-up 1600ms ease 2000ms both}
+.rimba-opening[data-cover="arum-velours"] .rimba-opening-note{position:relative;z-index:5;color:#5C4738;font-size:11px;line-height:1.7;margin:0}
+.rimba-opening[data-cover="arum-velours"] :focus-visible{outline-color:#5C4738}
+
+/* Leaving, over four unhurried seconds:
+   0.0s  the words lift away in a soft blur; the rose stem sinks into the pocket, the cluster drifts off
+   0.2s  the envelope floats up to the centre of the page
+   1.0s  a glint runs across the wax seal, it is pressed once and cracks into two halves that fall
+   1.5s  the flap opens on its fold, its gold edge catching the light
+   2.2s  the couple's letter rises out of the envelope
+   3.0s  the letter comes toward the reader until its ivory paper fills the page; the cover builds behind it */
+.rimba-opening[data-cover="arum-velours"][data-state=leaving]{transform:none;opacity:0;transition:opacity 600ms ease 3400ms}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .rimba-opening-copy>:not(.rimba-opening-guest,.rimba-opening-button,.rimba-opening-note){animation:arum-copy-out 800ms cubic-bezier(.4,0,.2,1) forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] :is(.rimba-opening-guest,.rimba-opening-button,.rimba-opening-note){animation:arum-copy-down 600ms cubic-bezier(.4,0,.2,1) forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-envelope{animation:arum-envelope-centre 1100ms cubic-bezier(.65,0,.35,1) 200ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-envelope-spray{animation:arum-spray-sink 800ms cubic-bezier(.4,0,.2,1) forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-envelope-cluster{animation:arum-cluster-away 900ms cubic-bezier(.4,0,.2,1) 100ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-envelope-seal{animation:none}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-seal-glint::before{animation:arum-glint-leave 600ms ease-in-out 1000ms both}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-seal-glint{animation:arum-fade-out 200ms ease 1550ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-seal-half-left{animation:arum-seal-left 900ms cubic-bezier(.5,0,.75,0) 1350ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-seal-half-right{animation:arum-seal-right 900ms cubic-bezier(.5,0,.75,0) 1350ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-envelope-flap{animation:arum-flap-open 900ms cubic-bezier(.45,0,.2,1) 1550ms forwards,arum-fade-out 500ms ease 3050ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-envelope-letter{animation:arum-fade-in 250ms ease 1950ms forwards,arum-letter-rise 900ms cubic-bezier(.22,1,.36,1) 2250ms forwards,arum-letter-front 10ms linear 3000ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-letter-card{animation:arum-letter-zoom 1000ms cubic-bezier(.7,0,.3,1) 3000ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] :is(.arum-envelope-front,.arum-envelope-back){animation:arum-fade-out 500ms ease 3050ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-envelope{filter:none}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-opening-corner{animation:arum-dolly 1400ms cubic-bezier(.4,0,.2,1) 2400ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-opening-petals{animation:arum-fade-out 800ms ease 2600ms forwards}
+.rimba-opening[data-cover="arum-velours"][data-state=leaving] .arum-opening-flood{animation:arum-fade-in 500ms ease 3300ms forwards}
+
+@keyframes arum-copy-out{to{opacity:0;transform:translate3d(0,-28px,0);filter:blur(4px)}}
+@keyframes arum-copy-down{to{opacity:0;transform:translate3d(0,18px,0)}}
+@keyframes arum-envelope-centre{to{transform:translate3d(0,calc(var(--arum-env-h) / 2 - 20px - 50svh),0) scale(.86)}}
+@keyframes arum-spray-sink{to{opacity:0;transform:translate3d(0,180px,0)}}
+@keyframes arum-cluster-away{to{opacity:0;transform:translate3d(-28%,-24px,0) rotate(-12deg) scale(.92)}}
+@keyframes arum-seal-stamp{0%{opacity:0;transform:scale(1.9)}60%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes arum-glint{from{transform:translateX(-120%)}to{transform:translateX(120%)}}
+@keyframes arum-glint-leave{from{transform:translateX(-120%)}to{transform:translateX(120%)}}
+@keyframes arum-seal-left{0%{transform:none}12%{transform:scale(.94)}24%{transform:translate3d(-3px,0,0) rotate(-4deg)}100%{opacity:0;transform:translate3d(-46px,120px,0) rotate(-38deg)}}
+@keyframes arum-seal-right{0%{transform:none}12%{transform:scale(.94)}24%{transform:translate3d(3px,0,0) rotate(4deg)}100%{opacity:0;transform:translate3d(46px,130px,0) rotate(34deg)}}
+@keyframes arum-flap-open{0%{z-index:4;transform:perspective(900px) rotateX(0)}49%{z-index:4}50%{z-index:1}100%{z-index:1;transform:perspective(900px) rotateX(180deg);filter:brightness(1.08)}}
+@keyframes arum-letter-rise{to{transform:translate3d(0,-58%,0)}}
+@keyframes arum-letter-front{to{z-index:7}}
+@keyframes arum-letter-zoom{to{transform:scale(3.6);box-shadow:inset 0 0 0 7px #FFFDF8,inset 0 0 0 8px #C5A05900,inset 0 0 0 11px #FFFDF8,inset 0 0 0 12px #C5A05900,0 0 0 #0000}}
+@keyframes arum-fade-out{to{opacity:0}}
+@keyframes arum-dolly{to{opacity:0;transform:scale(1.15)}}
+@keyframes arum-goyang-soft{from{transform:rotate(-1.2deg)}to{transform:rotate(1.2deg)}}
+@keyframes arum-petal{0%{opacity:0;transform:translate3d(0,0,0) rotate(0)}10%{opacity:.95}85%{opacity:.85}100%{opacity:0;transform:translate3d(70px,105vh,0) rotate(var(--r))}}
+@keyframes arum-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes arum-zoom-in{from{opacity:0;transform:scale3d(.6,.6,.6)}to{opacity:1;transform:none}}
+@keyframes arum-zoom-out{from{opacity:0;transform:scale3d(1.2,1.2,1.2)}to{opacity:1;transform:none}}
+@keyframes arum-zoom-in-up{from{opacity:0;transform:translate3d(0,90px,0) scale3d(.8,.8,.8)}to{opacity:1;transform:none}}
+@keyframes arum-fade-up{from{opacity:0;transform:translate3d(0,40px,0)}to{opacity:1;transform:none}}
+@keyframes arum-fade-down{from{opacity:0;transform:translate3d(0,-40px,0)}to{opacity:1;transform:none}}
+.invitation-desktop-layout[data-desktop-template="arum-velours"] .invitation-desktop-panel{background:url('/assets/renderers/arum-velours/images/arum/paper.webp') 0 0/520px repeat,#F2E9DC;color:#49382D;isolation:isolate;overflow:hidden}
+.invitation-desktop-layout[data-desktop-template="arum-velours"] .invitation-desktop-panel::before{content:"";position:absolute;top:-10px;left:-10px;width:min(40%,320px);aspect-ratio:640/644;background:url('/assets/renderers/arum-velours/images/arum/corner.webp') 0 0/contain no-repeat;z-index:-1}
+.invitation-desktop-layout[data-desktop-template="arum-velours"] .invitation-desktop-panel-content{color:inherit}
+.invitation-desktop-layout[data-desktop-template="arum-velours"] .invitation-desktop-guest{background:transparent;border-block:1px solid #C5A05966}
+@media(max-height:760px){.arum-envelope{--arum-env-h:330px}.arum-letter-card{padding-top:20px}.arum-letter-card b{font-size:54px}.arum-envelope-spray{top:-200px;width:30%}.arum-envelope-flap{height:30%}.arum-envelope-front{clip-path:polygon(0 15%,50% 32%,100% 15%,100% 100%,0 100%)}.arum-envelope-seal{top:calc(30% - 34px);width:64px}.arum-envelope-cluster{top:-80px;width:72%}.rimba-opening[data-cover="arum-velours"][data-react-opening] .rimba-opening-layout{padding-top:50px}.rimba-opening[data-cover="arum-velours"] h1{font-size:56px}}
+.rimba-opening[data-cover="arum-velours"][data-opening-motion=reduced] *,.rimba-opening[data-cover="arum-velours"][data-opening-motion=reduced] .arum-opening *{animation:none!important}
+.rimba-opening[data-cover="arum-velours"][data-opening-motion=reduced],.rimba-opening[data-cover="arum-velours"][data-opening-motion=reduced] .rimba-opening-copy{transition:none;transform:none}
+.rimba-opening[data-cover="arum-velours"][data-opening-motion=reduced][data-state=leaving]{transition:opacity 180ms ease-out!important}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover="arum-velours"] *{animation:none!important}.arum-opening-petals,.arum-opening-flood{display:none}.rimba-opening[data-cover="arum-velours"][data-state=leaving],.rimba-opening[data-cover="arum-velours"][data-state=leaving] .rimba-opening-copy{transition:none;transform:none}}

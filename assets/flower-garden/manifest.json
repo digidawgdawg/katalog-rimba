@@ -1,0 +1,650 @@
+{
+  "theme": "Flower Garden",
+  "category": "floral",
+  "counts": {
+    "pemandangan": 15,
+    "bunga": 15,
+    "hewan": 10,
+    "bingkai": 6,
+    "tekstur": 1,
+    "fotoDemo": 13,
+    "videoDemo": 1,
+    "audioDemo": 1,
+    "posterVideo": 1
+  },
+  "render": [
+    "render/01-komposisi.png",
+    "render/02-pemandangan.png",
+    "render/03-bunga.png",
+    "render/04-hewan.png",
+    "render/05-bingkai-tekstur.png",
+    "render/06-foto-demo.png"
+  ],
+  "usage": {
+    "coverBerurutan": [
+      "pemandangan/langit-cerah.webp",
+      "pemandangan/gunung-berkabut.png",
+      "pemandangan/pohon-latar-pudar.png",
+      "pemandangan/danau-jembatan-batu.png",
+      "pemandangan/gapura-wisteria.png",
+      "bunga/buket-sudut-kiri.png",
+      "bunga/buket-sudut-kanan.png"
+    ],
+    "saveTheDate": "pemandangan/gazebo-air-mancur.png",
+    "footnote": "pemandangan/tempat-minum-burung.png",
+    "urutanKepak": [
+      "hewan/kepak/burung-01-naik.png",
+      "hewan/kepak/burung-02-miring.png",
+      "hewan/kepak/burung-03-datar.png",
+      "hewan/kepak/burung-04-turun.png",
+      "hewan/kepak/burung-03-datar.png",
+      "hewan/kepak/burung-02-miring.png"
+    ],
+    "jangkarMataSpritePx": [
+      437,
+      274
+    ],
+    "titikPutarTangkai": "50% 92%",
+    "teksturRepeat": "repeat"
+  },
+  "files": {
+    "pemandangan/langit-cerah.webp": {
+      "title": "Langit cerah dengan awan",
+      "width": 1800,
+      "height": 900,
+      "transparent": false,
+      "bytes": 119556,
+      "sha256": "2ed567a77d9d549094ee33905f92698efffc138169acc6be5de60758f35da91a",
+      "sourceKey": "sky"
+    },
+    "pemandangan/gunung-berkabut.png": {
+      "title": "Gunung berkabut",
+      "width": 1838,
+      "height": 533,
+      "transparent": true,
+      "bytes": 1272797,
+      "sha256": "0ceb5bbda8e49d77dd71009c7d6697ccd8c788fbc7441caf7281cfc7743124bc",
+      "sourceKey": "mountain"
+    },
+    "pemandangan/danau-jembatan-batu.png": {
+      "title": "Danau dan jembatan batu melengkung",
+      "width": 1827,
+      "height": 936,
+      "transparent": true,
+      "bytes": 3319533,
+      "sha256": "a0f0d5e481b2ebc839118c5f903ed7811c99074cea99d2020702d0c55524623c",
+      "sourceKey": "bridge"
+    },
+    "pemandangan/gapura-wisteria.png": {
+      "title": "Gapura batu berselimut wisteria",
+      "width": 1222,
+      "height": 1338,
+      "transparent": true,
+      "bytes": 2244896,
+      "sha256": "68bb1015e9b09ee43d4302d1dd5df7409ee92872050599237a2bf18de66e013b",
+      "sourceKey": "gate"
+    },
+    "pemandangan/gazebo-air-mancur.png": {
+      "title": "Gazebo dan air mancur",
+      "width": 854,
+      "height": 890,
+      "transparent": true,
+      "bytes": 1506314,
+      "sha256": "eb23642bc4027e595be2310007efcbda93e9c4d7fdf461b0e6b54b4592e7d123",
+      "sourceKey": "garden-structures"
+    },
+    "pemandangan/tempat-minum-burung.png": {
+      "title": "Tempat minum burung dengan pancuran kecil",
+      "width": 443,
+      "height": 593,
+      "transparent": true,
+      "bytes": 376784,
+      "sha256": "80df0ac9eede1492a4d3d9c8d816f85b2f0da7b2cf3ca5f69f139c66c6025062",
+      "sourceKey": "garden-structures"
+    },
+    "pemandangan/hamparan-rumput.png": {
+      "title": "Hamparan rumput rendah",
+      "width": 1593,
+      "height": 279,
+      "transparent": true,
+      "bytes": 640297,
+      "sha256": "0b7b95b6f8b999db92caf682ec9f205318c6382e92a89b585180591562c66946",
+      "sourceKey": "grass"
+    },
+    "pemandangan/hamparan-semak.png": {
+      "title": "Hamparan semak sage",
+      "width": 1608,
+      "height": 335,
+      "transparent": true,
+      "bytes": 981935,
+      "sha256": "9b8817caf2fd601ae97eaf323c56e9cc8030ba91a8fa0538391dd434a7da3326",
+      "sourceKey": "grass"
+    },
+    "pemandangan/hamparan-tepi-danau.png": {
+      "title": "Hamparan rumput tepi danau",
+      "width": 1588,
+      "height": 288,
+      "transparent": true,
+      "bytes": 666135,
+      "sha256": "aeeebfa0186822898efa76eb530ece56fc7c94ede1aaf17d685c76d80362b260",
+      "sourceKey": "grass"
+    },
+    "pemandangan/pohon-rimbun.png": {
+      "title": "Pohon rimbun",
+      "width": 642,
+      "height": 608,
+      "transparent": true,
+      "bytes": 860857,
+      "sha256": "a578d8391c20d0302893bc7300983c19230e95527e6ccefa30b0fa78bed6226b",
+      "sourceKey": "trees"
+    },
+    "pemandangan/pohon-cemara.png": {
+      "title": "Pohon cemara",
+      "width": 245,
+      "height": 653,
+      "transparent": true,
+      "bytes": 344026,
+      "sha256": "087d5a67ff9310f2bbc5d421311de8e99fa9c1bca20b0c697b8b4e1a00cd688c",
+      "sourceKey": "trees"
+    },
+    "pemandangan/pohon-latar-pudar.png": {
+      "title": "Pohon pudar untuk latar",
+      "width": 488,
+      "height": 544,
+      "transparent": true,
+      "bytes": 484731,
+      "sha256": "e5fec96e59b195abf91722690c5e1f492f07df9b60449be2ebbcd5a36538c524",
+      "sourceKey": "trees"
+    },
+    "pemandangan/pohon-berbunga.png": {
+      "title": "Pohon berbunga",
+      "width": 617,
+      "height": 629,
+      "transparent": true,
+      "bytes": 781143,
+      "sha256": "e3b738c5f256b837ff225a90dc8fc155435fe9e2948107c63cf9ed9400c0b285",
+      "sourceKey": "trees"
+    },
+    "pemandangan/rumpun-pohon-ramping.png": {
+      "title": "Rumpun pohon ramping",
+      "width": 344,
+      "height": 645,
+      "transparent": true,
+      "bytes": 461906,
+      "sha256": "8597a652d8a87fdb7d6e5a50a87c0eafae7106782b688219dec423da6abbfdfd",
+      "sourceKey": "trees"
+    },
+    "bunga/buket-sudut-kiri.png": {
+      "title": "Buket pink sudut kiri",
+      "width": 280,
+      "height": 294,
+      "transparent": true,
+      "bytes": 158658,
+      "sha256": "4e9a551e5df52916c06c9f00cebb2d66af2466fb72d824768b21d73083f49ff7",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/buket-sudut-kanan.png": {
+      "title": "Buket pink sudut kanan",
+      "width": 280,
+      "height": 294,
+      "transparent": true,
+      "bytes": 148518,
+      "sha256": "23d912afe49b578cc9a3e7def4b58994aeee770ff324ac4c97f93b851c892f21",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/gugus-peony.png": {
+      "title": "Gugus peony",
+      "width": 287,
+      "height": 291,
+      "transparent": true,
+      "bytes": 170915,
+      "sha256": "9d46325b9e40f64faa018a277d1cc462b080aeb898835b10fe57e712a340d8b1",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/deretan-tulip.png": {
+      "title": "Deretan tulip",
+      "width": 320,
+      "height": 170,
+      "transparent": true,
+      "bytes": 117614,
+      "sha256": "15969e918ef7fd9fbc2a9622717c4e5a8a0d84335d2cdcb4b94cc4034ba5cf8d",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/deretan-hollyhock.png": {
+      "title": "Deretan hollyhock",
+      "width": 282,
+      "height": 308,
+      "transparent": true,
+      "bytes": 174517,
+      "sha256": "0e22339adfdfb931716f80ac03c7676ce6c91edbefe06585bfd0c02d29ba4025",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/tangkai-lavender.png": {
+      "title": "Tangkai lavender",
+      "width": 130,
+      "height": 316,
+      "transparent": true,
+      "bytes": 69381,
+      "sha256": "cad2e0ac054018e89dfadc58fd67251b956d86d6728bcbfd90eb4c0f7e89a344",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/tangkai-cosmos.png": {
+      "title": "Tangkai cosmos",
+      "width": 160,
+      "height": 308,
+      "transparent": true,
+      "bytes": 89990,
+      "sha256": "fd05d3d0669ae0685d768ce331fd3338aeb82cdc548f9ef136957446652b3ba7",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/tangkai-delphinium.png": {
+      "title": "Tangkai delphinium",
+      "width": 164,
+      "height": 319,
+      "transparent": true,
+      "bytes": 90266,
+      "sha256": "43c1e98ef463c9da1b09d4c1a1d7f506b955d662235a337034dd8856342fbb7a",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/tangkai-iris.png": {
+      "title": "Tangkai iris",
+      "width": 202,
+      "height": 318,
+      "transparent": true,
+      "bytes": 101860,
+      "sha256": "dc063ad928dd1ac2b812e413b071051067f4d1250154d4ad57d7f31e293ca64d",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/tangkai-foxglove.png": {
+      "title": "Tangkai foxglove",
+      "width": 188,
+      "height": 319,
+      "transparent": true,
+      "bytes": 94584,
+      "sha256": "18c9c07ba74fdc9e1db08a5aff2eb276fc260b37d1d3b7412867444a4f4d2986",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/untaian-blossom.png": {
+      "title": "Untaian blossom pink",
+      "width": 309,
+      "height": 117,
+      "transparent": true,
+      "bytes": 78083,
+      "sha256": "1cfc298e743cac1dd8ebe6ffdf7523f27dda46bd53680fc913c608ae6fdae34e",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/untaian-peony.png": {
+      "title": "Untaian peony krem dan pink",
+      "width": 312,
+      "height": 138,
+      "transparent": true,
+      "bytes": 95890,
+      "sha256": "9351da944eedbc22bcfedfecb4a345fa6536bcd39438f74ebb5a051ce6ae75cf",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/untaian-bunga-liar.png": {
+      "title": "Untaian bunga liar biru dan pink",
+      "width": 303,
+      "height": 132,
+      "transparent": true,
+      "bytes": 85286,
+      "sha256": "3576e5270cacd1873a78d450c68c1d8ad27b742473ca568b1682edf282ab117d",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/peony-aksen.png": {
+      "title": "Peony besar untuk aksen",
+      "width": 313,
+      "height": 280,
+      "transparent": true,
+      "bytes": 179640,
+      "sha256": "3f958cb4b5492a8af28957350c8f1fd0984851a31b953cc58d8da16e0adfa30d",
+      "sourceKey": "flower-sheet"
+    },
+    "bunga/ranting-daun.png": {
+      "title": "Ranting daun",
+      "width": 277,
+      "height": 285,
+      "transparent": true,
+      "bytes": 107409,
+      "sha256": "d9fb2223d638d0bb746b401175126e792b9161a5395bcee17e8d01d57d1c6f2e",
+      "sourceKey": "flower-sheet"
+    },
+    "bingkai/oval-mauve.png": {
+      "title": "Oval berukir mauve",
+      "width": 758,
+      "height": 1019,
+      "transparent": true,
+      "bytes": 726455,
+      "sha256": "ee4c29266825a358b56d67e759cbcca7fd0de21eb2e915fe0cdaa8e49a6049c0",
+      "sourceKey": "oval-frames"
+    },
+    "bingkai/oval-gading.png": {
+      "title": "Oval gading untuk foto mempelai",
+      "width": 737,
+      "height": 1005,
+      "transparent": true,
+      "bytes": 653770,
+      "sha256": "2b1bdedc6a4b03642a4f532de75dd6a7a30a57c45b4d69bac4354cfc0628d2fb",
+      "sourceKey": "oval-frames"
+    },
+    "media-demo/foto/cover-pasangan.webp": {
+      "title": "Foto cover pasangan",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "bytes": 245150,
+      "sha256": "9efc0402ca3d201e656d6312a2ea6cf865603de55fcaf5b6bb6b47b0007f8522",
+      "sourceKey": "cover-photo"
+    },
+    "media-demo/foto/potret-pria.webp": {
+      "title": "Potret pengantin pria",
+      "width": 960,
+      "height": 1440,
+      "transparent": false,
+      "bytes": 118876,
+      "sha256": "dfabae3c7d2da1f6eac28b353afd025c191318fe5b16b7f127d9d65579f1f2a2",
+      "sourceKey": "groom"
+    },
+    "media-demo/foto/potret-wanita.webp": {
+      "title": "Potret pengantin wanita",
+      "width": 960,
+      "height": 1440,
+      "transparent": false,
+      "bytes": 225004,
+      "sha256": "d13dd952a86056e225e624e7f12ad1392e3c2b359d4f0b216fe6a83d32e9bf72",
+      "sourceKey": "bride"
+    },
+    "hewan/angsa-01.png": {
+      "title": "Angsa pose pertama",
+      "width": 497,
+      "height": 371,
+      "transparent": true,
+      "bytes": 270998,
+      "sha256": "81e51039e7ce16f74d603780a15739bfa0a5cf5867c5aa2b6a0e6c0d60c72d20",
+      "sourceKey": "fauna"
+    },
+    "hewan/angsa-02.png": {
+      "title": "Angsa pose kedua",
+      "width": 480,
+      "height": 338,
+      "transparent": true,
+      "bytes": 318241,
+      "sha256": "3aca78a04d52ab164a40a8b06f2c297954b98993ce25b31a6369049a2abdf268",
+      "sourceKey": "fauna"
+    },
+    "hewan/kolibri.png": {
+      "title": "Kolibri",
+      "width": 479,
+      "height": 401,
+      "transparent": true,
+      "bytes": 208472,
+      "sha256": "b7980372ffd7ea67f0848b9f2bf530a84c833726a8f448fd497935f16a9d3168",
+      "sourceKey": "fauna"
+    },
+    "hewan/kupu-kupu-pink.png": {
+      "title": "Kupu-kupu pink",
+      "width": 477,
+      "height": 342,
+      "transparent": true,
+      "bytes": 299082,
+      "sha256": "c15949fa88a984cadcb8b965f12713842f734ffff72fe4013fed38ee637cedee",
+      "sourceKey": "fauna"
+    },
+    "hewan/kupu-kupu-ungu.png": {
+      "title": "Kupu-kupu ungu",
+      "width": 478,
+      "height": 343,
+      "transparent": true,
+      "bytes": 293518,
+      "sha256": "2222d8dc39f89eea6d5c95fae7aa7aff1e269b5b53baa128666180e9f340246d",
+      "sourceKey": "fauna"
+    },
+    "hewan/kawanan-burung.png": {
+      "title": "Siluet kawanan burung",
+      "width": 464,
+      "height": 259,
+      "transparent": true,
+      "bytes": 44941,
+      "sha256": "e0c755c995cec92b5e90cafc05425481d93e701cb735e34d98ef0b5c91f0b7d0",
+      "sourceKey": "fauna"
+    },
+    "bingkai/kartu-acara-emas.png": {
+      "title": "Kartu acara emas 2:3",
+      "width": 1038,
+      "height": 1557,
+      "transparent": true,
+      "bytes": 2990939,
+      "sha256": "9280aa67213ba7e212c64158747a0e07b8267f39d3d967d3a2e8fe5b79a7c5a1",
+      "sourceKey": "event-frame"
+    },
+    "bingkai/filigri-emas-mendatar.png": {
+      "title": "Bingkai filigri emas mendatar",
+      "width": 760,
+      "height": 625,
+      "transparent": true,
+      "bytes": 952532,
+      "sha256": "5af5bf5ddc09ad10a0842ee4ad25da8b616fe232aece9efedadea800e412e2f7",
+      "sourceKey": "decor-frames"
+    },
+    "bingkai/bingkai-kutipan-pita.png": {
+      "title": "Bingkai kutipan dengan pita dan bunga",
+      "width": 769,
+      "height": 740,
+      "transparent": true,
+      "bytes": 1087152,
+      "sha256": "ce58a21a00378bdfe75143264e9b597f93514753a4963dc93a68043b562c5886",
+      "sourceKey": "decor-frames"
+    },
+    "bingkai/pemisah-pita-bunga.png": {
+      "title": "Pita dan bunga pemisah judul",
+      "width": 721,
+      "height": 308,
+      "transparent": true,
+      "bytes": 425782,
+      "sha256": "49c3c3207dc2714c53d0c126703cd15bacec92386a9e03af00df15e63d3e3b3c",
+      "sourceKey": "decor-frames"
+    },
+    "media-demo/foto/galeri/galeri-01.webp": {
+      "title": "Berjalan di taman",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 164888,
+      "sha256": "ac04e7e64c5c249064471285ed8e347ea4124288d396141f008854bd9767f4bf",
+      "sourceKey": "gallery-one"
+    },
+    "media-demo/foto/galeri/galeri-02.webp": {
+      "title": "Potret di bangku batu",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 101610,
+      "sha256": "40e3eec94f2633b1bcc9d53aec8067587c3bd296a86a0d216206f4f8c9eca395",
+      "sourceKey": "gallery-one"
+    },
+    "media-demo/foto/galeri/galeri-03.webp": {
+      "title": "Di depan rumah kaca",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 155242,
+      "sha256": "cc0a1428373d1c4d05f0dca8b5e65e5a8e3c6d2ab09791e9a5b8a8127ef025e1",
+      "sourceKey": "gallery-one"
+    },
+    "media-demo/foto/galeri/galeri-04.webp": {
+      "title": "Detail genggaman tangan",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 78626,
+      "sha256": "e3ab802fe2438844ab63d1f09582796571ac8df1cc1a6bc9f0d2447d0892e1f2",
+      "sourceKey": "gallery-one"
+    },
+    "media-demo/foto/galeri/galeri-05.webp": {
+      "title": "Tertawa dengan buket",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 76938,
+      "sha256": "bf26c34cc5a710f03e8a77f02be48c56c0a555e94121e639c887548c9bac031b",
+      "sourceKey": "gallery-two"
+    },
+    "media-demo/foto/galeri/galeri-06.webp": {
+      "title": "Di tepi pagar batu",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 145544,
+      "sha256": "c0b11d82cac97d98ff3100c1ce652a6fad9d917a5eac721cfb76e4cccdce66b6",
+      "sourceKey": "gallery-two"
+    },
+    "media-demo/foto/galeri/galeri-07.webp": {
+      "title": "Menari di bawah wisteria",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 123476,
+      "sha256": "d22039aa68cfc63bea0ea0c961f639212a8944fc625d9c90ea116f51b37eb834",
+      "sourceKey": "gallery-two"
+    },
+    "media-demo/foto/galeri/galeri-08.webp": {
+      "title": "Bersandar di bahu",
+      "width": 768,
+      "height": 512,
+      "transparent": false,
+      "bytes": 57874,
+      "sha256": "ec3fda74a8add20f6d9ab01745e7c7cc473b0b43fd8d6b0e0053d3efeba62552",
+      "sourceKey": "gallery-two"
+    },
+    "pemandangan/latar-cover-taman-berkabut.webp": {
+      "title": "Latar cover taman berkabut",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "bytes": 374328,
+      "sha256": "770cb2c64b365618174196cf7dec110b33948e081133283a3e717d0e0cb97f0f",
+      "sourceKey": "mist-cover"
+    },
+    "hewan/kepak/burung-01-naik.png": {
+      "title": "Burung dengan sayap naik",
+      "width": 569,
+      "height": 569,
+      "transparent": true,
+      "bytes": 219101,
+      "sha256": "da3230129e6a807f81e660f72f44c192cd0b1178ba856532ae57c3768aa1f632",
+      "sourceKey": "bird-phases"
+    },
+    "hewan/kepak/burung-02-miring.png": {
+      "title": "Burung dengan sayap miring",
+      "width": 569,
+      "height": 569,
+      "transparent": true,
+      "bytes": 177648,
+      "sha256": "d3716810752cfc7869931a43ab9dc7265ca75434acd2a0604c07b5d6b26331da",
+      "sourceKey": "bird-phases"
+    },
+    "hewan/kepak/burung-03-datar.png": {
+      "title": "Burung dengan sayap datar",
+      "width": 569,
+      "height": 569,
+      "transparent": true,
+      "bytes": 134551,
+      "sha256": "297641b47ffd4365b74204f49b967fd395cabad4611542dd4805c192547e0909",
+      "sourceKey": "bird-phases"
+    },
+    "hewan/kepak/burung-04-turun.png": {
+      "title": "Burung dengan sayap turun",
+      "width": 569,
+      "height": 569,
+      "transparent": true,
+      "bytes": 164288,
+      "sha256": "ac8c1a6f0d5aa8948e0b333b3bd58af0a7c520af57e4b67b6df4cf05b8c2fd6a",
+      "sourceKey": "bird-phases"
+    },
+    "tekstur/linen-mint-seamless.png": {
+      "title": "Linen mint berulang",
+      "width": 512,
+      "height": 512,
+      "transparent": false,
+      "bytes": 535692,
+      "sha256": "b2efeb1a2038f9f868be0210b427acb1d0d30fcdb1ab19553fec835637e1c7de",
+      "sourceKey": "linen",
+      "seamless": true
+    },
+    "media-demo/foto/kisah/kisah-01-pertemuan.webp": {
+      "title": "Pertemuan di teras kafe",
+      "width": 1086,
+      "height": 724,
+      "transparent": false,
+      "bytes": 200948,
+      "sha256": "8ea6cbffc015370720ce8506877c9c00df43e38245a3c6f7d8bdb2eb7f76f4a4",
+      "sourceKey": "story"
+    },
+    "media-demo/foto/kisah/kisah-02-jalan-sore.webp": {
+      "title": "Berjalan bersama sore hari",
+      "width": 1086,
+      "height": 724,
+      "transparent": false,
+      "bytes": 148008,
+      "sha256": "dfbb638e4e19b6684905a564cb6717f81fafc5df7317dec93d99074941421a7f",
+      "sourceKey": "story"
+    },
+    "media-demo/audio/spring-path-original.wav": {
+      "bytes": 6467412,
+      "sha256": "b9b8cbeb57a38c49e3bcbef0e2b50d845d825438adef56877d60fc9233619332",
+      "title": "Spring Path",
+      "durationSeconds": 50.526,
+      "sampleRate": 32000,
+      "channels": 2,
+      "bpm": 76,
+      "loop": true,
+      "origin": "Komposisi instrumental dan bunyi disintesis khusus untuk Flower Garden, tanpa sampel atau rekaman pihak ketiga.",
+      "usage": "Boleh digunakan dan disunting untuk template Flower Garden tanpa biaya royalti atau kewajiban atribusi dari paket ini."
+    },
+    "media-demo/video/pre-wedding.webm": {
+      "bytes": 6108450,
+      "sha256": "2cf8e4fc72b602003171464edf0c6694bb8923e06f97ebf15fa218b3bb27dce9",
+      "title": "Video pre-wedding demo",
+      "durationSeconds": 18.945,
+      "width": 1280,
+      "height": 720,
+      "origin": "Montase tujuh foto demo fiktif dengan pan-zoom, transisi larut, dan cuplikan komposisi Spring Path.",
+      "codec": "video/webm;codecs=vp9,opus"
+    },
+    "media-demo/video/poster-pre-wedding.webp": {
+      "bytes": 213410,
+      "sha256": "2b231ce4658306a49df5e7b245c9c9b40f17b2401176ff7fe678fee8c1e82cb2",
+      "title": "Poster video pre-wedding",
+      "width": 1280,
+      "height": 720,
+      "sourceKey": "gallery-one"
+    }
+  },
+  "generation": {
+    "tool": "ImageGen bawaan",
+    "photos": "Pasangan fiktif. Foto cover digunakan sebagai referensi identitas untuk potret dan galeri.",
+    "prompts": {
+      "gate": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. One tall foreground cutout of a rounded original limestone garden gateway, with carved capitals, weathered curved stonework, dusty-lilac wisteria, and sage climbing leaves. The whole silhouette and arch opening have true transparency. No surrounding landscape.",
+      "sky": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. An edge-to-edge 2:1 panorama of bright blue spring sky, milky thin watercolor clouds, and a pale mint horizon. Sky only, with a low-contrast center for type.",
+      "flower-sheet": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. Exactly 15 isolated botanical cutouts in a 5×3 grid on transparency. Pink corner bouquets, clustered peonies, tulip and hollyhock rows, upright lavender/cosmos/delphinium/iris/foxglove stems, three horizontal garlands, a large peony head, and a leafy branch.",
+      "cover-photo": "Portrait 2:3 original photorealistic cover of two fictional Indonesian adults, styled in a forest-green suit with olive tie and an ivory floral lace gown with pearl-drop earrings. Waist-up garden estate portrait with natural diffuse late-afternoon light and an oval-safe crop.",
+      "mountain": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. A single panoramic distant mountain range transparent overlay, a chain of soft misty blue green rounded ridges and a few taller peaks to the left, realistically atmospheric late morning watercolor, three tones of sage receding into distance, fading lower edge into real transparency. Ratio 2:1. Standalone landform, no visible sky background, no lake, no typography, no trees in foreground.",
+      "bridge": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. A standalone panoramic cutout of a still blue sage garden lake and a low one-arch pale limestone footbridge curving over it, old stone parapet with gentle moss, centered bridge shifted slightly to left, reflection and spare rushes, low banks at each side. Side profiles framed wholly within the image. Wide ratio 2:1. Sky through arch truly transparent above waterline; water and reflections legible, all outer background clear. No mountains, no gate, no swans, no people.",
+      "garden-structures": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. Production asset sheet, two equally sized square cells side by side on a wide ratio 2:1 canvas on true transparent background. LEFT only: highly detailed isolated classical open-air octagonal greenhouse-style limestone garden gazebo with open columns, oxidized pale-sage roof, and a small broad tiered water fountain in front wrapped by a few flowers at base, entire structure fully visible. RIGHT only: isolated small antique limestone pedestal bird bath, with carved foot and a low scalloped bowl, clear water and a tiny water jet, a small tuft of mauve flowers at its base. Strict empty vertical gutter of 14% canvas width between the two objects. Edges end in transparency, no background scenery or sky. No ground plane backdrop.",
+      "grass": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. Three independent extra-wide ground vegetation layers, arranged STACKED in three equal horizontal bands on transparent canvas, 1.55:1 overall aspect. Each item is one long narrow horizontally oriented panoramic low strip, entire silhouette with transparent ends, with a clear empty horizontal gutter between bands. TOP: sunlit lush low meadow grass and softly uneven edge. MIDDLE: a long slightly taller dense sage hedge with varied heights and a few pale green shoots. BOTTOM: short mixed lake grass and flanking small shrubs with very subtle pebbles and a few scattered wildflowers. No sky, no foreground architecture, no frames, no checkerboard painted into the pixels.",
+      "trees": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. EXACTLY five independent whole tree assets cutout sheet arranged in a single straight horizontal row of five uniform cells, extra wide 3:1 artboard. LEFT to RIGHT: spreading rounded oak with dense bright sage canopy; tall slim deep-green fir/cypress with tapered triangular silhouette; deliberately semi-distant faded sage tree with airy umbrella canopy for background; old tree with delicate abundant blush-pink blossoms and visible curved warm-brown trunk; a single cluster of three slender upright pale-barked saplings and leafy tops. Full bases and leaves fully within each cell. Strongly separated silhouettes with distinct transparent gaps. True transparency, no scenic background, no horizontal ground line spanning cells.",
+      "mist-cover": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. Pale misty botanical garden background for wedding invitation cover, tall 2:3 portrait painting, art fills all edges. Morning garden with pale muted celadon mint leaves, softly distant trees and light fog, diffused pale mint center with very low contrast and generous negative space to overlay a framed photograph and dark title. Layer detail at extreme left/right edges and bottom, no frames, no objects in center, no flowers competing with overlay, no people.",
+      "fauna": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. Exact two rows, three columns, six fully isolated animal cutouts on genuine transparent background, in an even 3×2 grid with substantial gutters, each in its own cell. Top row left to right: white adult mute swan swimming toward left, wings relaxed, long S neck and orange beak; white adult mute swan looking to right with neck dipped, folded feathers raised slightly; elegant hovering hummingbird with iridescent sage crown and warm ruby throat, hovering side profile, feathered wings. Bottom row left to right: warm dusty-pink open-wing butterfly; lavender-violet open-wing butterfly; an isolated coherent flock of five little distant ink-paint style bird silhouettes together in ONE cell, gently arcing up toward the right. No drop shadows, no ground, no text, avoid extending across cell boundaries.",
+      "bird-phases": "Original natural-history watercolor animation sprite sheet for Flower Garden. Four equally spaced cells in a 2x2 grid on true transparency. Each cell depicts the exact same one small slate-charcoal swallow in flight from side-three-quarter profile, always flying to the right, same head and torso size, same tail angle, wing stroke is the only change. Top left fully raised wings; top right angled partway; bottom left level wings; bottom right wings lowered below body. Small consistent torso center and wing anchor centered geometrically in every cell. No extra separate shape, no texture behind, no grid, no cast shadows, no sky. Leave large gaps between poses, with space on all four sides of each entire bird. Clear readable silhouette, with tiny watercolor tonal variation.",
+      "oval-frames": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. Two independent portrait oval frames for photographs, each completely isolated on transparent canvas, arranged as TWO equal cells side by side with generous empty gutter. Every oval interior is a genuine transparent hole, not a colored backing, all outside transparent. LEFT: hand-painted original carved dark dusty mauve wooden oval with finial featuring one tiny sculpted sprig-crown, shallow vine relief around rim, finely carved classical bead details, precisely smooth oval opening and thin frame, proportions ~3:4. RIGHT: a distinct warm ivory carved oval with delicate ivory leaf scallops and tiny brushed salvia detail only at crown, elliptical hole, restrained linework, proportions ~3:4. No actual flowers covering the openings, no text, no ribbon, no photo, both outlines fully in their own cell. Canvas preferably 3:2.",
+      "event-frame": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. One 2:3 portrait event card for a wedding invitation, all corners visible with an even empty transparent margin. Restrained soft gold painted filigree line around warm off-ivory parchment center, tasteful small Art Nouveau climbing gilded vines and very small pale blush flowers along the perimeter. Subtle arches at the top, symmetrical overall frame, extremely clean light empty inner type area occupying at least 74% width and 76% height. The card surface is opaque soft light ivory usable behind text. Outside of card from silhouette to canvas edge is true transparency. No actual text, no symbols in the inner space, avoid thick borders.",
+      "decor-frames": "Original artwork for the Flower Garden wedding asset library. Antique botanical watercolor with gouache accents on clean lifted edges, richly observed organic texture, a fresh clear pastel palette of mint and sage foliage, dusty rose, lilac wisteria and warm pale limestone. Soft spring daylight. Distinct original silhouette and plant placement. No type, no watermark, no border or labels unless the subject is a frame. Three fully independent decorative elements on a single transparent wide landscape sheet, one per equally sized VERTICAL CELL with wide spacing (3 columns, 1 row). LEFT: horizontal ornamental symmetrical thin gold filigree photo frame, aspect 1.6:1 with softly rectangular rounded corner opening; interior true alpha hole, no paper fill. MIDDLE: a near-square airy floral outline for a quote, sparse rose vines tracing the external side edges with pink silk ribbon bow at the top and flowing tails, fully open transparent empty center at least 70% area. RIGHT: one compact horizontal pale pink ribbon bow paired with 3 small blush blooms and sage sprigs, intended as a standalone heading divider, no frame shape. Three subjects fully contained in cells, no straight grid lines, no typography, no ground shadow. Emphasis on precise decorative details without excess.",
+      "groom": "Use the provided fictional couple photograph as an identity and styling reference. Generate a NEW standalone vertical waist-up solo portrait photo of the groom from the LEFT of that reference, with same face, complexion, haircut (soft black side-part), dark forest-green suit, ivory shirt and olive tie. Indonesian adult, relaxed, looking off-camera slightly to his left, pale out-of-focus botanical estate and foliage behind. Keep the face and broad shoulders well inside centered oval-safe area for crop. Photorealistic natural soft golden daylight with tasteful film texture. No woman, no layout frame, no lettering.",
+      "bride": "Use the provided fictional couple photograph as an identity and styling reference. Generate a NEW standalone vertical waist-up solo portrait photo of the bride from the RIGHT of that reference, same face, complexion, dark low bun, pearl drop earrings, modest square-neck ivory lace wedding gown. Indonesian adult, gently smiling glancing slightly to her right, pale garden roses and estate behind. Keep centered face and shoulders inside a tight oval-safe central crop. Photorealistic natural soft light and film texture, quiet refined editorial. No man, no frame, no lettering.",
+      "gallery-one": "Use the supplied photo as an identity and styling reference for the same two fictional Indonesian adults wearing the same forest green suit and ivory square-neck lace dress. Create a full-bleed 2×2 photographic contact sheet of FOUR distinct editorial pre-wedding photos, each occupying one exact quadrant, all four panels equal WIDE 3:2, full-bleed to the outer edge and meeting at the center of the entire canvas exactly, no margins or separator strokes. Scenes clockwise from TOP LEFT: full-body couple walking away together along a straight estate garden promenade; TOP RIGHT: close waist-up frontal posed portrait seated on an old stone bench with light between trees; BOTTOM RIGHT: macro image of their clasped hands and simple gold ring next to ivory dress lace; BOTTOM LEFT: side view standing at a botanical greenhouse doorway with space around both people. Mixed camera distances, warm afternoon grain and true photographic detail. Four separate photographs, no captions, no graphical overlay, no logos.",
+      "gallery-two": "Use the supplied photo as identity and wardrobe reference for the exact same fictional Indonesian couple, forest-green dark suit, ivory lace gown, pearl earrings and black low bun. A second set of FOUR original realistic editorial pre-wedding photos arranged as a 2×2 contact sheet. Overall wide ratio 3:2, all four equally sized and full-bleed photos, paired at the EXACT midpoint in both axes without borders, gutters or grid labels. Top left: bride balancing a soft pink bouquet as they laugh close together, angled side view, mid-shot. Top right: far wide view of couple beside weathered stone balustrade and distant tall cypress trees, full figure. Bottom left: almost silhouetted pair slow-dancing close under a wisteria arbor, dusk/sunset backlight. Bottom right: close view over groom's shoulder of the bride affectionately leaning in, calm intimate candid. Photorealistic film editorial, natural human features, elegant garden color grade, no text.",
+      "story": "Create TWO original pre-wedding photographs showing different moments for a love story, using the supplied photograph only as exact character identity reference for the two fictional Indonesian adults. Two independent landscape photographs joined side by side in one horizontal 3:1 canvas, full bleed, exact straight vertical join at midpoint, no border/gutter. LEFT: their first date, wearing ordinary refined clothing (cream cardigan, olive collared shirt), sitting across from each other on a shaded terrace table in a botanical café with coffee, natural candid faces. RIGHT: a different day, semi-formal muted sage shirt and ivory contemporary dress, walking hand-in-hand past garden stone columns at golden hour, candid side angle. Same faces, slightly different hairstyle only during early date, believable natural light and posing, no text or marks.",
+      "linen": "A seamless tile texture source for a wedding invitation. Macro top-down flat even light mint-sage fine plain woven linen paper, matte uncoated tiny threads and fine fibers, very subtle tight weave, pale approximately #E8EFE6, consistent base color everywhere, a close uniform material sample filling edges. No frame, embossing, background, shadows, creases, gradient, florals, dark specks, labels, or directional edge lighting. The piece should look hand-pressed and softly mint, be suitable for repeat tiling in both axes; square asset."
+    }
+  }
+}

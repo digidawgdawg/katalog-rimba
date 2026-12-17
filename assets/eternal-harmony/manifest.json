@@ -1,0 +1,142 @@
+[
+  {
+    "name": "gate-left",
+    "width": 748,
+    "height": 1420,
+    "png": "gate-left.png",
+    "webp": "gate-left.webp"
+  },
+  {
+    "name": "gate-right",
+    "width": 744,
+    "height": 1416,
+    "png": "gate-right.png",
+    "webp": "gate-right.webp"
+  },
+  {
+    "name": "moon-frame",
+    "width": 1312,
+    "height": 1468,
+    "png": "moon-frame.png",
+    "webp": "moon-frame.webp"
+  },
+  {
+    "name": "lattice-frame",
+    "width": 1120,
+    "height": 1484,
+    "png": "lattice-frame.png",
+    "webp": "lattice-frame.webp"
+  },
+  {
+    "name": "peony-left",
+    "width": 1296,
+    "height": 1044,
+    "png": "peony-left.png",
+    "webp": "peony-left.webp"
+  },
+  {
+    "name": "peony-right",
+    "width": 1312,
+    "height": 1024,
+    "png": "peony-right.png",
+    "webp": "peony-right.webp"
+  },
+  {
+    "name": "crane-pair",
+    "width": 1065,
+    "height": 795,
+    "png": "crane-pair.png",
+    "webp": "crane-pair.webp"
+  },
+  {
+    "name": "cloud-divider",
+    "width": 1440,
+    "height": 300,
+    "png": "cloud-divider.png",
+    "webp": "cloud-divider.webp"
+  },
+  {
+    "name": "tea-set",
+    "width": 1204,
+    "height": 932,
+    "png": "tea-set.png",
+    "webp": "tea-set.webp"
+  },
+  {
+    "name": "lantern",
+    "width": 558,
+    "height": 957,
+    "png": "lantern.png",
+    "webp": "lantern.webp"
+  },
+  {
+    "name": "hongbao",
+    "width": 1320,
+    "height": 896,
+    "png": "hongbao.png",
+    "webp": "hongbao.webp"
+  },
+  {
+    "name": "lattice-corner",
+    "width": 867,
+    "height": 915,
+    "png": "lattice-corner.png",
+    "webp": "lattice-corner.webp"
+  },
+  {
+    "name": "ink-landscape",
+    "width": 1728,
+    "height": 1152,
+    "png": "ink-landscape.png",
+    "webp": "ink-landscape.webp"
+  },
+  {
+    "name": "ink-mountains",
+    "width": 2172,
+    "height": 724,
+    "png": "ink-mountains.png",
+    "webp": "ink-mountains.webp"
+  },
+  {
+    "name": "plum-branch",
+    "width": 809,
+    "height": 1942,
+    "png": "plum-branch.png",
+    "webp": "plum-branch.webp"
+  },
+  {
+    "name": "xiangyun",
+    "width": 1774,
+    "height": 887,
+    "png": "xiangyun.png",
+    "webp": "xiangyun.webp"
+  },
+  {
+    "name": "floral-corner-left",
+    "width": 1254,
+    "height": 1254,
+    "png": "floral-corner-left.png",
+    "webp": "floral-corner-left.webp"
+  },
+  {
+    "name": "floral-corner-right",
+    "width": 1254,
+    "height": 1254,
+    "png": "floral-corner-right.png",
+    "webp": "floral-corner-right.webp"
+  },
+  {
+    "name": "lotus-cluster",
+    "width": 1536,
+    "height": 1024,
+    "png": "lotus-cluster.png",
+    "webp": "lotus-cluster.webp"
+  },
+  {
+    "name": "gold-pine",
+    "width": 1278,
+    "height": 1230,
+    "png": "gold-pine.png",
+    "webp": "gold-pine.webp"
+  }
+]

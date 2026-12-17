@@ -1,0 +1,498 @@
+@import "tailwindcss";
+@import "../../../../../_shared/styles/elegant-brand-footer.css";
+@source "../**/*.{ts,tsx}";
+
+
+*,*::before,*::after{box-sizing:border-box}
+html,body,#rimba-renderer-root{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--text);font:16px/1.85 var(--font-body),Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,blockquote{margin:0}h1,h2,h3{font-weight:400;text-wrap:balance}
+p{white-space:pre-line;overflow-wrap:anywhere}img,video{display:block;max-width:100%}
+button,input,textarea,select{font:inherit}button{border:0;color:inherit;background:none;cursor:pointer}
+button:disabled{cursor:default;opacity:.55}a{color:inherit;text-decoration:none}a,button,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+fieldset{padding:0;border:0;margin:0;min-width:0}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.jg-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.jg-master{--jg-line:color-mix(in srgb,var(--gold) 36%,var(--bg));--jg-ease:cubic-bezier(.23,1,.32,1);--jg-duration:1800ms;--jg-photo-duration:2400ms;position:relative;height:100%;height:100dvh;isolation:isolate;background:var(--surface2);display:flex;justify-content:center}
+.jg-deck{position:relative;width:min(100%,520px);height:100%;container:jg-reader / inline-size;background:var(--bg)}
+.jg-scroll{position:relative;height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.jg-scroll::-webkit-scrollbar{display:none}.jg-scroll:has(dialog[open]){overflow-y:hidden}
+.jg-content{min-height:100%;background:var(--bg)}.jg-section{position:relative;min-width:0;outline:none;scroll-margin-top:0;isolation:isolate}
+.jg-section-inner{position:relative;display:flex;flex-direction:column;align-items:center;gap:28px;padding:100px 30px 68px;text-align:center;overflow-wrap:anywhere;isolation:isolate}
+.jg-section-inner>p{max-width:36ch;color:var(--textMuted)}
+.jg-section-heading{width:100%;display:flex;flex-direction:column;align-items:center;gap:16px}
+.jg-section-heading h2,.jg-section-inner>h2{font:400 clamp(28px,7.4cqw,38px)/1.3 var(--font-display),Georgia,serif;color:var(--text)}
+.jg-section-inner h3{font:400 24px/1.45 var(--font-display),Georgia,serif;color:var(--text)}
+.jg-flourish{width:86px;height:18px;color:var(--gold)}.jg-seal{width:46px;height:46px;color:var(--gold)}.jg-batik{display:block;width:180px;height:40px;color:var(--gold)}
+.jg-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:12px 24px;border:1px solid var(--accent);border-radius:30px;background:var(--accent);color:var(--on-accent);font-size:14px;line-height:1.5;transition:transform 160ms var(--jg-ease),opacity 160ms var(--jg-ease);text-align:center}
+.jg-button:active{transform:scale(.98)}.jg-button-light{background:var(--paper);border-color:var(--paper);color:var(--accent)}.jg-button-outline{background:transparent;color:inherit;border-color:currentColor}.jg-text-link{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:5px;font-size:14px;padding:8px}
+.jg-framed-photo{position:relative;width:100%;aspect-ratio:4/5;color:var(--gold);border:1px solid var(--gold);border-radius:150px 150px 8px 8px}.jg-photo-window{position:absolute;inset:7px;border-radius:140px 140px 6px 6px;overflow:hidden;background:var(--surface2)}
+.jg-photo-window img{width:100%;height:100%;object-fit:cover}.jg-arch-outline{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}.jg-photo-empty{display:grid;width:100%;height:100%;place-items:center;background:var(--surface2);color:var(--accent);font:48px var(--font-display),serif}
+.jg-palace{width:100%;height:auto;object-fit:cover}
+.jg-margin-art{position:absolute;inset:0 0 auto;z-index:0;pointer-events:none;display:flex;justify-content:center;padding:16px 0;color:var(--gold);opacity:.8}.jg-margin-art>.jg-batik{width:min(46%,180px);height:36px}
+.jg-music{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px}.jg-music button{display:grid;place-items:center;width:44px;height:44px;border:1px solid color-mix(in srgb,currentColor 40%,transparent);border-radius:50%}.jg-music small{font-size:13px;max-width:24ch}
+.jg-welcome>.jg-framed-photo{width:min(100%,330px);margin-bottom:8px}.jg-welcome-message{font-size:16px;line-height:1.95}.jg-couple-quote{font:italic 22px/1.65 Georgia,serif;color:var(--accent);padding-inline:8px}
+.jg-people{display:grid;width:100%;gap:56px}.jg-people article{display:grid;justify-items:center;gap:18px}.jg-person-photo{width:230px;height:300px;border:1px solid var(--gold);border-radius:120px 120px 8px 8px;padding:6px;overflow:hidden;background:var(--surface2)}.jg-person-photo img{height:100%;width:100%;object-fit:cover;border-radius:114px 114px 4px 4px}.jg-person-demo img{object-position:62% 50%}.jg-people article:nth-child(2) .jg-person-demo img{object-position:34% 50%}
+.jg-person-initial{display:grid;place-items:center;width:150px;height:190px;border-radius:80px 80px 12px 12px;background:var(--surface);font:60px var(--font-display),serif;color:var(--accent)}.jg-person-role{font-size:13px;color:var(--textMuted);letter-spacing:.04em}.jg-people h3{font-size:28px}.jg-people article>p:not(.jg-person-role){max-width:30ch;color:var(--textMuted)}
+.jg-event{gap:30px}.jg-countdown{display:flex;justify-content:center;gap:22px;max-width:100%}.jg-countdown>div{display:grid;gap:2px;min-width:44px}.jg-countdown strong{font:36px/1.15 var(--font-display),serif;color:var(--accent)}.jg-countdown span{font-size:13px;color:var(--textMuted)}
+.jg-calendar{width:min(100%,300px);padding:22px 20px;border:1px solid var(--jg-line);border-radius:120px 120px 4px 4px;background:var(--surface)}.jg-calendar table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:13px;table-layout:fixed}.jg-calendar caption{font:20px var(--font-display),serif;padding:14px 0}.jg-calendar th{font-weight:400;color:var(--textMuted)}.jg-calendar td{height:27px}.jg-calendar td span{display:grid;place-items:center;min-height:28px}.jg-calendar .jg-wedding-day{background:var(--accent);color:var(--on-accent);border-radius:50%}.jg-calendar>p{font-size:13px;color:var(--textMuted);margin-top:16px}
+.jg-event-date{display:grid;gap:12px}.jg-event-date time{font:28px/1.4 var(--font-display),serif}.jg-event-date strong{font-size:14px;font-weight:400}.jg-location-art{height:280px;malp-image:linear-gradient(to bottom,#000 65%,transparent)}.jg-venue-card{display:grid;justify-items:center;gap:18px;width:100%;padding:24px 14px;background:var(--surface);border-block:1px solid var(--jg-line)}.jg-venue-card p{color:var(--textMuted)}
+.jg-section-resepsi,.jg-section-rsvp{background:var(--accent);color:var(--on-accent)}.jg-section-resepsi .jg-section-heading h2,.jg-section-rsvp .jg-section-heading h2{color:inherit}.jg-section-resepsi .jg-event-date{color:inherit}.jg-section-rsvp .jg-section-inner>p{color:inherit;opacity:.9}.jg-section-rsvp .jg-button{background:var(--paper);color:var(--accent);border-color:var(--paper)}.jg-section-rsvp :focus-visible{outline-color:var(--goldLight)}
+.jg-agenda ol{list-style:none;width:100%;padding:0;margin:0;text-align:left}.jg-agenda li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:18px;position:relative;padding:0 0 28px}.jg-agenda li::before{content:"";position:absolute;left:4px;top:12px;bottom:0;width:1px;background:var(--jg-line)}.jg-agenda li:last-child::before{display:none}.jg-agenda-marker{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);margin-top:9px}.jg-agenda time{font-size:14px;color:var(--accent)}.jg-agenda li p{font-size:17px}.jg-inviting{display:grid;gap:18px;width:100%;padding-top:18px}.jg-inviting small{display:block;font-size:13px;color:var(--textMuted)}
+.jg-story-chapters{display:grid;gap:54px;width:100%}.jg-story-chapters article{display:grid;gap:24px}.jg-story-photo{width:100%}.jg-story-copy{display:grid;gap:14px}.jg-story-copy time{font-size:14px;color:var(--accent)}.jg-story-copy p{font-size:16px;line-height:1.9;color:var(--textMuted)}.jg-story-link{width:60px;height:34px;justify-self:center;color:var(--gold)}
+.jg-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;width:100%}.jg-gallery-photo{width:100%;padding:0;min-width:0;cursor:zoom-in}.jg-gallery-photo:first-child{grid-column:1/-1;width:88%;justify-self:center}.jg-gallery-photo .jg-framed-photo{width:100%;height:auto}.jg-gallery-hint{font-size:13px}.jg-lightbox{border-radius:8px}
+.jg-swatches{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;width:100%}.jg-swatches button{display:grid;justify-items:center;gap:10px;min-width:62px;padding:6px}.jg-swatches button>span{width:48px;height:64px;border-radius:26px 26px 4px 4px;border:1px solid var(--jg-line)}.jg-swatches small{font-size:13px}.jg-swatches [aria-pressed=true]{outline:1px solid var(--accent);outline-offset:3px}.jg-dresscode>.jg-batik{margin-top:12px}
+.jg-gift-account,.jg-shipping{width:100%;display:grid;justify-items:center;gap:16px;padding:30px 20px;background:var(--surface);border:1px solid var(--jg-line);border-radius:96px 96px 4px 4px}.jg-gift-account>svg,.jg-shipping>svg,.jg-guest-info svg{width:32px;height:32px;color:var(--gold)}.jg-gift-account strong{font-size:21px;overflow-wrap:anywhere}.jg-gift-account>p,.jg-shipping p{color:var(--textMuted)}
+.jg-rsvp{gap:22px}.jg-rsvp form{width:100%;text-align:left}.jg-form-fields{display:grid;gap:24px;margin:12px 0 28px}.jg-form-field{display:grid;gap:8px}.jg-form-field label,.jg-attendance legend{font-size:14px}.jg-form-field input,.jg-form-field textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:4px;background:color-mix(in srgb,var(--paper) 8%,transparent);color:inherit;font-size:16px}.jg-form-field textarea::placeholder{color:inherit;opacity:.65}.jg-attendance{display:grid;gap:10px}.jg-attendance label{display:flex;align-items:center;gap:12px;min-height:44px}.jg-attendance input{width:20px;height:20px;accent-color:var(--goldLight)}.jg-feedback{font-size:14px;min-height:24px;margin-top:12px;overflow-wrap:anywhere}.jg-rsvp-deadline time{display:block}.jg-form-note{font-size:13px!important;line-height:1.7!important;max-width:36ch}
+.jg-video video{display:block;width:100%;max-height:65svh;object-fit:contain}.jg-video [data-invitation-video]{width:100%}.jg-guest-info{gap:28px}.jg-guest-info article{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;width:100%;text-align:left}.jg-guest-info h3{font-size:21px;margin-bottom:8px}.jg-guest-info article p{color:var(--textMuted)}
+.jg-closing{position:relative;background:var(--accent);color:var(--on-accent)}.jg-closing-portrait{padding:64px 28px 0}.jg-closing-copy{padding-top:36px}.jg-closing-copy h2{color:inherit!important}.jg-closing-copy>p{color:inherit;opacity:.95}.jg-closing-names{font:30px/1.5 var(--font-display),serif}.jg-closing-names em{font-size:20px;margin:0 12px}.jg-closing-source{font-size:14px}.jg-closing-canopy{width:150px;margin-top:24px;color:var(--goldLight)}
+.jg-atmosphere{display:none}.jg-loading{min-height:100svh;display:grid;align-content:center;justify-items:center;gap:20px;padding:32px;text-align:center}.jg-loading button{min-height:44px;padding:12px 22px;border:1px solid currentColor;border-radius:28px}
+.jg-master[data-animation=on] [data-jg-state=pending]{opacity:0}.jg-master[data-animation=on] [data-jg-state=shown]{animation:jg-enter-copy var(--jg-duration) var(--jg-ease) both;animation-delay:var(--jg-delay,0ms)}.jg-master[data-animation=on] [data-jg-motion=heading][data-jg-state=shown]{animation-name:jg-enter-heading;animation-duration:2000ms}.jg-master[data-animation=on] [data-jg-motion=photo][data-jg-state=shown]{animation-name:jg-enter-photo;animation-duration:var(--jg-photo-duration)}.jg-master[data-animation=on] [data-jg-motion=ornament][data-jg-state=shown]{animation-duration:2600ms}
+.jg-master [data-jg-state]:focus-within{opacity:1!important;transform:none!important;animation:none!important}
+@keyframes jg-enter-copy{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:translate3d(0,0,0)}}@keyframes jg-enter-heading{from{opacity:0;transform:translate3d(0,28px,0) scale(.98)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}@keyframes jg-enter-photo{from{opacity:.3;transform:translate3d(0,24px,0) scale(.97)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@media(min-width:960px){.jg-atmosphere{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:24px;padding:80px;overflow:hidden;isolation:isolate;background:var(--accent);color:var(--on-accent)}.jg-atmosphere>.jg-palace{position:absolute;inset:0;width:100%;height:100%;opacity:.22;z-index:-1}.jg-atmosphere>span{font:56px/1.35 var(--font-display),serif;text-align:center}.jg-atmosphere em{display:block;font-size:.65em}.jg-atmosphere-lantern{position:absolute;top:20px;right:40px;width:90px}.jg-deck{flex:0 0 min(42vw,520px)}}
+@media(prefers-reduced-motion:reduce){.jg-button{transition:none}.jg-button:active{transform:none}}
+@media(max-width:340px){.jg-section-inner{padding-inline:22px}.jg-countdown{gap:12px}.jg-cover-copy{left:32px;right:32px}.jg-cover{min-height:820px}.jg-swatches{gap:10px}}
+
+.jg-cover{position:relative;isolation:isolate;overflow:hidden;min-height:max(100svh,800px);padding:100px 38px 38px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:230px;color:var(--ink);background:var(--bg)}
+.jg-cover-landscape{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.jg-cover::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,transparent 50%,#fff8e9b3 82%,#fff8e9d9)}
+.jg-cover-copy{position:relative;display:grid;justify-items:center;gap:18px;text-align:center;max-width:100%;z-index:2}
+.jg-cover-title{font-size:12px;letter-spacing:.12em;text-transform:uppercase;max-width:28ch;color:var(--ink)}
+.jg-couple-names{display:grid;justify-items:center;gap:0;font:italic 400 clamp(48px,15cqw,72px)/1.04 var(--font-script),Georgia,serif;color:var(--accent);overflow-wrap:anywhere;max-width:100%}.jg-couple-names span{max-width:100%}.jg-couple-names em{font-size:.5em;line-height:1.1}
+.jg-cover-copy time{font-size:14px;color:var(--ink)}
+.jg-cover-invitation{position:relative;z-index:3;display:grid;justify-items:center;gap:8px;text-align:center;max-width:100%;width:100%;padding:18px 8px 0;color:var(--ink)}.jg-cover-invitation>p{font-size:13px}.jg-cover-invitation>strong{font-size:18px;font-weight:400;overflow-wrap:anywhere;max-width:100%}.jg-cover-invitation .jg-button{margin-top:8px}.jg-cover-invitation .jg-music{margin-top:3px}
+.jg-floral{pointer-events:none;object-fit:contain}.jg-cover-floral-left,.jg-cover-floral-right{position:absolute;bottom:0;width:64%;z-index:2;transform-origin:0 100%}.jg-cover-floral-left{left:-13%;}.jg-cover-floral-right{right:-13%;transform:scaleX(-1);transform-origin:100% 100%}
+.jg-gunungan{pointer-events:none}.jg-gunungan img{width:100%;height:auto}
+.jg-cover-gunungan-left,.jg-cover-gunungan-right{position:absolute;z-index:1;width:145px;bottom:28px}.jg-cover-gunungan-left{left:-70px;transform:rotate(-12deg)}.jg-cover-gunungan-right{right:-70px;transform:rotate(12deg)}
+.jg-margin-art{overflow:hidden;min-height:86px}
+.jg-location-art{height:320px;object-position:center 65%;border-radius:160px 160px 4px 4px;mask-image:linear-gradient(#000 80%,transparent)}
+.jg-story-chapters{gap:48px;text-align:left}.jg-story-copy{padding:0 8px 20px;border-bottom:1px solid var(--jg-line)}.jg-story-copy h3{font-style:italic}.jg-story-copy time{letter-spacing:.08em;font-size:12px}
+.jg-gallery [data-invitation-gallery]{width:100%}.jg-gallery-photo:nth-child(3n){padding-top:28px}.jg-lightbox-image{touch-action:pan-y pinch-zoom}.jg-master[data-animation=on] .jg-gallery [data-gallery-dialog][open]{animation:jg-dialog-in 220ms var(--jg-ease) both}
+.jg-section-resepsi .jg-venue-card{background:var(--paper);color:var(--text)}.jg-section-resepsi .jg-venue-card .jg-button{color:var(--paper);background:var(--accent)}
+.jg-master[data-animation=on] .jg-cover-floral-left{animation:jg-floral-sway 12s ease-in-out infinite alternate}.jg-master[data-animation=on] .jg-cover-floral-right{animation:jg-floral-sway-mirror 14s ease-in-out infinite alternate}
+@keyframes jg-floral-sway{from{transform:rotate(-1deg)}to{transform:rotate(1deg)}}@keyframes jg-floral-sway-mirror{from{transform:scaleX(-1) rotate(-1deg)}to{transform:scaleX(-1) rotate(1deg)}}@keyframes jg-dialog-in{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(min-width:960px){.jg-atmosphere{color:var(--paper);background:var(--ink)}.jg-atmosphere>.jg-palace{opacity:.34}.jg-atmosphere-lantern{width:140px;opacity:.5}}
+@media(max-width:340px){.jg-cover{padding-inline:28px;padding-top:90px;min-height:max(100svh,770px);gap:210px}.jg-couple-names{font-size:52px}.jg-cover-copy{left:auto;right:auto}}
+.jg-cover-static{width:390px;min-height:487.5px;height:487.5px;padding:48px 32px 20px;justify-content:flex-start;gap:0}.jg-cover-static .jg-cover-invitation{display:none}.jg-cover-static .jg-couple-names{font-size:54px}.jg-cover-static .jg-cover-copy{gap:12px}.jg-cover-static .jg-cover-gunungan-left,.jg-cover-static .jg-cover-gunungan-right{width:110px;bottom:0}.jg-cover-static .jg-cover-gunungan-left{left:-54px}.jg-cover-static .jg-cover-gunungan-right{right:-54px}.jg-cover-static::after{background:linear-gradient(180deg,transparent 75%,#fff8e970)}
+
+/* Layered garden: placement belongs to the wrapper, motion to each stem. */
+.jg-master{--jg-frame-line:color-mix(in srgb,var(--gold) 65%,var(--paper));--jg-card-paper:color-mix(in srgb,var(--paper) 94%,var(--bg))}
+.jg-content{overflow-x:clip}
+.jg-cover{min-height:max(100svh,940px);padding:70px 32px 38px;gap:260px}
+.jg-cover::after{pointer-events:none;background:linear-gradient(180deg,transparent 65%,var(--bg) 100%)}
+.jg-heritage-scene{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.jg-scene-joglo{position:absolute;width:108%;max-width:none;height:auto;left:-4%;bottom:255px;z-index:1}
+.jg-scene-gunungan{position:absolute;width:28%;height:auto;bottom:220px;z-index:2}
+.jg-scene-gunungan-left{left:-12%;transform:rotate(-10deg)}
+.jg-scene-gunungan-right{right:-12%;transform:scaleX(-1) rotate(-10deg)}
+.jg-cover-copy{left:auto;right:auto;width:100%;max-width:314px;padding:28px 22px 30px;border:1px solid var(--jg-frame-line);outline:1px solid var(--jg-line);outline-offset:5px;background:color-mix(in srgb,var(--paper) 96%,transparent);color:var(--ink);box-shadow:0 12px 36px #4c1a2509;gap:18px}
+.jg-cover-batik{width:100px;height:24px}
+.jg-cover-copy .jg-cover-title{font-size:11px;letter-spacing:.13em;line-height:1.8;color:var(--paperMuted)}
+.jg-cover-copy .jg-couple-names{font:italic 400 clamp(46px,14cqw,64px)/1.02 var(--font-script),Georgia,serif;gap:4px;color:var(--ink);text-shadow:none;max-width:100%;overflow-wrap:anywhere}
+.jg-cover-copy .jg-couple-names em{font-size:.46em;line-height:1.2;color:var(--gold)}
+.jg-cover-copy time{font-size:13px;letter-spacing:.035em;color:var(--paperMuted)}
+.jg-cover-invitation{position:relative;z-index:4;width:100%;max-width:310px;gap:9px;padding:18px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);border-block:1px solid var(--jg-line);color:var(--ink)}
+.jg-cover-invitation>p{font-size:12px}.jg-cover-invitation>strong{font-size:18px;font-weight:400}
+.jg-cover-invitation .jg-button{margin-top:8px}
+
+/* Carved corners sit outside the media crop and never intercept interaction. */
+.jg-gallery-grid{gap:28px 18px;padding-block:8px}
+.jg-gallery-photo:nth-child(3n){padding-top:0}
+.jg-gallery-photo:first-child{width:92%}
+.jg-media-frame{position:relative;isolation:isolate;width:100%;padding:12px;border:1px solid var(--jg-frame-line);background:var(--jg-card-paper);box-shadow:0 8px 24px #4c1a250a}
+.jg-media-window{position:relative;overflow:hidden;border:1px solid var(--jg-line);background:var(--surface)}
+.jg-media-frame-photo .jg-media-window{aspect-ratio:4/5}
+.jg-media-frame-photo .jg-media-window>img,.jg-media-frame-photo .jg-photo-empty{width:100%;height:100%;object-fit:cover;border-radius:0}
+.jg-frame-carvings{position:absolute;inset:0;pointer-events:none;z-index:2}
+.jg-carved-corner{position:absolute;width:clamp(28px,12cqw,58px);height:auto;pointer-events:none}
+.jg-carved-corner-top-left{top:-5px;left:-5px}
+.jg-carved-corner-top-right{top:-5px;right:-5px;transform:rotate(90deg)}
+.jg-carved-corner-bottom-right{bottom:-5px;right:-5px;transform:rotate(180deg)}
+.jg-carved-corner-bottom-left{bottom:-5px;left:-5px;transform:rotate(270deg)}
+.jg-media-frame-film{padding:14px}
+.jg-media-frame-film video{width:100%;height:auto;max-height:65svh;object-fit:contain;border-radius:0}
+.jg-video>.jg-section-heading{margin-bottom:10px}
+
+/* A textile sample card, using the customer's editable colors and guidance. */
+.jg-attire-card{position:relative;width:100%;padding:30px 22px 24px;border:1px solid var(--jg-frame-line);background:var(--jg-card-paper);color:var(--ink);outline:1px solid var(--jg-line);outline-offset:5px}
+.jg-attire-heading{display:grid;justify-items:center;gap:15px;padding-bottom:24px;border-bottom:1px solid var(--jg-line)}
+.jg-attire-heading .jg-batik{width:100px;height:24px}
+.jg-attire-heading>p{font-size:11px;line-height:1.8;letter-spacing:.11em;text-transform:uppercase;color:var(--paperMuted)}
+.jg-attire-heading>h3{font:italic 400 clamp(25px,7cqw,34px)/1.25 var(--font-script),Georgia,serif;color:var(--ink)}
+.jg-attire-description{margin-top:22px;font-size:15px;line-height:1.85;color:var(--paperMuted)}
+.jg-attire-palette{display:grid;grid-template-columns:repeat(var(--jg-attire-columns,3),minmax(0,1fr));align-items:start;gap:12px;margin-top:26px}
+.jg-attire-palette>button{display:grid;justify-items:stretch;align-content:start;gap:12px;min-width:0;min-height:44px;padding:0;text-align:center;line-height:1.4}
+.jg-attire-fabric{position:relative;display:block;aspect-ratio:3/4;border-radius:2px 2px 22px 2px;box-shadow:inset 0 0 0 1px #352c251c;overflow:hidden}
+.jg-attire-fabric::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#fff2 0 1px,transparent 1px 3px),repeating-linear-gradient(0deg,#0000000d 0 1px,transparent 1px 3px);opacity:.55}
+.jg-attire-fabric::after{content:"";position:absolute;inset:7px;border:1px dashed #fff7;border-radius:1px 1px 16px 1px}
+.jg-attire-check{position:absolute;right:5px;bottom:5px;width:25px;height:25px;display:grid;place-items:center;background:var(--paper);color:var(--ink);border:1px solid var(--jg-frame-line);border-radius:50%;opacity:0;transition:opacity 160ms var(--jg-ease);z-index:1}
+.jg-attire-check svg{width:18px;height:18px}
+.jg-attire-palette button[aria-pressed=true] .jg-attire-check{opacity:1}
+.jg-attire-color-name{font-size:13px;overflow-wrap:anywhere;color:var(--ink)}
+.jg-attire-selection{min-height:3.4em;margin-top:20px;color:var(--paperMuted);font-size:12px;line-height:1.7}
+.jg-attire-avoid{padding-top:20px;border-top:1px solid var(--jg-line);font-size:14px;line-height:1.7;color:var(--paperMuted)}
+.jg-attire-avoid strong{display:block;margin-bottom:5px;color:var(--ink);font-weight:500}
+
+/* Separate stationery programs for each ceremony, with a quiet gold spine. */
+.jg-ceremony-program{width:100%;display:grid;gap:26px;text-align:left}
+.jg-ceremony-session{border:1px solid var(--jg-frame-line);background:var(--jg-card-paper);color:var(--ink)}
+.jg-ceremony-session>header{padding:26px 24px 22px;background:var(--ink);color:var(--paper);border-bottom:3px double var(--gold)}
+.jg-ceremony-session>header>h3{color:inherit;font:italic 400 28px/1.3 var(--font-script),Georgia,serif}
+.jg-ceremony-session>header>p{margin-top:8px;color:inherit;opacity:.85;font-size:12px;letter-spacing:.025em}
+.jg-agenda .jg-ceremony-list{list-style:none;margin:0;padding:12px 22px 18px}
+.jg-ceremony-list>li{position:relative;display:grid;grid-template-columns:minmax(44px,.65fr) 12px minmax(0,2fr);gap:14px;align-items:start;padding:22px 0;line-height:1.65}
+.jg-ceremony-list>li+li{border-top:1px solid var(--jg-line)}
+.jg-ceremony-time{padding-top:1px;font-size:13px;color:var(--paperMuted);overflow-wrap:anywhere}
+.jg-agenda .jg-ceremony-list .jg-agenda-marker{position:relative;display:block;width:7px;height:7px;margin-top:8px;background:var(--gold);transform:rotate(45deg);border:0;border-radius:0}
+.jg-ceremony-list>li::before{display:none}
+.jg-ceremony-list>li>p{font-size:16px;color:var(--ink);white-space:pre-line}
+.jg-brand-footer{width:100%;margin:28px 0 0;padding:30px 30px calc(38px + env(safe-area-inset-bottom));background:var(--ink);color:var(--paper);border-top:1px solid var(--gold)}
+.jg-brand-footer .elegant-brand-logo{color:inherit}
+@media(max-width:340px){.jg-cover{padding-inline:24px;padding-top:60px;min-height:940px;gap:260px}.jg-cover-copy{padding-inline:18px}.jg-attire-card{padding-inline:16px}.jg-attire-palette{gap:9px}.jg-ceremony-list{padding-inline:17px}.jg-ceremony-list>li{gap:10px}}
+@media(prefers-reduced-motion:reduce){.jg-attire-check{transition:none}}
+.jg-cover-static{min-height:487.5px;height:487.5px;padding:30px 60px 20px;gap:0}
+.jg-cover-static .jg-cover-copy{padding:16px 18px;gap:9px}.jg-cover-static .jg-couple-names{font-size:43px}.jg-cover-static .jg-cover-title{font-size:9px}.jg-cover-static .jg-cover-batik{width:70px;height:18px}.jg-cover-static .jg-cover-copy time{font-size:11px}
+.jg-cover-static .jg-scene-joglo{bottom:0}.jg-cover-static .jg-scene-blooms-left,.jg-cover-static .jg-scene-blooms-right{bottom:-6%;height:45%}.jg-cover-static .jg-scene-gunungan{bottom:0}
+
+/* ─── Joglo Sogan · Vintage Jawa ─────────────────────────────────────────────
+   Damask sepia paper, cream arch panels with a double sogan line, lace gunungan
+   watermarks, corner bouquets, kembar mayang and a carved-wood save-the-date. */
+.jg-master,.jg-cover{--font-script:"Pinyon Script",cursive;--jg-sogan:#4A2C1A;--jg-wood:#5C3A20;--jg-line-soft:color-mix(in srgb,var(--jg-wood) 42%,transparent);--jg-anim:1250ms;--jg-anim-slow:2000ms;--jg-art:'/assets/renderers/joglo-sogan/images/sogan/'}
+.jg-content{background:var(--bg)}
+.jg-section{background:url('/assets/renderers/joglo-sogan/images/sogan/paper-damask.webp') 0 0/320px repeat,var(--bg)}
+.jg-section-inner{padding:122px 46px 200px}
+.jg-section-inner>p,.jg-welcome-message{color:var(--textMuted)}
+
+/* Panel lengkung */
+.jg-margin-art{position:absolute;inset:0;z-index:0;display:block;min-height:0;padding:0;opacity:1;overflow:hidden;pointer-events:none}
+.jg-arch-panel{position:absolute;top:22px;left:16px;right:16px;bottom:70px;overflow:hidden;border:2px solid var(--jg-wood);border-radius:50% 50% 14px 14px / clamp(120px,40cqw,190px) clamp(120px,40cqw,190px) 14px 14px;background:linear-gradient(180deg,color-mix(in srgb,#FBF5E9 90%,transparent),color-mix(in srgb,#F6ECD8 80%,transparent));box-shadow:inset 0 0 0 6px color-mix(in srgb,#FBF5E9 80%,transparent),inset 0 0 0 7px var(--jg-line-soft),inset 0 0 40px #B48A5A22,0 18px 40px -26px #3E2617}
+.jg-panel-lace{position:absolute;top:30px;left:50%;translate:-50% 0;width:min(70%,300px);height:auto;opacity:.13}
+.jg-panel-joglo{position:absolute;bottom:10px;left:50%;translate:-50% 0;width:96%;max-width:none;height:auto;opacity:.11;filter:sepia(1) saturate(.4) contrast(.9)}
+.jg-margin-floral{position:absolute;top:auto;right:auto;left:50%;bottom:-6px;translate:-50% 0;width:min(116%,620px);max-width:none;height:auto;opacity:1}
+.jg-corner-bouquet{position:absolute;bottom:64px;width:min(46%,220px);z-index:1}
+.jg-corner-bouquet img{width:100%;height:auto;transform-origin:0 100%}
+.jg-corner-bouquet-left{left:-34px}.jg-corner-bouquet-right{right:-34px}
+.jg-corner-bouquet-right img{scale:-1 1;transform-origin:100% 100%}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-corner-bouquet img{animation:jg-sway 7s ease-in-out infinite alternate}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-corner-bouquet-right img{animation-duration:8.5s;animation-delay:-3s}
+
+/* Judul */
+.jg-section-heading{gap:8px}
+.jg-heading-gunungan{display:block;width:44px}.jg-heading-gunungan img{width:100%;height:auto;filter:drop-shadow(0 4px 4px #3E261733)}
+.jg-heading-divider{display:block;width:min(80%,290px);height:auto}
+.jg-section-heading h2,.jg-section-inner>h2{font:400 clamp(42px,12cqw,54px)/1.12 var(--font-script)!important;color:var(--jg-sogan);letter-spacing:0;text-transform:none}
+.jg-section-inner h3{font-family:Cinzel,var(--font-display),serif;letter-spacing:.04em;color:var(--jg-sogan)}
+.jg-flourish{color:var(--jg-wood)}
+
+/* Bingkai foto kayu sogan */
+.jg-framed-photo,.jg-person-photo{border:7px solid var(--jg-wood)!important;border-radius:50% 50% 18px 18px / 36% 36% 18px 18px!important;padding:0!important;overflow:hidden;background:var(--surface);box-shadow:0 0 0 2px #FBF5E9,0 0 0 3px var(--jg-line-soft),0 20px 32px -18px #3E2617}
+.jg-framed-photo .jg-photo-window{inset:0;border-radius:inherit}
+.jg-person-photo{border-radius:50%!important;width:236px!important;height:316px!important}.jg-person-photo img{border-radius:0;width:100%;height:100%;object-fit:cover}
+.jg-media-frame{padding:0;border:7px solid var(--jg-wood);overflow:hidden;background:var(--surface);box-shadow:0 0 0 2px #FBF5E9,0 0 0 3px var(--jg-line-soft),0 20px 32px -18px #3E2617}
+.jg-media-frame-photo{border-radius:999px 999px 14px 14px}.jg-media-frame-photo .jg-media-window{border:0;border-radius:0}
+.jg-media-frame-film{border-radius:14px}.jg-media-frame-film .jg-media-window{border:0;border-radius:8px}
+.jg-master[data-animation=on] [data-jg-running=true].jg-person-photo img{animation:jg-kenburns 16s ease-in-out infinite alternate}
+
+/* Section gelap: kayu ukir */
+:is(.jg-section-resepsi,.jg-section-rsvp){background:linear-gradient(180deg,#2A170CB0,#2A170CD9),url('/assets/renderers/joglo-sogan/images/sogan/wood.webp') 0 0/420px repeat,#4A2C1A}
+:is(.jg-section-resepsi,.jg-section-rsvp) .jg-arch-panel{background:linear-gradient(180deg,#3E261799,#2A170CCC);border-color:color-mix(in srgb,var(--goldLight) 70%,transparent);box-shadow:inset 0 0 0 6px transparent,inset 0 0 0 7px color-mix(in srgb,var(--goldLight) 30%,transparent),0 18px 40px -26px #000}
+:is(.jg-section-resepsi,.jg-section-rsvp) .jg-panel-lace{filter:brightness(3.2) sepia(.6);opacity:.12}
+:is(.jg-section-resepsi,.jg-section-rsvp) .jg-panel-joglo{filter:brightness(2) sepia(.5);opacity:.08}
+:is(.jg-section-resepsi,.jg-section-rsvp) .jg-section-heading h2{color:#FBF3E2!important}
+:is(.jg-section-resepsi,.jg-section-rsvp) .jg-heading-divider{filter:brightness(3.4) sepia(.5)}
+
+/* Simpan tanggal: papan kayu lengkung dengan surya berputar */
+.jg-save-date{display:grid;justify-items:center;gap:6px;width:100%}
+.jg-cover-surya img,.jg-closing-surya img{width:100%;height:auto}
+.jg-master[data-animation=on] [data-jg-running=true].jg-surya img{animation:jg-spin 90s linear infinite}
+.jg-countdown{gap:0;padding:10px 4px 0;border-top:1px solid #D6B57C55;background:transparent;box-shadow:none;color:#FBF3E2;width:100%;border-radius:0}
+.jg-countdown>div{flex:1;min-width:0;position:relative}
+.jg-countdown>div+div::before{content:"";position:absolute;left:0;top:18%;bottom:18%;width:1px;background:#D6B57C55}
+.jg-countdown strong{font:500 34px/1.1 Cinzel,serif;color:#FBF3E2}
+.jg-countdown span{color:#D6B57C;font-family:Cinzel,serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.jg-countdown>p{color:#FBF3E2}
+
+/* Sampul */
+.jg-cover{color:var(--jg-sogan);background:linear-gradient(180deg,#F7EEDCcc 0%,#EFE2C8aa 45%,#E2CDA6 100%),url('/assets/renderers/joglo-sogan/images/sogan/paper-damask.webp') 0 0/320px}
+.jg-cover::after{background:linear-gradient(180deg,transparent 72%,color-mix(in srgb,var(--bg) 60%,transparent) 100%)}
+.jg-heritage-scene{z-index:0}
+.jg-scene-mountains{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 72%;opacity:.8;mask-image:linear-gradient(180deg,transparent,#000 44%,#000 82%,transparent)}
+.jg-scene-mist{position:absolute;inset:0;background:radial-gradient(90% 30% at 50% 70%,#FFF8EA 0%,transparent 70%)}
+.jg-scene-gebyok{position:absolute;top:-3px;left:50%;translate:-50% 0;width:104%;max-width:none;height:auto;z-index:5}
+.jg-scene-lantern{position:absolute;top:58px;width:32px;height:auto;z-index:4;transform-origin:50% 0}
+.jg-scene-lantern-left{left:13%}.jg-scene-lantern-right{right:13%}
+.jg-scene-joglo{position:absolute;left:50%;translate:-50% 0;width:min(112%,560px);max-width:none;height:auto;z-index:1;filter:drop-shadow(0 18px 18px #3E261733)}
+.jg-scene-gunungan{position:absolute;width:30%;max-width:150px;z-index:2;transform-origin:50% 100%}
+.jg-scene-gunungan-left{left:-6%;rotate:-8deg}.jg-scene-gunungan-right{right:-6%;rotate:8deg}.jg-scene-gunungan-right img{scale:-1 1}
+.jg-scene-floral{position:absolute;left:50%;translate:-50% 0;bottom:-5px;width:116%;max-width:none;height:auto;z-index:3}
+.jg-scene-particles,.jg-particles{position:absolute;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.jg-particles i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#FFFDF5 0 45%,#F5DFA8aa 60%,transparent 72%);opacity:.0}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-particles i{animation:jg-mote var(--d) linear var(--p) infinite}
+.jg-dove{display:block}
+.jg-dove-art{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 8px #3E261726)}
+/* The flying box is twice the scene's width and centred on its left edge, with the bird at its middle: the box always
+   overlaps the screen, so the shared motion runtime never mistakes the bird for off-screen and parks its loop there. */
+.jg-scene-dove{position:absolute;top:22%;left:-100%;width:200%;z-index:5;opacity:0;pointer-events:none}
+.jg-scene-dove .jg-dove-art{position:relative;left:calc(50% - 76px);width:72px}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-dove{animation:jg-dove-fly 18s linear 2s infinite}
+/* A painting cannot beat its wings, so the bird rides the air instead: a slow lift and dip with a slight bank. */
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-dove .jg-dove-art{animation:jg-glide 1.6s ease-in-out infinite alternate}
+.jg-scene-kupu{position:absolute;width:32px;z-index:5;opacity:.95;overflow:visible}
+.jg-scene-kupu-one{left:12%;top:36%}.jg-scene-kupu-two{right:12%;top:47%;width:24px}
+.jg-wing{transform-box:fill-box}.jg-wing-left{transform-origin:100% 50%}.jg-wing-right{transform-origin:0 50%}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-wing{animation:jg-wing .32s ease-in-out infinite alternate}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-kupu{animation:jg-kupu-flit 10s ease-in-out infinite alternate}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-kupu-two{animation-duration:12s;animation-delay:-5s}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-lantern{animation:jg-lantern 5s ease-in-out infinite alternate}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-lantern-right{animation-delay:-2.5s}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-gunungan{animation:jg-wobble 6s ease-in-out infinite alternate}
+.jg-cover{padding-top:118px}
+.jg-cover:not(.jg-cover-static){min-height:max(100svh,980px)}
+.jg-cover:not(.jg-cover-static) .jg-scene-joglo{bottom:232px}
+.jg-cover:not(.jg-cover-static) .jg-scene-gunungan{bottom:196px;width:26%}
+.jg-cover-copy{position:relative;isolation:isolate;overflow:hidden;border:2px solid var(--jg-wood);outline:0;border-radius:150px 150px 14px 14px;background:color-mix(in srgb,#FBF5E9 93%,transparent);box-shadow:inset 0 0 0 6px #FBF5E9,inset 0 0 0 7px var(--jg-line-soft),0 18px 34px -24px #3E2617;padding:44px 20px 26px}
+.jg-cover-surya{position:absolute;top:-40px;left:50%;translate:-50% 0;width:300px;z-index:-1;opacity:.22}
+.jg-cover-divider{width:min(88%,240px);height:auto}
+.jg-cover-copy .jg-cover-title{font-family:Cinzel,serif;color:var(--textMuted);letter-spacing:.2em}
+.jg-cover-copy .jg-couple-names{font:400 clamp(30px,9cqw,40px)/1.15 Cinzel,var(--font-display),serif!important;letter-spacing:.04em;color:var(--jg-sogan)}
+.jg-cover-copy .jg-couple-names em{font:400 .95em/1 var(--font-script)!important;color:var(--gold)}
+.jg-cover-copy time{font-family:Cinzel,serif;letter-spacing:.12em}
+.jg-cover-invitation{background:color-mix(in srgb,#FBF5E9 94%,transparent);border:2px solid var(--jg-wood);border-radius:14px;box-shadow:inset 0 0 0 4px #FBF5E9,inset 0 0 0 5px var(--jg-line-soft);z-index:6}
+.jg-cover-invitation>strong{font-family:Cinzel,serif}
+.jg-button{border-radius:999px;font-family:Cinzel,serif;letter-spacing:.1em;font-size:13px;box-shadow:inset 0 0 0 3px var(--accent),inset 0 0 0 4px #D6B57C80}
+.jg-music button{position:relative}
+.jg-music button[data-playing=true]::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px dashed currentColor;opacity:.6;animation:jg-spin 4s linear infinite}
+
+/* Penutup */
+.jg-closing{position:relative;overflow:hidden;background:linear-gradient(180deg,#2A170CA6,#2A170CE0),url('/assets/renderers/joglo-sogan/images/sogan/wood.webp') 0 0/420px,#3E2617}
+.jg-closing,.jg-closing-copy>p,.jg-closing-copy h2{color:#F6EAD3!important}
+.jg-closing-copy{position:relative;isolation:isolate;padding-top:170px;padding-bottom:40px}
+.jg-closing-copy h2{font:400 clamp(44px,12.5cqw,56px)/1.12 var(--font-script)!important}
+.jg-closing-copy>p{opacity:1}
+.jg-closing-names{font-family:Cinzel,serif!important;letter-spacing:.05em}
+.jg-closing-names em{color:#D6B57C}.jg-closing-source{color:#D6B57C!important}
+.jg-closing-surya{position:absolute;top:24px;left:50%;translate:-50% 0;width:150px;z-index:-1;opacity:.55}
+.jg-closing-kembar{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.jg-closing-kembar img{position:absolute;top:22px;width:78px;height:auto;filter:brightness(2.1) sepia(.6) drop-shadow(0 6px 8px #0008)}
+.jg-closing-kembar-left{left:calc(50% - 150px)}.jg-closing-kembar-right{right:calc(50% - 150px)}
+.jg-closing-divider{width:min(80%,260px);height:auto;filter:brightness(3.4) sepia(.5)}
+.jg-closing-gunungan{position:relative;display:flex;justify-content:space-between;width:calc(100% + 60px);margin:10px -30px -60px;pointer-events:none}
+.jg-closing-gunungan>.jg-gunungan{width:120px}
+.jg-closing-gunungan img{width:100%;height:auto}.jg-closing-gunungan-right img{scale:-1 1}
+.jg-closing-canopy{position:relative;width:calc(100% + 92px);max-width:none;margin:0 -46px -40px;opacity:1}
+.jg-section-closing .jg-arch-panel{display:none}
+
+/* Gerak seperti referensi: zoomIn, fadeInDown/Up/Left/Right, rotateInDownLeft/Right */
+.jg-master[data-animation=on] [data-jg-state=pending]{opacity:0}
+.jg-master[data-animation=on] [data-jg-state=shown]{animation:jg-fadeInDown var(--jg-anim) ease both;animation-delay:var(--jg-delay,0ms)}
+.jg-master[data-animation=on] [data-jg-motion=zoom][data-jg-state=shown]{animation-name:jg-zoomIn}
+.jg-master[data-animation=on] [data-jg-motion=up][data-jg-state=shown]{animation-name:jg-fadeInUp}
+.jg-master[data-animation=on] [data-jg-motion=down][data-jg-state=shown]{animation-name:jg-fadeInDown}
+.jg-master[data-animation=on] :is([data-jg-motion=photo],[data-jg-motion=down-slow])[data-jg-state=shown]{animation-name:jg-fadeInDown;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=left][data-jg-state=shown]{animation-name:jg-fadeInLeft;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=right][data-jg-state=shown]{animation-name:jg-fadeInRight;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=rotate-left][data-jg-state=shown]{animation-name:jg-rotateInDownLeft;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=rotate-right][data-jg-state=shown]{animation-name:jg-rotateInDownRight;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=up-slow][data-jg-state=shown]{animation-name:jg-fadeInUp;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=left-slow][data-jg-state=shown]{animation-name:jg-fadeInLeft;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=panel][data-jg-state=shown]{animation-name:jg-panel-down;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=panel-left][data-jg-state=shown]{animation-name:jg-panel-left;animation-duration:var(--jg-anim-slow)}
+.jg-master[data-animation=on] [data-jg-motion=panel-up][data-jg-state=shown]{animation-name:jg-panel-up;animation-duration:var(--jg-anim-slow)}
+@keyframes jg-panel-down{0%{opacity:0;transform:translate3d(0,-56px,0)}100%{opacity:1;transform:none}}
+@keyframes jg-panel-left{0%{opacity:0;transform:translate3d(-24%,0,0)}100%{opacity:1;transform:none}}
+@keyframes jg-panel-up{0%{opacity:0;transform:translate3d(0,56px,0)}100%{opacity:1;transform:none}}
+@keyframes jg-zoomIn{0%{opacity:0;transform:scale3d(.3,.3,.3)}50%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes jg-fadeInDown{0%{opacity:0;transform:translate3d(0,max(-100%,-240px),0)}100%{opacity:1;transform:none}}
+@keyframes jg-fadeInUp{0%{opacity:0;transform:translate3d(0,min(100%,240px),0)}100%{opacity:1;transform:none}}
+@keyframes jg-fadeInLeft{0%{opacity:0;transform:translate3d(max(-100%,-320px),0,0)}100%{opacity:1;transform:none}}
+@keyframes jg-fadeInRight{0%{opacity:0;transform:translate3d(min(100%,320px),0,0)}100%{opacity:1;transform:none}}
+@keyframes jg-rotateInDownLeft{0%{opacity:0;transform-origin:0 100%;transform:rotate3d(0,0,1,-45deg)}100%{opacity:1;transform-origin:0 100%;transform:none}}
+@keyframes jg-rotateInDownRight{0%{opacity:0;transform-origin:100% 100%;transform:rotate3d(0,0,1,45deg)}100%{opacity:1;transform-origin:100% 100%;transform:none}}
+@keyframes jg-sway{from{transform:rotate(-4deg)}to{transform:rotate(3deg)}}
+@keyframes jg-wobble{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes jg-spin{to{transform:rotate(360deg)}}
+@keyframes jg-kenburns{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.12) translate3d(-2%,-2%,0)}}
+@keyframes jg-mote{0%{opacity:0;transform:translate3d(0,0,0)}15%{opacity:.9}70%{opacity:.7}100%{opacity:0;transform:translate3d(14px,-90px,0)}}
+@keyframes jg-dove-fly{0%{opacity:0;transform:translate3d(0,40px,0)}6%{opacity:1}50%{transform:translate3d(calc(25% + 40px),-20px,0)}94%{opacity:1}100%{opacity:0;transform:translate3d(calc(50% + 80px),-90px,0)}}
+@keyframes jg-glide{from{transform:translate3d(0,3px,0) rotate(2deg)}to{transform:translate3d(0,-5px,0) rotate(-3deg)}}
+@keyframes jg-wing{from{transform:scaleX(1)}to{transform:scaleX(.3)}}
+@keyframes jg-lantern{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes jg-kupu-flit{0%{transform:translate(0,0) rotate(-8deg)}25%{transform:translate(18px,-22px) rotate(6deg)}50%{transform:translate(36px,-6px) rotate(-4deg)}75%{transform:translate(18px,12px) rotate(8deg)}100%{transform:translate(-8px,-14px) rotate(-6deg)}}
+
+/* Sampul statis katalog (390×487.5) */
+.jg-cover.jg-cover-static{min-height:487.5px;height:487.5px;padding:74px 78px 0;justify-content:flex-start}
+.jg-cover.jg-cover-static .jg-cover-copy{padding:28px 16px 16px;gap:7px;border-radius:120px 120px 10px 10px}
+.jg-cover-static .jg-cover-copy .jg-couple-names{font-size:30px!important}
+.jg-cover-static .jg-scene-lantern{top:44px;width:24px}
+.jg-cover-static .jg-scene-joglo{bottom:20px;width:440px;opacity:.95}
+.jg-cover-static .jg-scene-gunungan{bottom:6px;width:96px}
+.jg-cover-static :is(.jg-scene-dove,.jg-scene-particles){display:none}
+.jg-cover-static .jg-scene-kupu-one{top:54%;left:8%}.jg-cover-static .jg-scene-kupu-two{top:40%;right:8%}
+
+@media(prefers-reduced-motion:reduce){.jg-master *,.jg-master *::before,.jg-master *::after{animation:none!important}.jg-scene-dove{display:none}}
+
+/* ─── Vintage Jawa: grove, gateway and sogan rim ─────────────────────────────
+   Pale sepia trees frame every scene, a ceplok batik veil hangs in the sky, sections are
+   tall cream arches with a thick sogan rim, portraits are ovals and the save-the-date is
+   a dark photographic band. The cover keeps the carved gateway's crown as its frame. */
+.jg-master{--jg-rim:#4E2E1B;--jg-cream:#F6EDDC;--jg-breeze:9s;--jg-section-paper:linear-gradient(180deg,#EFE3CB40,#E7D7B87A),url('/assets/renderers/joglo-sogan/images/sogan/painted/kertas-sepia.webp') 0 0/384px repeat,#F1E6D0}
+.jg-trees{position:absolute;aspect-ratio:640/1500;pointer-events:none}
+.jg-trees img{width:100%;height:100%;transform-origin:50% 100%}
+.jg-trees-right img{scale:-1 1}
+
+/* Sampul: langit di dalam mahkota gapura */
+.jg-cover{background:linear-gradient(180deg,#F1E6D0 0%,#EBDDC2 46%,#DCC7A0 100%);padding-top:clamp(132px,39cqw,186px)}
+.jg-cover:not(.jg-cover-static){min-height:max(100svh,960px)}
+.jg-cover::after{background:linear-gradient(180deg,transparent 78%,color-mix(in srgb,var(--bg) 70%,transparent) 100%)}
+.jg-scene-veil{position:absolute;top:110px;left:0;right:0;height:560px;background:url('/assets/renderers/joglo-sogan/images/sogan/ceplok.webp') 50% 0/52px;opacity:.5;-webkit-mask-image:radial-gradient(56% 44% at 50% 50%,#000 20%,transparent 78%);mask-image:radial-gradient(56% 44% at 50% 50%,#000 20%,transparent 78%)}
+.jg-scene-mist{background:radial-gradient(80% 24% at 50% 34%,#F7EEDCcc 0%,transparent 70%),radial-gradient(90% 26% at 50% 72%,#FFF8EA 0%,transparent 70%)}
+.jg-scene-trees{top:150px;height:760px;z-index:1;opacity:.82}
+.jg-scene-trees.jg-trees-left{left:-70px}.jg-scene-trees.jg-trees-right{right:-70px}
+.jg-scene-house{position:absolute;left:50%;bottom:226px;width:min(112%,560px);translate:-50% 0;z-index:2;transform-origin:50% 80%}
+.jg-cover .jg-scene-house .jg-scene-joglo{position:static;translate:none;width:100%;max-width:none;height:auto;filter:drop-shadow(0 18px 18px #3E261733)}
+.jg-cover:not(.jg-cover-static) .jg-scene-gunungan{bottom:184px;width:28%;max-width:150px;z-index:3}
+.jg-scene-floral{z-index:4}
+.jg-scene-dove{top:40%;z-index:6}
+.jg-scene-kupu-one{left:14%;top:52%}
+.jg-cover-copy{border:0;outline:0;border-radius:0;background:none;box-shadow:none;padding:0 6px;max-width:330px;gap:10px;overflow:visible}
+.jg-cover-copy::before{content:"";position:absolute;inset:-40px -44px -34px;z-index:-1;background:radial-gradient(closest-side,#F4EAD6f0 42%,#F4EAD600 100%);pointer-events:none}
+.jg-cover .jg-cover-surya{display:none}
+.jg-cover-copy .jg-cover-title{max-width:none;font:500 11px/1.8 Cinzel,serif;letter-spacing:.22em;color:var(--jg-wood)}
+.jg-cover-copy .jg-couple-names{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:.3em;font:600 clamp(34px,10cqw,44px)/1.12 Cinzel,var(--font-display),serif!important;letter-spacing:.02em;text-shadow:0 1px 0 #FBF5E9}
+.jg-cover-copy .jg-couple-names em{font:400 1.1em/1 var(--font-script)!important;color:var(--gold)}
+.jg-cover-copy time{font:500 12px/1.6 Cinzel,serif;letter-spacing:.16em;color:var(--jg-wood)}
+.jg-cover-invitation{border:0;border-radius:0;background:none;box-shadow:none;padding:6px 8px 0;max-width:320px}
+.jg-cover-invitation::before{content:"";position:absolute;inset:-30px -40px -24px;z-index:-1;background:radial-gradient(closest-side,#F6EDDCf2 48%,#F6EDDC00 100%);pointer-events:none}
+.jg-cover-invitation>p{font:italic 500 15px/1.6 "Cormorant Garamond",Georgia,serif;color:var(--jg-wood)}
+.jg-cover-invitation>strong{font:600 17px/1.45 Cinzel,serif;letter-spacing:.04em;color:var(--jg-sogan)}
+
+/* Sampul katalog (390×487.5) mengikuti sampul pembuka: tanpa gapura, joglo di kaki, pohon di sisi. */
+.jg-cover.jg-cover-static{padding:62px 60px 0}
+.jg-cover-static .jg-scene-gebyok{display:none}
+.jg-cover-static .jg-scene-veil{top:20px;height:330px}
+.jg-cover-static .jg-scene-trees{top:-10px;height:430px}
+.jg-cover-static .jg-scene-trees.jg-trees-left{left:-58px}.jg-cover-static .jg-scene-trees.jg-trees-right{right:-58px}
+.jg-cover-static .jg-scene-house{bottom:18px;width:410px}
+.jg-cover-static .jg-scene-gunungan{bottom:14px;width:92px;z-index:3}
+.jg-cover-static .jg-scene-kupu{display:none}
+.jg-cover-static .jg-cover-copy::before{inset:-26px -30px -20px}
+
+/* The reader arrives through the joglo's door into the carved gateway. The gateway fades away
+   slowly, the painted trio of doves crosses the sky, and the scene builds one layer at a time: the joglo and its
+   crown, the trees, the gunungan, the roses, then the arch with the names and finally the
+   invitation line and button. Until the opening hands over, everything but the sky waits hidden. */
+.jg-cover-gate{display:none;position:absolute;top:0;left:0;right:0;height:min(100svh,100%);z-index:10;pointer-events:none;overflow:hidden;transform-origin:50% 55%}
+.jg-cover-gate img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.jg-scene-flock{position:absolute;inset:0;z-index:6;pointer-events:none;overflow:hidden}
+.jg-flock-dove{position:absolute;left:0;top:15%;width:min(150px,40%);opacity:0}
+:root[data-rimba-opening=closed] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) :is(.jg-scene-house,.jg-scene-gebyok,.jg-scene-trees,.jg-scene-gunungan,.jg-scene-floral,.jg-scene-kupu,.jg-cover-copy,.jg-cover-invitation){opacity:0}
+:root[data-rimba-opening=closed] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-cover-gate{display:block}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-cover-gate{display:block;animation:jg-gate-fade 1800ms ease-in-out 300ms forwards}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-flock-dove{animation:jg-flock-cross 4800ms cubic-bezier(.45,0,.55,1) 1300ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-flock-dove .jg-dove-art{animation:jg-glide 1.4s ease-in-out 4 alternate}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-house{animation:jg-house-rise 1500ms var(--jg-ease) 2000ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-gebyok{animation:jg-crown-settle 2000ms var(--jg-ease) 2100ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-trees.jg-trees-left{animation:jg-grove-left 2000ms var(--jg-ease) 2500ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-trees.jg-trees-right{animation:jg-grove-right 2000ms var(--jg-ease) 2600ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-gunungan-left{animation:jg-rotateInDownLeft 1600ms ease 3000ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-gunungan-right{animation:jg-rotateInDownRight 1600ms ease 3100ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-floral{animation:jg-roses-rise 1500ms ease 3500ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-scene-kupu{animation:jg-scene-fade 1200ms ease 4000ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-cover-copy{animation:jg-scene-fade 1000ms ease 3900ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-cover-copy>[data-jg-state=shown]{animation-delay:calc(var(--jg-delay,0ms) + 4100ms)}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) .jg-cover-invitation{animation:jg-fadeInUp 1250ms ease 4900ms both}
+:root[data-rimba-opening=open] .jg-master[data-animation=on] .jg-cover:not(.jg-cover-static) [data-jg-running=true] .jg-scene-dove{animation-delay:9s}
+@keyframes jg-gate-fade{from{opacity:1;transform:none}to{opacity:0;transform:scale(1.12);visibility:hidden}}
+@keyframes jg-flock-cross{0%{opacity:0;transform:translate3d(-80px,70px,0) rotate(-6deg)}8%{opacity:1}50%{transform:translate3d(min(52vw,280px),0,0) rotate(-2deg)}90%{opacity:1}100%{opacity:0;transform:translate3d(min(115vw,620px),-110px,0) rotate(-9deg)}}
+@keyframes jg-house-rise{from{opacity:0;transform:translate3d(0,8%,0) scale(.94)}to{opacity:1;transform:none}}
+@keyframes jg-scene-fade{from{opacity:0}to{opacity:1}}
+/* Ambient: each tree breathes from its root; gunungan rock on their own image so arrival and sway never fight. */
+.jg-master[data-animation=on] [data-jg-running=true] .jg-trees img{animation:jg-breeze var(--jg-breeze) ease-in-out infinite alternate}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-trees-right img{animation-duration:11s;animation-delay:-4s}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-gunungan{animation:none}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-gunungan img{animation:jg-wobble 6s ease-in-out infinite alternate;transform-origin:50% 100%}
+.jg-master[data-animation=on] [data-jg-running=true] .jg-scene-gunungan-right img{animation-delay:-3s}
+
+/* Bagian: lengkung krem berbingkai sogan di atas hutan sepia */
+.jg-section{background:var(--jg-section-paper)}
+.jg-margin-art::before{content:"";position:absolute;inset:0;background:url('/assets/renderers/joglo-sogan/images/sogan/ceplok.webp') 0 0/52px;opacity:.28}
+.jg-margin-trees{top:-20px;height:min(880px,100%);z-index:0;opacity:.95}
+.jg-margin-trees.jg-trees-left{left:-80px}.jg-margin-trees.jg-trees-right{right:-80px}
+.jg-arch-panel{left:18px;right:18px;border:5px solid var(--jg-rim);background:linear-gradient(180deg,#FBF5E9f5,#F4E9D4f0 60%,#EFE2C8f0);box-shadow:inset 0 0 0 1px #FBF5E9,inset 0 0 48px #B48A5A26,0 22px 40px -26px #2A170C}
+.jg-panel-lace{opacity:.16}
+.jg-panel-joglo{opacity:.14}
+.jg-section-heading h2,.jg-section-inner>h2{color:var(--jg-rim)}
+
+/* Resepsi dan RSVP ikut lengkung krem; hanya pita simpan-tanggal yang gelap, seperti referensi. */
+.jg-master :is(.jg-section-resepsi,.jg-section-rsvp){background:var(--jg-section-paper);color:var(--text)}
+.jg-master :is(.jg-section-resepsi,.jg-section-rsvp) .jg-arch-panel{background:linear-gradient(180deg,#FBF5E9f5,#F4E9D4f0 60%,#EFE2C8f0);border-color:var(--jg-rim);box-shadow:inset 0 0 0 1px #FBF5E9,inset 0 0 48px #B48A5A26,0 22px 40px -26px #2A170C}
+.jg-master :is(.jg-section-resepsi,.jg-section-rsvp) :is(.jg-panel-lace,.jg-panel-joglo,.jg-heading-divider){filter:none}
+.jg-master :is(.jg-section-resepsi,.jg-section-rsvp) .jg-panel-lace{opacity:.16}.jg-master :is(.jg-section-resepsi,.jg-section-rsvp) .jg-panel-joglo{opacity:.14}
+.jg-master :is(.jg-section-resepsi,.jg-section-rsvp) .jg-section-heading h2{color:var(--jg-rim)!important}
+.jg-master .jg-section-rsvp .jg-section-inner>p{color:var(--textMuted);opacity:1}
+.jg-master .jg-section-rsvp form{padding:26px 20px 18px;border:2px solid var(--jg-rim);border-radius:16px;background:#FFFDF8b3}
+.jg-master .jg-section-rsvp .jg-form-field :is(input,textarea){background:#FFFDF8;border-color:#4E2E1B59;color:var(--text)}
+.jg-master .jg-section-rsvp .jg-attendance input{accent-color:var(--accent)}
+.jg-master .jg-section-rsvp .jg-button{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.jg-master .jg-section-rsvp :focus-visible{outline-color:var(--accent)}
+.jg-master .jg-section-resepsi .jg-venue-card{background:var(--surface)}
+
+/* Mempelai: potret oval, nama panggilan bertulis tangan, nama lengkap tegas */
+.jg-person-photo{border:5px solid var(--jg-rim)!important;box-shadow:0 0 0 4px #FBF5E9,0 0 0 5px #4E2E1B40,0 22px 30px -18px #2A170C!important}
+.jg-person-nick{margin:6px 0 -12px;font:400 clamp(44px,12cqw,54px)/1.1 var(--font-script);color:var(--jg-rim);max-width:100%;overflow-wrap:anywhere}
+.jg-people h3{font:600 clamp(22px,6.4cqw,27px)/1.35 Cinzel,serif;letter-spacing:.02em;color:var(--jg-rim)}
+.jg-person-role{font:500 11px/1.6 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+
+/* Simpan tanggal: pita foto gelap, garis turun ke tanggal bertumpuk */
+.jg-section-akad .jg-section-inner{padding-top:0}
+.jg-section-akad .jg-arch-panel{top:720px}
+.jg-save-date{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;width:calc(100% + 92px);height:700px;margin:0 -46px 60px;padding:110px 30px 64px;color:#FBF3E2;background:#2A170C url('/assets/renderers/joglo-sogan/images/sogan/wood.webp') 0 0/420px}
+.jg-save-date::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#1E0F06 0%,#1E0F0680 22%,#1E0F0626 46%,#1E0F06b3 72%,#1E0F06f2 100%)}
+.jg-save-photo{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.jg-save-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:sepia(.35) saturate(.85)}
+.jg-save-label{margin:0;font:500 11px/1.6 Cinzel,serif!important;letter-spacing:.32em;text-transform:uppercase;color:#E9D7B4!important}
+.jg-save-line{display:block;width:1px;height:52px;background:linear-gradient(#FBF3E2,#FBF3E2aa)}
+.jg-save-stamp{display:grid;justify-items:center;font:400 clamp(56px,17cqw,72px)/.98 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;color:#FBF3E2;text-shadow:0 2px 18px #00000059}
+.jg-save-stamp>span:nth-child(2){font-style:italic}
+.jg-save-divider{width:min(78%,260px);height:auto;filter:brightness(0) invert(.94) sepia(.25);opacity:.9}
+.jg-save-countdown{display:grid;justify-items:center;gap:8px;width:100%;max-width:340px}
+.jg-save-countdown>p{margin:0;font:italic 400 17px/1.5 "Cormorant Garamond",Georgia,serif;color:#E9D7B4}
+.jg-save-date .jg-countdown{border-top:0;padding-top:0}
+.jg-master[data-animation=on] [data-jg-running=true].jg-save-photo img{animation:jg-kenburns 22s ease-in-out infinite alternate}
+.jg-master[data-animation=on] [data-jg-motion=line][data-jg-state=shown]{animation-name:jg-draw-down;animation-duration:var(--jg-anim)}
+
+@keyframes jg-breeze{from{transform:rotate(-.8deg) skewX(.6deg)}to{transform:rotate(.8deg) skewX(-.6deg)}}
+@keyframes jg-crown-settle{from{opacity:0;transform:scale(1.35)}to{opacity:1;transform:none}}
+@keyframes jg-grove-left{from{opacity:0;transform:translate3d(-40%,0,0) scale(1.12)}to{opacity:1;transform:none}}
+@keyframes jg-grove-right{from{opacity:0;transform:translate3d(40%,0,0) scale(1.12)}to{opacity:1;transform:none}}
+@keyframes jg-house-settle{from{transform:scale(1.12)}to{transform:none}}
+@keyframes jg-roses-rise{from{opacity:0;transform:translate3d(0,30%,0)}to{opacity:1;transform:none}}
+@keyframes jg-draw-down{from{opacity:1;transform:scaleY(0);transform-origin:50% 0}to{opacity:1;transform:scaleY(1);transform-origin:50% 0}}
+@media(max-width:340px){.jg-save-date{width:calc(100% + 44px);margin-inline:-22px}.jg-person-nick{font-size:40px}}
+@media(prefers-reduced-motion:reduce){.jg-master *,.jg-master *::before,.jg-master *::after{animation:none!important}}
+
+/* Panggung tetap: kertas sepia, tirai ceplok, pepohonan dan buket mawar diam di belakang gulungan,
+   seperti Arum Velours; hanya lengkung krem dan isinya yang ikut bergulir. */
+.jg-deck{background:#F1E6D0}
+.jg-scroll{position:relative;z-index:1}
+.jg-master .jg-content,.jg-master .jg-section,.jg-master :is(.jg-section-resepsi,.jg-section-rsvp),.jg-master .jg-cover:not(.jg-cover-static){background:none}
+.jg-master .jg-margin-art::before{content:none}
+.jg-stage{--jg-bloom:cubic-bezier(.23,1,.32,1);position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;container-type:inline-size}
+.jg-stage-paper{position:absolute;inset:0;background:var(--jg-section-paper)}
+.jg-stage-veil{position:absolute;inset:0;background:url('/assets/renderers/joglo-sogan/images/sogan/ceplok.webp') 0 0/52px;opacity:.28}
+.jg-stage .jg-stage-trees{top:-20px;height:min(900px,104%);z-index:1;opacity:0;transition:opacity 900ms ease,transform 900ms var(--jg-bloom)}
+.jg-stage .jg-stage-trees.jg-trees-left{left:-80px;transform:translate3d(-18%,0,0)}
+.jg-stage .jg-stage-trees.jg-trees-right{right:-80px;transform:translate3d(18%,0,0)}
+.jg-stage[data-room=room] .jg-stage-trees{opacity:.95;transform:none;transition-duration:1600ms;transition-delay:150ms}
+.jg-stage-bouquet{position:absolute;bottom:-14px;width:min(46%,220px);z-index:2;opacity:0;transform:rotate(-28deg) scale(.9);transform-origin:0 100%;transition:opacity 700ms var(--jg-bloom),transform 700ms var(--jg-bloom)}
+.jg-stage-bouquet img{display:block;width:100%;height:auto;transform-origin:0 100%}
+.jg-stage-bouquet-left{left:-30px}
+.jg-stage-bouquet-right{right:-30px;transform:rotate(28deg) scale(.9);transform-origin:100% 100%}
+.jg-stage-bouquet-right img{scale:-1 1;transform-origin:100% 100%}
+.jg-stage[data-room=room][data-side=left] .jg-stage-bouquet-left,.jg-stage[data-room=room][data-side=right] .jg-stage-bouquet-right{opacity:1;transform:none;transition-duration:1600ms;transition-delay:300ms}
+:root[data-rimba-opening=closed] .jg-stage :is(.jg-stage-trees,.jg-stage-bouquet){opacity:0}
+.jg-master[data-animation=on] .jg-stage[data-jg-running=true] .jg-stage-trees img{animation:jg-breeze var(--jg-breeze) ease-in-out infinite alternate}
+.jg-master[data-animation=on] .jg-stage[data-jg-running=true] .jg-stage-trees.jg-trees-right img{animation-duration:11s;animation-delay:-4s}
+.jg-master[data-animation=on] .jg-stage[data-jg-running=true] .jg-stage-bouquet img{animation:jg-sway 7s ease-in-out infinite alternate}
+.jg-master[data-animation=on] .jg-stage[data-jg-running=true] .jg-stage-bouquet-right img{animation-duration:8.5s;animation-delay:-3s}
+@media(prefers-reduced-motion:reduce){.jg-master .jg-stage :is(.jg-stage-trees,.jg-stage-bouquet){transition:opacity 200ms linear!important;transform:none!important}}
+.jg-master[data-animation=off] .jg-stage :is(.jg-stage-trees,.jg-stage-bouquet){transition:opacity 200ms linear;transform:none}

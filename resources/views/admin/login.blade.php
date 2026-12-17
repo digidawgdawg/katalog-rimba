@@ -12,7 +12,7 @@
             @endif
             <form class="form-stack" method="POST" action="{{ route('admin.login.store') }}" data-submit-once data-pending-label="Memproses…" aria-labelledby="admin-login-title">
                 @csrf
-                @foreach(collect($errors->getMessages())->except(['email', 'password'])->flatten() as $error)
+                @foreach(collect($errors->getMessages())->except(['email', 'password', 'code'])->flatten() as $error)
                     <p class="field-error" role="alert">{{ $error }}</p>
                 @endforeach
                 <div class="auth-field">
@@ -28,6 +28,13 @@
                     </div>
                     @error('password')<p id="admin-password-error" class="field-error" role="alert">{{ $message }}</p>@enderror
                 </div>
+                @if($totpRequired)
+                    <div class="auth-field">
+                        <label for="admin-code">Kode autentikator</label>
+                        <input id="admin-code" type="text" name="code" inputmode="numeric" required maxlength="6" autocomplete="one-time-code" @error('code') aria-invalid="true" aria-describedby="admin-code-error" @enderror>
+                        @error('code')<p id="admin-code-error" class="field-error" role="alert">{{ $message }}</p>@enderror
+                    </div>
+                @endif
                 <button class="button" type="submit"><span data-submit-label aria-live="polite">Masuk</span></button>
             </form>
         </section>

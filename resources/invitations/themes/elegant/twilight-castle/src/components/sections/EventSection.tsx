@@ -103,7 +103,7 @@ export default function EventSection({ couple, event, index, sectionId }: EventS
   return (
     <section id={sectionId} className="snap-section flow-section reveal-scope">
       {mapModal}
-      <SceneBackground file="LatarSenja.webp" scrim={0.52} edgeFade />
+      <SceneBackground file="DuniaIstana.webp" scrim={0.52} edgeFade />
       <Stardust count={18} />
       <SectionCastleDecor torches />
 

@@ -87,21 +87,13 @@ function loadComponent(globals={}){
   return load(path.join(source,'src/components/shared/WarisanEffects.tsx')).default;
 }
 
-test('the premium layer uses self-hosted art, a pause control, and no pointer or data-entry surface',()=>{
+test('the premium layer uses self-hosted art and has no interactive controls',()=>{
   const Component=loadComponent();
   const render=props=>renderToStaticMarkup(React.createElement(Component,{shell:{current:null},mode:'catalog',premium:true,...props}));
-  const html=render({});assert.match(html,/aria-hidden="true"/);assert.match(html,/Jeda efek emas/);assert.match(html,/aria-pressed="true"/);
+  const html=render({});assert.match(html,/aria-hidden="true"/);
   assert.equal((html.match(/class="ik-gold-petal"/g)||[]).length,8);assert.match(html,/\/assets\/renderers\/insang-kencana\/images\/kencana-pendant-v2.webp/);
-  assert.doesNotMatch(html,/<form|<input|<iframe|src=""|https:\/\//);
+  assert.doesNotMatch(html,/<button|<form|<input|<iframe|src=""|https:\/\//);
   for(const props of [{premium:false},{premium:undefined},{mode:'private'},{animation:false}])assert.equal(render(props),'');
-});
-
-test('device reduced motion defaults to paused gold effects even when the owner enables animations',()=>{
-  const Component=loadComponent({window:{matchMedia:()=>({matches:true})}});
-  const html=renderToStaticMarkup(React.createElement(Component,{shell:{current:null},mode:'catalog',premium:true,animation:true}));
-  assert.match(html,/Aktifkan efek emas/);
-  assert.match(html,/aria-pressed="false"/);
-  assert.doesNotMatch(html,/Jeda efek emas/);
 });
 
 test('generated delivery assets retain alpha, provenance and source integrity within a small budget',async()=>{
@@ -115,7 +107,7 @@ test('generated delivery assets retain alpha, provenance and source integrity wi
   assert.ok(bytes<100_000,'The two added animation textures stay below 100 KB combined');
 });
 
-test('new keyframes use only compositor properties, allow explicit opt-in, and do not capture reading gestures',()=>{
+test('gold effects animate only compositor properties and do not capture reading gestures',()=>{
   const postcss=runtime('postcss'),css=fs.readFileSync(path.join(source,'src/app/warisan-effects.css'),'utf8'),global=fs.readFileSync(path.join(source,'src/app/globals.css'),'utf8');
   postcss.parse(css).walkAtRules('keyframes',rule=>rule.walkDecls(declaration=>assert.ok(['transform','opacity'].includes(declaration.prop),declaration.prop)));
   assert.match(css,/pointer-events:none/);assert.match(css,/animation-play-state:paused/);assert.doesNotMatch(css,/transition\s*:\s*all|backdrop-filter|will-change/);

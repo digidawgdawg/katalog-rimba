@@ -1,0 +1,292 @@
+{
+  "templateId": "eternal-harmony",
+  "generatedBy": "build-assets.mjs",
+  "source": "assets/eternal-harmony",
+  "note": "Components read file names and native sizes from here. \"low-res\" and \"placeholder\" entries are waiting for re-renders at the required size.",
+  "assets": [
+    {
+      "id": "gate-left",
+      "file": "images/gate-left.webp",
+      "width": 748,
+      "height": 1420,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        640,
+        1200
+      ],
+      "sha256": "6ea49700fc6c2c06",
+      "description": "Left leaf of a red lacquered moon-gate door with gold lattice"
+    },
+    {
+      "id": "gate-right",
+      "file": "images/gate-right.webp",
+      "width": 744,
+      "height": 1416,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        640,
+        1200
+      ],
+      "sha256": "0811ba2290522cbf",
+      "description": "Right leaf of the same door"
+    },
+    {
+      "id": "moon-frame",
+      "file": "images/moon-frame.webp",
+      "width": 1312,
+      "height": 1468,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        1100
+      ],
+      "sha256": "6a9686690be31b48",
+      "description": "Gold moon-gate frame with a round photo window"
+    },
+    {
+      "id": "lattice-frame",
+      "file": "images/lattice-frame.webp",
+      "width": 1120,
+      "height": 1484,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        900,
+        1200
+      ],
+      "sha256": "eea853d7aa9592e5",
+      "description": "Gold lattice portrait frame"
+    },
+    {
+      "id": "lattice-corner",
+      "file": "images/lattice-corner.webp",
+      "width": 867,
+      "height": 915,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        800,
+        850
+      ],
+      "sha256": "f0d307a704eae2b6",
+      "description": "Gold lattice corner ornament"
+    },
+    {
+      "id": "peony-left",
+      "file": "images/peony-left.webp",
+      "width": 1296,
+      "height": 1044,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        800
+      ],
+      "sha256": "059cd602e2d77570",
+      "description": "Red and blush peony spray, leaning right"
+    },
+    {
+      "id": "peony-right",
+      "file": "images/peony-right.webp",
+      "width": 1312,
+      "height": 1024,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        800
+      ],
+      "sha256": "fb68262d29c60f8c",
+      "description": "Red and blush peony spray, leaning left"
+    },
+    {
+      "id": "crane-pair",
+      "file": "images/crane-pair.webp",
+      "width": 1065,
+      "height": 795,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        750
+      ],
+      "sha256": "3fe69490f1b7d7b8",
+      "description": "Two cranes in flight with a cloud wisp"
+    },
+    {
+      "id": "cloud-divider",
+      "file": "images/cloud-divider.webp",
+      "width": 1440,
+      "height": 300,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1200,
+        250
+      ],
+      "sha256": "664828c75cb6e091",
+      "description": "Gold auspicious-cloud divider"
+    },
+    {
+      "id": "tea-set",
+      "file": "images/tea-set.webp",
+      "width": 1204,
+      "height": 932,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        900,
+        700
+      ],
+      "sha256": "6674f1b6db198764",
+      "description": "Porcelain tea set for the tea ceremony"
+    },
+    {
+      "id": "lantern",
+      "file": "images/lantern.webp",
+      "width": 558,
+      "height": 957,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        500,
+        860
+      ],
+      "sha256": "6cfd816a41492f75",
+      "description": "Red silk lantern with gold tassel"
+    },
+    {
+      "id": "hongbao",
+      "file": "images/hongbao.webp",
+      "width": 1320,
+      "height": 896,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        680
+      ],
+      "sha256": "9a2b493004e75521",
+      "description": "Red envelope with gold seal"
+    },
+    {
+      "id": "ink-landscape",
+      "file": "images/ink-landscape.webp",
+      "width": 1728,
+      "height": 1152,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1600,
+        1100
+      ],
+      "priority": "required",
+      "sha256": "4fc27366bc25d0e0",
+      "description": "Ink-wash lake with pagoda, boat and mist, fading to transparency at the top and bottom"
+    },
+    {
+      "id": "ink-mountains",
+      "file": "images/ink-mountains.webp",
+      "width": 2172,
+      "height": 724,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1600,
+        600
+      ],
+      "priority": "required",
+      "sha256": "8452a301e34dec7e",
+      "description": "Wide band of layered ink mountains"
+    },
+    {
+      "id": "xiangyun",
+      "file": "images/xiangyun.webp",
+      "width": 1774,
+      "height": 887,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1600,
+        700
+      ],
+      "priority": "required",
+      "sha256": "3bda09e127bfef78",
+      "description": "Layered ruyi clouds over a blush moon wash"
+    },
+    {
+      "id": "plum-branch",
+      "file": "images/plum-branch.webp",
+      "width": 809,
+      "height": 1942,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        600,
+        1600
+      ],
+      "priority": "required",
+      "sha256": "7d32ac68a87eff1b",
+      "description": "Tall plum-blossom branch, red flowers on dark ink wood"
+    },
+    {
+      "id": "floral-corner-left",
+      "file": "images/floral-corner-left.webp",
+      "width": 1254,
+      "height": 1254,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        1000
+      ],
+      "sha256": "7af163b6bc003539",
+      "description": "Lower-left corner of peonies and chrysanthemums"
+    },
+    {
+      "id": "floral-corner-right",
+      "file": "images/floral-corner-right.webp",
+      "width": 1254,
+      "height": 1254,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        1000
+      ],
+      "sha256": "d8cd6850c7150be3",
+      "description": "Lower-right corner of peonies and chrysanthemums"
+    },
+    {
+      "id": "lotus-cluster",
+      "file": "images/lotus-cluster.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1200,
+        800
+      ],
+      "sha256": "5bacd9d342c83683",
+      "description": "Pink lotus blossoms, a bud and broad jade leaves"
+    },
+    {
+      "id": "gold-pine",
+      "file": "images/gold-pine.webp",
+      "width": 1278,
+      "height": 1230,
+      "kind": "raster",
+      "status": "ok",
+      "required": [
+        1000,
+        1000
+      ],
+      "sha256": "277dd727aba6f508",
+      "description": "Antique gold pine engraved with fine bark and needles"
+    }
+  ]
+}

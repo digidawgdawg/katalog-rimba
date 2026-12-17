@@ -54,14 +54,11 @@
 .rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-butterfly-profile .reverie-opening-flight{animation:none;transform:rotate(-12deg)}
 .rimba-opening[data-cover=jardin-reverie-scroll][data-arrival=ready] .reverie-opening-scene[data-animated=true] .reverie-opening-profile-art{animation:reverie-butterfly-side-poise 3700ms cubic-bezier(.45,0,.55,1) 1180ms infinite}
 .rimba-opening[data-cover=jardin-reverie-scroll]:is([data-ambient=off],[data-ambient-hidden=true],[data-state=leaving]) .reverie-opening-scene *{animation-play-state:paused!important}
-.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects{position:absolute;z-index:5;right:16px;bottom:16px;display:grid;place-items:center;width:44px;height:44px;min-width:44px;padding:0;border:1px solid color-mix(in srgb,var(--opening-ink,#304B3B) 30%,transparent);border-radius:50%;background:var(--opening-bg,#F5F0E5);color:var(--opening-ink,#304B3B);opacity:.86;transform:none}
-.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects[aria-pressed=false]{opacity:.55}
 .rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving]{transform:none;opacity:0;transition:opacity 450ms var(--reverie-ease) 950ms}
 .rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] .reverie-opening-door-left{transform:rotateY(-105deg)}
 .rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] .reverie-opening-door-right{transform:rotateY(105deg)}
 .rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] .reverie-opening-garden{transform:scale(1.08)}
-.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] :is(.rimba-opening-copy,.reverie-opening-effects){opacity:0;transform:translateY(-8px);transition:opacity 220ms var(--reverie-ease),transform 320ms var(--reverie-ease)}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving] .rimba-opening-copy{opacity:0;transform:translateY(-8px);transition:opacity 220ms var(--reverie-ease),transform 320ms var(--reverie-ease)}
 @keyframes reverie-botanical-arrive{from{transform:translate3d(var(--reverie-arrive-x,0px),var(--reverie-arrive-y,32px),0) rotate(var(--reverie-arrive-rotate,-5deg)) scale(.96);opacity:0}48%{opacity:1}to{transform:translate3d(0,0,0) rotate(0deg) scale(1);opacity:1}}
 @keyframes reverie-botanical-sway{0%,100%{transform:rotate(0deg)}28%{transform:rotate(-2.2deg)}72%{transform:rotate(1.8deg)}}
 @keyframes reverie-canopy-sway{0%,100%{transform:rotate(0deg) translateX(0)}30%{transform:rotate(2.6deg) translateX(2px)}72%{transform:rotate(-1.8deg) translateX(-2px)}}
@@ -72,5 +69,5 @@
 @media(hover:hover) and (pointer:fine){.rimba-opening[data-cover=jardin-reverie-scroll] .rimba-opening-button:not(:disabled):hover{opacity:.86;transform:none}}
 .rimba-opening[data-cover=jardin-reverie-scroll][data-opening-motion=reduced] .reverie-opening-scene *{animation:none!important}
 .rimba-opening[data-cover=jardin-reverie-scroll][data-opening-motion=reduced][data-state=leaving]{opacity:0;transition:opacity 160ms var(--reverie-ease)}
-.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-motion=reduced][data-state=leaving] :is(.reverie-opening-door,.reverie-opening-garden,.rimba-opening-copy,.reverie-opening-effects){transform:none;transition:none}
-@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=jardin-reverie-scroll] *{animation:none!important;transition:none!important}.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-arrival{opacity:1!important}.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-effects{display:none}.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving]{transform:none;transition:none}}
+.rimba-opening[data-cover=jardin-reverie-scroll][data-opening-motion=reduced][data-state=leaving] :is(.reverie-opening-door,.reverie-opening-garden,.rimba-opening-copy){transform:none;transition:none}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=jardin-reverie-scroll] *{animation:none!important;transition:none!important}.rimba-opening[data-cover=jardin-reverie-scroll] .reverie-opening-arrival{opacity:1!important}.rimba-opening[data-cover=jardin-reverie-scroll][data-state=leaving]{transform:none;transition:none}}

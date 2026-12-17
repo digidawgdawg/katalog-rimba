@@ -29,7 +29,6 @@
 .rimba-opening[data-cover="laras-pradipta"] .rimba-opening-guest>span{font-size:12px;line-height:1.7}.rimba-opening[data-cover="laras-pradipta"] .rimba-opening-guest>strong{color:inherit;font-size:19px;line-height:1.5;overflow-wrap:anywhere}
 .rimba-opening[data-cover="laras-pradipta"] .rimba-opening-button{background:var(--opening-ink);color:var(--opening-bg);min-height:48px;border-radius:28px;border:1px solid var(--opening-ink);font-size:14px;padding:12px 24px;max-width:100%}
 .rimba-opening[data-cover="laras-pradipta"] .rimba-opening-note{color:inherit;font-size:11px;line-height:1.8}
-.rimba-opening[data-cover="laras-pradipta"] .laras-opening-effects{left:auto;right:14px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid color-mix(in srgb,var(--opening-accent) 45%,var(--opening-bg));background:var(--opening-bg);color:var(--opening-ink)}
 .rimba-opening[data-cover="laras-pradipta"][data-state=leaving]{transform:none}
 .rimba-opening[data-cover="laras-pradipta"][data-state=leaving] .rimba-opening-copy{opacity:0;transform:translateY(-12px);transition:opacity 400ms cubic-bezier(.23,1,.32,1),transform 600ms cubic-bezier(.23,1,.32,1)}
 .rimba-opening[data-cover="laras-pradipta"][data-opening-motion=reduced] .laras-stem-slot>img{animation:none}
@@ -37,4 +36,4 @@
 .invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-panel{background:#4c1a25;color:#fff8e9;isolation:isolate;overflow:hidden}
 .invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-panel::before{content:"";position:absolute;inset:0;background:url('/assets/renderers/laras-pradipta/images/refresh-v2/garden.webp') center/cover;opacity:.25;z-index:-1}
 .invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-panel-content{color:inherit}.invitation-desktop-layout[data-desktop-template="laras-pradipta"] .invitation-desktop-guest{background:transparent;border-block:1px solid #e5c98c66}
-@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover="laras-pradipta"] .laras-stem-slot>img{animation:none!important}.rimba-opening[data-cover="laras-pradipta"] .laras-opening-effects{display:none}.rimba-opening[data-cover="laras-pradipta"][data-state=leaving] .rimba-opening-copy{transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover="laras-pradipta"] .laras-stem-slot>img{animation:none!important}.rimba-opening[data-cover="laras-pradipta"][data-state=leaving] .rimba-opening-copy{transform:none;transition:none}}

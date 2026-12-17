@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {mountMasterMotion} from '../resources/invitations/_shared/lib/master-motion.mjs';
 
-function harness({reduced=false,animation=null,templateId='bleuet-jardin-scroll',content=false,gallerySize=0,opening=false,line=false,appearance={},botanical=false,authored=false}={}){
- const frames=new Map(),observers=[],mutations=[],events=new Map(),nativeEvents=new Map(),records=[],metrics={rects:new Map(),dialogs:0,scans:0};let serial=0;
+function harness({reduced=false,animation=null,templateId='bleuet-jardin-scroll',content=false,gallerySize=0,opening=false,line=false,appearance={},botanical=false,authored=false,frontSource=null,frontBounds=null}={}){
+ const timers=[],frames=new Map(),observers=[],mutations=[],events=new Map(),nativeEvents=new Map(),records=[],metrics={rects:new Map(),dialogs:0,scans:0};let serial=0;
  const document={hidden:false,documentElement:{dataset:{rimbaOpening:'closed',rimbaDecorations:'on'}},querySelector:()=>{metrics.dialogs++;return null;},dispatchEvent:event=>events.get(event.type)?.(event),addEventListener:(name,fn)=>events.set(name,fn),removeEventListener:name=>events.delete(name)};
  function element(name,parent=null){
   const e={name,tagName:'IMG',parentElement:parent,ownerDocument:document,dataset:{},attributes:[],
@@ -26,6 +26,8 @@ function harness({reduced=false,animation=null,templateId='bleuet-jardin-scroll'
  const heading=element('heading',scene),link=element('link',scene),video=element('video',scene),button=element('button',scene);
  const trace=element('trace',scene),art=element('line-art',scene);
  trace.tagName='path';trace.hasAttribute=name=>name==='data-motion-draw-trace';trace.ownerSVGElement=art;
+ if(frontSource)front.getAttribute=name=>name==='src'?frontSource:null;
+ if(frontBounds)front.getBoundingClientRect=()=>frontBounds;
  heading.tagName='H1';heading.textContent='Alya & Raka';link.tagName='A';link.textContent='Lihat lokasi';video.tagName='VIDEO';video.controls=true;
  button.tagName='BUTTON';button.textContent='Kirim ucapan';const buttonClosest=button.closest;button.closest=selector=>selector==='form'?{tagName:'FORM'}:buttonClosest(selector);
  let scroll=0;
@@ -36,14 +38,14 @@ function harness({reduced=false,animation=null,templateId='bleuet-jardin-scroll'
  root.getAnimations=()=>records.filter(a=>a.playState!=='idle');root.addEventListener=(name,fn)=>nativeEvents.set(name,fn);root.removeEventListener=name=>nativeEvents.delete(name);
  const media={matches:reduced,addEventListener(){},removeEventListener(){}};
  const style=e=>({0:'--xx-type-time',length:1,zIndex:e===front?'3':e===back?'0':'auto',transform:'none',opacity:'1',isolation:'auto',overflowY:e===pane?'auto':'visible',translate:'none',scale:'none',rotate:'none',clipPath:'none',objectFit:'cover',animationPlayState:'running',getPropertyValue:name=>name==='--xx-type-time'?'2600ms':'',...(e===front?appearance:{})});
- const host={document,CustomEvent:class{constructor(type,options={}){this.type=type;this.detail=options.detail;}},matchMedia:()=>media,getComputedStyle:style,requestAnimationFrame:fn=>{const id=++serial;frames.set(id,fn);return id;},cancelAnimationFrame:id=>frames.delete(id),setTimeout:()=>1,clearTimeout(){},
+ const host={document,CustomEvent:class{constructor(type,options={}){this.type=type;this.detail=options.detail;}},matchMedia:()=>media,getComputedStyle:style,requestAnimationFrame:fn=>{const id=++serial;frames.set(id,fn);return id;},cancelAnimationFrame:id=>frames.delete(id),setTimeout:fn=>{timers.push(fn);return timers.length;},clearTimeout(){},
   IntersectionObserver:class{constructor(callback,options){this.callback=callback;this.options=options;this.targets=new Set();observers.push(this);}observe(e){this.targets.add(e);}unobserve(e){this.targets.delete(e);}disconnect(){this.disconnected=true;}},
   MutationObserver:class{constructor(callback){this.callback=callback;mutations.push(this);}observe(){}disconnect(){this.disconnected=true;}},
  };
  const policy={animation},idle=back.animate([{rotate:'-1deg'},{rotate:'1deg'}],{duration:9000,iterations:Infinity});idle.currentTime=321;
  const controller=mountMasterMotion(root,{templateId,readPolicy:()=>policy,opening},host);
  const flush=()=>{for(const fn of [...frames.values()])fn();frames.clear();};
- return{root,scene,back,front,heading,link,video,button,trace,gallery,idle,controller,document,events,nativeEvents,records,observers,mutations,policy,metrics,flush,
+ return{timers,root,scene,back,front,heading,link,video,button,trace,gallery,idle,controller,document,events,nativeEvents,records,observers,mutations,policy,metrics,flush,
   enter(visible=true){observers[0].callback([{target:scene,isIntersecting:visible}]);flush();},
   open(){document.documentElement.dataset.rimbaOpening='open';mutations[1].callback([]);flush();},
   scrollTo(value){scroll=value;nativeEvents.get('scroll')();flush();},
@@ -54,13 +56,13 @@ test('Roseraie bounds the complete entrance queue even with many visible assets'
  const entries=h.records.filter(animation=>animation.id==='rimba-master-enter');
  assert.ok(entries.length>8);
  for(const entry of entries){
-  assert.ok(entry.options.duration<=4200);
-  assert.ok(entry.options.delay<=720);
+  assert.ok(entry.options.duration<=1600);
+  assert.ok(entry.options.delay<=480);
  }
  h.controller.destroy();
 });
 
-test('Roseraie flowers arrive as whole stems without a cutting mask, preserving other master reveals',()=>{
+test('Roseraie flowers arrive as whole stems while other artwork rises softly, never through a cutting mask',()=>{
  for(const templateId of ['roseraie-scroll','sage-amour-scroll']){
   const h=harness({templateId,botanical:true});h.enter();h.open();
   const entry=h.records.find(a=>a.id==='rimba-master-enter'&&a.effect.target===h.front);
@@ -69,7 +71,10 @@ test('Roseraie flowers arrive as whole stems without a cutting mask, preserving 
    assert.equal(entry.keyframes[0].scale,'.975');
    assert.ok(entry.keyframes.every(frame=>!('transform' in frame)));
    assert.ok(entry.keyframes.every(frame=>!('translate' in frame)));
-  }else assert.equal(entry.keyframes[0].clipPath,'inset(0 0 100% 0)');
+  }else{
+   assert.ok(entry.keyframes.every(frame=>!('clipPath' in frame)));
+   assert.deepEqual(entry.keyframes,[{opacity:0,scale:'.985'},{opacity:1,scale:'1'}],'elegant artwork settles in place');
+  }
   h.controller.destroy();
  }
 });
@@ -96,13 +101,16 @@ test('performance: each scroll frame measures the reader and shared ornament bou
  assert.equal(h.metrics.rects.get('pane'),1);assert.equal(h.metrics.rects.get('back'),1);assert.equal(h.metrics.dialogs,1);h.controller.destroy();
 });
 
-test('full motion retains horizontal text reveals, vertical artwork reveals, controls and drawn ink',()=>{
+test('full motion lifts copy, artwork, controls and video softly and keeps drawn ink',()=>{
  const h=harness({content:true,line:true});h.enter();h.open();
  const entrance=element=>h.records.find(a=>a.id==='rimba-master-enter'&&a.effect.target===element);
- assert.deepEqual(entrance(h.heading).keyframes,[{opacity:0,translate:'0 18px',clipPath:'inset(0 100% 0 0)'},{opacity:1,translate:'0 0',clipPath:'inset(0)'}]);
- for(const element of [h.back,h.front,h.video,h.link,h.button]){
-  assert.deepEqual(entrance(element).keyframes,[{opacity:0,translate:'0 18px',clipPath:'inset(0 0 100% 0)'},{opacity:1,translate:'0 0',clipPath:'inset(0)'}]);
-  assert.ok(entrance(element).options.duration>=2800);
+ assert.deepEqual(entrance(h.heading).keyframes,[{opacity:0,translate:'0 12px',filter:'blur(3px)'},{opacity:1,translate:'0 0',filter:'blur(0px)'}]);
+ for(const element of [h.back,h.front])assert.deepEqual(entrance(element).keyframes,[{opacity:0,translate:'0 8px',scale:'.96'},{opacity:1,translate:'0 0',scale:'1'}]);
+ assert.deepEqual(entrance(h.video).keyframes,[{opacity:0,translate:'0 10px',scale:'.985'},{opacity:1,translate:'0 0',scale:'1'}]);
+ for(const element of [h.link,h.button])assert.deepEqual(entrance(element).keyframes,[{opacity:0,translate:'0 10px'},{opacity:1,translate:'0 0'}]);
+ for(const element of [h.heading,h.back,h.front,h.video,h.link,h.button]){
+  assert.ok(entrance(element).keyframes.every(frame=>!('clipPath' in frame)),'no mask cuts letters or artwork mid-entrance');
+  assert.ok(entrance(element).options.duration>=600&&entrance(element).options.duration<=1600);
  }
  assert.deepEqual(entrance(h.trace).keyframes,[{strokeDashoffset:'1'},{strokeDashoffset:'0'}]);h.controller.destroy();
 });
@@ -115,10 +123,10 @@ test('an authored scene retains its own entrance without receiving a second hidd
  h.controller.destroy();
 });
 
-test('authored masks retain the original gentle scale entrance without overwriting theme transforms',()=>{
+test('authored masks keep a gentle scale entrance without overwriting theme transforms',()=>{
  const h=harness({appearance:{clipPath:'ellipse(45% 48%)',transform:'matrix(-1,0,0,1,0,0)'}});h.enter();h.open();
  const entry=h.records.find(a=>a.id==='rimba-master-enter'&&a.effect.target===h.front);
- assert.deepEqual(entry.keyframes,[{opacity:0,translate:'0 18px',scale:'.975'},{opacity:1,translate:'0 0',scale:'1'}]);
+ assert.deepEqual(entry.keyframes,[{opacity:0,translate:'0 8px',scale:'.96'},{opacity:1,translate:'0 0',scale:'1'}]);
  assert.ok(entry.keyframes.every(frame=>!('transform' in frame)&&!('clipPath' in frame)));h.controller.destroy();
 });
 
@@ -131,7 +139,7 @@ test('allocation stays deferred but every photo receives its full entrance when 
  assert.ok(h.gallery.every(photo=>photo.dataset.masterEntrance==='complete'));
  const photos=h.records.filter(a=>a.id==='rimba-master-enter'&&h.gallery.includes(a.effect.target));
  assert.equal(photos.length,1000);
- assert.ok(photos.every(entry=>entry.keyframes[0].clipPath==='inset(0 0 100% 0)'&&entry.options.duration>=4200));h.controller.destroy();
+ assert.ok(photos.every(entry=>!('clipPath' in entry.keyframes[0])&&entry.options.duration<=1600));h.controller.destroy();
 });
 
 test('performance: rapid DOM updates share one scheduled refresh',()=>{
@@ -151,8 +159,8 @@ test('ornamental ink draws its path without a whole-art fade and resumes without
  const drawing=h.records.find(a=>a.effect.target===h.trace&&a.id==='rimba-master-enter');
  assert.deepEqual(drawing.keyframes,[{strokeDashoffset:'1'},{strokeDashoffset:'0'}]);
  const ornament=h.records.find(a=>a.effect.target===h.front&&a.id==='rimba-master-enter');
- assert.equal(drawing.options.duration,ornament.options.duration);
- assert.equal(drawing.options.easing,'linear');
+ assert.ok(drawing.options.duration<=1400&&ornament.options.duration<=1600);
+ assert.equal(drawing.options.easing,'linear','rundown dots are timed against a constant ink pace');
  assert.equal(Number(h.trace.dataset.masterDelay),drawing.options.delay);
  assert.equal(h.trace.dataset.masterPlayback,'running');drawing.currentTime=1200;
  h.enter(false);assert.equal(drawing.playState,'paused');
@@ -167,16 +175,17 @@ test('ornamental ink draws its path without a whole-art fade and resumes without
  assert.equal(reduced.trace.dataset.masterEntrance,'complete');
  assert.ok(!reduced.records.some(a=>a.effect.target===reduced.trace));reduced.controller.destroy();
 });
-test('a scene waits for the opening tap, starts assets back to front and resumes unfinished entrances after scrolling back',()=>{
+test('a scene waits for the opening tap, starts assets back to front and settles entrances that leave the screen',()=>{
  const h=harness();h.enter();assert.equal(h.back.dataset.masterEntrance,'pending');assert.equal(h.root.dataset.masterMotion,'paused');
  h.open();assert.equal(h.back.dataset.masterEntrance,'shown');assert.equal(h.front.dataset.masterEntrance,'shown');
  const entrance=h.records.filter(a=>a.id==='rimba-master-enter');assert.equal(entrance.length,2);
  const back=entrance.find(a=>a.effect.target===h.back),front=entrance.find(a=>a.effect.target===h.front);
- assert.equal(back.options.duration,4200);assert.equal(back.options.delay,0);assert.equal(front.options.delay,240);
+ assert.equal(back.options.duration,1300);assert.equal(back.options.delay,0);assert.equal(front.options.delay,70);
  assert.ok(entrance.every(a=>!a.keyframes[0].scale||Number(a.keyframes[0].scale)<=1),'Full-width artwork never grows beyond the reader during its entrance');
  assert.ok(entrance.every(a=>!('transform' in a.keyframes[0])),'The theme retains ownership of anchor flips and camera transforms');
  assert.equal(back.keyframes[0].opacity,0,'A pending asset must be concealed until its own turn');
- h.enter(false);assert.equal(back.playState,'paused');h.enter();assert.equal(back.playState,'running');h.controller.destroy();
+ h.enter(false);assert.equal(back.playState,'idle');assert.equal(h.back.dataset.masterEntrance,'complete','no half-revealed asset waits off screen');
+ h.enter();assert.equal(h.records.filter(a=>a.id==='rimba-master-enter').length,2,'returning never replays');h.controller.destroy();
 });
 
 test('text, links and foreground videos join the same ordered asset sequence',()=>{
@@ -203,7 +212,7 @@ test('an unlimited gallery starts only visible assets and the next visible batch
  assert.equal(h.gallery[0].dataset.masterEntrance,'shown');assert.equal(h.gallery[90].dataset.masterEntrance,'pending');
  h.scrollTo(10800);assert.equal(h.gallery[90].dataset.masterEntrance,'shown');
  const late=h.records.find(a=>a.id==='rimba-master-enter'&&a.effect.target===h.gallery[90]);
- assert.ok(late.options.delay<=4800);assert.equal(h.records.find(a=>a.effect.target===h.gallery[0]&&a.id==='rimba-master-enter').playState,'paused');
+ assert.ok(late.options.delay<=480);assert.equal(h.gallery[0].dataset.masterEntrance,'complete');
  h.controller.destroy();
 });
 
@@ -293,4 +302,93 @@ test('background music never masquerades as foreground video or pauses scene mot
  h.nativeEvents.get('pause')({target:{tagName:'AUDIO'}});h.flush();assert.equal(h.root.dataset.masterMotion,'paused');
  h.nativeEvents.get('pause')({target:{tagName:'VIDEO',muted:true,loop:true,controls:false}});h.flush();assert.equal(h.root.dataset.masterMotion,'paused');
  h.nativeEvents.get('ended')({target:{tagName:'VIDEO'}});h.flush();assert.equal(h.root.dataset.masterMotion,'running');h.controller.destroy();
+});
+
+test('a block the template reveals itself receives no second entrance from the shared engine',()=>{
+ for(const [name,value] of [['data-sg-state','pending'],['data-ml-reveal-state','shown'],['data-garden-state','entered']]){
+  const h=harness({content:true});h.scene.attributes=[{name,value}];h.enter();h.open();
+  assert.equal(h.records.some(a=>a.id==='rimba-master-enter'),false,name);
+  assert.ok([h.heading,h.back,h.front].every(element=>element.dataset.masterEntrance==='complete'),name+' exposes its copy to the theme');
+  h.controller.destroy();
+ }
+ const shared=harness({content:true});shared.scene.attributes=[{name:'data-warm-state',value:'pending'},{name:'data-motion-state',value:'running'}];shared.enter();shared.open();
+ assert.equal(shared.heading.dataset.masterEntrance,'shown','Warm Narrative hands its reveal to the shared engine');shared.controller.destroy();
+ const framer=harness();framer.front.style={opacity:'0'};framer.enter();framer.open();
+ assert.equal(framer.front.dataset.masterEntrance,'complete','inline motion styles keep their own entrance');
+ assert.equal(framer.back.dataset.masterEntrance,'shown');framer.controller.destroy();
+});
+
+test('an image that is still loading waits for its pixels before its entrance starts',()=>{
+ const h=harness(),listeners=new Map();
+ h.front.complete=false;h.front.addEventListener=(name,fn)=>listeners.set(name,fn);h.front.removeEventListener=name=>listeners.delete(name);
+ h.enter();h.open();
+ assert.equal(h.back.dataset.masterEntrance,'shown');assert.equal(h.front.dataset.masterEntrance,'pending');
+ assert.ok(!h.records.some(a=>a.id==='rimba-master-enter'&&a.effect.target===h.front));
+ listeners.get('load')();h.flush();
+ const entry=h.records.find(a=>a.id==='rimba-master-enter'&&a.effect.target===h.front);
+ assert.equal(h.front.dataset.masterEntrance,'shown');assert.equal(entry.options.delay,0,'a late image starts at once instead of joining the old queue');
+ assert.equal(listeners.size,0);h.controller.destroy();
+});
+
+test('each category moves in its own character',()=>{
+ const entrance=(h,element)=>h.records.find(a=>a.id==='rimba-master-enter'&&a.effect.target===element);
+ const floral=harness({templateId:'pavilion-romance',frontSource:'/images/rose-stem.webp'});floral.enter();floral.open();
+ assert.deepEqual(entrance(floral,floral.front).keyframes,[{opacity:0,translate:'0 6px',scale:'.92',rotate:'-3deg',transformOrigin:'50% 100%'},{opacity:1,translate:'0 0',scale:'1',rotate:'0deg',transformOrigin:'50% 100%'}],'flowers unfurl from their stem');
+ floral.controller.destroy();
+ const adat=harness({templateId:'dayak',frontBounds:{top:0,bottom:40,width:320,height:40}});adat.enter();adat.open();
+ assert.deepEqual(entrance(adat,adat.front).keyframes,[{opacity:0,clipPath:'inset(0 50% 0 50%)'},{opacity:1,clipPath:'inset(0 0% 0 0%)'}],'a wide motif opens from its centre');
+ assert.deepEqual(entrance(adat,adat.back).keyframes,[{opacity:0,translate:'0 6px',scale:'.97'},{opacity:1,translate:'0 0',scale:'1'}]);
+ adat.controller.destroy();
+ const minimal=harness({templateId:'noir-vow',content:true});minimal.enter();minimal.open();
+ assert.deepEqual(entrance(minimal,minimal.heading).keyframes,[{opacity:0,translate:'0 8px'},{opacity:1,translate:'0 0'}],'minimalist copy has no blur');
+ assert.deepEqual(entrance(minimal,minimal.back).keyframes,[{opacity:0},{opacity:1}]);
+ assert.ok(entrance(minimal,minimal.heading).options.duration<entrance(adat,adat.back).options.duration);
+ minimal.controller.destroy();
+ const elegant=harness({templateId:'sage-amour-scroll',content:true});elegant.enter();elegant.open();
+ assert.deepEqual(entrance(elegant,elegant.heading).keyframes[0],{opacity:0,translate:'0 8px',filter:'blur(5px)'});elegant.controller.destroy();
+});
+
+test('a template block reveal keeps its choreography but plays within the category tempo',()=>{
+ const h=harness({templateId:'melayu'});h.enter();h.open();
+ const rates=new Map();
+ const reveal=(name,attributes,duration,delay=0)=>{const target={name,tagName:'DIV',attributes,parentElement:h.scene,closest:()=>null};const animation={id:'',playState:'running',playbackRate:1,effect:{target,getTiming:()=>({iterations:1,duration,delay})},updatePlaybackRate(rate){rates.set(name,rate);}};h.records.push(animation);return target;};
+ const heading=reveal('heading',[{name:'data-ml-reveal-state',value:'shown'}],3400,200);
+ reveal('quick',[{name:'data-reveal',value:'shown'}],900);
+ reveal('rundown',[{name:'data-bv-rundown',value:'drawing'},{name:'data-reveal',value:'shown'}],3000);
+ reveal('free',[],3000);
+ const contains=h.root.contains;h.root.contains=element=>['heading','quick','rundown','free'].includes(element?.name)||contains(element);
+ h.scrollTo(0);
+ assert.equal(rates.get('heading'),3600/1500,'adat reveals fit in 1.5s, delay included');
+ assert.ok(!rates.has('quick'),'short reveals keep their tempo');
+ assert.ok(!rates.has('rundown'),'rundown ink follows the shared line clock');
+ assert.ok(!rates.has('free'),'motion outside a reveal (ambient, dialogs) is untouched');
+ h.scrollTo(0);assert.equal(rates.size,1,'each animation is governed once');
+ assert.ok(heading);h.controller.destroy();
+});
+
+test('a photo still loading after the wait enters on a quiet tint and develops when its pixels arrive',()=>{
+ const h=harness(),listeners=new Map();
+ h.front.complete=false;h.front.addEventListener=(name,fn)=>listeners.set(name,fn);h.front.removeEventListener=name=>listeners.delete(name);
+ h.enter();h.open();assert.equal(h.front.dataset.masterEntrance,'pending');
+ h.timers.at(-1)();h.flush();
+ assert.equal(h.front.dataset.masterEntrance,'shown','the entrance no longer waits for a slow network');
+ assert.equal(h.front.dataset.masterLoading,'true');
+ listeners.get('load')({type:'load'});
+ assert.equal(h.front.dataset.masterLoading,undefined);assert.equal(listeners.size,0);
+ h.controller.destroy();
+});
+
+test('one block reveal shares one tempo, and a block that draws ink keeps its authored pace',()=>{
+ const h=harness({templateId:'sage-amour-scroll'});h.enter();h.open();
+ const rates=new Map(),animation=(name,target,duration,delay=0,keyframes=[{opacity:0},{opacity:1}])=>{const item={id:'',playState:'running',playbackRate:1,effect:{target,getTiming:()=>({iterations:1,duration,delay}),getKeyframes:()=>keyframes},updatePlaybackRate(rate){rates.set(name,rate);}};h.records.push(item);return item;};
+ const block=(name,attributes)=>{const node={name,tagName:'DIV',attributes,parentElement:h.scene,closest:()=>null,animations:[]};node.getAnimations=()=>node.animations;return node;};
+ const timeline=block('timeline',[{name:'data-sr-state',value:'shown'}]),dot={name:'dot',tagName:'SPAN',attributes:[],parentElement:timeline,closest:()=>null};
+ timeline.animations=[animation('line',timeline,2600),animation('dot',dot,360,2000)];
+ const ink=block('ink',[{name:'data-sr-state',value:'shown'}]);
+ ink.animations=[animation('stroke',ink,3600,0,[{strokeDashoffset:'1'},{strokeDashoffset:'0'}]),animation('stroke-dot',ink,360,3000)];
+ const contains=h.root.contains;h.root.contains=element=>['timeline','dot','ink'].includes(element?.name)||contains(element);
+ h.scrollTo(0);
+ assert.equal(rates.get('line'),2600/1300);assert.equal(rates.get('dot'),2600/1300,'dots keep their place on the line');
+ assert.ok(!rates.has('stroke')&&!rates.has('stroke-dot'),'drawn ink keeps its own pace');
+ h.controller.destroy();
 });

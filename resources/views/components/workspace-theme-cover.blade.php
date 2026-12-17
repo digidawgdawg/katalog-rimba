@@ -5,9 +5,9 @@
     <path d="M275 160h50M300 135v50M275 815h50" stroke="{{ $workspaceTheme['accent'] }}" stroke-width="1"/>
     <g fill="{{ $workspaceTheme['theme']['colors']['text'] }}" text-anchor="middle" font-family="Georgia,serif">
         <text x="300" y="300" font-size="15" letter-spacing="5">THE WEDDING OF</text>
-        <text x="300" y="425" font-size="70">Liber</text>
+        <text x="300" y="425" font-size="70">Adam</text>
         <text x="300" y="495" font-size="38" font-style="italic" fill="{{ $workspaceTheme['accent'] }}">&amp;</text>
-        <text x="300" y="580" font-size="70">Sari</text>
+        <text x="300" y="580" font-size="70">Hawa</text>
         <text x="300" y="680" font-size="18" letter-spacing="3">20 · 06 · 2027</text>
         <text x="300" y="875" font-size="21">{{ $workspaceTheme['name'] }}</text>
         <text x="300" y="915" font-size="12" letter-spacing="4">RIMBA</text>

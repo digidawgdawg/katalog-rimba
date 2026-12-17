@@ -64,6 +64,7 @@ class MidtransGateway
     {
         abort_unless(($data['order_id'] ?? null) === $order->reference
             && ($data['payment_type'] ?? null) === ($order->payment_type ?? 'qris')
+            && (! array_key_exists('currency', $data) || $data['currency'] === 'IDR')
             && is_numeric($data['gross_amount'] ?? null) && (float) $data['gross_amount'] === (float) $order->total
             && (! $order->transaction_id || ($data['transaction_id'] ?? null) === $order->transaction_id), 422, 'Data pembayaran tidak sesuai pesanan.');
         if ($order->payment_type === 'bank_transfer' && isset($data['va_numbers'])) {

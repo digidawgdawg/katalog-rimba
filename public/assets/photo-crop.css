@@ -1,0 +1,143 @@
+.photo-crop-trigger {
+    justify-self: start;
+    min-height: 44px;
+    padding: 8px 0;
+    border: 0;
+    background: transparent;
+    color: var(--forest-light);
+    font: 500 14px/1.4 var(--sans);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.photo-crop-trigger[hidden],
+.photo-crop-dialog [hidden] {
+    display: none;
+}
+
+.invitation-editor .editor-gallery-caption:has(.photo-crop-trigger:not([hidden])) {
+    flex-wrap: wrap;
+    gap: 0 12px;
+}
+
+.invitation-editor .editor-gallery-caption:has(.photo-crop-trigger:not([hidden])) > span {
+    flex-basis: 100%;
+}
+
+.invitation-editor .editor-gallery-caption .photo-crop-trigger {
+    margin-left: 0;
+}
+
+.photo-crop-dialog {
+    position: fixed;
+    inset: 0;
+    width: min(34rem, calc(100% - 24px));
+    max-height: calc(100dvh - 24px);
+    margin: auto;
+    padding: clamp(16px, 4vw, 24px);
+    overflow: auto;
+    overscroll-behavior: contain;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 16px/1.5 var(--sans);
+}
+
+.photo-crop-dialog::backdrop {
+    background: rgb(23 33 26 / 60%);
+}
+
+.photo-crop-dialog h2 {
+    margin: 0 0 4px;
+    font: 500 22px/1.25 var(--sans);
+}
+
+.photo-crop-help {
+    margin: 0 0 14px;
+    font-size: 14px;
+}
+
+.photo-crop-stage {
+    display: grid;
+    place-items: center;
+    height: clamp(9rem, 37dvh, 21rem);
+    overflow: hidden;
+    border-radius: 4px;
+    background: var(--ink);
+}
+
+.photo-crop-stage canvas {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    background-color: var(--paper);
+    background-image: conic-gradient(var(--line) 25%, transparent 0 50%, var(--line) 0 75%, transparent 0);
+    background-size: 16px 16px;
+    cursor: grab;
+    touch-action: none;
+}
+
+.photo-crop-stage canvas:active {
+    cursor: grabbing;
+}
+
+.photo-crop-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 16px;
+    min-width: 0;
+    margin: 14px 0 0;
+    padding: 0;
+    border: 0;
+}
+
+.photo-crop-controls label {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+    font-size: 14px;
+}
+
+.photo-crop-controls :is(select, input) {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    accent-color: var(--forest);
+}
+
+.photo-crop-controls select {
+    padding: 6px 26px 6px 8px;
+    border: 1px solid var(--color-control, var(--forest));
+    border-radius: 4px;
+    background-color: var(--paper);
+    color: inherit;
+    font: inherit;
+    font-size: 16px;
+}
+
+.photo-crop-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.photo-crop-actions .button {
+    min-height: 44px;
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.photo-crop-dialog :disabled {
+    opacity: .55;
+    cursor: default;
+}
+
+.photo-crop-feedback {
+    margin: 10px 0 0;
+    font-size: 14px;
+}

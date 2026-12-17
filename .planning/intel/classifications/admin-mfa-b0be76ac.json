@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/specs/admin-mfa.md",
+  "type": "SPEC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Verifikasi dua langkah admin",
+  "summary": "Specifies the admin two-factor login: TOTP parameters, encrypted secrets, single-use recovery codes, challenge expiry, and admin/customer session separation.",
+  "scope": ["admin two-step verification", "TOTP", "@better-auth/utils OTP primitives", "Better Auth", "Laravel admin guard", "recovery codes", "admin password challenge context", "admin and customer sessions", "admin routes", "admin provisioning CLI"],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

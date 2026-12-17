@@ -1,0 +1,1897 @@
+[
+  {
+    "t": 0,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-animate aos-init",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-animate aos-init",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 105,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-animate aos-init",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-animate aos-init",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 192,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -133,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 302,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -314,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 395,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -417,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 493,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -491,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 615,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -591,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 787,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -697,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 1044,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -779,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 1122,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -810,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 887,
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 100)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 1346,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -884,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 857,
+      "opacity": "0.295384",
+      "transform": "matrix(1, 0, 0, 1, 0, 70.4616)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 1479,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -924,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 827,
+      "opacity": "0.604729",
+      "transform": "matrix(1, 0, 0, 1, 0, 39.5271)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 1586,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -956,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init",
+      "transition": "opacity, transform",
+      "animation": "none"
+    },
+    "music": {
+      "top": 808,
+      "opacity": "0.785239",
+      "transform": "matrix(1, 0, 0, 1, 0, 21.4761)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 2225,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -1013,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 2290,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -1013,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 2414,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -1013,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 2497,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -1013,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 2791,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "opening": {
+      "top": -1013,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "top-cover hide",
+      "transition": "1.8s cubic-bezier(0.23, 0.56, 0.38, 0.78)",
+      "animation": "none"
+    },
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 3036,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 3177,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 3294,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 3483,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 3760,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4010,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4072,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0",
+      "transform": "matrix(0.6, 0, 0, 0.6, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4126,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0.00618128",
+      "transform": "matrix(0.602473, 0, 0, 0.602473, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4233,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 88,
+      "opacity": "0.0360928",
+      "transform": "matrix(0.614437, 0, 0, 0.614437, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4596,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 85,
+      "opacity": "0.279962",
+      "transform": "matrix(0.711985, 0, 0, 0.711985, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4673,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 84,
+      "opacity": "0.35602",
+      "transform": "matrix(0.742408, 0, 0, 0.742408, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4759,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 83,
+      "opacity": "0.444632",
+      "transform": "matrix(0.777853, 0, 0, 0.777853, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 4840,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 83,
+      "opacity": "0.48654",
+      "transform": "matrix(0.794616, 0, 0, 0.794616, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5035,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 81,
+      "opacity": "0.642654",
+      "transform": "matrix(0.857062, 0, 0, 0.857062, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5108,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 81,
+      "opacity": "0.682438",
+      "transform": "matrix(0.872975, 0, 0, 0.872975, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5334,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 79,
+      "opacity": "0.795648",
+      "transform": "matrix(0.918259, 0, 0, 0.918259, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5422,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 79,
+      "opacity": "0.833531",
+      "transform": "matrix(0.933413, 0, 0, 0.933413, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5517,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 79,
+      "opacity": "0.861015",
+      "transform": "matrix(0.944406, 0, 0, 0.944406, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5606,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 78,
+      "opacity": "0.885208",
+      "transform": "matrix(0.954083, 0, 0, 0.954083, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5789,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 78,
+      "opacity": "0.924794",
+      "transform": "matrix(0.969918, 0, 0, 0.969918, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 5969,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 78,
+      "opacity": "0.959272",
+      "transform": "matrix(0.983709, 0, 0, 0.983709, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 6099,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "0.975617",
+      "transform": "matrix(0.990247, 0, 0, 0.990247, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 6178,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "0.983465",
+      "transform": "matrix(0.993386, 0, 0, 0.993386, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 6847,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 6995,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 7069,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 7159,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 7322,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 7564,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 7689,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  },
+  {
+    "t": 7976,
+    "y": 0,
+    "body": "  aulia original  preset-original",
+    "cover": {
+      "top": 0,
+      "opacity": "1",
+      "transform": "none",
+      "visibility": "visible",
+      "display": "flex",
+      "classes": "cover ",
+      "transition": "all",
+      "animation": "none"
+    },
+    "title": {
+      "top": 77,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "prime-title aos-init aos-animate",
+      "transition": "opacity 2.5s 1.8s, transform 2.5s 1.8s",
+      "animation": "none"
+    },
+    "music": {
+      "top": 787,
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visibility": "visible",
+      "display": "block",
+      "classes": "music-outer aos-init aos-animate",
+      "transition": "opacity 1s 0.3s, transform 1s 0.3s",
+      "animation": "none"
+    }
+  }
+]

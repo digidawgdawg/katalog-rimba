@@ -31,8 +31,8 @@
         "height": 1536
       },
       "transparent": false,
-      "bytes": 211074,
-      "sha256": "d401a413e90760660b4442cc277ba98516aa282edbb414fb8c563415389ec489",
+      "bytes": 138158,
+      "sha256": "5095d1f842785ed3c86b74f6dda4dcccc602dff4e27c9e7a9af838d237886fcd",
       "source": "Built-in imagegen",
       "licenseStatus": "generated",
       "prompt": "Original photograph of fictional adult Malay bride and groom at an ivory palace veranda, modest plum baju kurung and hijab, black baju Melayu, songket samping, songkok, no text or logo."
@@ -145,8 +145,8 @@
         "height": 1536
       },
       "transparent": false,
-      "bytes": 207240,
-      "sha256": "14bf0ffb1f79fb9b9eafa7b3ca09eb7fd0c83c860fa889503960838fbe1831a4",
+      "bytes": 144248,
+      "sha256": "ffcc03cfff36a38ed1fd5a5ad1baa8b114afba57da3cf4229452c805e69f1ace",
       "licenseStatus": "generated",
       "generationTool": "image_gen (built-in)",
       "generationMode": "generate",

@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/security/prelaunch-security-2026-11-25.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Laporan Sementara Keamanan Pra-Launching — Rimba",
+  "summary": "Interim pre-launch security audit of the Rimba invitation SaaS: checklist results, findings T1–T7, open operational gaps, and conditional launch decision.",
+  "scope": ["Rimba invitation SaaS", "admin authentication and TOTP", "customer registration", "Midtrans payments", "WordPress template importer", "order GET endpoint", "security headers", "dependency audit", "Better Auth session store", "Google OAuth", "privacy and personal data", "backup and restore", "monitoring and alerts"],
+  "cross_refs": ["../../../cek keamanan pra launching.md", "../admin-mfa.md", "../google-login.md"],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

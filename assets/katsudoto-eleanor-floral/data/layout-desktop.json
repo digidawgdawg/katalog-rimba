@@ -1,0 +1,26 @@
+[
+ {
+  "cls": "kat-page__side-to-side",
+  "x": 0,
+  "w": 1440,
+  "h": 17629.5
+ },
+ {
+  "cls": "primary-pane",
+  "x": 0,
+  "w": 878.390625,
+  "h": 900
+ },
+ {
+  "cls": "secondary-pane",
+  "x": 878.40625,
+  "w": 561.59375,
+  "h": 17629.5
+ },
+ {
+  "cls": "top-cover tc-none both mobile desk",
+  "x": 0,
+  "w": 0,
+  "h": 0
+ }
+]

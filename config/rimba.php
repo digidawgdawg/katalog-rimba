@@ -45,6 +45,7 @@ return [
     ],
     'bundled_noir_vow' => env('RIMBA_BUNDLED_NOIR_VOW', true),
     'bundled_renderers' => env('RIMBA_BUNDLED_RENDERERS', true),
+    'allow_external_renderers' => env('RIMBA_ALLOW_EXTERNAL_RENDERERS', false),
     'react_renderers' => [
         'noir-vow' => env('RIMBA_NOIR_VOW_RENDERER_URL', env('APP_ENV') === 'local' ? 'http://127.0.0.1:3105' : null),
         'twilight-castle' => env('RIMBA_TWILIGHT_CASTLE_RENDERER_URL', env('APP_ENV') === 'local' ? 'http://127.0.0.1:3104' : null),
@@ -61,6 +62,7 @@ return [
         'rose' => ['label' => 'Merah muda', 'thumbnail' => 'renjana'],
     ],
     'admin_idle_minutes' => 30,
+    'admin_totp_required' => env('RIMBA_ADMIN_TOTP_REQUIRED', false),
     'trusted_links' => [
         'maps' => [
             'google.com' => '/maps', 'www.google.com' => '/maps', 'maps.google.com' => '/',

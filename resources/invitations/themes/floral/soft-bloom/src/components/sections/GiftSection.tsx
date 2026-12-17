@@ -56,7 +56,7 @@ export default function GiftSection({ bankAccounts }: { bankAccounts: Invitation
 
   return (
     <section id="gift" className="snap-section flow-section reveal-scope" style={rhythmVars("gift")}>
-      <SceneBackground file="LatarDaun.webp" scrim={0.55} edgeFade />
+      <SceneBackground file="LatarLangit.webp" scrim={0.4} edgeFade />
       <TopFrame opacity={0.85} zIndex={1} />
       <SectionDecor corners={["bl", "br"]} size="clamp(120px, 32vw, 220px)" opacity={0.88} />
 

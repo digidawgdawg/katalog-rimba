@@ -1,6 +1,6 @@
 <section id="music" class="admin-section"><div class="admin-editor-list">
     <details class="admin-disclosure" name="music-editor" @if($tracks->isEmpty() || old('_editing_music') === 'new') open @endif>
-        <summary><span><strong>Tambah Lagu Baru</strong><small>MP3, OGG, atau M4A · maksimal 10 MB</small></span><span class="disclosure-toggle" aria-hidden="true">+</span></summary>
+        <summary><span><strong>Tambah Lagu Baru</strong><small>MP3, OGG, atau M4A, maksimal 10 MB</small></span><span class="disclosure-toggle" aria-hidden="true">+</span></summary>
         <form class="form-panel form-stack" method="POST" action="{{ route('admin.music.store') }}" enctype="multipart/form-data" data-submit-once data-pending-label="Mengunggah…">
             @csrf<input type="hidden" name="_editing_music" value="new">
             <label>Judul lagu<input name="name" value="{{ old('_editing_music') === 'new' ? old('name') : '' }}" required maxlength="100"></label>

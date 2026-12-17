@@ -1,0 +1,292 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Timeless Romance — an evening theatre after the reference: charcoal stage (#17130E), burgundy
+ * velvet (#48110C), antique gold (#A29166) and ivory paper (#E7E4DB) panels. Sections hand off with
+ * the reference's seams — curtains opening on the agenda, a torn burgundy edge after the rundown and a
+ * scalloped edge into the thank-you. Motion follows its AOS grammar (see Stationery `aos`).
+ */
+:root{--bg:#17130E;--surface:#E7E4DB;--surface2:#48110C;--text:#E7E4DB;--textMuted:#BDB29A;--textDim:#8E8370;--accent:#A29166;--gold:#B8A274;--goldLight:#E3D3A6;--goldDim:#7E6E4C;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:Jost,Arial,sans-serif;--font-script:'Great Vibes','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-display);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote{margin:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--goldLight);outline-offset:4px}
+
+.tr-master{--ink:#3A2E24;--wine:var(--surface2);--tr-ease:ease;--tr-play:paused;position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:400 16px/1.7 var(--font-display)}
+.tr-master .rimba-slideshow{height:100%;width:100%}
+.tr-master [data-scroll-reader]{scrollbar-width:none;background:var(--bg)}.tr-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.tr-master [data-continuous-sections] .master-slide{min-height:0}
+.tr-master .master-slide{overflow:clip}
+
+/* ——— Shared type ——— */
+.tr-sec{position:relative;padding:80px 26px;text-align:center;isolation:isolate}
+.tr-script{font:400 clamp(44px,13.5cqw,58px)/1.15 var(--font-script);color:var(--accent);overflow-wrap:anywhere;text-wrap:balance;padding-inline:.12em}
+.tr-script-ink{color:var(--wine)}
+.tr-eyebrow{font:500 15px/1.6 var(--font-display);letter-spacing:.02em;color:var(--text)}
+.tr-lede{max-width:330px;margin:14px auto 34px;font-size:15px;line-height:1.75;color:var(--text)}
+.tr-prose{white-space:pre-line;overflow-wrap:anywhere}
+.tr-note{font-size:12px;line-height:1.8;color:var(--textMuted);margin-bottom:14px}
+.tr-hashtag{font:italic 500 17px/1.6 var(--font-display);color:var(--accent)}
+.tr-caps{font:500 15px/1.5 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--goldLight)}
+.tr-art{display:block;pointer-events:none;user-select:none}.tr-art>img{display:block;width:100%;height:auto}
+.tr-divider{width:min(62%,240px);margin:22px auto 0}
+.tr-button,.tr-text-button{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:44px;max-width:100%;padding:10px 28px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink,#FBF7EE);font:500 15px/1.4 var(--font-display);letter-spacing:.03em;text-decoration:none;box-shadow:0 8px 20px -10px #000c;transition:filter .2s ease,transform .2s ease}
+.tr-button:active{transform:scale(.97)}.tr-button:hover{filter:brightness(1.08)}
+.tr-button-dark{background:#56483B;color:#E7E4DB}
+.tr-text-button{background:transparent;box-shadow:none;color:inherit;padding:8px 4px;border-radius:0;text-decoration:underline;text-underline-offset:6px;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent)}
+.tr-feedback{display:block;min-height:1em;font-size:13px;line-height:1.7;margin-top:10px;overflow-wrap:anywhere}
+.tr-photo-fallback{display:grid;place-items:center;width:100%;height:100%;background:#2A221A;font:400 52px var(--font-script);color:var(--accent)}
+.tr-ivory-card{position:relative;max-width:420px;margin:0 auto;padding:30px 24px;background:var(--surface);color:var(--ink);border-radius:14px;box-shadow:0 22px 40px -24px #000;text-align:left}
+
+/* ——— Frames: the photo sits in the aperture, gilt above ——— */
+.tr-arch{position:relative;width:min(74%,300px);aspect-ratio:848/1201;margin:0 auto;isolation:isolate}
+.tr-arch-window{position:absolute;inset:7.4% 9% 4.6%;overflow:hidden;border-radius:50% 50% 0 0/31% 31% 0 0;background:#2A221A}
+.tr-arch-frame,.tr-oval-frame,.tr-gilt-frame{position:absolute;inset:0;z-index:1;filter:drop-shadow(0 12px 18px #000b)}
+.tr-arch-window img,.tr-oval-window img,.tr-gilt-window img{display:block;width:100%;height:100%;object-fit:cover}
+.tr-oval{position:relative;aspect-ratio:888/1140;isolation:isolate}
+.tr-oval-window{position:absolute;inset:11% 13.5% 10%;overflow:hidden;border-radius:50%;background:#2A221A}
+.tr-gilt{position:relative;isolation:isolate}
+.tr-gilt-portrait{aspect-ratio:802/1000}.tr-gilt-landscape{aspect-ratio:1100/819}
+.tr-gilt-window{position:absolute;overflow:hidden;background:#2A221A}
+.tr-gilt-portrait .tr-gilt-window{inset:11.4% 14.2%}.tr-gilt-landscape .tr-gilt-window{inset:12.6% 9.8%}
+
+/* ——— Theatre props ——— */
+.tr-drapes{position:absolute;inset:0 0 auto;height:100%;pointer-events:none;z-index:0}
+.tr-drape{position:absolute;top:-2%;width:44%;max-width:260px}
+.tr-drape-left{left:-6%}.tr-drape-right{right:-6%;scale:-1 1}
+.tr-chandelier{position:absolute;left:50%;top:-6px;width:min(44%,200px);translate:-50% 0;z-index:1}
+.tr-chandelier>img{transform-origin:50% 0}
+.tr-candles{position:absolute;display:block;width:96px;z-index:2}.tr-candles>img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 12px #000c)}
+/* The candelabra is painted lit; each glow sits on a painted flame and flickers. */
+.tr-flame{position:absolute;width:26%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#FFE7A8b0 0,#FFC46440 38%,transparent 70%);mix-blend-mode:screen;transform-origin:50% 60%;pointer-events:none}
+.tr-flame-1{left:15.5%;top:11.8%}.tr-flame-2{left:50.9%;top:3.1%}.tr-flame-3{left:86.9%;top:20%}
+.tr-smoke{position:absolute;left:42%;top:-32%;width:18%;height:34%;pointer-events:none}.tr-smoke i{position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e8e2d677,transparent 68%);filter:blur(5px);opacity:0}
+.tr-satin{position:absolute;left:-30%;right:-30%;bottom:-2px;z-index:2;pointer-events:none}
+.tr-rose{position:absolute;width:58%;max-width:250px;z-index:3}
+.tr-rose>img{filter:drop-shadow(0 10px 12px #0009)}
+.tr-rose-left>img{transform-origin:85% 85%}.tr-rose-right>img{transform-origin:15% 85%}
+.tr-rose-maroon>img{transform-origin:18% 12%}.tr-rose-maroon.tr-rose-right{scale:-1 1}
+.tr-monogram{position:relative;display:flex;justify-content:center;font:400 54px/1 var(--font-script);color:var(--accent);height:62px}
+.tr-monogram span:last-child{margin-left:-.28em;margin-top:.28em}
+.tr-seal{position:absolute;display:block;width:62px}.tr-seal img{display:block;width:100%;height:auto;filter:drop-shadow(0 4px 6px #0007)}
+
+/* ——— Cover: curtains part over the stage ——— */
+.tr-cover{position:relative;min-height:100svh;padding:226px 22px 54px;text-align:center;overflow:hidden;background:radial-gradient(ellipse 70% 45% at 50% 42%,#2B2219,var(--bg) 72%)}
+.tr-cover .tr-drape{width:48%;top:-1%}
+.tr-cover .tr-monogram{margin-bottom:12px}
+.tr-cover-stage{position:relative;width:min(80%,320px);margin:0 auto}
+.tr-cover-stage .tr-arch{width:100%}
+.tr-cover-stage .tr-rose-left{left:-26%;bottom:-14%;width:66%}
+.tr-cover-stage .tr-cover-ivory{right:-20%;bottom:30%;width:42%;z-index:1}
+.tr-cover-candles{right:-18%;bottom:-4%;width:34%}
+.tr-cover[data-has-photo=false] .tr-cover-stage{min-height:160px}
+.tr-cover-copy{position:relative;z-index:3;margin-top:30px}
+.tr-names{display:grid;font-size:clamp(46px,14cqw,60px);line-height:1.2;margin-top:6px}
+.tr-names span:last-child{padding-left:1.6em}
+.tr-date{margin-top:12px;font-size:15px;letter-spacing:.06em;color:var(--textMuted)}
+.tr-guest{display:grid;margin-top:16px;font-size:15px}.tr-guest small{font:500 10px/1.8 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+
+/* ——— Greeting: the ivory quote card with a medallion and a painting peeking in ——— */
+.tr-greeting{padding:90px 26px 190px;text-align:left}
+.tr-quote-card{position:relative;z-index:2;width:min(88%,340px);padding:58px 26px 64px;background:var(--surface);color:var(--ink);border-radius:14px;box-shadow:0 24px 40px -26px #000}
+.tr-quote-card h2{font-size:40px;line-height:1.15;margin-bottom:16px}
+.tr-quote-card .tr-prose{font-size:15px;line-height:1.75}
+.tr-quote-card blockquote{margin-top:18px;font-style:italic;font-size:15px;color:var(--wine)}
+.tr-greeting-painting{position:absolute;right:-22%;top:40px;width:48%;z-index:1}
+.tr-greeting-medallion{position:absolute;right:4%;bottom:24px;width:38%;max-width:170px;z-index:3}
+.tr-greeting-medallion .tr-rose{left:-52%;bottom:-18%;width:96%}
+
+/* ——— Couple: names first, then the gilt portrait with satin, roses and candles ——— */
+.tr-couple .tr-script:first-child{margin-bottom:6px}
+.tr-person{position:relative;margin-top:44px}
+.tr-person-name{font-size:clamp(40px,12cqw,52px);text-align:left;padding-left:2px}
+.tr-parents{max-width:240px;margin:8px 0 0 auto;text-align:right;font-size:14px;line-height:1.6}
+.tr-ig{display:flex;width:max-content;align-items:center;gap:6px;margin:10px 0 0 auto;padding-bottom:3px;border-bottom:1px solid currentColor;font-size:14px;text-decoration:none}.tr-ig svg{width:16px;height:16px}
+.tr-person-stage{position:relative;width:min(64%,250px);margin:26px 0 20px}
+.tr-person-groom .tr-person-name{text-align:right}
+.tr-person-groom .tr-parents,.tr-person-groom .tr-ig{margin-left:0;margin-right:auto;text-align:left}
+.tr-person-groom .tr-person-stage{margin-left:auto}
+.tr-person-satin{position:absolute;left:30%;top:24%;width:150%;z-index:-1;rotate:-12deg}
+.tr-person-groom .tr-person-satin{left:auto;right:30%;rotate:12deg}.tr-person-groom .tr-person-satin img{scale:-1 1}
+.tr-person-stage .tr-rose{width:74%;bottom:-14%}.tr-person-stage .tr-rose-left{left:-16%}.tr-person-stage .tr-rose-right{right:-16%}
+.tr-person-candles{right:-26%;bottom:4%;width:34%}.tr-person-groom .tr-person-candles{right:auto;left:-26%}
+.tr-separator{margin:38px auto 0}
+
+/* ——— Save the date: a burgundy stage with chandelier, gold rings counting down, candles and satin ——— */
+.tr-savedate{padding:0}
+.tr-stage-box{position:relative;overflow:hidden;min-height:640px;padding:200px 26px 270px;background:radial-gradient(ellipse 60% 40% at 50% 30%,#6A1A18,transparent 75%),repeating-linear-gradient(90deg,#3A0C09 0 22px,#4E130F 22px 30px,#3A0C09 30px 52px),var(--wine);box-shadow:inset 0 30px 60px #0009,inset 0 -40px 60px #0008}
+.tr-pillar{position:absolute;bottom:34px;width:74px;z-index:1}.tr-pillar>img{filter:drop-shadow(0 12px 20px #000c)}.tr-pillar-left{left:-8px}.tr-pillar-right{right:-8px}
+.tr-stage-rose{bottom:-4px;width:44%;z-index:4}.tr-stage-box .tr-rose-left{left:-10%}.tr-stage-box .tr-rose-right{right:-10%}
+.tr-stage-chandelier{top:-4px}
+.tr-savedate-title{position:relative;z-index:2;color:var(--goldLight)}
+.tr-countdown{position:relative;z-index:2;display:flex;justify-content:center;gap:14px;margin:30px auto 0}
+.tr-countdown>div{display:flex;flex-direction:column;align-items:center;gap:8px}
+.tr-countdown dd{display:grid;place-items:center;width:58px;height:58px;margin:0;border:1px solid var(--goldLight);border-radius:50%;font:500 22px/1 var(--font-display);color:var(--goldLight);font-variant-numeric:tabular-nums lining-nums;background:#0003}
+.tr-countdown dt{font:italic 14px/1 var(--font-display);color:var(--text)}
+.tr-calendar{position:relative;z-index:2;margin-top:24px;color:var(--goldLight)}
+.tr-stage-candles{bottom:96px;width:84px;z-index:3}.tr-stage-candles-left{left:72px}.tr-stage-candles-right{right:72px}
+.tr-stage-satin{left:-30%;right:-30%;bottom:-6px;z-index:3}
+
+/* ——— The wedding day: curtains open onto an ivory damask arch panel ——— */
+.tr-agenda{position:relative;padding:0 22px;background:var(--wine)}
+.tr-agenda-open{padding-top:120px;overflow:hidden}
+.tr-agenda-drapes .tr-drape{width:52%;top:0}
+.tr-agenda-chandelier{top:0;width:40%;z-index:3}
+.tr-panel{position:relative;z-index:2;max-width:400px;margin:0 auto;padding:40px 24px 30px;color:var(--ink);background:url(/assets/renderers/timeless-romance/images/tr-damask-woven.webp) 50% 0/184px,var(--surface)}
+.tr-agenda-open .tr-panel{border-radius:200px 200px 0 0;padding-top:96px}
+.tr-agenda-close{padding-bottom:70px}
+.tr-agenda-close .tr-panel{border-radius:0 0 200px 200px;padding-bottom:120px}
+.tr-agenda-solo{padding-top:80px}.tr-agenda-solo .tr-panel{border-radius:200px;padding-top:96px}
+.tr-agenda-title{font-size:clamp(44px,13cqw,56px)}
+.tr-datebox{margin:24px auto 8px;max-width:270px;padding:14px 12px;border:2px solid #B8A274;outline:1px solid #B8A274;outline-offset:4px;border-radius:40px;background:#F5F1E8;box-shadow:0 0 0 7px #E7E4DB,0 0 0 8px #8E7A4F}
+.tr-datebox-day{font-size:15px;color:var(--ink)}
+.tr-date-crest{display:flex;justify-content:center;align-items:center;gap:0;font-size:15px;color:var(--ink)}
+.tr-date-crest span{padding:0 12px}.tr-date-crest span+span{border-left:1px solid #8E7A4F}
+.tr-event{display:grid;justify-items:center;gap:4px;padding-top:26px}
+.tr-rings{width:64px;margin-bottom:4px}
+.tr-event h3{font-size:clamp(42px,12cqw,52px);line-height:1.15}
+.tr-event-time{font-size:14px;letter-spacing:.08em;color:#56483B}
+.tr-venue{margin-top:10px;font-size:18px;font-weight:600;color:var(--ink)}
+.tr-address{font-size:14px;line-height:1.6;color:#56483B;white-space:pre-line}
+.tr-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:14px;color:var(--ink)}
+.tr-panel-rule{margin:0 auto}
+
+/* ——— Dress code ——— */
+.tr-dress h3{font-size:22px;color:var(--goldLight);margin-top:18px}.tr-dress p{max-width:330px;margin:8px auto 0;font-size:15px}
+.tr-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:26px}
+.tr-swatch-item{display:grid;justify-items:center;gap:8px;width:68px}
+.tr-swatch{width:54px;height:54px;border-radius:50%;background:var(--tr-swatch);box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--accent)}
+.tr-swatch-item small{font-size:13px;line-height:1.4}
+.tr-attire-avoid{margin-top:24px}.tr-attire-avoid h4{font:500 12px/1.7 var(--font-body);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}.tr-attire-avoid p{font-size:14px}
+
+/* ——— Rundown: burgundy, the first moment in a gilt cartouche; the section tears into the dark ——— */
+.tr-rundown{--tear:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 46' preserveAspectRatio='none'%3E%3Cpath d='M0 20l12-6 9 8 14-10 10 7 16-4 8 9 15-11 12 6 10-3 7 8 13-12 11 9 18-5 9 7 12-9 7 4 14-6 10 10 16-8 8 5 11-7 14 9 9-4 12 6 6-8 15 5 10-6 13 8 9-10 6-18 6 18 12 6 8-5 14 7 10-8 9 6 8-4V46H0z'/%3E%3C/svg%3E");background:var(--wine);padding-bottom:120px}
+.tr-rundown::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:46px;background:var(--bg);z-index:0;-webkit-mask:var(--tear) 0 0/100% 100%;mask:var(--tear) 0 0/100% 100%}
+.tr-rundown::before{content:"";position:absolute;left:0;right:0;bottom:16px;height:40px;background:#F3EEE4;z-index:0;-webkit-mask:var(--tear) 30px 0/100% 100%;mask:var(--tear) 30px 0/100% 100%}
+.tr-itinerary{margin-top:30px}
+.tr-itinerary ol{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:18px;font-size:15px;color:#D9C9A4}
+.tr-itinerary li{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.tr-cartouche{position:relative;margin:0 auto 6px;width:min(100%,300px);padding:16px 18px;color:var(--text);border:2px solid var(--gold);outline:1px solid var(--goldDim);outline-offset:5px;border-radius:30px;background:linear-gradient(#5A1712,#3A0C09);box-shadow:0 0 0 9px var(--wine),0 0 0 10px var(--gold)}
+
+/* ——— Gallery: a salon wall of gilt frames ——— */
+.tr-gallery{padding-inline:18px}
+.tr-collage{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px;margin-top:30px;align-items:center}
+.tr-collage>button{padding:0;border:0;background:none;color:inherit;display:block}
+.tr-collage-big{grid-column:span 3}.tr-collage-medium{grid-column:span 2}.tr-collage-small{grid-column:span 1}
+.tr-master [data-gallery-hint]{margin:14px 0 0!important;font-size:12px!important;color:var(--textMuted)}
+.tr-master [data-gallery-controls]{display:none}
+.tr-master [data-gallery-dialog]{background:#0D0A07F2!important;color:#fff!important}
+.tr-master [data-gallery-dialog] [data-gallery-controls]{display:flex}
+.tr-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.tr-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Love story: parchment chapters, a gold clip and a wax seal ——— */
+.tr-story-title{text-align:right}
+.tr-story-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:26px -26px 0;padding:6px 26px 30px;scrollbar-width:none}.tr-story-track::-webkit-scrollbar{display:none}
+.tr-parchment{position:relative;flex:0 0 86%;scroll-snap-align:center;min-height:440px;padding:20% 30px 84px;color:var(--ink);background:url(/assets/renderers/timeless-romance/images/tr-parchment.webp) center/100% 100% no-repeat;filter:drop-shadow(0 18px 20px #0009)}
+.tr-story-photo{aspect-ratio:4/3;overflow:hidden;margin-bottom:18px;box-shadow:0 4px 10px #0005}.tr-story-photo img{width:100%;height:100%;object-fit:cover}
+.tr-story-year{font:500 12px/1.6 var(--font-body);letter-spacing:.2em;color:#8E7A4F}
+.tr-parchment h3{font-size:20px;font-weight:600;margin:4px 0 8px}.tr-parchment p{font-size:15px;line-height:1.7}
+.tr-parchment .tr-seal{left:16px;bottom:22px}
+.tr-dots{display:flex;justify-content:center;gap:8px}.tr-dots i{width:7px;height:7px;border-radius:50%;background:var(--goldDim);transition:background .3s}.tr-dots i[data-active=true]{background:var(--goldLight)}
+
+/* ——— Footage ——— */
+.tr-footage{max-width:400px;margin:30px auto 0;padding:10px 10px 14px;background:var(--surface);border-radius:10px;box-shadow:0 24px 40px -24px #000}
+.tr-film{position:relative}.tr-film video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#000;border-radius:4px}
+.tr-film [role=alert]{color:var(--ink);padding-top:10px}
+.tr-footage-caption{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-top:10px;font:600 14px/1 var(--font-display);color:var(--wine)}.tr-footage-caption span{font-size:22px}
+
+/* ——— RSVP ——— */
+.tr-rsvp .tr-ivory-card{margin-top:4px}
+.tr-rsvp form{margin-top:6px}.tr-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.tr-rsvp label{display:block;font-size:14px;color:#56483B;margin-bottom:2px}
+.tr-rsvp input:not([type=radio]),.tr-rsvp textarea{width:100%;min-height:44px;margin:0 0 18px;padding:8px 2px;border:0;border-bottom:1px solid #8E7A4F;background:transparent;border-radius:0;font-size:16px;color:var(--ink)}
+.tr-rsvp textarea{resize:vertical}
+.tr-attendance{margin-bottom:16px!important}.tr-attendance legend{font-size:14px;color:#56483B;margin-bottom:8px}
+.tr-attendance label{display:flex;align-items:center;gap:10px;min-height:40px;font-size:15px;color:var(--ink)}
+.tr-attendance input{width:18px;height:18px;accent-color:var(--wine);flex-shrink:0}
+.tr-rsvp button[type=submit]{display:flex;margin:6px 0 0 auto;background:#56483B}
+.tr-rsvp .tr-note{color:#6E604C}
+
+/* ——— Gift ——— */
+.tr-envelope{width:min(60%,230px);margin:0 auto 22px}.tr-envelope>img{transform-origin:50% 80%}
+.tr-account{text-align:center;margin-top:16px}.tr-account h3{font:600 16px/1.4 var(--font-display);letter-spacing:.12em;color:var(--wine)}
+.tr-account-number{font:500 22px/1.5 var(--font-display);letter-spacing:.06em;margin:4px 0}
+.tr-account .tr-button{margin-top:12px}
+
+/* ——— Families ——— */
+.tr-inviting .tr-divider{margin-bottom:22px}
+.tr-family{padding:14px 0}.tr-family+.tr-family{border-top:1px solid #FFFFFF14}.tr-family h3{font-size:19px;color:var(--goldLight)}.tr-family p{font-size:14px;color:var(--textMuted)}
+
+/* ——— Thank you: a scalloped burgundy room, paintings and ivory doors left ajar ——— */
+.tr-thanks{background:var(--wine);padding-top:96px;padding-bottom:0;overflow:hidden}
+.tr-thanks::before{content:"";position:absolute;left:0;right:0;top:-1px;height:28px;background:var(--bg);z-index:0;-webkit-mask:radial-gradient(circle at 50% 0,#000 21px,transparent 22px) 0 0/44px 28px repeat-x;mask:radial-gradient(circle at 50% 0,#000 21px,transparent 22px) 0 0/44px 28px repeat-x}
+.tr-thanks-painting{position:absolute;top:44px;width:23%;z-index:0}.tr-thanks-painting-left{left:-7%}.tr-thanks-painting-right{right:-7%}
+.tr-thanks .tr-prose{max-width:330px;margin:18px auto 0;font-size:15px}
+.tr-signoff{display:grid;margin-top:18px;font-size:15px}.tr-signoff span{font-style:italic;color:var(--textMuted)}
+.tr-stairway{position:relative;width:min(100%,360px);margin:36px auto 0;padding-inline:7%;padding-bottom:14px}
+.tr-stairway-candles{bottom:6%;width:19%}.tr-stairway-candles-left{left:-2%}.tr-stairway-candles-right{right:-2%}
+
+/* ——— Footnote and footer ——— */
+.tr-footnote{padding:70px 22px 0;overflow:hidden}
+.tr-footnote .tr-monogram{margin-bottom:10px}
+.tr-footnote-names{font-size:clamp(40px,12cqw,52px);margin-top:4px}
+.tr-footnote-stage{position:relative;width:min(80%,320px);margin:28px auto 0;padding-bottom:70px}
+.tr-footnote-stage .tr-arch{width:100%}
+.tr-footnote-stage .tr-rose{bottom:40px;width:56%}.tr-footnote-stage .tr-rose-left{left:-24%}.tr-footnote-stage .tr-rose-right{right:-24%}
+.tr-footnote-candles{left:-20%;bottom:130px;width:30%}
+.tr-footnote-satin{left:-60%;right:-60%}
+.tr-brand{display:flex;justify-content:center;padding:44px 0 54px;background:var(--wine);color:var(--goldLight)}
+.tr-brand svg,.tr-brand img{height:34px;width:auto}
+
+.tr-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.tr-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent)}
+
+/* ——— Falling petals (Warisan ambient layer), the reference's drifting effect ——— */
+.tr-petals{position:absolute;inset:0;z-index:5;overflow:hidden;pointer-events:none}
+.tr-petals i{position:absolute;top:-6%;width:var(--tr-petal);height:calc(var(--tr-petal)*1.3);border-radius:80% 0 80% 0;background:radial-gradient(circle at 30% 30%,#FFFDF8,#E3D6BD 70%);opacity:0;animation:tr-petal var(--tr-fall) linear var(--tr-fall-delay) infinite;animation-play-state:var(--tr-petal-play,running)}
+.tr-petals i.tr-petal-red{background:radial-gradient(circle at 30% 30%,#B23A40,#5A0D12 75%)}
+.tr-master:has(dialog[open]) .tr-petals i,.tr-master[data-motion-state=paused] .tr-petals i{--tr-petal-play:paused}
+@keyframes tr-petal{0%{opacity:0;top:-6%;transform:translateX(20px) rotate(0)}10%{opacity:.85}20%{transform:translateX(-10px) rotate(45deg)}40%{transform:translateX(20px) rotate(90deg)}60%{transform:translateX(-30px) rotate(135deg)}80%{transform:translateX(20px) rotate(180deg)}90%{opacity:.8}to{opacity:0;top:106%;transform:translateX(-30px) rotate(225deg)}}
+
+/* ——— AOS: every element names its entrance; duration and delay come from --tr-dur / --tr-delay ——— */
+.tr-master[data-animation=on] [data-tr-reveal]{transition-property:opacity,transform;transition-duration:var(--tr-dur,1000ms);transition-timing-function:var(--tr-ease);transition-delay:var(--tr-delay,0ms)}
+.tr-master[data-animation=on] [data-tr-state=pending]{opacity:0;transition-duration:0s;transition-delay:0s}
+.tr-master[data-animation=on] [data-tr-reveal=fade-up][data-tr-state=pending]{transform:translate3d(0,100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-down][data-tr-state=pending]{transform:translate3d(0,-100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-left][data-tr-state=pending]{transform:translate3d(100px,0,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-right][data-tr-state=pending]{transform:translate3d(-100px,0,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-down-left][data-tr-state=pending]{transform:translate3d(100px,-100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-down-right][data-tr-state=pending]{transform:translate3d(-100px,-100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-up-left][data-tr-state=pending]{transform:translate3d(100px,100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-up-right][data-tr-state=pending]{transform:translate3d(-100px,100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in][data-tr-state=pending]{transform:scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-out][data-tr-state=pending]{transform:scale(1.2)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-up][data-tr-state=pending]{transform:translate3d(0,100px,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-down][data-tr-state=pending]{transform:translate3d(0,-100px,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-left][data-tr-state=pending]{transform:translate3d(100px,0,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-right][data-tr-state=pending]{transform:translate3d(-100px,0,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-out-up][data-tr-state=pending]{transform:translate3d(0,100px,0) scale(1.2)}
+
+/* ——— Ambient (Warisan): sway, flame flicker, smoke ——— */
+@keyframes tr-goyang{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes tr-flicker{0%,100%{transform:scale(1);opacity:1}30%{transform:scale(.86);opacity:.75}55%{transform:scale(1.08);opacity:.95}80%{transform:scale(.94);opacity:.8}}
+@keyframes tr-smoke{0%{opacity:0;transform:translate(0) scale(.4)}8%{opacity:.55}25%{opacity:.45;transform:translate(-6px,-50px) scale(1.5)}55%{opacity:.22;transform:translate(-20px,-120px) scale(2.4)}80%{opacity:.08}to{opacity:0;transform:translate(-26px,-210px) scale(3.4)}}
+.tr-master[data-animation=on] .tr-flame{animation:tr-flicker 1.6s ease-in-out infinite;animation-play-state:var(--tr-play)}
+.tr-master[data-animation=on] .tr-flame-2{animation-duration:1.9s;animation-delay:-.6s}.tr-master[data-animation=on] .tr-flame-3{animation-duration:1.4s;animation-delay:-.3s}
+.tr-master[data-ambient=on] :is(.tr-sway,.tr-sway-top)>img{animation:tr-goyang 4s ease-in-out infinite alternate;animation-play-state:var(--tr-play)}
+.tr-master[data-ambient=on] .tr-rose-right>img{animation-delay:-2s}
+.tr-master[data-ambient=on] .tr-drape>img{animation:tr-goyang 7s ease-in-out infinite alternate;animation-play-state:var(--tr-play);transform-origin:0 0}
+.tr-master[data-ambient=on] .tr-smoke i{animation:tr-smoke 7s ease-out infinite;animation-play-state:var(--tr-play)}
+.tr-master[data-ambient=on] .tr-smoke i:nth-child(2){animation-delay:2.3s}.tr-master[data-ambient=on] .tr-smoke i:nth-child(3){animation-delay:4.6s}
+.tr-master [data-tr-visible=true]{--tr-play:running}
+.tr-master:has(dialog[open]) [data-tr-visible=true]{--tr-play:paused}
+
+@media (prefers-reduced-motion:reduce){
+  .tr-master *,.tr-master *::before,.tr-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .tr-master [data-tr-state]{opacity:1!important;transform:none!important}
+  .tr-petals{display:none}
+}
+.tr-master[data-animation=off] [data-tr-state]{opacity:1!important;transform:none!important;transition:none!important}
+.tr-master[data-animation=off] .tr-flame{animation:none}
+@media (min-width:700px){.tr-sec{padding-inline:40px}}

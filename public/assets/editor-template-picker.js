@@ -8,7 +8,8 @@
     const more = picker.querySelector('[data-template-more]'), apply = picker.querySelector('[data-template-apply]');
     const cancel = picker.querySelector('[data-template-cancel]'), warning = picker.querySelector('[data-template-unsaved]');
     const main = editor.querySelector('[data-invitation-form]');
-    const current = picker.dataset.currentId, storageKey = 'rimba-template-choice:' + location.pathname;
+    const current = picker.dataset.currentId;
+    const storageKey = 'rimba-template-choice:' + new URL(form.action).pathname;
     let limit = 12, dirty = editor.dataset.editorUnsaved === 'true';
     const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase();
     function selection() {

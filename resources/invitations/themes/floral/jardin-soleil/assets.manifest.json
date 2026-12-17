@@ -197,8 +197,8 @@
         "height": 600
       },
       "transparent": true,
-      "bytes": 235856,
-      "sha256": "b6eeb66aa7a5b681d8ff631d0bdefb52086d1db82426de167e918a84f3d2f1f6",
+      "bytes": 182982,
+      "sha256": "8773af7701f3608e9619198584b8c9b6d77c3f9b8e0790dd53add60883db1ec4",
       "source": "Built-in imagegen",
       "licenseStatus": "generated",
       "prompt": "Use case: stylized-concept. Original Jardin Soleil wedding invitation botanical illustration. Fine-art watercolor and gouache, delicate natural paper pigment texture within the painted objects only, elegant French summer garden stationery, coral pink garden roses, pale butter yellow blooms, tiny ivory cosmos, muted sage foliage, restrained dusty blue buds. True transparent background outside artwork, no paper rectangle, no background, no cast shadow, no text, no letters, no watermark. Full uncropped illustration, generous transparent margin. Asset: wide hanging garden canopy. A gently bowed arch of abundant flowers, garland stems and airy foliage following the upper third of a landscape composition. More full at upper left, lighter trailing foliage toward upper right, mostly open transparent center and lower half, not a complete wreath. Refined small clusters, botanical irregularity, graceful tapering ends. Intended as a delicate hanging floral garland above wedding names."
@@ -211,8 +211,8 @@
         "height": 1000
       },
       "transparent": true,
-      "bytes": 262054,
-      "sha256": "c674762ed778fc81d0c7bfc882e00e1b38ef5b7ee06536a8fb666f24f9b88a3d",
+      "bytes": 203414,
+      "sha256": "728fd5ab97a801d16b56252fce94478cc16f04e975d4755dd4b5a0916af61a69",
       "source": "Built-in imagegen",
       "licenseStatus": "generated",
       "prompt": "Use case: stylized-concept. Original Jardin Soleil wedding invitation botanical illustration. Fine-art watercolor and gouache, delicate natural paper pigment texture within the painted objects only, elegant French summer garden stationery, coral pink garden roses, pale butter yellow blooms, tiny ivory cosmos, muted sage foliage, restrained dusty blue buds. True transparent background outside artwork, no paper rectangle, no background, no cast shadow, no text, no letters, no watermark. Full uncropped illustration, generous transparent margin. Asset: a tall botanical corner spray growing diagonally from lower left toward upper right. Three coral roses at the base, two pale butter yellow roses at mid-height, a few ivory cosmos, light sage leaves and thin airy stems. Curved organic silhouette with lots of transparent gaps, no pot, no vase, not a wreath, not a frame, no ribbons. Portrait composition, flowers and stems gathered at the base to animate gently from the bottom. Intended at page edges, with text outside this asset."

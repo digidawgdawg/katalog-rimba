@@ -1,0 +1,26 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/security/prelaunch-security-2026-11-24.md",
+  "type": "DOC",
+  "confidence": "medium",
+  "manifest_override": true,
+  "title": "Laporan Sementara Keamanan Pra-Launching — Rimba",
+  "summary": "Interim pre-launch security audit of the Rimba Laravel app: conditional launch verdict, 27-criterion checklist, findings T1–T5, and open verification gaps.",
+  "scope": ["Rimba Laravel application", "pre-launch security audit", "admin authentication", "customer authentication", "password reset", "Midtrans payment webhook", "registration email enumeration", "order detail GET side effect", "security headers", "CORS", "session and cookies", "dependency audit", "Google OAuth (disabled)", "data privacy policy", "hosting and deployment"],
+  "cross_refs": [
+    "../../../cek keamanan pra launching.md",
+    "../../app/Http/Controllers/AdminAuthController.php",
+    "../../app/Providers/AppServiceProvider.php",
+    "../../app/Http/Controllers/PaymentController.php",
+    "../../config/services.php",
+    "../../storage/framework/testing/security-prelaunch-2026-11-24/PrelaunchAuditProbeTest.php",
+    "../../app/Http/Controllers/AuthController.php",
+    "../../package.json",
+    "../../app/Http/Controllers/OrderController.php",
+    "../../app/Services/ManualTransferPayments.php",
+    "../../tests/Feature/SecurityHeadersTest.php",
+    "../../storage/framework/testing/security-prelaunch-2026-11-24/probes.junit.xml"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": "Type DOC applied from manifest declaration (authoritative). Content is an audit report: a findings table (T1–T5, O1–O6) with proposed remediations and a checklist with risk ratings. No ADR status field, no user stories, and no API/schema contracts. Findings and recommendations are not locked decisions and should not be treated as requirements or SPEC constraints. Document is in Indonesian. Confidence is medium because the report's structure is mixed (findings and remediation steps overlap with PRD- and SPEC-like content). Cross-refs list the markdown-linked paths as written; the Midtrans docs URLs are external and omitted."
+}

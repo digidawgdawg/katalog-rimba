@@ -1,0 +1,28 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/anti-slop/audit-001-2026-12-05.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Audit UI Katalog Rimba",
+  "summary": "Antislop UI audit of Katalog Rimba covering the catalog, homepage, invitation previews, and accessibility findings with proposed fixes.",
+  "scope": ["catalog page", "homepage", "invitation previews", "pagination", "language switcher", "keyboard navigation", "touch targets", "font loading", "hero photo animation", "responsive layout"],
+  "cross_refs": [
+    "../../README.md#L287",
+    "../../resources/views/catalog.blade.php#L54",
+    "../../resources/views/components/catalog-pagination.blade.php#L4",
+    "../../resources/views/components/layout.blade.php#L35",
+    "../../resources/views/react-invitation.blade.php#L20",
+    "../../resources/views/react-invitation.blade.php#L60",
+    "../../public/assets/rimba.css#L316",
+    "../../public/assets/rimba.css#L510",
+    "../../public/assets/marketing-refinement.css#L27",
+    "../../resources/views/home.blade.php#L20",
+    "../../public/assets/text-morph.js#L95",
+    "../../resources/views/components/layout.blade.php#L100",
+    "../../resources/views/catalog.blade.php#L34",
+    "../../resources/views/catalog.blade.php#L49"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

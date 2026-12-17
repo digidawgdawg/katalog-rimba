@@ -12,6 +12,7 @@ use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Storage;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
@@ -182,10 +183,12 @@ class ManualTransferPaymentTest extends TestCase
     {
         $order = $this->order();
         $admin = User::factory()->create(['is_admin' => true]);
+        Log::spy();
         $this->asAdmin($admin)->get(route('admin.section', 'payments'))->assertOk()->assertSee('Rekening Pembayaran');
         $this->put(route('admin.payments.account'), ['bank_name' => 'Bank Baru', 'account_number' => '00000987654321', 'account_holder' => 'Rimba Baru', 'instructions' => 'Transfer sesuai total.'])->assertRedirect()->assertSessionHasNoErrors();
         $this->assertSame('00000987654321', SiteSetting::getValue('payment_account')['account_number']);
         $this->assertSame('001234567890', $order->fresh()->payment_account['account_number']);
+        Log::shouldHaveReceived('notice')->with('rimba.payment.account_updated', ['admin_id' => $admin->id, 'account_number_last_four' => '4321'])->once();
     }
 
     public function test_provider_webhooks_and_demo_actions_cannot_activate_manual_orders(): void

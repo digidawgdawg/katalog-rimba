@@ -51,12 +51,12 @@
       "path": "public/images/linen-moment-v1.webp",
       "sourcePath": "assets/generated/linen-moment-v1.png",
       "dimensions": {
-        "width": 1536,
-        "height": 1024
+        "width": 1400,
+        "height": 933
       },
       "transparent": false,
-      "bytes": 63868,
-      "sha256": "b555ace6dc2fc2975c14b62d572a8c0abf2ef910d59cc5362f47165c45b1c88e",
+      "bytes": 32470,
+      "sha256": "1aab498e2f8449db1742814227e02dd75e58741676a0ad32dad261c4a7cec10b",
       "sourceSha256": "d217a7dcda60ec2d851b2b0781342d9b18d982b617047f2f58d707983098b77c",
       "licenseStatus": "generated",
       "generationTool": "image_gen (built-in)",

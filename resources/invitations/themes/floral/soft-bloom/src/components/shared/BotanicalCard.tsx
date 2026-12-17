@@ -23,7 +23,7 @@ export default function BotanicalCard({
     <div style={{ position: "relative", width: "100%", ...style }}>
       {/* Panel bunga (overflow-hidden untuk sudut membulat) */}
       <div className="botanical-card" style={{ position: "relative", overflow: "hidden", borderRadius: 16 }}>
-        <img
+        <img loading="lazy" decoding="async"
           src={asset("KartuBunga.webp")}
           alt=""
           aria-hidden="true"

@@ -1,26 +1,55 @@
 /* The Lentera Xi opening alone uses the original moon-gate artwork. */
 .rimba-opening[data-cover=lentera-xi-scroll]{background:#8B1619}
-.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-architecture,.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-glint{display:none}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-architecture{display:none}
 .rimba-opening[data-cover=lentera-xi-scroll] .xi-moon{inset:0}
 .rimba-opening[data-cover=lentera-xi-scroll] .xi-moon img{width:100%;height:100%;object-fit:fill}
-.rimba-opening[data-cover=lentera-xi-scroll] .xi-lantern{left:8px;top:-12px;width:72px;height:145px;transform-origin:50% 0;animation:xi-native-lantern 13s cubic-bezier(.45,0,.55,1) infinite alternate}
-.rimba-opening[data-cover=lentera-xi-scroll] .xi-lantern.right{left:auto;right:8px;top:18px;width:58px;height:116px;animation-duration:17s;animation-delay:-6s}
+.rimba-opening[data-cover=lentera-xi-scroll] .xi-lantern{left:14px;top:-4px;z-index:4;width:66px;height:132px;filter:drop-shadow(0 12px 14px #3a0608aa);transform-origin:50% 0;animation:xi-native-lantern 13s cubic-bezier(.45,0,.55,1) infinite alternate}
+.rimba-opening[data-cover=lentera-xi-scroll] .xi-lantern.right{left:auto;right:16px;top:-22px;width:54px;height:108px;animation-duration:17s;animation-delay:-6s}
 .rimba-opening[data-cover=lentera-xi-scroll] .xi-lantern img{width:100%;height:100%;object-fit:contain}
-.rimba-opening[data-cover=lentera-xi-scroll] .xi-peony{width:115px;height:77px;left:auto;right:2px;bottom:24px;opacity:.8}
+.rimba-opening[data-cover=lentera-xi-scroll] .xi-peony{z-index:3;width:min(158px,40%);aspect-ratio:760/507;height:auto;left:auto;right:-26px;bottom:calc(16% - 44px);filter:drop-shadow(0 10px 12px #3a060866)}
+.rimba-opening[data-cover=lentera-xi-scroll] .xi-peony.left{right:auto;left:-30px;bottom:calc(16% - 26px);width:min(108px,28%);transform:scaleX(-1) rotate(8deg)}
 .invitation-preview-screen .rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-layout{padding:120px 48px 104px}
 .invitation-preview-screen .rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy{width:100%;max-width:420px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;color:#68191A}
 .rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy::before{display:none}
 .rimba-opening[data-cover=lentera-xi-scroll] :is(.rimba-opening-copy,h1>span){animation:none!important;opacity:1;transform:none}
-.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-seal{width:45px;height:45px;background:#8B1619;color:#FFF5E9;border-color:#D8B675;border-radius:50%;margin-bottom:18px;font-size:20px}
-.rimba-opening[data-cover=lentera-xi-scroll] h1{font-size:clamp(34px,10cqw,46px);line-height:1.15;margin-block:20px}
-.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>p:first-of-type{font-size:11px;letter-spacing:.1em}
-.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-date{font-size:13px}
-.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-guest{margin-block:20px}
-.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-guest strong{font-size:20px;line-height:1.4}
-.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-button{min-height:46px;padding:12px 24px;border:1px solid #D8B675;border-radius:4px;background:#8B1619;color:#FFF5E9;font-size:13px}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-seal{display:inline-flex;align-items:center;justify-content:center;gap:1px;width:54px;height:54px;padding:0;background:radial-gradient(circle at 35% 30%,#B3262B,#8B1619 62%,#6E1013);color:#F8E6C4;border:1px solid #D8B675;border-radius:50%;box-shadow:0 0 0 3px #FBF1DF,0 0 0 4px #D8B67599,0 8px 18px -8px #6E1013;margin-bottom:16px;font:400 17px/1 var(--font-display,Georgia),Georgia,serif;letter-spacing:0;white-space:nowrap}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-seal i{font-family:var(--font-script,Georgia),Georgia,serif;font-style:italic;font-size:11px;color:#D8B675;margin-inline:1px}
+.rimba-opening[data-cover=lentera-xi-scroll] h1{font-size:clamp(38px,11cqw,50px);line-height:1.08;margin-block:16px 14px;color:#7A1418;text-shadow:0 1px 0 #fff8,0 6px 18px #8B161914}
+.rimba-opening[data-cover=lentera-xi-scroll] h1 em{display:block;margin-block:2px;font-family:var(--font-script,Georgia),Georgia,serif;font-size:.6em;font-style:italic;color:#B8914E}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>p:first-of-type{display:flex;align-items:center;justify-content:center;gap:10px;font-size:11px;letter-spacing:.2em;white-space:nowrap;text-transform:uppercase;color:#8A5A2B}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>p:first-of-type::before,.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>p:first-of-type::after{content:"";width:22px;height:1px;background:linear-gradient(90deg,transparent,#B8914E)}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>p:first-of-type::after{transform:scaleX(-1)}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-date{display:flex;flex-direction:column;align-items:center;gap:12px;font-size:13px;letter-spacing:.06em;color:#5E2A22}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-date::after{content:"";width:150px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 14'%3E%3Cg fill='none' stroke='%23B8914E'%3E%3Cpath d='M0 7h58M92 7h58' stroke-width='.8'/%3E%3Cpath d='M75 1l6 6-6 6-6-6z'/%3E%3Ccircle cx='64' cy='7' r='1.6'/%3E%3Ccircle cx='86' cy='7' r='1.6'/%3E%3C/g%3E%3Cpath d='M75 4l3 3-3 3-3-3z' fill='%239A1C1D'/%3E%3C/svg%3E") center/contain no-repeat}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-guest{margin-block:14px 18px}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-guest span{font-size:12px;letter-spacing:.06em;color:#8A5A2B}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-guest strong{font-size:21px;line-height:1.4;color:#7A1418}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-button{position:relative;overflow:hidden;min-height:48px;padding:12px 30px;border:1px solid #D8B675;border-radius:999px;background:linear-gradient(180deg,#A01E22,#7E1215);color:#FFF5E9;font-size:13px;letter-spacing:.08em;box-shadow:inset 0 0 0 3px #8B1619,inset 0 0 0 4px #D8B67566,0 10px 22px -12px #6E1013}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-button:not(:disabled)::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffff40 50%,transparent 70%);transform:translateX(-120%);animation:xi-button-sheen 5.5s ease-in-out 1.6s infinite}
 .rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-note{font-size:10px!important}
 .rimba-opening[data-cover=lentera-xi-scroll][data-state=leaving] .xi-lantern{animation-play-state:paused}
 @keyframes xi-native-lantern{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
 @media(max-height:720px){.invitation-preview-screen .rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-layout{padding:90px 45px 72px}.rimba-opening[data-cover=lentera-xi-scroll] h1{font-size:34px;margin-block:14px}.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-seal{margin-bottom:12px}}
 @media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=lentera-xi-scroll] .xi-lantern{animation:none}}
 .rimba-opening[data-cover=lentera-xi-scroll][data-opening-motion=reduced] .xi-lantern{animation:none}
+
+/* Moon-gate polish: a second gold ring, a hanging plum bough, drifting petals and a staged arrival. */
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-scene::after{content:"";position:absolute;left:3.2%;right:3.2%;top:calc(12.5% + 14px);bottom:calc(15.9% + 14px);border:1px solid #C9A35F8c;border-radius:50%;box-shadow:inset 0 0 60px #F0D9A833;pointer-events:none;z-index:1}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-scene::before{content:"";position:absolute;left:12%;right:12%;top:22%;bottom:30%;border-radius:50%;background:radial-gradient(closest-side,#FFF9EC 0%,#FFF9ECaa 45%,transparent 100%);pointer-events:none;z-index:1}
+.rimba-opening[data-cover=lentera-xi-scroll] .xi-plum{z-index:3;left:-34px;top:-38px;width:min(178px,44%);aspect-ratio:2/3;height:auto;transform:rotate(-112deg) scaleY(-1);transform-origin:50% 50%;opacity:.95;filter:drop-shadow(0 8px 10px #3a060855)}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-glint{display:block;z-index:4;top:-4%;width:9px;height:12px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#F2A3A0,#C8343B);opacity:0;animation:xi-petal-fall 15s linear infinite}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-glint.one{left:16%;animation-delay:-3s}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-glint.two{left:58%;width:7px;height:10px;animation-duration:19s;animation-delay:-11s}
+.rimba-opening[data-cover=lentera-xi-scroll] .adat-opening-glint.three{left:84%;width:8px;height:11px;animation-duration:17s;animation-delay:-7s}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>*{animation:xi-copy-rise 900ms cubic-bezier(.22,1,.36,1) both}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>:nth-child(2){animation-delay:120ms}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>:nth-child(3){animation-delay:220ms}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>:nth-child(4){animation-delay:340ms}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>:nth-child(5){animation-delay:440ms}
+.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>:nth-child(n+6){animation-delay:540ms}
+@keyframes xi-copy-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes xi-petal-fall{0%{opacity:0;transform:translate3d(0,0,0) rotate(0)}8%{opacity:.85}85%{opacity:.7}100%{opacity:0;transform:translate3d(-40px,108vh,0) rotate(320deg)}}
+@keyframes xi-button-sheen{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.rimba-opening[data-cover=lentera-xi-scroll]:is([data-opening-motion=reduced],[data-ambient=off]) :is(.adat-opening-glint,.rimba-opening-button::after){display:none}
+@media(prefers-reduced-motion:reduce){.rimba-opening[data-cover=lentera-xi-scroll] :is(.adat-opening-glint){display:none}.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-copy>*,.rimba-opening[data-cover=lentera-xi-scroll] .rimba-opening-button::after{animation:none}}
+@media(max-height:720px){.rimba-opening[data-cover=lentera-xi-scroll] .xi-peony{bottom:-8px;width:min(130px,36%)}.rimba-opening[data-cover=lentera-xi-scroll] .xi-peony.left{bottom:0;width:min(92px,26%)}}

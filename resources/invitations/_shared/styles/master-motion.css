@@ -4,6 +4,8 @@
 [data-master-contract] .jr-master .jr-garden-edge .jr-ornament-entrance{animation:none!important;opacity:1!important;transform:none!important}
 [data-master-cover] .reverie-opening-arrival{animation:none!important;opacity:1!important;transform:none!important}
 [data-master-contract] [data-master-entrance="pending"]{opacity:0!important;pointer-events:none}
+/* A slow photo keeps a quiet tint of the surrounding ink until its pixels arrive. */
+[data-master-contract] img[data-master-loading]{background-color:color-mix(in srgb,currentColor 7%,transparent)}
 [data-master-contract][data-master-reduced="true"] *,[data-master-contract][data-master-reduced="true"] *::before,[data-master-contract][data-master-reduced="true"] *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
 /* One normalized trace draws each ornament; the artwork keeps its original dashes and ring gap. */
 [data-motion-drawn-shape]{animation:none!important;transition:none!important;stroke-dashoffset:var(--rimba-line-offset,0)!important}

@@ -14,9 +14,7 @@ import GiftSection from "./sections/GiftSection";
 import DressCodeSection from "./sections/DressCodeSection";
 import VideoSection from "./sections/VideoSection";
 import MusicPlayer from "./MusicPlayer";
-import InvitationSettings from "./InvitationSettings";
 
-const palettes:Record<string,Record<string,string>>={original:{},sage:{"--bg":"#F5F6EE","--surface":"#FFFFF8","--text":"#35402E","--textMuted":"#5B6552","--accent":"#586B4E","--goldDim":"#BAC4AB"},stone:{"--bg":"#F4F2EE","--surface":"#FDFCFA","--text":"#3F3A35","--textMuted":"#69615A","--accent":"#6E6154","--goldDim":"#BEB6AB"}};
 
 function Countdown({date,locale}:{date:string;locale:Locale}){
   const [now,setNow]=useState(()=>Date.now());
@@ -35,17 +33,15 @@ function WeddingCalendar({date,locale}:{date:string;locale:Locale}){
 }
 
 export default function MasterInvitation({config,mode,guest,style,videoUrl,submitResponse}:{config:InvitationConfig;mode:Mode;guest:string;style?:Appearance;videoUrl?:string|null;submitResponse:(data:ResponseData)=>Promise<void>}){
-  const [locale,setLocale]=useState<Locale>(config.locale),[palette,setPalette]=useState("original"),[font,setFont]=useState("original"),[shareFeedback,setShareFeedback]=useState("");
+  const locale=config.locale;
   const reader=useRef<HTMLDivElement>(null);
-  useEffect(()=>setLocale(config.locale),[config.locale]);
   const t=getCopy(locale),en=locale==="en",ids=visibleSections(manifest,config,videoUrl),rights=config.entitlements;
-  const variables=mode==="catalog"?{...(palettes[palette]??{}),...(font!=="original"?{"--font-display":font}:{})}:rights.customStyle?appearanceVariables(style):{};
+  const variables=mode==="catalog"?{}:rights.customStyle?appearanceVariables(style):{};
   useEffect(()=>{
     if(!reader.current)return;
     return observeSectionMotion(reader.current,{enabled:style?.animation!==false});
   },[mode,style?.animation,rights.customStyle,ids.join(',')]);
 
-  async function share(){const url=safeUrl(config.shareUrl);if(!url||mode==="private")return;try{if(navigator.share)await navigator.share({title:config.coverTitle,url});else{await navigator.clipboard.writeText(url);setShareFeedback(t.shareCopied);}}catch(error){if(error instanceof DOMException&&error.name==="AbortError")return;setShareFeedback(t.shareFailed);}}
 
   function section(id:string){
     const c=withSectionPhotos(config,id),couple=c.couple,photo=safeUrl(c.gallery[0]?.src,true);
@@ -67,10 +63,10 @@ export default function MasterInvitation({config,mode,guest,style,videoUrl,submi
     if(id==="video")return <VideoSection src={rights.video?videoUrl:null} poster={photo||undefined} locale={locale} mode={mode}/>;
     if(id==="rsvp")return <RSVPSection locale={locale} mode={mode} guest={guest} artwork={c.gallery!==config.gallery?photo:undefined} submitResponse={submitResponse}/>;
     if(id==="extras")return <div className="lv-letter lv-agenda"><h2>{en?"The day's little moments":"Rangkaian hari bahagia"}</h2><ol>{agendaItems(c.rundown).map((item,index)=><li key={index}><time>{item.time}</time><p>{item.title}</p></li>)}</ol>{c.turutMengundang.length>0&&<div className="lv-inviting"><h3>{t.inviting}</h3>{c.turutMengundang.map((person,index)=><p key={index}>{person.name}{person.note&&<small>{person.note}</small>}</p>)}</div>}</div>;
-    if(id==="closing")return <div className="lv-letter lv-closing"><h2>{c.closing.heading}</h2><p>{c.closing.text}</p><p className="lv-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}<div className="lv-share-actions"><button className="lv-button lv-button-outline" type="button" onClick={share} disabled={!safeUrl(c.shareUrl)||mode==="private"}>{t.share}</button>{safeUrl(c.shareUrl)&&mode!=="private"&&<a className="lv-text-link" href={`https://wa.me/?text=${encodeURIComponent((c.shareMessage||c.coverTitle)+"\n"+c.shareUrl)}`} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>}</div><p role="status" className="lv-feedback">{shareFeedback}</p><footer className="lv-brand-footer"><RimbaLogo size={48} className="lv-rimba-mark"/></footer></div>;
+    if(id==="closing")return <div className="lv-letter lv-closing"><h2>{c.closing.heading}</h2><p>{c.closing.text}</p><p className="lv-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}<footer className="lv-brand-footer"><RimbaLogo size={48} className="lv-rimba-mark"/></footer></div>;
     return null;
   }
   if(!ids.length)return <main className="lv-loading" role="status">{t.empty}</main>;
-  return <main className="lv-master" lang={locale} data-mode={mode} data-animation={style?.animation!==false?"on":"off"} style={variables as CSSProperties}><div className="lv-reader" data-scroll-reader ref={reader}>{ids.map(id=><section id={`lv-${id}`} key={id} className={`lv-section lv-section-${id}`} data-linen-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}</section>)}<InvitationSettings locale={locale} setLocale={setLocale} demo={mode==="catalog"} palette={palette} font={font} onPalette={setPalette} onFont={setFont}/></div><MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
+  return <main className="lv-master" lang={locale} data-mode={mode} data-animation={style?.animation!==false?"on":"off"} style={variables as CSSProperties}><div className="lv-reader" data-scroll-reader ref={reader}>{ids.map(id=><section id={`lv-${id}`} key={id} className={`lv-section lv-section-${id}`} data-linen-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}</section>)}</div><MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
 }
 

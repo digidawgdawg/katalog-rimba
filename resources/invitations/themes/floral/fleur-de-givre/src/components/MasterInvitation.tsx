@@ -16,10 +16,8 @@ import DressCodeSection from "./sections/DressCodeSection";
 import AgendaSection from "./sections/AgendaSection";
 import VideoSection from "./sections/VideoSection";
 import MusicPlayer from "./MusicPlayer";
-import InvitationSettings from "./InvitationSettings";
 import FallingPetals from "./FallingPetals";
 
-const palettes:Record<string,Record<string,string>>={original:{},sage:{"--bg":"#F4F5EF","--surface":"#FFFFF9","--surface2":"#DFE6D7","--text":"#344530","--textMuted":"#596A52","--accent":"#546C49","--goldDim":"#A9B69B","--fg-blue":"#546C49"},stone:{"--bg":"#F5F2EF","--surface":"#FFFDFA","--surface2":"#E3DBD5","--text":"#493D35","--textMuted":"#6A5D53","--accent":"#796354","--goldDim":"#B7A795","--fg-blue":"#796354"}};
 
 function Countdown({date,locale}:{date:string;locale:Locale}){
   const [now,setNow]=useState(()=>Date.now());
@@ -38,13 +36,12 @@ function WeddingCalendar({date,locale}:{date:string;locale:Locale}){
 }
 
 export default function MasterInvitation({config,mode,guest,style,videoUrl,submitResponse}:{config:InvitationConfig;mode:Mode;guest:string;style?:Appearance;videoUrl?:string|null;submitResponse:(data:ResponseData)=>Promise<void>}){
-  const [locale,setLocale]=useState<Locale>(config.locale),[palette,setPalette]=useState("original"),[font,setFont]=useState("original"),[shareFeedback,setShareFeedback]=useState("");
-  const reader=useRef<HTMLDivElement>(null),[floralsPaused,setFloralsPaused]=useState(false);
-  useEffect(()=>setLocale(config.locale),[config.locale]);
+  const locale=config.locale;
+  const reader=useRef<HTMLDivElement>(null);
   const t=getCopy(locale),en=locale==="en",ids=visibleSections(manifest,config,videoUrl),rights=config.entitlements;
   const decorations=rights.customStyle&&style?.decorations!==false&&style?.animation!==false;
   const variables:Record<string,string>={};
-  if(mode==="catalog"){Object.assign(variables,palettes[palette]??{});if(font!=="original")variables["--font-display"]=font;}else if(rights.customStyle){Object.assign(variables,appearanceVariables(style));}
+  if(mode!=="catalog"&&rights.customStyle){Object.assign(variables,appearanceVariables(style));}
   if(variables["--font-display"])variables["--fg-script"]=variables["--font-display"];
   if(variables["--accent"])variables["--fg-blue"]=variables["--accent"];
   useEffect(()=>{
@@ -52,7 +49,6 @@ export default function MasterInvitation({config,mode,guest,style,videoUrl,submi
     return observeSectionMotion(reader.current,{enabled:style?.animation!==false,rich:rights.customStyle&&style?.decorations!==false});
   },[config,locale,videoUrl,mode,style?.animation,style?.decorations,rights.customStyle,ids.join(',')]);
 
-  async function share(){const url=safeUrl(config.shareUrl);if(!url||mode==="private")return;try{if(navigator.share)await navigator.share({title:config.coverTitle,url});else{await navigator.clipboard.writeText(url);setShareFeedback(t.shareCopied);}}catch(error){if(error instanceof DOMException&&error.name==="AbortError")return;setShareFeedback(t.shareFailed);}}
 
   function section(id:string){
     const c=withSectionPhotos(config,id),couple=c.couple,photo=safeUrl(c.gallery[0]?.src,true);
@@ -75,10 +71,10 @@ export default function MasterInvitation({config,mode,guest,style,videoUrl,submi
     if(id==="rsvp")return <RSVPSection locale={locale} mode={mode} guest={guest} deadline={c.rsvpDeadline} artwork={c.gallery!==config.gallery?photo:undefined} submitResponse={submitResponse}/>;
     if(id==="extras")return <AgendaSection config={c} locale={locale}/>;
     if(id==="guestinfo")return <div className="fg-letter fg-guestinfo"><Flourish/><h2>{en?"A little guidance":"Untuk kenyamanan Anda"}</h2>{[[en?"Getting here":"Menuju perayaan",c.guestInfo.transport],[en?"Where to stay":"Tempat beristirahat",c.guestInfo.accommodation],[en?"A note from us":"Catatan dari kami",c.guestInfo.note]].filter(([,text])=>text).map(([heading,text])=><article key={heading}><h3>{heading}</h3><p>{text}</p></article>)}</div>;
-    if(id==="closing")return <div className="fg-letter fg-closing"><Garland/><h2>{c.closing.heading}</h2><p className="fg-countdown-heading">{en?"Until our wedding day":"Menuju hari bahagia"}</p><Countdown date={c.weddingDate} locale={locale}/><p>{c.closing.text}</p><p className="fg-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}<div className="fg-share-actions"><button className="fg-button fg-button-outline" type="button" onClick={share} disabled={!safeUrl(c.shareUrl)||mode==="private"}>{t.share}</button>{safeUrl(c.shareUrl)&&mode!=="private"&&<a className="fg-text-link" href={`https://wa.me/?text=${encodeURIComponent((c.shareMessage||c.coverTitle)+"\n"+c.shareUrl)}`} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>}</div><p role="status" className="fg-feedback">{shareFeedback}</p>{(c.sectionPhotos?.closing?.length??0)>0&&photo&&<figure className="fg-torn-photo fg-closing-photo"><img src={photo} width={1024} height={1536} alt={en?"Together, always":"Bersama, selamanya"} loading="lazy"/></figure>}<Sprig/><footer className="fg-brand-footer"><RimbaLogo size={48} className="fg-rimba-mark"/></footer></div>;
+    if(id==="closing")return <div className="fg-letter fg-closing"><Garland/><h2>{c.closing.heading}</h2><p className="fg-countdown-heading">{en?"Until our wedding day":"Menuju hari bahagia"}</p><Countdown date={c.weddingDate} locale={locale}/><p>{c.closing.text}</p><p className="fg-signature">{couple.bride.name}<em>&amp;</em>{couple.groom.name}</p>{c.closing.source&&<p>{c.closing.source}</p>}{(c.sectionPhotos?.closing?.length??0)>0&&photo&&<figure className="fg-torn-photo fg-closing-photo"><img src={photo} width={1024} height={1536} alt={en?"Together, always":"Bersama, selamanya"} loading="lazy"/></figure>}<Sprig/><footer className="fg-brand-footer"><RimbaLogo size={48} className="fg-rimba-mark"/></footer></div>;
     return null;
   }
   if(!ids.length)return <main className="fg-loading" role="status">{t.empty}</main>;
-  return <main className="fg-master" lang={locale} data-mode={mode} data-florals-paused={String(floralsPaused)} data-animation={style?.animation!==false?"on":"off"} style={variables as CSSProperties}><div className="fg-reader" data-scroll-reader tabIndex={0} aria-label={en?'Invitation contents':'Isi undangan'} ref={reader}>{ids.map(id=><section id={`fg-${id}`} key={id} className={`fg-section fg-section-${id} ${["greeting","rsvp"].includes(id)?"fg-panel-wash":"fg-panel-paper"}`} data-givre-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}</section>)}<InvitationSettings locale={locale} setLocale={setLocale} demo={mode==="catalog"} palette={palette} font={font} onPalette={setPalette} onFont={setFont}/></div>{decorations&&<><FallingPetals/><button className="fg-floral-control" type="button" aria-pressed={floralsPaused} aria-label={en?floralsPaused?"Resume flower animation":"Pause flower animation":floralsPaused?"Lanjutkan animasi bunga":"Jeda animasi bunga"} title={en?floralsPaused?"Resume flower animation":"Pause flower animation":floralsPaused?"Lanjutkan animasi bunga":"Jeda animasi bunga"} onClick={()=>setFloralsPaused(value=>!value)}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true"><path d="M5 20C4 9 11 3 20 3c0 11-6 17-15 17Zm0 0L17 6"/>{floralsPaused&&<path d="m3 21 18-18"/>}</svg></button></>}<MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
+  return <main className="fg-master" lang={locale} data-mode={mode} data-animation={style?.animation!==false?"on":"off"} style={variables as CSSProperties}><div className="fg-reader" data-scroll-reader tabIndex={0} aria-label={en?'Invitation contents':'Isi undangan'} ref={reader}>{ids.map(id=><section id={`fg-${id}`} key={id} className={`fg-section fg-section-${id} ${["greeting","rsvp"].includes(id)?"fg-panel-wash":"fg-panel-paper"}`} data-givre-section={id} aria-label={manifest.sections.find(item=>item.id===id)?.title}>{section(id)}</section>)}</div>{decorations&&<FallingPetals/>}<MusicPlayer src={config.music.src||config.music.file} title={config.music.title} locale={locale}/></main>;
 }
 

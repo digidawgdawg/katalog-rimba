@@ -2,6 +2,7 @@
 .invitation-editor[data-active-section=template] .editor-layout{grid-template-columns:minmax(0,1fr)}
 .invitation-editor[data-active-section=template] :is(.editor-preview,[data-editor-tabs],[data-invitation-form]){display:none!important}
 .template-picker{min-width:0}
+.template-picker [hidden]{display:none!important}
 .template-picker :is(a,button,input,select,label,.template-choice-info){scroll-margin-block:80px 160px}
 .template-current{display:flex;align-items:center;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--editor-line)}
 .template-current-image{position:relative;flex:0 0 60px;width:60px;aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--editor-raised)}

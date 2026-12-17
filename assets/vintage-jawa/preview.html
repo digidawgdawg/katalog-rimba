@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pratinjau Aset Vintage Javanese Minimalist</title>
+  <style>
+    :root {
+      --cream: #f9f5f0;
+      --coffee: #3b2818;
+      --espresso: #4a3525;
+      --muted-ink: #685340;
+      --rule: #cdbba8;
+      --gap: clamp(0.625rem, 2vw, 1rem);
+      color: var(--espresso);
+      background: #fff;
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body { margin: 0; }
+
+    main {
+      max-inline-size: 74rem;
+      margin-inline: auto;
+      padding: clamp(1.25rem, 5vw, 4rem) clamp(0.875rem, 4vw, 3rem);
+    }
+
+    h1, h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.12;
+      font-weight: 400;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 6vw, 4.5rem);
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    header { margin-block-end: clamp(1.625rem, 4vw, 2.75rem); }
+    header p { margin: 0.5rem 0 0; color: var(--muted-ink); }
+
+    .comparison {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--gap);
+    }
+
+    .key { margin-block-end: var(--gap); }
+
+    .key span {
+      padding: 0.5rem 0.625rem;
+      font-size: 0.875rem;
+    }
+
+    .cream {
+      color: var(--espresso);
+      background: var(--cream);
+      outline: 1px solid var(--rule);
+      outline-offset: -1px;
+    }
+
+    .dark {
+      color: var(--cream);
+      background: var(--coffee);
+    }
+
+    .asset {
+      margin: 0;
+      padding-block: clamp(1rem, 3vw, 1.75rem);
+      border-block-start: 1px solid var(--rule);
+    }
+
+    figcaption { margin-block-end: 0.5rem; }
+
+    figcaption a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 2.75rem;
+      color: var(--muted-ink);
+      font-size: 0.875rem;
+      overflow-wrap: anywhere;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.22em;
+    }
+
+    a:hover { color: var(--espresso); }
+    a:active { color: var(--coffee); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+    .sample {
+      display: grid;
+      place-items: center;
+      block-size: clamp(11rem, 26vw, 20rem);
+      min-inline-size: 0;
+      padding: clamp(0.625rem, 2vw, 1.25rem);
+    }
+
+    .sample img {
+      display: block;
+      inline-size: 100%;
+      block-size: 100%;
+      min-block-size: 0;
+      object-fit: contain;
+    }
+
+    .divider .sample { block-size: clamp(5rem, 11vw, 8rem); }
+    .texture .sample img { object-fit: cover; }
+
+    @media (min-width: 52rem) {
+      .asset {
+        display: grid;
+        grid-template-columns: 15rem minmax(0, 1fr);
+        gap: var(--gap);
+        align-items: start;
+      }
+
+      .key { margin-inline-start: calc(15rem + var(--gap)); }
+      figcaption { margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Vintage Javanese Minimalist</h1>
+      <p>Pratinjau aset undangan</p>
+    </header>
+
+    <div class="comparison key">
+      <span class="cream">Krem · #F9F5F0</span>
+      <span class="dark">Cokelat tua · #3B2818</span>
+    </div>
+
+    <figure class="asset">
+      <figcaption>
+        <h2>Gunungan wayang</h2>
+        <a href="01-gunungan-wayang.png">01-gunungan-wayang.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="01-gunungan-wayang.png" width="1280" height="1700" alt="Gunungan bersulur dengan motif Joglo di atas latar krem" fetchpriority="high"></div>
+        <div class="sample dark"><img src="01-gunungan-wayang.png" width="1280" height="1700" alt="Gunungan yang sama di atas latar cokelat tua"></div>
+      </div>
+    </figure>
+
+    <figure class="asset">
+      <figcaption>
+        <h2>Bunga kanan</h2>
+        <a href="02-bunga-vintage-kanan.png">02-bunga-vintage-kanan.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="02-bunga-vintage-kanan.png" width="866" height="1557" alt="Rangkaian lili, mawar, dan melati di atas latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="02-bunga-vintage-kanan.png" width="866" height="1557" alt="Rangkaian yang sama di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+
+    <figure class="asset">
+      <figcaption>
+        <h2>Bunga kiri</h2>
+        <a href="03-bunga-vintage-kiri.png">03-bunga-vintage-kiri.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="03-bunga-vintage-kiri.png" width="866" height="1557" alt="Cerminan rangkaian bunga kanan di atas latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="03-bunga-vintage-kiri.png" width="866" height="1557" alt="Cerminan yang sama di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+
+    <figure class="asset divider">
+      <figcaption>
+        <h2>Pembatas espresso</h2>
+        <a href="04-divider-coklat.png">04-divider-coklat.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="04-divider-coklat.png" width="1800" height="252" alt="Simpul kaligrafi espresso di atas latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="04-divider-coklat.png" width="1800" height="252" alt="Pembatas espresso di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+
+    <figure class="asset divider">
+      <figcaption>
+        <h2>Pembatas gading</h2>
+        <a href="05-divider-putih.png">05-divider-putih.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="05-divider-putih.png" width="1800" height="252" alt="Pembatas gading dengan warna yang menyatu dengan latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="05-divider-putih.png" width="1800" height="252" alt="Simpul kaligrafi gading di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+
+    <figure class="asset">
+      <figcaption>
+        <h2>Bingkai foto mempelai</h2>
+        <a href="06-frame-foto-mempelai.png">06-frame-foto-mempelai.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="06-frame-foto-mempelai.png" width="988" height="1526" alt="Bingkai lengkung berukir dengan ronce melati di atas latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="06-frame-foto-mempelai.png" width="988" height="1526" alt="Bingkai yang sama dengan bukaan transparan di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+
+    <figure class="asset texture">
+      <figcaption>
+        <h2>Tekstur kertas krem</h2>
+        <a href="07-bg-tekstur-krem.webp">07-bg-tekstur-krem.webp</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="07-bg-tekstur-krem.webp" width="2048" height="2048" alt="Tekstur kertas berserat halus di atas latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="07-bg-tekstur-krem.webp" width="2048" height="2048" alt="Tekstur kertas yang sama di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+
+    <figure class="asset">
+      <figcaption>
+        <h2>Merpati tunggal</h2>
+        <a href="08-burung-tunggal.png">08-burung-tunggal.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="08-burung-tunggal.png" width="1120" height="880" alt="Satu merpati gading yang terbang di atas latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="08-burung-tunggal.png" width="1120" height="880" alt="Merpati yang sama di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+
+    <figure class="asset">
+      <figcaption>
+        <h2>Tiga merpati</h2>
+        <a href="09-burung-trio.png">09-burung-trio.png</a>
+      </figcaption>
+      <div class="comparison">
+        <div class="sample cream"><img src="09-burung-trio.png" width="1480" height="801" alt="Tiga merpati gading dengan posisi sayap yang berbeda di atas latar krem" loading="lazy"></div>
+        <div class="sample dark"><img src="09-burung-trio.png" width="1480" height="801" alt="Tiga merpati yang sama di atas latar cokelat tua" loading="lazy"></div>
+      </div>
+    </figure>
+  </main>
+</body>
+</html>

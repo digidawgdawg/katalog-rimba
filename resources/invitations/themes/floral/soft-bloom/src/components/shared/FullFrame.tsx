@@ -24,7 +24,7 @@ export default function FullFrame({
       style={{ position: "absolute", inset: 0, pointerEvents: "none", zIndex, transformOrigin: "50% 50%" }}
     >
       <div data-scene-decor="frame" style={{ position: "absolute", inset: 0 }}>
-      <img
+      <img loading="lazy" decoding="async"
         src={asset(file)}
         alt=""
         onError={hideBrokenImage}

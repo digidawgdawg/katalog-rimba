@@ -80,9 +80,36 @@ class TemplatePackageImportTest extends TestCase
         $theme = Theme::firstOrFail();
         $this->assertSame('Langkah Bersama', $theme->name);
         $this->invitationDocument('/admin/themes/'.$theme->id.'/preview')->assertOk()
-            ->assertSee('external-cover-copy')->assertSee('Sari')->assertSee('Liber')->assertDontSee('[[guest]]', false);
+            ->assertSee('external-cover-copy')->assertSee('Sari')->assertSee('Liber')->assertDontSee('[[guest]]', false)
+            ->assertSee('src="'.route('templates.asset', [$theme, 'assets/couple.webp']).'"', false);
         $this->get(route('templates.asset', [$theme, 'style.css']))->assertOk()
             ->assertSee('.imported-template .external-cover', false)->assertSee('@media', false);
+    }
+
+    public function test_a_retired_wordpress_export_is_not_imported_or_offered_for_download(): void
+    {
+        Storage::fake('local');
+        $this->asAdmin($this->admin())->getJson('/admin/themes/example?format=wordpress')
+            ->assertUnprocessable()->assertJsonValidationErrors('format');
+        $archive = $this->archive([
+            'template.json' => json_encode([
+                'format' => 'rimba-wordpress-export',
+                'version' => 1,
+                'name' => 'Senja Bersama',
+                'slug' => 'senja-bersama',
+                'category' => 'Minimalis',
+                'design' => 'minimal',
+                'entry' => 'cover.html',
+                'styles' => ['style.css'],
+                'thumbnail' => 'assets/cover.png',
+            ]),
+            'cover.html' => '<section><h1><span data-rimba-field="bride">Sari</span> &amp; <span data-rimba-field="groom">Liber</span></h1><p data-rimba-field="guest">Tamu</p><a data-rimba-open>Buka</a></section>',
+        ]);
+
+        $this->post('/admin/themes/import', ['template_zip' => $archive])
+            ->assertSessionHasErrors('template_zip');
+        $this->assertDatabaseCount('themes', 0);
+        $this->assertSame([], Storage::disk('local')->allFiles());
     }
 
     public function test_duplicate_slugs_show_validation_and_can_be_overridden_before_import(): void
@@ -208,7 +235,7 @@ class TemplatePackageImportTest extends TestCase
     {
         Storage::fake('local');
         $this->asAdmin($this->admin());
-        foreach ([['template.json' => '{invalid'], ['template.json' => '{"format":"wordpress","version":1}'], ['cover.html' => '<h1>Hardcoded couple</h1>']] as $change) {
+        foreach ([['template.json' => '{invalid'], ['template.json' => '{"format":"unknown","version":1}'], ['cover.html' => '<h1>Hardcoded couple</h1>']] as $change) {
             $this->post('/admin/themes/import', ['template_zip' => $this->archive($change)])->assertSessionHasErrors('template_zip');
         }
         $this->assertSame([], Storage::disk('local')->allFiles());

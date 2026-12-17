@@ -33,7 +33,10 @@ class ImportedTemplateRenderer
             $bindings['[['.$key.']]'] = e($value);
         }
         foreach ($this->packages->assetUrls($theme) as $key => $url) {
-            $bindings[$key] = e($url);
+            $escapedUrl = e($url);
+            $encodedAssetToken = strtr($key, ['[' => '%5B', ']' => '%5D']);
+            $bindings[$key] = $escapedUrl;
+            $bindings[' src="'.$encodedAssetToken.'"'] = ' src="'.$escapedUrl.'"';
         }
 
         return ['cover' => strtr(file_get_contents($path), $bindings), 'stylesheet' => route('templates.asset', [$theme, 'style.css'])];

@@ -25,11 +25,11 @@
             @error('date_undetermined')<span class="field-error">{{ $message }}</span>@enderror
 
             <label for="checkout-title">{{ __('Judul undangan') }}</label>
-            <input id="checkout-title" name="title" value="{{ old('title') }}" placeholder="{{ __('Pernikahan Sari & Liber') }}" required maxlength="150" @error('title') aria-invalid="true" aria-describedby="title-error" @enderror>
+            <input id="checkout-title" name="title" value="{{ old('title') }}" placeholder="{{ __('Pernikahan Adam & Hawa') }}" required maxlength="150" @error('title') aria-invalid="true" aria-describedby="title-error" @enderror>
             @error('title')<span id="title-error" class="field-error">{{ $message }}</span>@enderror
 
             <label for="checkout-slug">{{ __('Link undangan') }}</label>
-            <input id="checkout-slug" name="slug" value="{{ old('slug') }}" placeholder="sari-liber" pattern="[a-z0-9]+(-[a-z0-9]+)*" required maxlength="80" aria-describedby="slug-help{{ $errors->has('slug') ? ' slug-error' : '' }}" @error('slug') aria-invalid="true" @enderror>
+            <input id="checkout-slug" name="slug" value="{{ old('slug') }}" placeholder="adam-hawa" pattern="[a-z0-9]+(-[a-z0-9]+)*" required maxlength="80" aria-describedby="slug-help{{ $errors->has('slug') ? ' slug-error' : '' }}" @error('slug') aria-invalid="true" @enderror>
             @error('slug')<span id="slug-error" class="field-error">{{ $message }}</span>@enderror
             <p id="slug-help" class="form-help">{{ url('/u') }}/<strong>{{ __('link-pilihan-anda') }}</strong><br>{{ __('Gunakan huruf kecil, angka, dan tanda hubung.') }}</p>
 

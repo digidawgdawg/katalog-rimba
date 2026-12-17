@@ -3,7 +3,7 @@
     <div class="admin-editor-list">@foreach($plans as $plan)
         @php($editing = old('_editing_plan') == $plan->id)
         <details class="admin-disclosure" name="plan-editor" @if($editing) open @endif>
-            <summary><span><strong>{{ $plan->name }}</strong><small>Rp{{ number_format($plan->price, 0, ',', '.') }} · {{ $plan->duration_years ? $plan->duration_years.' tahun' : 'Selamanya' }} · {{ $plan->is_active ? 'Ditampilkan' : 'Disembunyikan' }}</small></span><span class="disclosure-toggle" aria-hidden="true">+</span></summary>
+            <summary><span><strong>{{ $plan->name }}</strong><small class="admin-meta"><span>Rp{{ number_format($plan->price, 0, ',', '.') }}</span><span>{{ $plan->duration_years ? $plan->duration_years.' tahun' : 'Selamanya' }}</span><span @class(['admin-meta-hidden' => !$plan->is_active])>{{ $plan->is_active ? 'Ditampilkan' : 'Disembunyikan' }}</span></small></span><span class="disclosure-toggle" aria-hidden="true">+</span></summary>
             <form class="form-panel form-stack" method="POST" action="{{ route('admin.plans.update', $plan) }}" data-submit-once data-pending-label="Menyimpan…">
                 @csrf @method('PUT')<input type="hidden" name="_editing_plan" value="{{ $plan->id }}">
                 <label>Nama paket<input name="name" value="{{ $editing ? old('name', $plan->name) : $plan->name }}" required maxlength="100"></label>
@@ -25,7 +25,7 @@
         </details>
     @endforeach</div>
     <details class="admin-disclosure" id="ordering-guide-editor" @if(old('_editing_guide')) open @endif>
-        <summary><span><strong>Guide Book Pemesanan</strong><small>Isi panduan yang dapat dibaca dan dicetak pelanggan</small></span><span class="disclosure-toggle" aria-hidden="true">+</span></summary>
+        <summary><span><strong>Panduan Pemesanan</strong><small>Isi panduan yang dapat dibaca dan dicetak pelanggan</small></span><span class="disclosure-toggle" aria-hidden="true">+</span></summary>
         <form class="form-panel form-stack" method="POST" action="{{ route('admin.ordering-guide.update') }}" data-submit-once data-pending-label="Menyimpan…">
             @csrf @method('PUT')<input type="hidden" name="_editing_guide" value="1">
             <label>Judul panduan<input name="title" value="{{ old('_editing_guide') ? old('title', $orderingGuide['title']) : $orderingGuide['title'] }}" maxlength="150" required></label>

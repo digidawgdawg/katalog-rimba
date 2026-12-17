@@ -19,6 +19,14 @@
             ['refresh/xi-silk-lantern-v2.webp', 'xi-lantern left'],
             ['refresh/xi-silk-lantern-v2.webp', 'xi-lantern right'],
             ['refresh/xi-peony-spray-v2.webp', 'xi-peony'],
+            ['refresh/xi-peony-spray-v2.webp', 'xi-peony left'],
+            ['plum-blossom.webp', 'xi-plum'],
+        ],
+        'eternal-harmony' => [
+            ['gate-left.webp', 'eh-gate left'],
+            ['gate-right.webp', 'eh-gate right'],
+            ['lattice-corner.webp', 'eh-corner left'],
+            ['lattice-corner.webp', 'eh-corner right'],
         ],
         'warm-narrative' => [
             ['refresh/warm-portal-v2.webp', 'warm-portal'],

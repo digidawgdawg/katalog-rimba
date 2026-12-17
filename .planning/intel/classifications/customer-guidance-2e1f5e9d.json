@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/specs/customer-guidance.md",
+  "type": "SPEC",
+  "confidence": "medium",
+  "manifest_override": true,
+  "title": "Panduan pelanggan dari katalog sampai undangan dibagikan",
+  "summary": "Spec for customer guidance across catalog, package selection, editor help panel, publishing, and invitation sharing, with retest plan and implementation evidence.",
+  "scope": ["catalog", "package selection", "customer guidance panel", "dashboard", "editor", "publishing", "invitation sharing links", "payment configuration", "login and email verification", "template editor sections", "public navigation"],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null,
+  "notes": "Type SPEC set by MANIFEST_TYPE (authoritative, manifest_override true). Content is largely product/UX behavior with requirements, a retest plan, and verification evidence, with no endpoint tables, schemas, or API contracts; the PRD-like content is noted for the synthesizer. Source is Indonesian; title and scope kept as written in source."
+}

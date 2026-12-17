@@ -7,6 +7,7 @@ use App\Auth\BetterAuthUnavailable;
 use App\Models\User;
 use App\Notifications\PasswordChanged;
 use App\Rules\PasswordInput;
+use App\Services\AdminCustomerActivities;
 use Illuminate\Auth\Events\Failed;
 use Illuminate\Auth\Events\PasswordReset;
 use Illuminate\Auth\Events\Registered;
@@ -27,13 +28,13 @@ use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
 
 class AuthController extends Controller
 {
-    public function register(Request $request): RedirectResponse
+    public function register(Request $request, AdminCustomerActivities $activities): RedirectResponse
     {
         $this->normalizeEmail($request);
         $data = $request->validate(['name' => ['required', 'string', 'max:100'], 'email' => ['required', 'string', 'email', 'max:254'], 'password' => $this->newPasswordRules()]);
 
         // Keep existing and new addresses indistinguishable in the response and session.
-        app(Timebox::class)->call(function () use ($data, $request): void {
+        app(Timebox::class)->call(function () use ($data, $request, $activities): void {
             if (User::where('email', $data['email'])->exists()) {
                 return;
             }
@@ -56,6 +57,7 @@ class AuthController extends Controller
                 return;
             }
 
+            $activities->recordAccount($user, 'customer_registered');
             try {
                 event(new Registered($user));
             } catch (TransportExceptionInterface $exception) {
@@ -66,7 +68,7 @@ class AuthController extends Controller
         return redirect()->route('login')->with('status', 'Silakan masuk dengan email dan kata sandi Anda untuk melanjutkan. Untuk akun baru, periksa juga email verifikasi.');
     }
 
-    public function login(Request $request): RedirectResponse
+    public function login(Request $request, AdminCustomerActivities $activities): RedirectResponse
     {
         $this->normalizeEmail($request);
         $data = $request->validate(['email' => ['required', 'string', 'email', 'max:254'], 'password' => ['required', 'string', new PasswordInput(4096)], 'remember' => ['sometimes', 'boolean']]);
@@ -83,18 +85,21 @@ class AuthController extends Controller
 
                 return $ticket;
             }, 200000);
+            if (! $ticket || ! $user) {
+                event(new Failed('web', $user, ['email' => $data['email'], 'password' => $data['password']]));
+                throw ValidationException::withMessages(['email' => 'Email atau kata sandi tidak sesuai.']);
+            }
+            if (config('hashing.driver', 'bcrypt') !== 'bcrypt' || strlen($data['password']) <= 72) {
+                $guard->getProvider()->rehashPasswordIfRequired($user, ['password' => $data['password']]);
+            }
+            $betterAuth->attach($user, $request, $ticket, $request->boolean('remember'));
         } catch (BetterAuthUnavailable $exception) {
             throw ValidationException::withMessages(['email' => $exception->getMessage()]);
         }
-        if (! $ticket || ! $user) {
-            event(new Failed('web', $user, ['email' => $data['email'], 'password' => $data['password']]));
-            throw ValidationException::withMessages(['email' => 'Email atau kata sandi tidak sesuai.']);
-        }
-        $guard->getProvider()->rehashPasswordIfRequired($user, ['password' => $data['password']]);
-        $betterAuth->attach($user, $request, $ticket, $request->boolean('remember'));
         $guard->login($user, $request->boolean('remember'));
         $request->session()->forget(['google_state', 'google_code_verifier', 'google_started_at']);
         $request->session()->regenerate();
+        $activities->recordAccount($user, 'customer_logged_in');
 
         return redirect()->intended(route('dashboard'));
     }
@@ -174,7 +179,12 @@ class AuthController extends Controller
         return redirect()->route('login')->with('status', 'Kata sandi diperbarui. Silakan masuk.');
     }
 
-    private function newPasswordRules(): array
+    /**
+     * Rules every new customer password must meet, shared with the account settings page.
+     *
+     * @return list<mixed>
+     */
+    public static function newPasswordRules(): array
     {
         return ['required', 'string', 'confirmed', PasswordRule::min(10)->letters()->numbers(), new PasswordInput(config('hashing.driver', 'bcrypt') === 'bcrypt' ? 72 : 1024)];
     }

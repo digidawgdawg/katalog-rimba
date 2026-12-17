@@ -33,8 +33,8 @@
         "height": 1536
       },
       "transparent": false,
-      "bytes": 297490,
-      "sha256": "8eeb259ca6268a168f66dedfa889caae3afb781ed7c7a5cdc58bf6f822174d82",
+      "bytes": 211476,
+      "sha256": "a2ec48b07ad0bd1e573cbb2dd3be2b0e263245428b70ec529933279c69985c17",
       "source": "Built-in image_gen",
       "licenseStatus": "generated",
       "prompt": "Use case: photorealistic-natural. Create an elegant vertical editorial wedding photograph for an illustrative digital invitation demo, no text or graphics. Fictional Indonesian bride and groom in their late twenties, groom on LEFT in a very dark emerald green formal suit and white shirt, bride on RIGHT in an ivory satin bridal gown with modest elegant neckline and softly flowing veil, holding a small ivory anemone and emerald foliage bouquet. They stand close, looking affectionately toward each other, calm candid moment in a lush formal garden beside an old pale stone arch. Refined high-fashion wedding photography, natural skin texture, subtle film grain, warm soft afternoon light with deep forest green shadows, classic tasteful styling, intimate romantic mood. Three-quarter/full-length portrait framing with ample air above heads, centered balanced composition and room at lower third for website names overlay. Rich deep emerald and warm ivory palette matching green-and-white luxury floral stationery. Realistic hands and anatomy, two people only, no text, no watermark, no jewelry closeups, no venue signage, no collage."
@@ -56,12 +56,12 @@
       "path": "public/images/demo-venue.webp",
       "format": "webp",
       "dimensions": {
-        "width": 1440,
-        "height": 960
+        "width": 1400,
+        "height": 933
       },
       "transparent": false,
-      "bytes": 287870,
-      "sha256": "2ce72b434a3e8a849b752b588a5c86ffe3cbdfafa03e987462948f70bb2e7484",
+      "bytes": 143400,
+      "sha256": "30a5d16486f06259b949bf5a8919c5fc9b375be070b7989033a9a98a2c1d1c1e",
       "source": "Built-in image_gen",
       "licenseStatus": "generated",
       "prompt": "Use case: photorealistic-natural. Asset type: illustrative venue mood photograph for a luxury emerald floral digital wedding invitation, horizontal landscape, no text. A refined pale-stone historic garden manor viewed across its formal lawn in the blue hour just after sunset, warmly illuminated windows and garden lanterns, clipped emerald hedges and deep forest trees, a restrained ivory-flower wedding arrangement near the foreground, subtle romantic atmosphere and believable architectural detail. Elegant European-influenced manor architecture, no specific real landmark, intimate scale and tasteful symmetrical facade, expensive editorial wedding photography, realistic soft lighting. Leave dark trees and night sky in the upper portion for a section heading overlay. Palette nearly black emerald, warm ivory stone, subtle champagne window light. No people, no cars, no signs, no lettering, no watermark, no giant palace or fantasy castle. This is an illustrative demo scene, not an actual named wedding venue."

@@ -1,0 +1,96 @@
+/* Flower Garden opening: the reference's "top cover", a garden seen through a wisteria gate. Layers arrive
+   in its AOS order (sky, mountains, lake, swans, trees, flowers, birds) and the names last; opening slides
+   the whole cover up (1.8s) while the page underneath starts its own cascade. */
+.rimba-opening[data-cover=flower-garden]{--fgo-plum:#723d4c;--fgo-green:#3b5d3b;--fgo-cream:#f4edde;--fgo-gold:#ded19d;--fgo-ease:cubic-bezier(.23,.56,.38,.78);background:#eaf1e6!important;color:var(--fgo-green);overflow:hidden;opacity:1;transition:transform 1.8s var(--fgo-ease),visibility 0s linear 1.8s}
+.rimba-opening[data-cover=flower-garden]::before,.rimba-opening[data-cover=flower-garden]::after{display:none!important}
+.rimba-opening[data-cover=flower-garden][data-state=leaving]{transform:translate3d(0,-120%,0);opacity:1!important;pointer-events:none}
+.fgo-scene{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;width:100%;height:100%;min-height:100dvh;max-width:520px;margin:0 auto;padding:clamp(40px,8vh,76px) 22px 0;box-sizing:border-box;text-align:center;container-type:inline-size;overflow:hidden}
+/* On tall phones the land widens with the viewport height, so the gate rises into view as in the reference. */
+.fgo-land{position:absolute;top:0;bottom:0;left:50%;width:max(100%,calc(100dvh*.56));translate:-50% 0;z-index:-1;pointer-events:none;container-type:inline-size}
+.fgo-sky{position:absolute;inset:0 0 20%;background:url(/assets/renderers/flower-garden/images/fg-sky.webp) 0 0/auto 100% repeat-x;-webkit-mask:linear-gradient(#000 75%,transparent);mask:linear-gradient(#000 75%,transparent)}
+.fgo-art{position:absolute;display:block}.fgo-art img{display:block;width:100%;height:auto}
+.fgo-mountains{left:-12%;width:124%;bottom:calc(100cqw*.62)}
+.fgo-faded{width:44%;bottom:calc(100cqw*.5)}.fgo-faded-left{left:-8%}.fgo-faded-right{right:-8%}.fgo-faded-right img{scale:-1 1}
+.fgo-lake{left:-10%;width:120%;bottom:calc(100cqw*.2)}
+.fgo-swan{width:19%;z-index:1;bottom:calc(100cqw*.27)}.fgo-swan-1{left:8%}.fgo-swan-2{right:8%;width:16%;bottom:calc(100cqw*.24)}
+.fgo-tree{width:60%;bottom:calc(100cqw*.16);z-index:1}.fgo-tree-left{left:-30%}.fgo-tree-right{right:-30%}.fgo-tree-right img{scale:-1 1}
+.fgo-gate{left:50%;width:78%;bottom:calc(100cqw*.12);translate:-50% 0;z-index:2}
+.fgo-cypress{width:15%;bottom:calc(100cqw*.16);z-index:2}.fgo-cypress-left{left:-2%}.fgo-cypress-right{right:-2%;width:20%}
+.fgo-hedge{left:-6%;width:112%;bottom:calc(100cqw*.06);z-index:3}
+.fgo-flower{bottom:0;z-index:4}
+.fgo-hollyhock{left:-8%;width:36%}.fgo-delphinium{right:20%;width:15%}.fgo-lavender{left:26%;width:11%}
+.fgo-bouquet-left{left:-6%;width:42%;bottom:-2%;z-index:5}.fgo-bouquet-right{right:-6%;width:42%;bottom:-2%;z-index:5}
+.fgo-peony{left:50%;width:36%;bottom:-5%;translate:-50% 0;z-index:6}
+.fgo-sway img{transform-origin:50% 100%}
+.fgo-flock{right:4%;top:calc(clamp(40px,8vh,76px) + 150px);width:34%;z-index:1}
+.fgo-bird{position:absolute;left:0;top:calc(clamp(40px,8vh,76px) + 210px);width:48px;aspect-ratio:1;z-index:2;opacity:0}
+.fgo-wing{position:absolute;inset:0;width:100%;height:100%;opacity:0}.fgo-wing-1{opacity:1}
+.fgo-butterfly{left:12%;bottom:calc(100cqw*.46);width:13%;z-index:6}
+
+.fgo-heading{display:grid;gap:4px;justify-items:center;position:relative;z-index:3}
+.rimba-opening[data-cover=flower-garden] .fgo-label{margin:0;font:400 1rem/1.5 Halant,Georgia,serif;color:var(--fgo-green)}
+.rimba-opening[data-cover=flower-garden] .fgo-heading h1{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 .2em;margin:0;max-width:none;font:400 clamp(3rem,15cqw,3.75rem)/1.1 'Imperial Script',cursive!important;letter-spacing:0!important;text-transform:none!important;color:var(--fgo-plum)!important;text-shadow:0 2px 14px #fff9}
+.fgo-amp{font-size:.8em}
+.fgo-date{font:500 1rem/1.4 Halant,Georgia,serif;color:var(--fgo-plum)}
+.fgo-details{display:grid;gap:10px;justify-items:center;position:relative;z-index:3;margin-top:clamp(14px,3vh,28px)}
+.fgo-guest{display:grid;gap:0;margin:0;padding:8px 24px;border-radius:16px;background:#f4edde99;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);font:400 1rem/1.4 Halant,Georgia,serif;color:var(--fgo-green)}
+.fgo-guest small{font-size:.82rem}.fgo-guest strong{font-weight:600;font-size:1.12rem;color:var(--fgo-plum);overflow-wrap:anywhere}
+.fgo-button{min-height:44px;padding:10px 28px;border:0;border-radius:999px;background:var(--fgo-plum);color:var(--fgo-gold);font:500 1rem/1 Halant,Georgia,serif;box-shadow:0 10px 22px -10px #3a1d25;cursor:pointer;transition:transform .3s ease,filter .3s ease,opacity .3s}
+.fgo-button:disabled{opacity:.6;cursor:progress}.fgo-button:not(:disabled):hover{filter:brightness(1.12);transform:translateY(-1px)}.fgo-button:focus-visible{outline:2px solid var(--fgo-plum);outline-offset:4px}
+.fgo-demo{margin:0;font:400 .72rem/1.4 Halant,Georgia,serif;color:var(--fgo-green)}
+
+/* Arrival: the reference's top-cover AOS, its timings compressed a little for a phone. */
+@keyframes fgo-fade-up{from{opacity:0;transform:translate3d(0,100px,0)}to{opacity:1;transform:none}}
+@keyframes fgo-fade-left{from{opacity:0;transform:translate3d(100px,0,0)}to{opacity:1;transform:none}}
+@keyframes fgo-fade-right{from{opacity:0;transform:translate3d(-100px,0,0)}to{opacity:1;transform:none}}
+@keyframes fgo-zoom-in{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes fgo-zoom-out{from{opacity:0;transform:scale(1.2)}to{opacity:1;transform:none}}
+@keyframes fgo-zoom-in-up{from{opacity:0;transform:translate3d(0,100px,0) scale(.6)}to{opacity:1;transform:none}}
+@keyframes fgo-slide-left{from{transform:translate3d(250%,0,0)}to{transform:none}}
+@keyframes fgo-slide-right{from{transform:translate3d(-250%,0,0)}to{transform:none}}
+@keyframes fgo-clouds{from{background-position-x:0}to{background-position-x:-1400px}}
+@keyframes fgo-goyang{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes fgo-fly{0%{opacity:0;transform:translate3d(-20cqw,40px,0)}8%,88%{opacity:1}100%{opacity:0;transform:translate3d(120cqw,-80px,0)}}
+@keyframes fgo-wing-1{0%{opacity:1}16.66%,100%{opacity:0}}
+@keyframes fgo-wing-2{0%{opacity:0}16.66%{opacity:1}33.33%{opacity:0}83.33%,100%{opacity:1}}
+@keyframes fgo-wing-3{0%{opacity:0}33.33%{opacity:1}50%{opacity:0}66.66%{opacity:1}83.33%,100%{opacity:0}}
+@keyframes fgo-wing-4{0%{opacity:0}50%{opacity:1}66.66%,100%{opacity:0}}
+@keyframes fgo-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-16px,-10px,0)}}
+@keyframes fgo-flap{from{transform:scaleX(1)}to{transform:scaleX(.35)}}
+@keyframes fgo-wander{0%,100%{translate:0 0}50%{translate:18px -22px}}
+@keyframes fgo-bob{from{translate:0 0}to{translate:0 3px}}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-sky{animation:fgo-zoom-out 1500ms ease 0ms both,fgo-clouds 120s linear infinite}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-mountains{animation:fgo-fade-up 2200ms ease 500ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-faded{animation:fgo-fade-up 2200ms ease 700ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-lake{animation:fgo-fade-up 2400ms ease 900ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-swan-1{animation:fgo-slide-left 5000ms cubic-bezier(.15,.6,.3,1) 1200ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-swan-2{animation:fgo-slide-right 5000ms cubic-bezier(.15,.6,.3,1) 1200ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-swan img{animation:fgo-bob 3s ease-in-out infinite alternate}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-gate{animation:fgo-zoom-out 2200ms ease 700ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-tree-left{animation:fgo-fade-right 2400ms ease 1100ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-tree-right{animation:fgo-fade-left 2400ms ease 1300ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-cypress-left{animation:fgo-fade-right 2000ms ease 1000ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-cypress-right{animation:fgo-fade-left 2000ms ease 1100ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-hedge{animation:fgo-fade-up 1800ms ease 1200ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-flower{animation:fgo-zoom-in-up 2000ms ease 1400ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-bouquet-left{animation:fgo-fade-right 2200ms ease 1500ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-bouquet-right{animation:fgo-fade-left 2200ms ease 1500ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-peony{animation:fgo-zoom-in 1800ms ease 1700ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-sway img{animation:fgo-goyang 5s ease-in-out infinite alternate}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-tree img{animation-duration:7s}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-flower:nth-of-type(odd) img{animation-duration:4s;animation-delay:-1.5s}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-flock{animation:fgo-zoom-in 1000ms ease 2600ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-flock img{animation:fgo-drift 6s ease-in-out 3600ms infinite alternate}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-bird{animation:fgo-fly 14s linear 2400ms infinite}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-wing{animation:fgo-wing-1 .6s step-end infinite}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-wing-2{animation-name:fgo-wing-2}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-wing-3{animation-name:fgo-wing-3}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-wing-4{animation-name:fgo-wing-4}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-butterfly{animation:fgo-zoom-in 1200ms ease 2200ms both,fgo-wander 8s ease-in-out 3400ms infinite}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-butterfly img{animation:fgo-flap .35s ease-in-out infinite alternate}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-heading{animation:fgo-zoom-in 2000ms ease 1500ms both}
+.rimba-opening[data-cover=flower-garden]:not([data-opening-motion=reduced]) .fgo-details{animation:fgo-fade-up 2000ms ease 1900ms both}
+.rimba-opening[data-cover=flower-garden][data-opening-motion=reduced]{transition:opacity .2s ease}
+.rimba-opening[data-cover=flower-garden][data-opening-motion=reduced][data-state=leaving]{transform:none;opacity:0!important}
+.rimba-opening[data-cover=flower-garden][data-opening-motion=reduced] .fgo-bird{display:none}
+@media (prefers-reduced-motion:reduce){.rimba-opening[data-cover=flower-garden] *{animation:none!important}.rimba-opening[data-cover=flower-garden]{transition:opacity .2s}.rimba-opening[data-cover=flower-garden][data-state=leaving]{transform:none;opacity:0!important}.fgo-bird{display:none}}

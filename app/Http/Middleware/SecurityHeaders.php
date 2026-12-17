@@ -42,6 +42,10 @@ class SecurityHeaders
         }
         $frameSources = "'self' https://www.youtube-nocookie.com";
         $images = "'self' data: https://api.midtrans.com https://api.sandbox.midtrans.com";
+        if ($request->routeIs('dashboard', 'invitations.edit', 'admin.themes.edit')
+            || ($request->routeIs('admin.section') && in_array($request->route('section'), ['auth-pages', 'content'], true))) {
+            $images .= ' blob:';
+        }
         $fonts = "'self' data:";
         if ($request->routeIs('login', 'register') && config('services.google.enabled')
             && filled(config('services.google.client_id')) && filled(config('services.google.client_secret'))) {

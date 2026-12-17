@@ -20,8 +20,9 @@ class MarketingRefinementTest extends TestCase
             $response = $this->get($url)->assertOk()->assertSee('Kisah Rimba pilihan kami.');
             $xpath = $this->xpath($response->getContent());
             $actions = $xpath->query('//section[contains(@class,"photo-hero")]//a');
-            $this->assertSame(1, $actions->length);
+            $this->assertSame(2, $actions->length);
             $this->assertSame(route('catalog'), $actions->item(0)->getAttribute('href'));
+            $this->assertSame('#package', $actions->item(1)->getAttribute('href'));
             $this->assertSame(0, $xpath->query('//a[@class="skip-link"]')->length);
             $this->assertSame(1, $xpath->query('//section[contains(@class,"photo-hero")]//h1')->length);
             $this->assertSame(1, $xpath->query('//section[@id="catalog"]//a[@href="'.route('catalog').'"]')->length);
@@ -53,15 +54,12 @@ class MarketingRefinementTest extends TestCase
 
         $response = $this->get('/')->assertOk()->assertSee($copy['benefit_title'])->assertSee($copy['benefit_description']);
         $xpath = $this->xpath($response->getContent());
-        $this->assertSame(3, $xpath->query('//*[@data-benefit-source="watermelon-stats-2"]//article')->length);
+        $this->assertSame(3, $xpath->query('//*[@id="benefit"]//li')->length);
         foreach ($copy['benefits'] as $item) {
             $response->assertSee($item['title'])->assertSee($item['text']);
         }
         $benefitText = $xpath->query('//*[@id="benefit"]')->item(0)->textContent;
-        $this->assertStringContainsString('Mandiri', $benefitText);
-        $this->assertStringContainsString('1 tautan', $benefitText);
-        $this->assertStringContainsString('RSVP', $benefitText);
-        foreach (['2.4M', '12x', '99.9%'] as $sampleMetric) {
+        foreach (['Mandiri', '1 tautan', '2.4M', '12x', '99.9%'] as $sampleMetric) {
             $this->assertStringNotContainsString($sampleMetric, $benefitText);
         }
     }
@@ -70,7 +68,7 @@ class MarketingRefinementTest extends TestCase
     {
         $review = CustomerReview::factory()->create(['status' => 'approved', 'reviewed_at' => now(), 'text' => 'Kutipan asli <script> pelanggan.']);
         $this->get('/')->assertOk()->assertSee('Kutipan asli &lt;script&gt; pelanggan.', false)
-            ->assertSee($review->invitation->theme->name)->assertSee('03 / THE REVIEW')->assertDontSee('<script> pelanggan.', false);
+            ->assertSee($review->invitation->theme->name)->assertDontSee('03 / THE REVIEW')->assertDontSee('<script> pelanggan.', false);
     }
 
     public function test_popular_filter_is_offered_only_when_available_or_explicitly_selected(): void
@@ -91,13 +89,15 @@ class MarketingRefinementTest extends TestCase
         }
         CustomerReview::factory()->create(['status' => 'pending', 'text' => 'Ulasan yang belum disetujui.']);
 
-        $response = $this->get('/')->assertOk()->assertSee('data-review-source="watermelon-testimonials-4"', false)
-            ->assertSee('data-review-loop="true"', false)->assertDontSee('Ulasan yang belum disetujui.')
+        $response = $this->get('/')->assertOk()->assertDontSee('data-review-stream', false)
+            ->assertDontSee('Ulasan yang belum disetujui.')
             ->assertDontSee('Guillermo Rauch')->assertSee('Nadia &amp; Arif', false);
         $xpath = $this->xpath($response->getContent());
         $this->assertSame(3, $xpath->query('//*[@data-review-card]')->length);
         $this->assertSame(3, $xpath->query('//*[@data-review-card]//blockquote')->length);
         $this->assertSame(1, $xpath->query('//*[@data-review-card]//*[@aria-label="4 dari 5 bintang"]')->length);
+        $this->assertSame(1, $xpath->query('//*[@data-review-card][contains(@class,"is-active")]')->length);
+        $this->assertSame(1, $xpath->query('//*[@data-review-carousel]//*[@data-review-controls]')->length);
         $this->assertSame(0, $xpath->query('//*[@id="review"]//button')->length);
         if (getenv('RIMBA_VISUAL_FIXTURES') === '1') {
             $this->writeVisualFixture(storage_path('framework/testing/review-stream/multiple.html'), $response->getContent());
@@ -109,8 +109,9 @@ class MarketingRefinementTest extends TestCase
         $empty = $this->get('/')->assertOk()->assertDontSee('data-review-carousel', false)
             ->assertSee('Ulasan pelanggan akan tampil di sini setelah disetujui.');
         CustomerReview::factory()->create(['status' => 'approved', 'display_name' => 'Nadia & Arif', 'rating' => 2]);
-        $single = $this->get('/')->assertOk()->assertSee('data-review-loop="false"', false)->assertSee('2 dari 5 bintang');
+        $single = $this->get('/')->assertOk()->assertDontSee('data-review-stream', false)->assertSee('2 dari 5 bintang');
         $this->assertSame(1, $this->xpath($single->getContent())->query('//*[@data-review-card]')->length);
+        $this->assertSame(0, $this->xpath($single->getContent())->query('//*[@id="review"]//button')->length);
         if (getenv('RIMBA_VISUAL_FIXTURES') === '1') {
             $this->writeVisualFixture(storage_path('framework/testing/review-stream/empty.html'), $empty->getContent());
             $this->writeVisualFixture(storage_path('framework/testing/review-stream/single.html'), $single->getContent());

@@ -1,0 +1,41 @@
+import type { Locale } from "./config-types";
+export const translations = {
+  id: {
+    cover:"Gerbang harmoni",hero:"Dua hati",countdown:"Menuju hari bahagia",quote:"Kutipan",greeting:"Mempelai",gallery:"Galeri",video:"Film pernikahan",akad:"Hari bahagia",dresscode:"Busana",extras:"Rangkaian acara",lovestory:"Gulungan kisah",gift:"Hongbao digital",guestinfo:"Bingkai foto",rsvp:"Doa dan harapan",thanks:"Terima kasih",closing:"Penutup",
+    empty:"Belum ada bagian untuk ditampilkan.",guest:"Kepada Yth.",guestDefault:"Tamu Undangan",invitation:"Undangan pernikahan",heroLine:"Dua hati, satu perjalanan.",datePending:"Tanggal akan diumumkan",
+    countdownTitle:"Menuju hari bahagia",days:"Hari",hours:"Jam",minutes:"Menit",seconds:"Detik",ongoing:"Hari bahagia sedang berlangsung. Terima kasih atas doa Anda.",finished:"Hari bahagia telah berlalu. Terima kasih atas doa dan restu Anda.",calendar:"Simpan tanggal",
+    coupleTitle:"Mempelai",groomOf:"Putra dari",brideOf:"Putri dari",
+    galleryTitle:"Momen yang kami simpan bersama.",photo:"Foto",enlarge:"Perbesar foto",
+    filmTitle:"Kisah kami dalam rangkaian gambar.",filmPlay:"Putar film",filmDemo:"Film ilustratif dari foto demo.",filmError:"Film belum dapat dimuat.",videoOpen:"Buka film di tab baru",
+    eventsTitle:"Hari penuh kebahagiaan",teaPaiNote:"Penghormatan dan ungkapan terima kasih kepada keluarga.",maps:"Lihat lokasi",timezone:"Waktu Indonesia Barat",
+    dressTitle:"Busana",dressIntro:"Kami mengundang Anda hadir dengan busana sesuai panduan berikut.",avoid:"Mohon hindari",
+    rundownTitle:"Rangkaian hari istimewa kami.",inviting:"Turut mengundang",
+    storyTitle:"Gulungan kisah",chapter:"Bab",
+    giftTitle:"Tanda kasih",giftIntro:"Doa dan kehadiran Anda adalah hadiah yang berharga. Jika berkenan, tanda kasih dapat disampaikan melalui pilihan berikut.",copyAccount:"Salin nomor rekening",copyAddress:"Salin alamat",shipping:"Kirim hadiah",copied:"Nomor berhasil disalin.",addressCopied:"Alamat berhasil disalin.",copyFailed:"Belum dapat menyalin. Pilih teks lalu salin secara manual.",demoGift:"Data contoh. Jangan melakukan transfer atau mengirim hadiah ke alamat ini.",
+    frameTitle:"Abadikan momen kebahagiaan Anda.",frameCreate:"Buat foto kenangan",frameChoose:"Pilih foto",frameSave:"Simpan foto",frameShare:"Bagikan",frameReset:"Ganti foto",framePreview:"Pratinjau bingkai foto kenangan",frameWorking:"Menyiapkan bingkai…",frameError:"Foto belum dapat diproses. Coba foto lain.",frameNote:"Foto diproses di perangkat Anda dan tidak diunggah ke server.",frameShared:"Foto siap dibagikan.",frameSaved:"Foto tersimpan.",transport:"Transportasi",accommodation:"Penginapan",note:"Catatan untuk tamu",
+    wishTitle:"Doa dan harapan",wishIntro:"Tuliskan doa terbaik Anda",name:"Nama",message:"Doa dan harapan",attendance:"Kehadiran",yes:"Hadir",no:"Berhalangan",guests:"Jumlah tamu",send:"Kirim ucapan",sending:"Mengirim…",saved:"Terima kasih. Ucapan Anda sudah kami terima.",pending:"Ucapan Anda menunggu moderasi pasangan.",failed:"Ucapan belum terkirim. Coba kembali.",invalid:"Lengkapi nama dan tuliskan ucapan (maksimal 500 karakter).",demoForm:"Simulasi: ucapan tidak dikirim atau disimpan.",demoSaved:"Simulasi berhasil. Ucapan tidak dikirim ke server.",privateForm:"Preview editor. Ucapan hanya dapat dikirim dari undangan terbit.",deadline:"Mohon konfirmasi sebelum",yourWish:"Ucapan Anda",
+    thanksTitle:"Terima kasih",closingLine:"Sampai bertemu di hari bahagia kami.",
+    musicPlay:"Putar musik",musicPause:"Jeda musik",musicError:"Musik belum dapat diputar.",
+    waiting:"Menyiapkan undangan Anda…",connection:"Undangan belum tersambung. Buka melalui tautan Rimba atau muat ulang halaman.",reload:"Muat ulang",error:"Undangan belum dapat ditampilkan.",
+  },
+  en: {
+    cover:"Harmony gate",hero:"Two hearts",countdown:"Counting down",quote:"Quote",greeting:"The couple",gallery:"Gallery",video:"Wedding film",akad:"The wedding day",dresscode:"Dress code",extras:"Itinerary",lovestory:"Our story scroll",gift:"Digital hongbao",guestinfo:"Photo frame",rsvp:"Wishes",thanks:"Thank you",closing:"Farewell",
+    empty:"No sections are available yet.",guest:"Dear",guestDefault:"Our dear guest",invitation:"Wedding invitation",heroLine:"Two hearts, one journey.",datePending:"Date to be announced",
+    countdownTitle:"Counting down to our day",days:"Days",hours:"Hours",minutes:"Minutes",seconds:"Seconds",ongoing:"Our wedding day is happening now. Thank you for your wishes.",finished:"Our wedding day has passed. Thank you for your love and blessings.",calendar:"Save the date",
+    coupleTitle:"The couple",groomOf:"Son of",brideOf:"Daughter of",
+    galleryTitle:"Moments we keep together.",photo:"Photo",enlarge:"Enlarge photo",
+    filmTitle:"Our story in moving pictures.",filmPlay:"Play film",filmDemo:"Illustrative film made from demo photos.",filmError:"The film could not be loaded.",videoOpen:"Open the film in a new tab",
+    eventsTitle:"A day full of joy",teaPaiNote:"Honouring and thanking our families.",maps:"View location",timezone:"Western Indonesia Time",
+    dressTitle:"Dress code",dressIntro:"We kindly invite you to dress according to the guide below.",avoid:"Please avoid",
+    rundownTitle:"The flow of our special day.",inviting:"Together with our families",
+    storyTitle:"Our story scroll",chapter:"Chapter",
+    giftTitle:"With love",giftIntro:"Your prayers and presence are a precious gift. Should you wish, a token of love may be sent through the options below.",copyAccount:"Copy account number",copyAddress:"Copy address",shipping:"Send a gift",copied:"Number copied.",addressCopied:"Address copied.",copyFailed:"Unable to copy. Select the text and copy it manually.",demoGift:"Sample details. Do not transfer money or send gifts to this address.",
+    frameTitle:"Capture your moment of joy.",frameCreate:"Create a keepsake photo",frameChoose:"Choose a photo",frameSave:"Save photo",frameShare:"Share",frameReset:"Change photo",framePreview:"Keepsake photo frame preview",frameWorking:"Preparing the frame…",frameError:"The photo could not be processed. Try another one.",frameNote:"Your photo is processed on your device and never uploaded.",frameShared:"Photo ready to share.",frameSaved:"Photo saved.",transport:"Transportation",accommodation:"Accommodation",note:"A note for our guests",
+    wishTitle:"Wishes and prayers",wishIntro:"Write your warmest wishes",name:"Name",message:"Your wishes",attendance:"Attendance",yes:"Attending",no:"Unable to attend",guests:"Number of guests",send:"Send wishes",sending:"Sending…",saved:"Thank you. We have received your wishes.",pending:"Your wishes are awaiting the couple's review.",failed:"Your wishes were not sent. Please try again.",invalid:"Enter your name and a message (up to 500 characters).",demoForm:"Simulation: wishes are not sent or stored.",demoSaved:"Simulation complete. Nothing was sent to the server.",privateForm:"Editor preview. Wishes can only be sent from a published invitation.",deadline:"Kindly reply by",yourWish:"Your wishes",
+    thanksTitle:"Thank you",closingLine:"See you on our happy day.",
+    musicPlay:"Play music",musicPause:"Pause music",musicError:"Unable to play the music.",
+    waiting:"Preparing your invitation…",connection:"The invitation is not connected yet. Open it through a Rimba link or reload this page.",reload:"Reload",error:"The invitation cannot be displayed yet.",
+  },
+};
+export type Copy = typeof translations.id;
+export const getCopy = (locale: Locale): Copy => translations[locale];

@@ -49,7 +49,7 @@ export default function CardVines({
               transform: c.flip ? "scaleX(-1)" : "none",
             }}
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={asset(file)}
               alt=""
               onError={hideBrokenImage}

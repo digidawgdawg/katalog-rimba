@@ -65,7 +65,7 @@ class JardinReverieIntegrationTest extends TestCase
         $this->assertSame(0, $finder->query('.//img[contains(@src,"jardin-arch")]', $scene)->length);
         $this->assertSame($decorations && $animation ? 2 : 0, $finder->query('.//img[contains(@src,"jardin-butterfly-gold-wing-v3.webp")]', $scene)->length);
         $this->assertSame($decorations && $animation ? 1 : 0, $finder->query('.//img[contains(@src,"jardin-butterfly-side-v3.webp")]', $scene)->length);
-        $this->assertSame($decorations && $animation ? 1 : 0, $finder->query('//*[@data-opening-effects and @aria-label and @aria-pressed]')->length);
+        $this->assertSame(1, $finder->query('//*[@data-react-opening]//button')->length);
         $this->assertSame(0, $finder->query('.//img[@src=""] | .//*[@tabindex]', $scene)->length);
         $this->assertSame(1, $finder->query('//*[@data-opening-button]')->length);
         $this->assertSame(1, $finder->query('//h1')->length);

@@ -159,17 +159,22 @@ test('the wireframe album preserves a single photograph and keeps empty or unsaf
   assert.doesNotMatch(single,/data-gallery-row=|javascript:|lx-album-toggle/);
 });
 
-test('loop copies open the correct original photograph and a modal pauses the album',()=>{
-  const opener={},calls=[];let state=0;
-  const fakeReact={...React,useEffect(){},useRef:()=>({current:{querySelector:()=>opener}}),useState:()=>[[true,false,false][state++],()=>{}]};
+test('the moon-gate album shows every photograph once, opens it directly and folds long albums behind one control',()=>{
+  const calls=[];
+  const fakeReact={...React,useEffect(){},useRef:()=>({current:null}),useState:initial=>[initial,()=>{}]};
   const Album=modules({react:fakeReact}).component('components/GalleryAlbum.tsx');
-  const photos=Array.from({length:7},(_,index)=>({src:`/photos/${index}.webp`,alt:`Foto ${index}`}));
-  const tree=Album({photos,locale:'id',isOpen:true,openPhoto:(...args)=>calls.push(args)});
-  assert.equal(tree.props['data-running'],'false');
-  const copy=find(tree,node=>node.type==='button'&&node.props['aria-hidden']===true);
-  copy.props.onClick({currentTarget:{}});
-  assert.deepEqual(calls,[[copy.props['data-photo-index'],opener]]);
-  assert.equal(copy.props.tabIndex,-1);
+  const photos=Array.from({length:9},(_,index)=>({src:`/photos/${index}.webp`,alt:`Foto ${index}`}));
+  const tree=Album({photos,locale:'id',isOpen:false,openPhoto:(...args)=>calls.push(args)});
+  const html=renderToStaticMarkup(tree);
+  const originals=[...html.matchAll(/data-photo-index="(\d+)"/g)].map(match=>Number(match[1]));
+  assert.deepEqual([...originals].sort((a,b)=>a-b),Array.from({length:9},(_,index)=>index),'no photograph is duplicated');
+  assert.match(html,/lx-gallery-feature[^>]*data-photo-index="1"/,'the cover photo is not repeated as the album feature');
+  assert.equal((html.match(/data-album-collapsed="true"/g)??[]).length,2);assert.match(html,/Lihat semua foto \(9\)/);
+  assert.doesNotMatch(html,/aria-hidden="true"[^>]*lx-album-photo|lx-album-rail/);
+  const target={},tile=find(tree,node=>node.type==='button'&&node.props['data-photo-index']===4);
+  tile.props.onClick({currentTarget:target});assert.deepEqual(calls,[[4,target]]);
+  const pair=renderToStaticMarkup(Album({photos:photos.slice(0,2),locale:'en',openPhoto(){}}));
+  assert.match(pair,/data-album-layout="pair"/);assert.doesNotMatch(pair,/lx-gallery-feature|lx-album-more/);
 });
 
 test('story chapters use their own customer photos once, preserve wording and omit empty image frames',()=>{
@@ -219,7 +224,7 @@ test('Chinese accents pause outside their reader, in a hidden tab, and under red
   cleanup();assert.equal(disconnected,true);assert.equal(removed,2);assert.deepEqual(cover.attributes,{});assert.deepEqual(closing.attributes,{});
 });
 
-test('every permitted master section receives its own floral layer and the decoration control stays separate from music',()=>{
+test('every permitted master section receives its floral layer without adding a control alongside music',()=>{
   const Master=modules().component('components/MasterInvitation.tsx'),config=example();
   const manifest=JSON.parse(fs.readFileSync(path.join(source,'template.manifest.json')));
   const expected=visibleSections(manifest,config,'/our-film.webm');
@@ -227,7 +232,7 @@ test('every permitted master section receives its own floral layer and the decor
   const decorated=[...html.matchAll(/data-chinese-florals="([^"]+)"/g)].map(match=>match[1]);
   assert.deepEqual(decorated,expected);
   for(const id of ['greeting','lovestory','gallery','rsvp'])assert.ok(decorated.includes(id),id);
-  assert.equal((html.match(/aria-label="Jeda animasi dekorasi"/g)??[]).length,1);
+  assert.doesNotMatch(html,/lx-floral-toggle|Jeda animasi dekorasi/);
   assert.match(html,/lx-music/);
 });
 
@@ -357,24 +362,19 @@ test('edited ceremony names are rendered safely without changing the invitation 
   assert.match(renderToStaticMarkup(React.createElement(Render,{...props,id:'greeting'})),/Kutipan keluarga yang sudah diedit/);
 });
 
-test('sharing links use the real invitation address and stay unavailable in the private editor',async()=>{
-  const config=example();config.shareUrl='https://rimba.example/u/meilin-adrian';config.shareMessage='Mari rayakan hari kami & keluarga tercinta.';
+test('the closing keeps its message and logo without sharing controls',()=>{
   const Closing=modules().component('components/sections/ClosingSection.tsx');
-  const html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'public'}));
-  const href=/href="(https:\/\/wa\.me\/[^\"]+)"/.exec(html)?.[1];assert.ok(href);
-  assert.ok(new URL(href).searchParams.get('text').includes(config.shareUrl));
-  assert.ok(new URL(href).searchParams.get('text').startsWith(config.shareMessage));
-  config.entitlements.customStyle=false;
-  const basicHtml=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'public'}));
-  const basicHref=/href="(https:\/\/wa\.me\/[^\"]+)"/.exec(basicHtml)?.[1];
-  assert.equal(new URL(basicHref).searchParams.get('text').includes(config.shareMessage),false);
-  config.entitlements.customStyle=true;
-  assert.doesNotMatch(renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode:'private'})),/href="https:\/\/wa.me/);
-  const changes=[],copied=[];
-  const fakeReact={...React,useState:initial=>[initial,value=>changes.push(value)]};
-  const Interactive=modules({react:fakeReact},{navigator:{clipboard:{writeText:async value=>copied.push(value)}}}).component('components/sections/ClosingSection.tsx');
-  const tree=Interactive({config,locale:'id',mode:'public'}),copy=find(tree,node=>node.type==='button'&&node.props.children==='Salin tautan');
-  await copy.props.onClick();assert.deepEqual(copied,[config.shareUrl]);assert.ok(changes.some(value=>value.includes('disalin')));
+  const config=example();
+  config.closing.text='Sampai bertemu bersama keluarga.';
+  config.shareUrl='https://rimba.example/u/our-wedding';
+  config.shareMessage='Salam dari kedua mempelai.';
+
+  for(const mode of ['catalog','private','public']){
+    const html=renderToStaticMarkup(React.createElement(Closing,{config,locale:'id',mode}));
+    assert.match(html,/Sampai bertemu bersama keluarga/);
+    assert.match(html,/aria-label="Rimba Digital"/);
+    assert.doesNotMatch(html,/<button\b|<a\b|our-wedding|Salam dari kedua mempelai/);
+  }
 });
 
 test('RSVP attendance choices remain real labeled radio inputs without collecting unsupported email or meal data',()=>{

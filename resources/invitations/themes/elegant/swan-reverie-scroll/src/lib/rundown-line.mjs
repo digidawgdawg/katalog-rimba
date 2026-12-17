@@ -10,7 +10,8 @@ function curveLength(start,control1,control2,end){
 }
 
 export function rundownLine(positions){
-  const durationMs=Math.min(9000,3000+positions.length*600);
+  // The ink keeps an unhurried, readable pace without making guests wait for the last row.
+  const durationMs=Math.min(4200,1400+positions.length*350);
   if(!positions.length)return {path:'',height:0,markers:[],durationMs};
   let path='M21 0',length=0,previous=0;
   const distances=[];

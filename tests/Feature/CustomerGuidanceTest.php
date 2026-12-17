@@ -55,7 +55,7 @@ class CustomerGuidanceTest extends TestCase
         Theme::factory()->create();
         $response = $this->get('/')->assertOk();
         $this->fixture('home', $response);
-        $response->assertSee('Mulai buat undangan')->assertSee('Cara memesan');
+        $response->assertSee('Pilih desain undangan')->assertSee('Cara memesan');
         SiteSetting::create(['key' => 'ordering_guide', 'value' => ['title' => 'Panduan khusus Rimba', 'introduction' => 'Petunjuk dari pengelola.', 'steps_text' => "Langkah tambahan pemilik\nCatatan khusus pemilik"]]);
         $guide = $this->get('/panduan-pemesanan')->assertOk();
         $this->fixture('guide', $guide);
@@ -177,7 +177,7 @@ class CustomerGuidanceTest extends TestCase
         foreach (['/dashboard', '/checkout', route('invitations.edit', $invitation)] as $url) {
             $this->get($url)->assertOk()->assertDontSee('data-text-morph-site', false)->assertDontSee('/assets/text-morph.js', false);
         }
-        $this->get('/')->assertOk()->assertSee('data-text-morph-site', false);
+        $this->get('/')->assertOk()->assertDontSee('data-text-morph-site', false);
     }
 
     public function test_existing_customers_can_return_from_the_guide_to_their_dashboard(): void

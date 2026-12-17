@@ -30,6 +30,17 @@ class BetterAuthStore
         return config('better_auth.database');
     }
 
+    public function isInstalled(): bool
+    {
+        if (! is_file($this->path().'.ready') || ! is_file($this->path())) {
+            return false;
+        }
+
+        return (int) $this->connection()->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name IN ('user', 'account', 'session', 'verification')"
+        )->fetchColumn() === 4;
+    }
+
     public function token(string $ticket): ?string
     {
         if (! preg_match('/\A(?:__Secure-)?rimba-auth\.session_token=([^;\r\n\x00]{1,1024})\z/D', $ticket, $match)) {

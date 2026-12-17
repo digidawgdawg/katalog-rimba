@@ -17,13 +17,13 @@
       "source": "Built-in image_gen",
       "licenseStatus": "generated",
       "sourceSha256": "668c5947ad276c75db8e39e789a675084b577693233aecece9a804f5124c70fd",
-      "sha256": "426f2c9d9363bc82f9ad71df2afc7e7c2e28e8ed1aac1c6165a3ce747e660656",
+      "sha256": "6e85bd841ca6a6f88ee7df3cb50984c71a0c73eda12bb18bb6421fea31771ee6",
       "dimensions": {
         "width": 1024,
         "height": 1024
       },
       "transparent": true,
-      "bytes": 216860
+      "bytes": 177928
     },
     {
       "path": "public/images/demo-couple.webp",

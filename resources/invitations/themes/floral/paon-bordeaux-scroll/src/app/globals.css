@@ -1,0 +1,261 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Paon Bordeaux — a peacock garden in maroon and cream. The page is one continuous scroll in colour
+ * blocks: cream (#EAE2DC) for reading, maroon (#7D2229) for the event capsule, the story and the
+ * finale. Painted bouquets straddle each seam where the colour changes, so blocks join like beds of
+ * one garden. Headings in Marcellus (mauve #89565C), prose in Playfair Display.
+ * Motion: each card opens as one, words first, flowers zooming in 50–160ms apart after them; stems
+ * sway ±4° from the root over 5s (alternate) while their page is near the screen.
+ */
+:root{--bg:#EAE2DC;--surface:#F4EEE9;--surface2:#7D2229;--text:#404040;--textMuted:#5F5552;--textDim:#8A7D78;--accent:#89565C;--gold:#A5785D;--goldLight:#E3D3C6;--goldDim:#6E3F45;--font-display:'Marcellus',Georgia,serif;--font-body:'Playfair Display',Georgia,serif;--font-script:'Marcellus',Georgia,serif}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol{margin:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.pb-maroon :is(button,a,input,textarea,[tabindex]):focus-visible,.pb-capsule :is(button,a):focus-visible,.pb-savedate :is(button,a):focus-visible{outline-color:var(--cream-ink)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.pb-master{--maroon:var(--surface2);--mauve:var(--accent);--cream-ink:#EAE2DC;--paper:var(--surface);--pb-ease:ease;position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--font-body)}
+.pb-master .rimba-slideshow{position:relative;z-index:1;height:100%;width:100%}
+.pb-master [data-scroll-reader]{scrollbar-width:none;background:transparent;overflow-x:clip}.pb-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.pb-master [data-continuous-sections] .master-slide{min-height:0}
+/* Slides stay unclipped vertically so seam bouquets can hang over the block above. */
+.pb-master .master-slide{position:relative;overflow-x:clip;overflow-y:visible;background:transparent}
+@media (min-width:700px){.pb-master .master-slide{max-width:600px;margin-inline:auto}}
+
+/* ——— Type and shared pieces ——— */
+.pb-sec{position:relative;padding:60px 24px;text-align:center;isolation:isolate;overflow-x:clip}
+.pb-heading{font:400 clamp(38px,10.5cqw,46px)/1.15 var(--font-display);color:var(--mauve);overflow-wrap:anywhere;text-wrap:balance}
+.pb-on-maroon,.pb-maroon .pb-heading,.pb-capsule .pb-heading{color:var(--cream-ink)}
+.pb-eyebrow{font:400 18px/1.5 var(--font-body);color:var(--text)}
+.pb-lede{max-width:340px;margin:10px auto 0;color:var(--text);text-wrap:pretty}
+.pb-prose{max-width:340px;margin:12px auto 0;color:var(--text);text-wrap:pretty}
+.pb-note{font-size:15px;line-height:1.55;color:var(--textMuted);margin-top:10px}
+.pb-hashtag{font:400 17px/1.5 var(--font-body);color:var(--text)}
+.pb-amp{color:inherit}
+.pb-art{position:absolute;display:block;pointer-events:none}.pb-art>img{display:block;width:100%;height:auto}
+.pb-art[data-mirror]>img{scale:-1 1}
+.pb-art[data-missing]{display:none}
+.pb-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 28px;border:0;border-radius:999px;background:var(--mauve);color:var(--accent-ink,#EAE2DC);font:400 17px/1 var(--font-body);text-decoration:none;transition:filter .3s,translate .3s}
+.pb-button:not(:disabled):hover{filter:brightness(1.08);translate:0 -1px}
+.pb-button-wide{width:100%}
+.pb-text-button{background:none;border:0;color:var(--mauve);text-decoration:underline;min-height:44px}
+.pb-line-link{display:inline-flex;align-items:center;min-height:44px;padding:4px 0;border-bottom:1px solid currentColor;color:var(--mauve);text-decoration:none;font-size:17px;transition:opacity .3s}
+.pb-line-link:hover{opacity:.8}
+.pb-copy{min-height:44px;padding:8px 4px;border:0;border-bottom:1px solid currentColor;background:none;color:var(--mauve);font-weight:600}
+.pb-feedback{display:block;min-height:1.4em;margin-top:6px;font-size:15px;color:var(--mauve)}
+.pb-icon{width:52px;height:52px}
+
+/* ——— Portraits: the capsule in the cover frame, the round-topped arch of the couple ——— */
+.pb-portrait{position:relative;margin:0;overflow:hidden;background:#DDD1C9}
+.pb-portrait img{display:block;width:100%;height:100%;object-fit:cover}
+.pb-photo-fallback{display:grid;place-items:center;width:100%;height:100%;font:400 64px/1 var(--font-display);color:var(--mauve);background:radial-gradient(#F4EEE9,#DDD1C9)}
+
+/* ——— Cover: photograph inside the painted frame, wreathed, then the names ——— */
+.pb-cover{position:relative;min-height:100dvh;padding:64px 20px 56px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow-x:clip}
+.pb-cover-stage{position:relative;width:min(74%,300px);margin-bottom:40px}
+.pb-frame-stage{position:relative;aspect-ratio:900/1200}
+.pb-portrait-capsule{position:absolute;inset:12% 13%;border-radius:999px}
+.pb-frame{inset:0;z-index:2}.pb-frame>img{height:100%}
+/* Without the painted frame the capsule keeps a fine mauve rule so the composition still reads. */
+.pb-frame-stage:has(.pb-frame[data-missing]) .pb-portrait-capsule{inset:2% 4%;outline:1px solid var(--mauve);outline-offset:8px}
+.pb-wreath{position:absolute;inset:0;z-index:3;pointer-events:none}
+.pb-wreath-leaf{top:-8%;left:-12%;width:52%}
+.pb-wreath-protea{top:-9%;right:-14%;width:42%}
+.pb-wreath-sprig{top:30%;left:-22%;width:32%}
+.pb-wreath-tulip{top:30%;right:-18%;width:24%}
+.pb-wreath-protea-low{bottom:10%;left:-16%;width:30%}
+.pb-wreath-dahlia{bottom:-10%;left:2%;width:48%}
+.pb-wreath-ivory{bottom:-10%;right:0;width:50%}
+.pb-names{font-size:clamp(42px,12cqw,54px);line-height:1.1;margin:6px 0 8px}
+.pb-names span{display:inline}
+
+/* ——— Verse over the misty forest, fading into cream at both ends ——— */
+.pb-verse{display:grid;place-items:center;min-height:min(620px,92dvh);padding-block:90px}
+.pb-verse-forest{inset:0;z-index:-1;opacity:.6;-webkit-mask-image:linear-gradient(#0000,#000 22%,#000 62%,#0000);mask-image:linear-gradient(#0000,#000 22%,#000 62%,#0000)}
+.pb-verse-forest>img{height:100%;object-fit:cover}
+.pb-verse-quote{max-width:340px;font:400 18px/1.55 var(--font-body);color:var(--mauve);text-wrap:balance}
+
+/* ——— Couple: arches ringed by a fine offset line, a sprig on the outer shoulder ——— */
+.pb-couple header{margin-bottom:28px}
+.pb-person{position:relative;margin-top:34px}
+.pb-person-stage{position:relative;width:min(62%,250px);margin:0 auto 22px}
+.pb-portrait-arch{aspect-ratio:250/330;border-radius:999px 999px 0 0;outline:1px solid var(--mauve);outline-offset:8px;overflow:hidden}
+.pb-person-sprig{top:-10%;width:46%;z-index:2}.pb-person-start .pb-person-sprig{left:-26%}.pb-person-end .pb-person-sprig{right:-26%}
+.pb-person-name{font-size:clamp(32px,9.5cqw,42px)}
+.pb-parents{max-width:320px;margin:4px auto 0;color:var(--text)}
+.pb-ig{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:10px;color:var(--mauve);text-decoration:none;border-bottom:1px solid currentColor}.pb-ig svg{width:18px}
+.pb-separator{margin-top:34px;font-size:54px}
+
+/* ——— Save the date: photograph melting into maroon, hollow countdown rings ——— */
+.pb-savedate-sec{padding-block:40px 10px}
+.pb-savedate{position:relative;max-width:380px;margin:0 auto;border-radius:24px;background:var(--maroon);color:var(--cream-ink);overflow:hidden;padding-bottom:32px}
+.pb-savedate-photo{position:relative;aspect-ratio:4/3.4;background:#5A1A20}
+.pb-savedate-photo img{width:100%;height:100%;object-fit:cover}
+.pb-savedate-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#7D222900 20%,var(--maroon))}
+.pb-savedate-copy{position:relative;margin-top:-56px;padding:0 18px;display:grid;justify-items:center;gap:10px}
+.pb-savedate-date{font-size:17px;letter-spacing:.3em;text-indent:.3em;color:var(--cream-ink)}
+.pb-countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:100%;margin:14px 0 6px}
+.pb-countdown div{display:grid;justify-items:center;gap:6px}
+.pb-countdown dd{display:grid;place-items:center;width:52px;height:52px;border:2px solid var(--cream-ink);border-radius:50%;font:400 20px/1 var(--font-display);font-variant-numeric:lining-nums tabular-nums}
+.pb-countdown dt{font-size:15px}
+
+/* ——— It's the day, then the maroon event capsule ——— */
+.pb-capsule-sec{padding-block:44px 52px}
+.pb-dayheader{margin-bottom:22px}
+.pb-weekday{margin-top:16px;font:400 clamp(30px,8.6cqw,36px)/1.2 var(--font-display);color:var(--mauve)}
+.pb-fulldate{color:var(--text)}
+.pb-capsule{position:relative;z-index:1;display:grid;justify-items:center;gap:6px;width:calc(100% - 56px);max-width:360px;margin:0 auto;padding:76px 22px 64px;border-radius:300px;background:var(--maroon);color:var(--cream-ink)}
+.pb-event-icon{color:var(--cream-ink)}
+.pb-event-title{font-size:clamp(34px,9.6cqw,42px);margin-top:4px}
+.pb-event-time{margin-bottom:8px}
+.pb-venue{font-size:17px;text-wrap:balance}
+.pb-address{font-size:16px;line-height:1.45;opacity:.92;text-wrap:balance}
+/* Consecutive event and attire sections share one capsule: flatten the joins between them. */
+.pb-master .master-slide:is([data-slide-id=akad],[data-slide-id=resepsi]):has(+ .master-slide:is([data-slide-id=resepsi],[data-slide-id=dresscode])) .pb-capsule-sec{padding-bottom:0}
+.pb-master .master-slide:is([data-slide-id=akad],[data-slide-id=resepsi]):has(+ .master-slide:is([data-slide-id=resepsi],[data-slide-id=dresscode])) .pb-capsule{border-end-start-radius:0;border-end-end-radius:0;padding-bottom:30px}
+.pb-master .master-slide:is([data-slide-id=akad],[data-slide-id=resepsi]) + .master-slide:is([data-slide-id=resepsi],[data-slide-id=dresscode]) .pb-capsule-sec{padding-top:0}
+.pb-master .master-slide:is([data-slide-id=akad],[data-slide-id=resepsi]) + .master-slide:is([data-slide-id=resepsi],[data-slide-id=dresscode]) .pb-capsule{border-start-start-radius:0;border-start-end-radius:0;padding-top:30px}
+
+/* ——— Dress code: white medallions and colour swatches, then the bouquet under the capsule ——— */
+.pb-dresscode{padding-bottom:150px}
+.pb-dress-theme{margin-top:4px}
+.pb-attire{display:grid;justify-items:center;gap:10px;margin-top:20px}
+.pb-attire-label{font-size:17px}
+.pb-medallion{display:grid;place-items:center;width:92px;height:92px;border-radius:50%;background:#FFFFFF;color:#2B2B2B}.pb-medallion .pb-icon{width:50px;height:50px}
+.pb-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.pb-swatch-item{display:grid;justify-items:center;gap:2px}.pb-swatch-item small{font-size:12px;max-width:64px;line-height:1.3}
+.pb-swatch{display:block;width:32px;height:32px;border-radius:50%;background:var(--pb-swatch);border:1.5px solid var(--cream-ink)}
+.pb-dress-note{max-width:280px;margin-top:18px;font-size:16px;text-wrap:balance}
+.pb-attire-avoid{max-width:280px;margin-top:10px;padding-top:10px;border-top:1px solid #EAE2DC66}
+.pb-attire-avoid h3{font:400 14px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase}
+.pb-bouquet{position:absolute;left:0;right:0;bottom:30px;height:150px;z-index:0;pointer-events:none}
+.pb-bouquet .pb-art{bottom:0}
+.pb-bouquet-leaf{left:4%;width:30%;bottom:22px!important}
+.pb-bouquet-dahlia{left:8%;width:34%}
+.pb-bouquet-sunflower{left:31%;width:30%;bottom:-6px!important}
+.pb-bouquet-protea{left:49%;width:24%;bottom:8px!important}
+.pb-bouquet-rust{right:12%;width:20%;bottom:18px!important}
+.pb-bouquet-ivory{right:4%;width:34%}
+
+/* ——— Rundown: a dashed maroon rail with solid stops ——— */
+.pb-itinerary{max-width:360px;margin:22px auto 0;text-align:left}
+.pb-itinerary h3{text-align:center;font:400 30px/1.2 var(--font-display);color:var(--mauve)}
+.pb-itinerary ol{list-style:none;padding:0;margin:12px 0 0}
+.pb-itinerary li{position:relative;display:grid;grid-template-columns:84px 1fr;gap:30px;padding:9px 0}
+.pb-itinerary li::before{content:"";position:absolute;left:97px;top:0;bottom:0;border-left:1.5px dashed var(--maroon)}
+.pb-itinerary li::after{content:"";position:absolute;left:92px;top:18px;width:11px;height:11px;border-radius:50%;background:var(--maroon)}
+.pb-itinerary time{font-size:16px;font-variant-numeric:lining-nums tabular-nums;color:var(--text)}
+
+/* ——— RSVP ——— */
+.pb-rsvp-card{max-width:380px;margin:14px auto 0}
+.pb-card{position:relative;margin-top:18px;text-align:left}
+.pb-rsvp label{display:block;margin:14px 0 6px;font-size:16px;color:var(--text)}
+.pb-rsvp input:not([type=radio]),.pb-rsvp textarea{width:100%;min-height:48px;padding:11px 20px;border:1px solid #89565C66;border-radius:24px;background:#F7F2EE;color:var(--text);font-size:17px}
+.pb-rsvp textarea{border-radius:20px;resize:vertical}
+.pb-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.pb-attendance{margin-top:14px!important}.pb-attendance legend{font-size:16px;margin-bottom:6px}
+.pb-attendance label{display:flex!important;align-items:center;gap:10px;min-height:48px;margin:6px 0!important;padding:8px 18px;border:1px solid #89565C66;border-radius:999px;background:#F7F2EE}
+.pb-attendance label:has(input:checked){border-color:var(--mauve);background:var(--mauve);color:var(--cream-ink)}
+.pb-attendance input{accent-color:var(--cream-ink);width:18px;height:18px}
+.pb-rsvp .pb-button{margin-top:20px}
+
+/* ——— Gallery: a mosaic in rhythm, one bloom peeking in from the left edge ——— */
+.pb-gallery{padding-inline:18px}
+.pb-gallery-peek{top:34%;left:-13%;width:26%;z-index:2}
+.pb-mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(120px,36cqw,170px);gap:6px;max-width:420px;margin:26px auto 0}
+.pb-tile{position:relative;padding:0;border:0;background:#DDD1C9;overflow:hidden}
+.pb-tile img{display:block;width:100%;height:100%;object-fit:cover;transition:scale .6s var(--pb-ease)}
+.pb-tile:hover img{scale:1.04}
+.pb-tile-0{grid-column:span 3;grid-row:span 2}.pb-tile-1{grid-column:span 1}.pb-tile-2{grid-column:span 2}.pb-tile-3{grid-column:span 2}.pb-tile-4{grid-column:span 1}
+.pb-master [data-gallery-dialog]{background:#2A0D10F2!important;color:#fff!important}
+.pb-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.pb-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Video ——— */
+.pb-footage{max-width:380px;margin:22px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 20px 34px -24px #3A1015}
+.pb-film video{display:block;width:100%;background:#1E0A0C}
+.pb-caption{margin-top:12px;color:var(--textMuted)}
+
+/* ——— Maroon blocks: the story and the finale, with bouquets on their seams ——— */
+.pb-maroon{background:var(--maroon);color:var(--cream-ink)}
+.pb-maroon .pb-prose,.pb-maroon .pb-lede{color:var(--cream-ink)}
+.pb-seam{position:absolute;left:0;right:0;top:0;height:0;z-index:3;pointer-events:none}
+.pb-seam .pb-art{top:0}
+.pb-seam-dahlia{left:-6%;width:32%}.pb-seam-dahlia>img{translate:0 -38%}
+.pb-seam-sunflower{left:16%;width:30%}.pb-seam-sunflower>img{translate:0 -46%}
+.pb-seam-protea{left:40%;width:24%}.pb-seam-protea>img{translate:0 -40%}
+.pb-seam-rust{left:58%;width:18%}.pb-seam-rust>img{translate:0 -18%}
+.pb-seam-leaf{left:-4%;width:24%}.pb-seam-leaf>img{translate:0 6%}
+.pb-seam-ivory{right:-8%;width:34%}.pb-seam-ivory>img{translate:0 -42%}
+.pb-seam-peacock{right:-10%;width:38%}.pb-seam-peacock>img{translate:0 -18%}
+.pb-meadow{position:absolute;left:0;right:0;bottom:0;height:0;z-index:2;pointer-events:none}
+.pb-meadow .pb-art{bottom:-6px}
+.pb-meadow-stem{width:var(--w,24%);left:var(--x)}
+.pb-meadow-1{--x:-8%;--w:28%}.pb-meadow-2{--x:6%;--w:22%}.pb-meadow-3{--x:18%;--w:26%}.pb-meadow-4{--x:32%;--w:20%}.pb-meadow-5{--x:42%;--w:24%}
+.pb-meadow-6{--x:56%;--w:20%}.pb-meadow-7{--x:66%;--w:26%}.pb-meadow-8{--x:78%;--w:22%}.pb-meadow-9{--x:86%;--w:28%}
+.pb-meadow-peacock{width:34%;z-index:-1}.pb-meadow-peacock-left{left:-8%}.pb-meadow-peacock-right{right:-8%}
+
+.pb-story{padding:170px 20px 230px}
+.pb-book{max-width:380px;margin:22px auto 0}
+.pb-book-pages{display:grid}
+.pb-page{grid-area:1/1;position:relative;aspect-ratio:3/4;border-radius:20px;overflow:hidden;background:#5A1A20;opacity:0;visibility:hidden;transition:opacity .6s var(--pb-ease),visibility 0s .6s}
+.pb-page[data-active=true]{opacity:1;visibility:visible;transition-delay:0s}
+.pb-page-photo{position:absolute;inset:0}.pb-page-photo img{width:100%;height:100%;object-fit:cover}
+.pb-page-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 30%,#1E0A0CD9 88%)}
+.pb-page-copy{position:absolute;left:0;right:0;bottom:0;padding:22px 20px 26px;color:#FFFFFF}
+.pb-page-copy h3{font:600 22px/1.3 var(--font-body)}
+.pb-page-year{font-size:15px;opacity:.85}
+.pb-page-copy>p:last-of-type{margin-top:8px;font-size:16px;line-height:1.5;text-wrap:pretty}
+.pb-book-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.pb-arrow{display:grid;place-items:center;width:44px;height:44px;border:1px solid #EAE2DC80;border-radius:50%;background:transparent;color:var(--cream-ink);font:400 26px/1 var(--font-body)}
+.pb-dots{display:flex;justify-content:center;gap:4px}
+.pb-dots button{width:30px;height:44px;padding:0;border:0;background:linear-gradient(#EAE2DC66,#EAE2DC66) center/24px 2px no-repeat}
+.pb-dots button[aria-current=true]{background-image:linear-gradient(var(--cream-ink),var(--cream-ink));background-size:30px 2px}
+
+/* ——— Gift: a maroon card of cream accounts, the meadow and peacocks beneath ——— */
+.pb-gift{padding-bottom:260px}
+.pb-gift-card{display:grid;gap:14px;max-width:380px;margin:22px auto 0;padding:22px 20px;border-radius:24px;background:var(--maroon)}
+.pb-account{display:grid;justify-items:start;gap:2px;padding:18px 20px;border-radius:14px;background:var(--bg);text-align:left}
+.pb-account h3{font:600 17px/1.4 var(--font-body);color:var(--text);margin-bottom:6px}
+.pb-account-label{font-size:15px;color:var(--textMuted)}
+.pb-account-number{font-size:20px;letter-spacing:.04em;font-variant-numeric:lining-nums;color:var(--text)}
+.pb-shipping-name{font-weight:600}
+
+/* ——— Families, thanks, finale ——— */
+.pb-family{margin-top:16px}.pb-family h3{font:400 24px/1.3 var(--font-display);color:var(--mauve)}.pb-family p{color:var(--textMuted)}
+.pb-thanks{padding-bottom:72px}
+.pb-finale{padding:230px 24px 250px}
+.pb-finale-copy{position:relative;z-index:3;display:grid;justify-items:center;gap:10px}
+.pb-finale-names{font-size:clamp(40px,11.5cqw,52px);line-height:1.15}
+.pb-finale-date{font-size:17px;letter-spacing:.14em}
+.pb-brand{position:relative;display:flex;justify-content:center;padding:42px 0 48px;background:var(--maroon);color:var(--cream-ink)}
+/* Ink on maroon wins over every cream-page colour above it. */
+.pb-master :is(.pb-maroon,.pb-capsule,.pb-savedate) :is(.pb-eyebrow,.pb-hashtag,.pb-line-link,.pb-heading,.pb-lede,.pb-prose),.pb-master .pb-on-maroon{color:var(--cream-ink)}
+.pb-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.pb-loading button{min-height:44px;padding:12px 24px;border:0;background:var(--accent);color:#EAE2DC;border-radius:999px}
+
+/* ——— Reveal: pending poses; shown = rest. Individual translate/scale so layout transforms survive ——— */
+.pb-master[data-animation=on] [data-pb-reveal]{transition:opacity 1.2s var(--pb-ease) var(--pb-delay,0ms),translate 1.2s var(--pb-ease) var(--pb-delay,0ms),scale 1.2s var(--pb-ease) var(--pb-delay,0ms)}
+.pb-master[data-animation=on] [data-pb-role=ornament]{transition-duration:1.5s}
+.pb-master[data-animation=on] [data-pb-state=pending]{opacity:0}
+.pb-master[data-animation=on] [data-pb-reveal=rise][data-pb-state=pending]{translate:0 28px}
+.pb-master[data-animation=on] [data-pb-reveal=fall][data-pb-state=pending]{translate:0 -28px}
+.pb-master[data-animation=on] [data-pb-reveal=left][data-pb-state=pending]{translate:28px 24px}
+.pb-master[data-animation=on] [data-pb-reveal=right][data-pb-state=pending]{translate:-28px 0}
+.pb-master[data-animation=on] [data-pb-reveal=zoom][data-pb-state=pending]{scale:.6}
+.pb-master[data-animation=on] [data-pb-reveal=zoom-up][data-pb-state=pending]{scale:.6;translate:0 40px}
+.pb-master[data-animation=on] [data-pb-reveal=settle][data-pb-state=pending]{scale:1.06}
+
+/* ——— Ambient (Warisan): stems sway ±4° from the root while their page is near the screen ——— */
+@keyframes pb-sway{from{rotate:-4deg}to{rotate:4deg}}
+.pb-master[data-ambient=on] .pb-sway>img{transform-origin:var(--pb-origin,50% 100%);animation:pb-sway var(--pb-sway-time,5s) ease-in-out var(--pb-beat,-1s) infinite alternate}
+.pb-master [data-pb-visible=false] .pb-sway>img,.pb-master:has(dialog[open]) .pb-sway>img{animation-play-state:paused}
+
+@media (prefers-reduced-motion:reduce){
+  .pb-master *,.pb-master *::before,.pb-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .pb-master [data-pb-state]{opacity:1!important;translate:none!important;scale:none!important}
+}
+.pb-master[data-animation=off] [data-pb-state]{opacity:1!important;translate:none!important;scale:none!important;transition:none!important}
+@media (min-width:700px){.pb-sec{padding-inline:40px}}

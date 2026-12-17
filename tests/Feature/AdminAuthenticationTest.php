@@ -80,7 +80,7 @@ class AdminAuthenticationTest extends TestCase
         $this->completeAdminLogin($admin);
         $this->assertAuthenticatedAs($admin, 'admin');
         $this->assertGuest('web');
-        $this->get('/admin')->assertOk()->assertSee('Pantau pelanggan dan undangan')->assertDontSee('Dashboard akun')->assertDontSee('Navigasi utama');
+        $this->get('/admin')->assertOk()->assertSee('Perlu ditangani')->assertDontSee('Dashboard akun')->assertDontSee('Navigasi utama');
         $this->get('/dashboard')->assertRedirect('/login');
     }
 

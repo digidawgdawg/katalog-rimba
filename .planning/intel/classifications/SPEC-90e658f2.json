@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/SPEC.md",
+  "type": "SPEC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Spesifikasi Rimba",
+  "summary": "Implementation specification for the Rimba invitation platform: catalog, identity, QRIS orders, invitations, admin, stack, testing, and launch requirements.",
+  "scope": ["Rimba invitation platform", "catalog", "identity and authentication", "orders and QRIS payments (Midtrans)", "packages (Kenangan, Kisah, Warisan)", "invitations and guest-response", "administration and messaging", "WhatsApp messaging", "Laravel/PHP stack", "Blade/Tailwind frontend", "MySQL database", "testing requirements", "launch requirements"],
+  "cross_refs": ["../design.md", "tasks/todo.md"],
+  "locked": false,
+  "precedence": null,
+  "notes": "MANIFEST_TYPE=SPEC supplied, so type is taken from the manifest (manifest_override=true). Content mixes SPEC signals (stack, package/price tables, payment and webhook contracts, test requirements) with PRD-like requirement and user-flow prose; the manifest type was kept as authoritative. Document is in Indonesian. Midtrans documentation URLs (docs.midtrans.com) are external references and were not included in cross_refs."
+}

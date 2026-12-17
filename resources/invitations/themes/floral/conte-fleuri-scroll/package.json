@@ -1,0 +1,9 @@
+{
+  "name": "rimba-conte-fleuri-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs conte-fleuri-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

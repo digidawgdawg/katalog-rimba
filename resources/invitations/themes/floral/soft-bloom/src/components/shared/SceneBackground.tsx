@@ -34,9 +34,9 @@ export default function SceneBackground({
           position: "absolute",
           inset: 0,
           background: `linear-gradient(to bottom,
-            rgba(253,252,250,${Math.min(scrim + 0.18, 0.92)}) 0%,
-            rgba(253,252,250,${scrim}) 42%,
-            rgba(253,252,250,${Math.max(scrim - 0.18, 0)}) 100%)`,
+            color-mix(in srgb, var(--bg) ${Math.round(Math.min(scrim + 0.18, 0.92) * 100)}%, transparent) 0%,
+            color-mix(in srgb, var(--bg) ${Math.round(scrim * 100)}%, transparent) 42%,
+            color-mix(in srgb, var(--bg) ${Math.round(Math.max(scrim - 0.18, 0) * 100)}%, transparent) 100%)`,
         }}
       />
       {edgeFade && (

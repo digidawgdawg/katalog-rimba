@@ -97,7 +97,7 @@ test('Burgundy loops its supplied backdrop without replacing the separate story 
   assert.equal(createHash('sha256').update(film).digest('hex'),'817b36619cdafe75b78c5c115598c0035d2677776317f4e34405179bf0788ef2');
 });
 
-test('closing uses the Linen Vow silhouette logo while retaining editable closing text and share action',()=>{
+test('closing uses the Linen Vow silhouette logo and keeps editable closing text without sharing controls',()=>{
   const Closing=modules().component('components/sections/ClosingSection.tsx'),config=example();
   config.closing.text='Terima kasih dari keluarga kami.'; config.shareUrl='https://example.test/our-day';
   for(const locale of ['id','en']){
@@ -108,7 +108,7 @@ test('closing uses the Linen Vow silhouette logo while retaining editable closin
     const footer=html.match(/<footer\b[^>]*aria-label="Rimba Digital"[^>]*>(.*?)<\/footer>/s)?.[1];
     assert.equal(footer,renderToStaticMarkup(React.createElement(Logo)));
     assert.match(html,/Terima kasih dari keluarga kami/);
-    assert.match(html,locale==='id'?/Bagikan undangan/:/Share invitation/);
+    assert.doesNotMatch(html,/<button\b|<a\b/);
     assert.doesNotMatch(html,/Dibuat dengan Rimba|Made with Rimba/);
   }
   assert.deepEqual(fs.readFileSync(path.join(source,'public/icon.png')),fs.readFileSync(path.resolve('resources/invitations/themes/minimalist/noir-vow/public/icon.png')));

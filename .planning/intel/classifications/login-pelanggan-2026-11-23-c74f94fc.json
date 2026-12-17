@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/security/login-pelanggan-2026-11-23.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Audit login pelanggan Rimba",
+  "summary": "Security audit of customer login in Rimba: Laravel auth hardening applied and tested, Laravel Fortify not installed, dependency advisory audit still blocked.",
+  "scope": ["customer login", "Laravel authentication", "admin/customer guard separation", "password hashing", "password reset", "rate limiting", "remember-me cookie", "session security", "CSRF", "email verification", "security audit logging", "Laravel Fortify", "Better Auth"],
+  "cross_refs": ["../decisions/0001-customer-authentication-library.md", "../../.agents/skills/better-auth-security-best-practices/SKILL.md"],
+  "locked": false,
+  "precedence": null,
+  "notes": "Type set by MANIFEST_TYPE (DOC). Content is a security audit report (findings table, test results, open items) with no ADR/PRD/SPEC section structure. It references ADR-001 as the governing library decision, which is not locked by this document. Source text is in Indonesian. External URLs omitted from cross_refs."
+}

@@ -10,8 +10,8 @@
         "height": 1448
       },
       "transparent": false,
-      "bytes": 341080,
-      "sha256": "2b300708d1a6cfaeb5720f52542b1deef3b265b59498e2d91fd766103ffd0752",
+      "bytes": 275616,
+      "sha256": "7690312632236fa6dd290321b990ca0dc9108730c27f139d10be4ae655931487",
       "sourceSha256": "1fd5f2ea3ac101c563bca613d7bd8a8c2c25640ac19106a3577bc9f9d8b08906",
       "licenseStatus": "generated",
       "generationTool": "image_gen (built-in)",
@@ -70,8 +70,8 @@
         "height": 1500
       },
       "transparent": false,
-      "bytes": 369372,
-      "sha256": "d037493551e595667e530eeea041c0fe271620b12501a4a9e52b7ad8f02e5760",
+      "bytes": 300296,
+      "sha256": "ec04ae10a9b13a2dfc5a78a82e9bd17022fb878240e042b6cccf0a3c2b264370",
       "sourceSha256": "28a6d8f136884a788790281d1c616890173913b2c82a44417b08f4d90425be48",
       "licenseStatus": "generated",
       "generationTool": "image_gen (built-in)",

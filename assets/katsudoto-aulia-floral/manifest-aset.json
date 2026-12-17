@@ -1,0 +1,2645 @@
+[
+  {
+    "file": "aset/audio/marry-you-violin-cover.mp3",
+    "url": "https://media.katsudoto.id/media/public/70/59255/assets/marry-you-bruno-mars-violin-cover-moemariana-1762841259-39e1faf86a5c803d5a4faef8.mp3",
+    "group": "audio",
+    "bytes": 2243324,
+    "mime": "audio/mpeg",
+    "sha256": "8b65490c1c3dd8d0b565c5ffa91c81d5cab448127947a299e0079196a859ea48",
+    "sections": [
+      "site"
+    ],
+    "roles": [
+      "musik latar"
+    ]
+  },
+  {
+    "file": "aset/bingkai/frame-couple.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/frame-couple.png",
+    "group": "bingkai",
+    "bytes": 41442,
+    "mime": "image/webp",
+    "sha256": "c7f1e7b466682ed1e472ad51d84a0674f77df2274f74e72af3bccfd44fef8a6e",
+    "sections": [
+      "couple"
+    ],
+    "roles": [
+      "Frame"
+    ],
+    "width": 600,
+    "height": 730
+  },
+  {
+    "file": "aset/bingkai/frame-cover.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/frame-cover.png",
+    "group": "bingkai",
+    "bytes": 60848,
+    "mime": "image/webp",
+    "sha256": "6a2959246847a3673cca24524ca30e375af841fec42ad5eeaa509d1a555fcf2f",
+    "sections": [
+      "cover",
+      "interface",
+      "site"
+    ],
+    "roles": [
+      "LINK",
+      "ornamen",
+      "ornament",
+      "preload"
+    ],
+    "width": 681,
+    "height": 858
+  },
+  {
+    "file": "aset/bingkai/frame-event.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/frame-event.png",
+    "group": "bingkai",
+    "bytes": 66724,
+    "mime": "image/webp",
+    "sha256": "cc51948248657e4f10025f6aa16389960e2003a322c876b86ef5dbd2c09e66e6",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "Ornament"
+    ],
+    "width": 1202,
+    "height": 1828
+  },
+  {
+    "file": "aset/bingkai/frame-ls.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/frame-ls.png",
+    "group": "bingkai",
+    "bytes": 45070,
+    "mime": "image/png",
+    "sha256": "65ca5d2147952484bb7c087112a5334dbd976b4d2facd23bfd190f183a216f35",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "Ornament"
+    ],
+    "width": 722,
+    "height": 608
+  },
+  {
+    "file": "aset/bingkai/frame-quote.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/frame-quote.png",
+    "group": "bingkai",
+    "bytes": 119959,
+    "mime": "image/png",
+    "sha256": "23c9a65d24a727fd05aa0a463615ec8fab5a5399136a86f77e031b0d3d668d28",
+    "sections": [
+      "interface",
+      "quote",
+      "site",
+      "wedding_gift"
+    ],
+    "roles": [
+      "LINK",
+      "Quote Frame",
+      "preload"
+    ],
+    "width": 1200,
+    "height": 1112
+  },
+  {
+    "file": "aset/fonts/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+    "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+    "group": "fonts",
+    "bytes": 37956,
+    "mime": "font/woff2",
+    "sha256": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font pendukung"
+    ]
+  },
+  {
+    "file": "aset/fonts/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "group": "fonts",
+    "bytes": 43136,
+    "mime": "font/woff2",
+    "sha256": "1404ca348bd75ef836f4dd8b6f2cc719458642d1237c368296b2fc652dca47dc",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font pendukung"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-300-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin/300/normal.woff2",
+    "group": "fonts",
+    "bytes": 34372,
+    "mime": "font/woff2",
+    "sha256": "5196a9057fb7ae22f0aa93bd777a5365bd75d694abcb7091d9d1b33bd980e293",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-400-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin/400/normal.woff2",
+    "group": "fonts",
+    "bytes": 34700,
+    "mime": "font/woff2",
+    "sha256": "d5818f4ab9ec535d01edf1cc6ac67bf80adc9d3fa24e02d7dd34a30720efdab5",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-500-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin/500/normal.woff2",
+    "group": "fonts",
+    "bytes": 34736,
+    "mime": "font/woff2",
+    "sha256": "26671b8a788d5af0e47a34f284e64b57e696a14c808ee730375571d0cff315ab",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-600-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin/600/normal.woff2",
+    "group": "fonts",
+    "bytes": 34624,
+    "mime": "font/woff2",
+    "sha256": "0be0eec918146545c1d6bc5124a609dd737209fc538b0ba05374f3f44f487f5f",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-700-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin/700/normal.woff2",
+    "group": "fonts",
+    "bytes": 34480,
+    "mime": "font/woff2",
+    "sha256": "c403381d766f76c63ad4fb408a0b7c4333fc69699e874c5ab94d9d6d962ca84d",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-ext-300-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin-ext/300/normal.woff2",
+    "group": "fonts",
+    "bytes": 26352,
+    "mime": "font/woff2",
+    "sha256": "d5b87790d098a4caacd039ca002eff10d6889b8edb8e48d726cff91bf3c6b2f7",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-ext-400-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin-ext/400/normal.woff2",
+    "group": "fonts",
+    "bytes": 26592,
+    "mime": "font/woff2",
+    "sha256": "6450117aba41d0489659fbbb7e959dc73459e5290fc8a4d17fc3e1001955221e",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-ext-500-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin-ext/500/normal.woff2",
+    "group": "fonts",
+    "bytes": 26748,
+    "mime": "font/woff2",
+    "sha256": "644d221f04b74df5bce77cdd52316622980f439f58272759b735c45b4f4238bb",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-ext-600-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin-ext/600/normal.woff2",
+    "group": "fonts",
+    "bytes": 27132,
+    "mime": "font/woff2",
+    "sha256": "201d847ca8e793d857fe1314183f6d3c7155ea3e61c267588b6447a8b304b7d4",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/cormorant-upright-latin-ext-700-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/cormorant-upright/5.2.7/latin-ext/700/normal.woff2",
+    "group": "fonts",
+    "bytes": 26800,
+    "mime": "font/woff2",
+    "sha256": "5d0dfb767bed2b30139dd183f684cc43235a03ced3dc89417f8a64f2b85acfaa",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font cormorant-upright"
+    ]
+  },
+  {
+    "file": "aset/fonts/fa-brands-400.woff2",
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/webfonts/fa-brands-400.woff2",
+    "group": "fonts",
+    "bytes": 74508,
+    "mime": "application/octet-stream",
+    "sha256": "1f49b8706547682e2c5ed6642a2f2dcbd287da458314b967c60d774aa7edb473",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font ikon"
+    ]
+  },
+  {
+    "file": "aset/fonts/fa-solid-900.woff2",
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/webfonts/fa-solid-900.woff2",
+    "group": "fonts",
+    "bytes": 75440,
+    "mime": "application/octet-stream",
+    "sha256": "cd398be1a91817126cef10224738e624358edf6f08043abad7e60c1aaeccc8d0",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font ikon"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-300-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin/300/normal.woff2",
+    "group": "fonts",
+    "bytes": 18212,
+    "mime": "font/woff2",
+    "sha256": "8dcdeb45ab71ea90e6ad5f78738f4a0477be720a6c01870f722262ad61f51d17",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-400-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin/400/normal.woff2",
+    "group": "fonts",
+    "bytes": 18632,
+    "mime": "font/woff2",
+    "sha256": "0254f240fa42b8648742588db97d7703f35618852ac834936eedd939c58ee1d5",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-500-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin/500/normal.woff2",
+    "group": "fonts",
+    "bytes": 19160,
+    "mime": "font/woff2",
+    "sha256": "29cf55619f035e7698ffde84c6c4852519860254a6ada72ba03dfcc48413c56a",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-600-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin/600/normal.woff2",
+    "group": "fonts",
+    "bytes": 19908,
+    "mime": "font/woff2",
+    "sha256": "f3501f93bd8de5947754fe1fda51e3c2e01e5bebcad20a0688c21daa51c769e6",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-700-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin/700/normal.woff2",
+    "group": "fonts",
+    "bytes": 19964,
+    "mime": "font/woff2",
+    "sha256": "8a5a570faa51eae873dae69035ec1b2f437ea7e422419baca1240484fd21cf3d",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-ext-300-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin-ext/300/normal.woff2",
+    "group": "fonts",
+    "bytes": 3796,
+    "mime": "font/woff2",
+    "sha256": "7807e9a70800c0fb6aea0b1f67b8299534505f883a14a960517fff60c92d408a",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-ext-400-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin-ext/400/normal.woff2",
+    "group": "fonts",
+    "bytes": 3860,
+    "mime": "font/woff2",
+    "sha256": "35de5ad7fc4bf2e512534af11f1715adcec27b2e2087a4a4a4d2697b2ac92584",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-ext-500-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin-ext/500/normal.woff2",
+    "group": "fonts",
+    "bytes": 3884,
+    "mime": "font/woff2",
+    "sha256": "8a4b94a5acaecef3174be4c950e3807ae877e4d8fc16bb0b44cbe53885f22b2e",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-ext-600-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin-ext/600/normal.woff2",
+    "group": "fonts",
+    "bytes": 3908,
+    "mime": "font/woff2",
+    "sha256": "c829de4917c9e6ddd4a94d85f5d16d82c64a452b5e7b60418b8ac2b1154dd2b8",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/halant-latin-ext-700-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/halant/5.2.8/latin-ext/700/normal.woff2",
+    "group": "fonts",
+    "bytes": 3924,
+    "mime": "font/woff2",
+    "sha256": "db3871ee756071f40c7d1c8966e72476e167398c61aa69cbb46a7c67c7661527",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font halant"
+    ]
+  },
+  {
+    "file": "aset/fonts/imperial-script-latin-400-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/imperial-script/5.2.8/latin/400/normal.woff2",
+    "group": "fonts",
+    "bytes": 36100,
+    "mime": "font/woff2",
+    "sha256": "a7efc19b6f513e909bf2413ccabc2748e5461f89deaba5b6e6bfe2d11096918f",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font imperial-script"
+    ]
+  },
+  {
+    "file": "aset/fonts/ovo-latin-400-normal.woff2",
+    "url": "https://aulofandre.katsudoto.id/cf-fonts/s/ovo/5.2.8/latin/400/normal.woff2",
+    "group": "fonts",
+    "bytes": 15908,
+    "mime": "font/woff2",
+    "sha256": "f15f985cf4288b6c8756d9c950c1c2f16f0f291035396c6ce463d153463640d7",
+    "sections": [
+      "tipografi"
+    ],
+    "roles": [
+      "font ovo"
+    ]
+  },
+  {
+    "file": "aset/foto/couple/couple-thumb-lg-747543-1200-1200-1762838081-3-1080-08f66c.webp",
+    "url": "https://img.katsudoto.id/kE4QrTkAUchcqdcAEZCeJ1WAXxWBqbRBK8EpWB9eMyE/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc1NDMtMTIwMC0xMjAwLTE3NjI4MzgwODEtM2ZlNDJlZTJhNmJkZGJhYjcwNGYwMzVmLmpwZWc.webp",
+    "group": "foto/couple",
+    "bytes": 78034,
+    "mime": "image/webp",
+    "sha256": "79f60d2051dd0b2214f31706c8fe648898a76614de42a6dc5eb8db41b4782cd1",
+    "sections": [
+      "couple"
+    ],
+    "roles": [
+      "img",
+      "img-wrap"
+    ],
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "file": "aset/foto/couple/couple-thumb-lg-747545-1200-1200-1762838107-e-1080-240046.webp",
+    "url": "https://img.katsudoto.id/Sfvbe9mrdIsxyv0k9b_6Q3CME-wg31LZY5NoSXo0u_M/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc1NDUtMTIwMC0xMjAwLTE3NjI4MzgxMDctZTY0YjViMTM4ZWM3YzVlZGMzZDZjYzViLmpwZWc.webp",
+    "group": "foto/couple",
+    "bytes": 87396,
+    "mime": "image/webp",
+    "sha256": "05ff825916561d9eb26eaaacecc92959888f62187617dc37f193249e97695d24",
+    "sections": [
+      "couple"
+    ],
+    "roles": [
+      "img",
+      "img-wrap"
+    ],
+    "width": 1080,
+    "height": 1080
+  },
+  {
+    "file": "aset/foto/cover/cover-thumb-lg-747549-2000-2000-1762838247-9-1080-37c884.webp",
+    "url": "https://img.katsudoto.id/6MhR-lO-6NSb-oOllXS8yrHgEBt-eD-7l-3mpo3MouQ/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc1NDktMjAwMC0yMDAwLTE3NjI4MzgyNDctOWExZjI3Yzg5NWY4OTQ5ZGI4NjNlZGY2LmpwZWc.webp",
+    "group": "foto/cover",
+    "bytes": 68166,
+    "mime": "image/webp",
+    "sha256": "4dd3f1c6cfbd676d00501c6d9b04ef715107b9f5ec54d1387307937ca82cd037",
+    "sections": [
+      "cover",
+      "interface",
+      "site"
+    ],
+    "roles": [
+      "LINK",
+      "ornamen",
+      "preload"
+    ],
+    "width": 1080,
+    "height": 718
+  },
+  {
+    "file": "aset/foto/cover/cover-thumb-lg-747599-2000-2000-1762839449-7-1080-281357.webp",
+    "url": "https://img.katsudoto.id/K-B17U3Z_BxaJJXhsf5CY5mTSP3oXUTTtXNqAKOuTG8/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc1OTktMjAwMC0yMDAwLTE3NjI4Mzk0NDktNzQ3OWVjMGFjMDI1YzQyNzE4YTUzNzE0LmpwZWc.webp",
+    "group": "foto/cover",
+    "bytes": 201680,
+    "mime": "image/webp",
+    "sha256": "0e1f7cf035c5e65c09affa05fd342ca19e4493603981138c31ac5d86e91ccd52",
+    "sections": [
+      "cover",
+      "interface",
+      "site"
+    ],
+    "roles": [
+      "LINK",
+      "ornamen",
+      "ornament",
+      "preload"
+    ],
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "file": "aset/foto/filter_instagram/filter-instagram.webp",
+    "url": "https://img.katsudoto.id/zaoxmCNdK6B0o4-Z-IxmS9fLhvtSILEEwSsVCJJwc-Y/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NjUtMTYwMC0xNjAwLTE3NjI4NDEyNjctMzg2OTRkNWJmM2EyZGM0NDlhODQ0ZDNiLnBuZw.webp",
+    "group": "foto/filter_instagram",
+    "bytes": 173158,
+    "mime": "image/webp",
+    "sha256": "3ebd1a5108f9a1bfca9bf09a3fe288bab5e8203ad1b4246845158c442e631b23",
+    "sections": [
+      "filter_instagram"
+    ],
+    "roles": [
+      "foto cuplikan filter"
+    ],
+    "width": 1080,
+    "height": 1621
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747637-2000-2000-c32f8afcb3d7-1080-1e49a8.webp",
+    "url": "https://img.katsudoto.id/ImO-ANxK1043fpfLt21xpVo_z5jifFa4_4cczRwcPbc/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2MzctMjAwMC0yMDAwLWMzMmY4YWZjYjNkN2FhMTVlZjQwODAyNS1mMjY2NjcuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 69156,
+    "mime": "image/webp",
+    "sha256": "e73d5b62b7243e9293a5268fbe17d92a7dd7eab6c9f90f7fbfa5316347f29021",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "happy-friends-standing-against-wall.jpg"
+    ],
+    "width": 1080,
+    "height": 720
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747637-2000-2000-c32f8afcb3d7-2000-e44a89.webp",
+    "url": "https://img.katsudoto.id/sIGyGzvoEndEziNp15Hme-ij1fQMUgY3E0nhmEZBRdc/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2MzctMjAwMC0yMDAwLWMzMmY4YWZjYjNkN2FhMTVlZjQwODAyNS1mMjY2NjcuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 187744,
+    "mime": "image/webp",
+    "sha256": "2dbcd96e07156fde4741b1a098bbc720d7e508c2f5c25472aacfbdd25dd1c1d2",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 1333
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747639-2000-2000-77009bf46650-1080-f01e7c.webp",
+    "url": "https://img.katsudoto.id/1r3kYVhbVNLnTbYt4ZuSBpVdhGzB-RofVaZqM2q9SQE/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2MzktMjAwMC0yMDAwLTc3MDA5YmY0NjY1MDAxMjAwNDc2ZWNjYS00NjVlZDEuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 144176,
+    "mime": "image/webp",
+    "sha256": "8ad3eee49005eb74b9af2b2a0c9051c7b2047438f1a894f9165504f1f9069325",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "bridegroom-standing-outdoors (1).jpg"
+    ],
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747639-2000-2000-77009bf46650-2000-d5c2cd.webp",
+    "url": "https://img.katsudoto.id/JaSJDAE0zI4pdM6Y-0EXC67CPP6uALWhO6UMv005yWc/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2MzktMjAwMC0yMDAwLTc3MDA5YmY0NjY1MDAxMjAwNDc2ZWNjYS00NjVlZDEuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 298550,
+    "mime": "image/webp",
+    "sha256": "c4950b3e89edeac1316dc0b5657f5ba4d2933b6637506660f8314b458470c209",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 3001
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747641-2000-2000-cd17ad5b539d-1080-dd1792.webp",
+    "url": "https://img.katsudoto.id/jSwsFNrJlwTsELqajSc40iSSanCguxGUWve83BjO_XE/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDEtMjAwMC0yMDAwLWNkMTdhZDViNTM5ZDJkNDE2MzRiYzE0ZC04OWY5NmYuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 154666,
+    "mime": "image/webp",
+    "sha256": "3663c3ac1ec8bc31d8c6b3585d6be39a52019d62a5da9cb56926ca3c9cc7673f",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "bridegroom-standing-outdoors.jpg"
+    ],
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747641-2000-2000-cd17ad5b539d-2000-3860c9.webp",
+    "url": "https://img.katsudoto.id/6me7E91CP1HsvW71cLtwJCygxFUa10FR3Qz3ezL8th8/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDEtMjAwMC0yMDAwLWNkMTdhZDViNTM5ZDJkNDE2MzRiYzE0ZC04OWY5NmYuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 327590,
+    "mime": "image/webp",
+    "sha256": "efa9d4e7b402239cb548638bd435571c9e973bb0ad63faf604ea56705971f941",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 3001
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747643-2000-2000-0ee55265b2b4-1080-a5a6aa.webp",
+    "url": "https://img.katsudoto.id/s_llnPqF8jtDe9LEyODAIOdih_TnVFYN0wJhwpTBki4/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDMtMjAwMC0yMDAwLTBlZTU1MjY1YjJiNGY5YjJhZTNmNTVjMy02NjMzYTkuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 82484,
+    "mime": "image/webp",
+    "sha256": "8acbee64e36f9842c6d8d973e8c1036cb6e72c1ebb46fc9266f9723b47c84e88",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "portrait-happy-friends-standing-against-wall.jpg"
+    ],
+    "width": 1080,
+    "height": 720
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747643-2000-2000-0ee55265b2b4-2000-775166.webp",
+    "url": "https://img.katsudoto.id/VDAEmi2SYld4OJQq492cqNx7n8T4UDKKF1FuK5SfSG8/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDMtMjAwMC0yMDAwLTBlZTU1MjY1YjJiNGY5YjJhZTNmNTVjMy02NjMzYTkuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 203280,
+    "mime": "image/webp",
+    "sha256": "f521310415f3a7fa513ac37c5b9bd8c77a66ccb6789a4fbe865355f533c7aa12",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 1333
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747645-2000-2000-8e3c07ee2c13-1080-132184.webp",
+    "url": "https://img.katsudoto.id/tpMqxdAZq_J1QMtYevldC2_9klvtK23Iltyd9ZE41Og/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDUtMjAwMC0yMDAwLThlM2MwN2VlMmMxMzQ2ZTA5MjJkOWFhZi1mYTg3OWYuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 76106,
+    "mime": "image/webp",
+    "sha256": "197f0ea23f5b23101b2e3929f71296bab58cc0f540d2149390567b17fe871036",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "midsection-bride-holding-bouquet.jpg"
+    ],
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747645-2000-2000-8e3c07ee2c13-2000-f42883.webp",
+    "url": "https://img.katsudoto.id/jBFPrfHU-_CGZj0TVyyUiofFjYXiWaP77MbbiO5rBRA/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NDUtMjAwMC0yMDAwLThlM2MwN2VlMmMxMzQ2ZTA5MjJkOWFhZi1mYTg3OWYuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 183712,
+    "mime": "image/webp",
+    "sha256": "62f8ed0b53d8c3ed84ed2722b16951b3bf75115c04c4e234bb593aca2da7fd53",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 3001
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747655-2000-2000-ce5a6bc1606b-1080-af7314.webp",
+    "url": "https://img.katsudoto.id/OxrxmN_wfoiyb3GZhr_nkpBTjMuyPJCryh36DT1TCTI/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NTUtMjAwMC0yMDAwLWNlNWE2YmMxNjA2YjEzOTBkZDAzNGU2Ni00MTExMjIuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 201218,
+    "mime": "image/webp",
+    "sha256": "e702a0755e8f4c352a7407275698d1f54acf73bea56d6999f3903e7b72408742",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "portrait-bridegroom-standing-outdoors.jpg"
+    ],
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747655-2000-2000-ce5a6bc1606b-2000-90c54e.webp",
+    "url": "https://img.katsudoto.id/VbTMuAywhJeTyLsfZf1RYyDoZ7-fbGN8GaqKRabHUuE/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NTUtMjAwMC0yMDAwLWNlNWE2YmMxNjA2YjEzOTBkZDAzNGU2Ni00MTExMjIuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 429308,
+    "mime": "image/webp",
+    "sha256": "cf7c7337fe5ff336f6ecb7e054d4ba14c2af50428b73da0009368c8236ac9f55",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 3001
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747679-2000-2000-16c7621a71b2-1080-9422c8.webp",
+    "url": "https://img.katsudoto.id/FKRlwlivrls_cUC8dLtM9SaD0ddyiMbjTYDv4rpKFes/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NzktMjAwMC0yMDAwLTE2Yzc2MjFhNzFiMjJhODA3NjZhMTk3Ny1hMWIyYzUuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 72078,
+    "mime": "image/webp",
+    "sha256": "b8c18090cdf9999ea0d10af1afcc70f35ed10f558a7bdeb3ba21fc96f2a92c49",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "young-couple-bride-groom-white-short-dress.jpg"
+    ],
+    "width": 1080,
+    "height": 721
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747679-2000-2000-16c7621a71b2-2000-402d45.webp",
+    "url": "https://img.katsudoto.id/PO80jxO9Atg0FsF4R9EPkodPLVmoNWHhzMtdl5OjZgE/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NzktMjAwMC0yMDAwLTE2Yzc2MjFhNzFiMjJhODA3NjZhMTk3Ny1hMWIyYzUuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 161260,
+    "mime": "image/webp",
+    "sha256": "7f075a73d67c79f880ed9b30d8cb7b9994b132ca665e111a7aefcbb11120f8d4",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 1335
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747681-2000-2000-0a1bcf10e8d1-1080-977cc7.webp",
+    "url": "https://img.katsudoto.id/gg0YlFJpM-NIFyeSC_TX8ye0uiIq3tB8uRIkbf1beXE/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODEtMjAwMC0yMDAwLTBhMWJjZjEwZThkMTljNjg3Y2U5NmE4Yy1lMTk5OWMuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 103782,
+    "mime": "image/webp",
+    "sha256": "3c15a551dfb1522cceb5c4ad85760cf0f78ac007b0f0154aee27a8073620e889",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "young-couple-bride-groom-white-short-dress (1).jpg"
+    ],
+    "width": 1080,
+    "height": 1618
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747681-2000-2000-0a1bcf10e8d1-2000-28161b.webp",
+    "url": "https://img.katsudoto.id/exGHvyyRsdAUbnHfGQAvGkiX61qYtVlemGb8sKxmV0I/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODEtMjAwMC0yMDAwLTBhMWJjZjEwZThkMTljNjg3Y2U5NmE4Yy1lMTk5OWMuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 212602,
+    "mime": "image/webp",
+    "sha256": "209ba3548ddef1959726315fa97e86e2e4be27bbde585c4da615314eeff1d869",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 2996
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747683-2000-2000-f877a2ac519e-1080-b66149.webp",
+    "url": "https://img.katsudoto.id/P3jyjhrxfAu8ns-7kQLDTi08E67lomSEMMKm17lmUGw/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODMtMjAwMC0yMDAwLWY4NzdhMmFjNTE5ZTNlZWIxNDZlYjEzMi0xMzc2Y2YuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 103248,
+    "mime": "image/webp",
+    "sha256": "6a62c4361bb77fbd2e93b07ceffc6b3a0f289d35d1c453e34efd22726ca4b2eb",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "young-couple-bride-groom-white-short-dress (2).jpg"
+    ],
+    "width": 1080,
+    "height": 1618
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747683-2000-2000-f877a2ac519e-2000-6ed00b.webp",
+    "url": "https://img.katsudoto.id/kGDj9cGSQjeTeBEL3fz9DE2MO2M5cleRPy8qqO4-XN0/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODMtMjAwMC0yMDAwLWY4NzdhMmFjNTE5ZTNlZWIxNDZlYjEzMi0xMzc2Y2YuanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 219156,
+    "mime": "image/webp",
+    "sha256": "0bb6d0a06320909aa97de61542233767f438501482f540c6c03d5332c826cceb",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 2996
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747685-2000-2000-db6aa9dd5b76-1080-acbf6d.webp",
+    "url": "https://img.katsudoto.id/8wOc8RpQL4F4phwV5yrixFKvgYR7N0z2crwAW8hIUB4/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODUtMjAwMC0yMDAwLWRiNmFhOWRkNWI3NjFiOGViMDMzNTZiNS00NDc5NzguanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 105882,
+    "mime": "image/webp",
+    "sha256": "e8054f7a9dd3977237aea7c55ee3d32339a82d8ca51b490c65e17a8dcdfac1c8",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "young-couple-bride-groom-white-short-dress (4).jpg"
+    ],
+    "width": 1080,
+    "height": 721
+  },
+  {
+    "file": "aset/foto/gallery_photo/gallery_photo-thumb-lg-747685-2000-2000-db6aa9dd5b76-2000-c7e700.webp",
+    "url": "https://img.katsudoto.id/XIxwHbGpxkubCDkjxchihs6g6N5nb2XHy3mqmRlIRqI/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2ODUtMjAwMC0yMDAwLWRiNmFhOWRkNWI3NjFiOGViMDMzNTZiNS00NDc5NzguanBn.webp",
+    "group": "foto/gallery_photo",
+    "bytes": 212448,
+    "mime": "image/webp",
+    "sha256": "0f379d20887d0112d1905714f85ed8571fb3523904510622ec1cdf0e154b94df",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 1335
+  },
+  {
+    "file": "aset/foto/love_story/love_story-thumb-lg-747659-2000-2000-1762841069-1-1080-6d18d3.webp",
+    "url": "https://img.katsudoto.id/9yKEBYjUE8iyAYyn3dSlrUYvxUZAK0rLYhCWwwdjf1M/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NTktMjAwMC0yMDAwLTE3NjI4NDEwNjktMTE4MDAwZTI3ZWNiZTkyYzZlZWY4NDNiLmpwZw.webp",
+    "group": "foto/love_story",
+    "bytes": 78568,
+    "mime": "image/webp",
+    "sha256": "d1f874bd8564c6759d91f1e97fdd22352201a573763acbe3a8bb5a0751868efd",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "img",
+      "ls-img-content"
+    ],
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "file": "aset/foto/love_story/love_story-thumb-lg-747659-2000-2000-1762841069-1-2000-ebe083.webp",
+    "url": "https://img.katsudoto.id/nUnO8FuqPzkwV0-ctyxCKgesLHMGzdGDgiZHnY0qPeA/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NTktMjAwMC0yMDAwLTE3NjI4NDEwNjktMTE4MDAwZTI3ZWNiZTkyYzZlZWY4NDNiLmpwZw.webp",
+    "group": "foto/love_story",
+    "bytes": 201234,
+    "mime": "image/webp",
+    "sha256": "60398a4391bba20ba2d7e7eeede44a4c1f1c6b208410d9d4cc3802612f450b63",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 3001
+  },
+  {
+    "file": "aset/foto/love_story/love_story-thumb-lg-747661-2000-2000-1762841090-a-1080-df883f.webp",
+    "url": "https://img.katsudoto.id/fMHaR_NM3eKVHADTX7J7rjyoghY-jD675WZ5QGRw4D8/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NjEtMjAwMC0yMDAwLTE3NjI4NDEwOTAtYWQ0Y2U2NGI2YzE4MTc5YmI1ODZjMmJhLmpwZw.webp",
+    "group": "foto/love_story",
+    "bytes": 202476,
+    "mime": "image/webp",
+    "sha256": "fa22958ed0395c3d35f0e174f43162ba1c9282c08ba7d1e54f9f1faecbc658a7",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "img",
+      "ls-img-content"
+    ],
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "file": "aset/foto/love_story/love_story-thumb-lg-747661-2000-2000-1762841090-a-2000-3ef39a.webp",
+    "url": "https://img.katsudoto.id/QCvkUkUldvDM9lwihMdKP6zU9TG6Z0QrjWPvwGWOla4/rs:auto:2000:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1sZy03NDc2NjEtMjAwMC0yMDAwLTE3NjI4NDEwOTAtYWQ0Y2U2NGI2YzE4MTc5YmI1ODZjMmJhLmpwZw.webp",
+    "group": "foto/love_story",
+    "bytes": 438448,
+    "mime": "image/webp",
+    "sha256": "069c8a5e91a7ab99534de7e1e9410d05ef1a4e9ea6bdef42e545ca4fc6c4c130",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "galeri resolusi penuh"
+    ],
+    "width": 2000,
+    "height": 3001
+  },
+  {
+    "file": "aset/foto/thumbnail/thumbnail-thumb-md-909997-400-400-1778753167-711-160-039884.webp",
+    "url": "https://img.katsudoto.id/Phf_nPMEVPRfFFKqa8g4JoYFafDFGInaxGvEMBh9xw4/rs:fit:160:160:0/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzU5MjU1L3RodW1ibmFpbC90aHVtYi1tZC05MDk5OTctNDAwLTQwMC0xNzc4NzUzMTY3LTcxMTBhNDg1Y2QyYWEzZjgzYmE5MWRiMS5wbmc.webp",
+    "group": "foto/thumbnail",
+    "bytes": 14364,
+    "mime": "image/webp",
+    "sha256": "bb3489e3278c26f02ff56a14be8e892b478165f24b364fd828f72b9b3b7a0c56",
+    "sections": [
+      "interface",
+      "site"
+    ],
+    "roles": [
+      "LINK",
+      "preload"
+    ],
+    "width": 160,
+    "height": 160
+  },
+  {
+    "file": "aset/ikon/music.webp",
+    "url": "https://katsudoto.id/media/template/details/music.png",
+    "group": "ikon",
+    "bytes": 1970,
+    "mime": "image/webp",
+    "sha256": "32978fc1657b170b1e21191d5e4efba4a3141e47fffa88c1179a8e7777e3ca9e",
+    "sections": [
+      "CSS template"
+    ],
+    "roles": [
+      "tekstur CSS"
+    ],
+    "width": 100,
+    "height": 100
+  },
+  {
+    "file": "aset/latar-mask/bg-cover.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/bg-cover.png",
+    "group": "latar-mask",
+    "bytes": 19198,
+    "mime": "image/webp",
+    "sha256": "13484d29014561c50f2099c3c19a808463987ff2ee8ceb14c69f3b850e3c528e",
+    "sections": [
+      "cover",
+      "interface",
+      "site"
+    ],
+    "roles": [
+      "LINK",
+      "ornamen",
+      "ornament",
+      "preload"
+    ],
+    "width": 365,
+    "height": 333
+  },
+  {
+    "file": "aset/latar-mask/tc-mask.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/tc-mask.png",
+    "group": "latar-mask",
+    "bytes": 162916,
+    "mime": "image/png",
+    "sha256": "711d05447df357772e8142f72c18e9d5e5f6e3671c2a780a4dc296ac2705d97c",
+    "sections": [
+      "desktop-pane",
+      "interface",
+      "opening_cover",
+      "site"
+    ],
+    "roles": [
+      "LINK",
+      "ornamen",
+      "ornament",
+      "preload"
+    ],
+    "width": 1812,
+    "height": 1055
+  },
+  {
+    "file": "aset/latar-mask/css/04f24c042a217c0c6b13.png",
+    "url": "https://aulofandre.katsudoto.id/public/dist/04f24c042a217c0c6b13.png",
+    "group": "latar-mask/css",
+    "bytes": 167716,
+    "mime": "image/png",
+    "sha256": "e02afb6d03cf913383418f2aa82453bdca76ba1adb1a1795071f8386230722dd",
+    "sections": [
+      "CSS template"
+    ],
+    "roles": [
+      "tekstur CSS"
+    ],
+    "width": 776,
+    "height": 464
+  },
+  {
+    "file": "aset/latar-mask/css/17e26dbcc289ca52f7b4.png",
+    "url": "https://aulofandre.katsudoto.id/public/dist/17e26dbcc289ca52f7b4.png",
+    "group": "latar-mask/css",
+    "bytes": 98112,
+    "mime": "image/png",
+    "sha256": "0cf0a0e719469f63d29db3b4f8bd579e994d378422c9f5724caf14c11b69178a",
+    "sections": [
+      "CSS template"
+    ],
+    "roles": [
+      "tekstur CSS"
+    ],
+    "width": 1202,
+    "height": 1828
+  },
+  {
+    "file": "aset/latar-mask/css/613530d047f6c92d32b2.webp",
+    "url": "https://aulofandre.katsudoto.id/public/dist/613530d047f6c92d32b2.png",
+    "group": "latar-mask/css",
+    "bytes": 5674,
+    "mime": "image/webp",
+    "sha256": "fabdb4147114a7b1cd3511317f2ab94e51fab6a3c99fef3ab01371453e80f727",
+    "sections": [
+      "CSS template"
+    ],
+    "roles": [
+      "tekstur CSS"
+    ],
+    "width": 726,
+    "height": 960
+  },
+  {
+    "file": "aset/latar-mask/css/dd350c0420cf56b28f03.webp",
+    "url": "https://aulofandre.katsudoto.id/public/dist/dd350c0420cf56b28f03.png",
+    "group": "latar-mask/css",
+    "bytes": 40006,
+    "mime": "image/webp",
+    "sha256": "2f7e6aff33ffd8e6ed78ee8cb042034e751db33fc518024090214e881e7a5007",
+    "sections": [
+      "CSS template"
+    ],
+    "roles": [
+      "tekstur CSS"
+    ],
+    "width": 390,
+    "height": 1282
+  },
+  {
+    "file": "aset/latar-mask/css/f0df9c1232d4c6197d18.webp",
+    "url": "https://aulofandre.katsudoto.id/public/dist/f0df9c1232d4c6197d18.png",
+    "group": "latar-mask/css",
+    "bytes": 2052,
+    "mime": "image/webp",
+    "sha256": "40d784ef5e92959b0e5b9048995ea57f10bc7634b744b760d37a4d36f045b507",
+    "sections": [
+      "CSS template"
+    ],
+    "roles": [
+      "tekstur CSS"
+    ],
+    "width": 297,
+    "height": 371
+  },
+  {
+    "file": "aset/ornamen/Orn-01.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-01.png",
+    "group": "ornamen",
+    "bytes": 35764,
+    "mime": "image/webp",
+    "sha256": "5ccc5f071774908ed4de488395d189c4504cebdad59f05e510b9bce394df6d41",
+    "sections": [
+      "cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 584,
+    "height": 580
+  },
+  {
+    "file": "aset/ornamen/Orn-02.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-02.png",
+    "group": "ornamen",
+    "bytes": 25780,
+    "mime": "image/webp",
+    "sha256": "8bbed3f8a5bb3ea50d5194282d6c6797a5a4df2a7577e54d423a16d1c00ef254",
+    "sections": [
+      "couple",
+      "cover",
+      "gallery_video",
+      "love_story",
+      "rsvp"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 268,
+    "height": 405
+  },
+  {
+    "file": "aset/ornamen/Orn-03.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-03.png",
+    "group": "ornamen",
+    "bytes": 29546,
+    "mime": "image/webp",
+    "sha256": "7dbc5cc09f29074e0db09eb2e8f212f600e4477182d06778d036bb8cf85f94b7",
+    "sections": [
+      "cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 344,
+    "height": 472
+  },
+  {
+    "file": "aset/ornamen/Orn-04.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-04.png",
+    "group": "ornamen",
+    "bytes": 28136,
+    "mime": "image/webp",
+    "sha256": "47bb9000ada96953272ccc14f54e4c47bfc311698a38da60cc1d110bab107e67",
+    "sections": [
+      "couple",
+      "cover",
+      "desktop-pane",
+      "event",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 264,
+    "height": 532
+  },
+  {
+    "file": "aset/ornamen/Orn-05.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-05.png",
+    "group": "ornamen",
+    "bytes": 16652,
+    "mime": "image/webp",
+    "sha256": "467dbe7315ac9db82b16b771dc1643569774006834481821a7eeb321333ddab8",
+    "sections": [
+      "cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 160,
+    "height": 348
+  },
+  {
+    "file": "aset/ornamen/Orn-06.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-06.png",
+    "group": "ornamen",
+    "bytes": 104196,
+    "mime": "image/webp",
+    "sha256": "240412855e359a5e99342f9272ed352a33af439b893cbc121b5eacfb2e379ad5",
+    "sections": [
+      "couple",
+      "cover",
+      "desktop-pane",
+      "event",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 600,
+    "height": 979
+  },
+  {
+    "file": "aset/ornamen/Orn-07.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-07.png",
+    "group": "ornamen",
+    "bytes": 85602,
+    "mime": "image/png",
+    "sha256": "2bf228452776df1e17056fe9eb44c953fbfe80edfb51e09bf8755c06ecd46d08",
+    "sections": [
+      "cover",
+      "event",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 406,
+    "height": 608
+  },
+  {
+    "file": "aset/ornamen/Orn-08.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-08.png",
+    "group": "ornamen",
+    "bytes": 57542,
+    "mime": "image/webp",
+    "sha256": "c2b06b5b5d7ecece2052a0c59d776c90eed2d4f29d67315de3e12a33d6369835",
+    "sections": [
+      "couple",
+      "cover",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 600,
+    "height": 1084
+  },
+  {
+    "file": "aset/ornamen/Orn-09.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-09.png",
+    "group": "ornamen",
+    "bytes": 148420,
+    "mime": "image/webp",
+    "sha256": "39fdce613fe47c111d51144eeca3f8ce581528c2deabe08580ced985d7b47a33",
+    "sections": [
+      "event",
+      "greet_thanks",
+      "quote"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 937,
+    "height": 502
+  },
+  {
+    "file": "aset/ornamen/Orn-10.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-10.png",
+    "group": "ornamen",
+    "bytes": 26876,
+    "mime": "image/webp",
+    "sha256": "9c06d695000ad4f9492b24d384bf27a1c475321445d5a5334a5f2be8486001b4",
+    "sections": [
+      "event",
+      "quote"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 332,
+    "height": 268
+  },
+  {
+    "file": "aset/ornamen/Orn-11.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-11.png",
+    "group": "ornamen",
+    "bytes": 7960,
+    "mime": "image/webp",
+    "sha256": "cda5c3babddd9c66d25753c6a07fb1ee46995741103ed88be4306ad9680b19fd",
+    "sections": [
+      "event",
+      "quote"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 160,
+    "height": 284
+  },
+  {
+    "file": "aset/ornamen/Orn-12.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-12.png",
+    "group": "ornamen",
+    "bytes": 9580,
+    "mime": "image/webp",
+    "sha256": "f213483011e45d7301def3864c3f90a9ab5f4189ecb9a649d52db940056b6772",
+    "sections": [
+      "couple",
+      "desktop-pane",
+      "event",
+      "filter_instagram",
+      "footnote",
+      "quote",
+      "rundown",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 68,
+    "height": 316
+  },
+  {
+    "file": "aset/ornamen/Orn-13.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-13.png",
+    "group": "ornamen",
+    "bytes": 46264,
+    "mime": "image/webp",
+    "sha256": "aa327d1cd9381d24fd17481b8f5be5da4295b8591c9f7aedfc084e342c59b281",
+    "sections": [
+      "couple",
+      "desktop-pane",
+      "event",
+      "filter_instagram",
+      "footnote",
+      "opening_cover",
+      "quote",
+      "save_the_date",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 276,
+    "height": 588
+  },
+  {
+    "file": "aset/ornamen/Orn-14.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-14.png",
+    "group": "ornamen",
+    "bytes": 10082,
+    "mime": "image/webp",
+    "sha256": "cca110493a4bafef8a1277da9e0fbd0383d052080430703e3490e24445fad60d",
+    "sections": [
+      "event",
+      "quote"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 212,
+    "height": 136
+  },
+  {
+    "file": "aset/ornamen/Orn-15.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-15.png",
+    "group": "ornamen",
+    "bytes": 10702,
+    "mime": "image/webp",
+    "sha256": "23c39f16e4ff3d1ff25f52959a7f05dde8b0d9fec1a7bfb1ee85ebbd5f16327f",
+    "sections": [
+      "event",
+      "love_story",
+      "quote",
+      "rsvp"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 114,
+    "height": 232
+  },
+  {
+    "file": "aset/ornamen/Orn-16.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-16.png",
+    "group": "ornamen",
+    "bytes": 21044,
+    "mime": "image/webp",
+    "sha256": "717c2f738d4cc61a4ae923ab4a573cc1c4a63c0ed4946e71921d67497eb55991",
+    "sections": [
+      "greet_thanks",
+      "love_story",
+      "quote",
+      "save_the_date",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 296,
+    "height": 280
+  },
+  {
+    "file": "aset/ornamen/Orn-17.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-17.png",
+    "group": "ornamen",
+    "bytes": 44678,
+    "mime": "image/webp",
+    "sha256": "b28f8bd833d5b5ccceebce7535fb386bd79577bc8ba8aee6fd65c50cc21a75f5",
+    "sections": [
+      "couple",
+      "rundown"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 520,
+    "height": 416
+  },
+  {
+    "file": "aset/ornamen/Orn-18.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-18.png",
+    "group": "ornamen",
+    "bytes": 25354,
+    "mime": "image/webp",
+    "sha256": "85a7a1ac2dd27827fdf9e55d24d665b2ef47fa3aa8aa2e93bafc058b429adfb5",
+    "sections": [
+      "couple",
+      "desktop-pane",
+      "filter_instagram",
+      "footnote",
+      "greet_thanks",
+      "love_story",
+      "opening_cover",
+      "quote",
+      "rsvp",
+      "rundown",
+      "save_the_date",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 316,
+    "height": 676
+  },
+  {
+    "file": "aset/ornamen/Orn-19.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-19.png",
+    "group": "ornamen",
+    "bytes": 34054,
+    "mime": "image/webp",
+    "sha256": "717d5c373f7940b9bed3c345e5b9c321445853e5545ce4d38e76a85c4cd5a70a",
+    "sections": [
+      "couple"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 596,
+    "height": 220
+  },
+  {
+    "file": "aset/ornamen/Orn-20.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-20.png",
+    "group": "ornamen",
+    "bytes": 14968,
+    "mime": "image/webp",
+    "sha256": "7704656fd561d84336338d8ea284b1f0246ea39fba195da4399f9a3fa3398756",
+    "sections": [
+      "couple"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 308,
+    "height": 152
+  },
+  {
+    "file": "aset/ornamen/Orn-22.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-22.png",
+    "group": "ornamen",
+    "bytes": 37340,
+    "mime": "image/webp",
+    "sha256": "6544fb06d86a8be02be3a51e9286aa6cefffec720be0e4f4ddfc5866ea73c462",
+    "sections": [
+      "couple",
+      "desktop-pane",
+      "footnote",
+      "gallery_video",
+      "opening_cover",
+      "rsvp",
+      "rundown",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 296,
+    "height": 452
+  },
+  {
+    "file": "aset/ornamen/Orn-23.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-23.png",
+    "group": "ornamen",
+    "bytes": 47274,
+    "mime": "image/webp",
+    "sha256": "89164e6b25cc50868ac2edf102461cb07d7514f9c0d3c7eb22e45e4a3b101bbf",
+    "sections": [
+      "couple"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 264,
+    "height": 788
+  },
+  {
+    "file": "aset/ornamen/Orn-24.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-24.png",
+    "group": "ornamen",
+    "bytes": 99736,
+    "mime": "image/png",
+    "sha256": "6f6bb1bed98d98e938cedfc0fbabae92bf3af9e15dee84c76c5e4753874437a2",
+    "sections": [
+      "couple",
+      "event",
+      "filter_instagram",
+      "rsvp",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 483,
+    "height": 1124
+  },
+  {
+    "file": "aset/ornamen/Orn-25.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-25.png",
+    "group": "ornamen",
+    "bytes": 53634,
+    "mime": "image/webp",
+    "sha256": "7a47c4b4b414bbbd66e917aa694f6ea618228ea9dc0228cf71a466fd5ea3063c",
+    "sections": [
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 1572,
+    "height": 192
+  },
+  {
+    "file": "aset/ornamen/Orn-26.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-26.png",
+    "group": "ornamen",
+    "bytes": 111964,
+    "mime": "image/webp",
+    "sha256": "61859609526ea0bf4469fdc44c493cc3c4929be26ce40d1ba40fb5f8ee16af7a",
+    "sections": [
+      "greet_thanks",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 561,
+    "height": 553
+  },
+  {
+    "file": "aset/ornamen/Orn-27.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-27.png",
+    "group": "ornamen",
+    "bytes": 95872,
+    "mime": "image/png",
+    "sha256": "8200de7506847138c97a73f407589159af461be75ee15ca08813d692a9181d2e",
+    "sections": [
+      "event",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 456,
+    "height": 477
+  },
+  {
+    "file": "aset/ornamen/Orn-28.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-28.png",
+    "group": "ornamen",
+    "bytes": 162636,
+    "mime": "image/webp",
+    "sha256": "1b04a562c88b3a464f7a4ca3cffa8c70895cca89e9a9f4e945f293217b9e602d",
+    "sections": [
+      "desktop-pane",
+      "opening_cover",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 800,
+    "height": 790
+  },
+  {
+    "file": "aset/ornamen/Orn-29.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-29.png",
+    "group": "ornamen",
+    "bytes": 26049,
+    "mime": "image/png",
+    "sha256": "3057e02d5a86ef3f5ef7bfbd5ff5d3fc7e0b04b7cd18a4daae5044d9d7bfab3c",
+    "sections": [
+      "filter_instagram",
+      "greet_thanks",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 342,
+    "height": 467
+  },
+  {
+    "file": "aset/ornamen/Orn-30.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-30.png",
+    "group": "ornamen",
+    "bytes": 61646,
+    "mime": "image/webp",
+    "sha256": "491706d27905e51dcfb043438d34ca63bb0bf238d56bf4e16833092afbbd031f",
+    "sections": [
+      "filter_instagram",
+      "greet_thanks",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 532,
+    "height": 740
+  },
+  {
+    "file": "aset/ornamen/Orn-31.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-31.png",
+    "group": "ornamen",
+    "bytes": 43558,
+    "mime": "image/webp",
+    "sha256": "49f68a8d99f938be70b39e2700d590ad084f87033970869d2c1009cb5e6cdb98",
+    "sections": [
+      "filter_instagram",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 352,
+    "height": 502
+  },
+  {
+    "file": "aset/ornamen/Orn-32.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-32.png",
+    "group": "ornamen",
+    "bytes": 53288,
+    "mime": "image/webp",
+    "sha256": "594c204e5bc77e6e584a2f01f9566dbd15e0320a303c639af97aba84cecaeca3",
+    "sections": [
+      "filter_instagram",
+      "greet_thanks",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 636,
+    "height": 912
+  },
+  {
+    "file": "aset/ornamen/Orn-33.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-33.png",
+    "group": "ornamen",
+    "bytes": 46532,
+    "mime": "image/webp",
+    "sha256": "0c4c7bc9f1b77e6527475a953d4dcd27c62c101dbc50fcd199ff4f014b8b94c1",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 780,
+    "height": 336
+  },
+  {
+    "file": "aset/ornamen/Orn-34.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-34.png",
+    "group": "ornamen",
+    "bytes": 102712,
+    "mime": "image/png",
+    "sha256": "f10e43df847c549835c7cd73ae002615b366badf373e0d0283a0009e7b5346ae",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 862,
+    "height": 390
+  },
+  {
+    "file": "aset/ornamen/Orn-35.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-35.png",
+    "group": "ornamen",
+    "bytes": 65796,
+    "mime": "image/webp",
+    "sha256": "97d49b1b51a1b0ea18b7dcc5b0936f35ecfc2148443d5189c11efbfa8c7c9d0c",
+    "sections": [
+      "desktop-pane",
+      "event",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 487,
+    "height": 481
+  },
+  {
+    "file": "aset/ornamen/Orn-36.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-36.png",
+    "group": "ornamen",
+    "bytes": 46164,
+    "mime": "image/webp",
+    "sha256": "d0bdfbf8a0298ce81eca34c58ed0af9a4df34524c5c578745a4d3888c1a5fc77",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 600,
+    "height": 183
+  },
+  {
+    "file": "aset/ornamen/Orn-37.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-37.png",
+    "group": "ornamen",
+    "bytes": 33014,
+    "mime": "image/webp",
+    "sha256": "4beb6a23da44d6fc1b95c222b8e4069d0e6c4f8f8292f39675eff594526fd453",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 440,
+    "height": 220
+  },
+  {
+    "file": "aset/ornamen/Orn-38.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-38.png",
+    "group": "ornamen",
+    "bytes": 167716,
+    "mime": "image/png",
+    "sha256": "e02afb6d03cf913383418f2aa82453bdca76ba1adb1a1795071f8386230722dd",
+    "sections": [
+      "desktop-pane",
+      "event",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 776,
+    "height": 464
+  },
+  {
+    "file": "aset/ornamen/Orn-39.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-39.png",
+    "group": "ornamen",
+    "bytes": 18940,
+    "mime": "image/webp",
+    "sha256": "b4f89fd03391c08b5c5f11fa1d095b0a58094f6eb0dfe048c7d383edebc4bd9e",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 302,
+    "height": 195
+  },
+  {
+    "file": "aset/ornamen/Orn-40.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-40.png",
+    "group": "ornamen",
+    "bytes": 42580,
+    "mime": "image/webp",
+    "sha256": "69e06954c1b908829f84a576bc7c0454e8f5d68de08d5e21630b6e8d1f50d647",
+    "sections": [
+      "desktop-pane",
+      "event",
+      "footnote",
+      "opening_cover",
+      "rundown",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 340,
+    "height": 488
+  },
+  {
+    "file": "aset/ornamen/Orn-41.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-41.png",
+    "group": "ornamen",
+    "bytes": 24262,
+    "mime": "image/webp",
+    "sha256": "7a468ca94c0500318c3fbb6cac0d2c0094672fbb2645a8c819c4ab879429bfb5",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 244,
+    "height": 316
+  },
+  {
+    "file": "aset/ornamen/Orn-42.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-42.png",
+    "group": "ornamen",
+    "bytes": 24358,
+    "mime": "image/webp",
+    "sha256": "f5acb04682eb839457803554728dc82e8ff0da076bf08761381d6ba90ff4f93b",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 430,
+    "height": 330
+  },
+  {
+    "file": "aset/ornamen/Orn-43.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-43.png",
+    "group": "ornamen",
+    "bytes": 39664,
+    "mime": "image/webp",
+    "sha256": "55eec4c185cea6915fae70f3aa119ad8c92288eacc333d7aae67d24178dbe01d",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 549,
+    "height": 436
+  },
+  {
+    "file": "aset/ornamen/Orn-44.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-44.png",
+    "group": "ornamen",
+    "bytes": 22936,
+    "mime": "image/webp",
+    "sha256": "b15a658c6df5dd674f3f0d325bf045de15babd8e159b7093dc5ecbc5c7ffd5a6",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 677,
+    "height": 241
+  },
+  {
+    "file": "aset/ornamen/Orn-45.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-45.png",
+    "group": "ornamen",
+    "bytes": 42142,
+    "mime": "image/webp",
+    "sha256": "16d6d1a2fc885b461be49c50c4ee8b5828a5a35d096bcdebe964a10b626e41b1",
+    "sections": [
+      "event"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 304,
+    "height": 540
+  },
+  {
+    "file": "aset/ornamen/Orn-46.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-46.png",
+    "group": "ornamen",
+    "bytes": 66308,
+    "mime": "image/webp",
+    "sha256": "a199b695ca53206136e19ddb35bd4bd3c92ef2ee6e8e4c46fb59b4e271d1e9d8",
+    "sections": [
+      "event",
+      "gallery_photo"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 268,
+    "height": 1120
+  },
+  {
+    "file": "aset/ornamen/Orn-48.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-48.png",
+    "group": "ornamen",
+    "bytes": 39058,
+    "mime": "image/webp",
+    "sha256": "dd9ff8968aa5e9617cf0216a83bfaa07b1590892a6785571c3940de0f585ba66",
+    "sections": [
+      "gallery_photo"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 436,
+    "height": 678
+  },
+  {
+    "file": "aset/ornamen/Orn-49.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-49.png",
+    "group": "ornamen",
+    "bytes": 47214,
+    "mime": "image/webp",
+    "sha256": "ee5bf75e036fe1982add140856506ed8c0337489afd7eed0011b1f583e56794a",
+    "sections": [
+      "rsvp"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 608,
+    "height": 430
+  },
+  {
+    "file": "aset/ornamen/Orn-50.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-50.png",
+    "group": "ornamen",
+    "bytes": 58748,
+    "mime": "image/webp",
+    "sha256": "41df3c9270de7de219a94cdd02b19e694482a051f58768b18b49e7c943fbe4c0",
+    "sections": [
+      "love_story",
+      "rsvp"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 712,
+    "height": 896
+  },
+  {
+    "file": "aset/ornamen/Orn-51.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-51.png",
+    "group": "ornamen",
+    "bytes": 110014,
+    "mime": "image/webp",
+    "sha256": "db8046cc90deb2502f7ed803cdc139dc10c5dee924b17965fdd68dd04cf44c00",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "interface",
+      "opening_cover",
+      "site",
+      "wedding_gift"
+    ],
+    "roles": [
+      "LINK",
+      "ornamen",
+      "ornament",
+      "preload"
+    ],
+    "width": 1139,
+    "height": 528
+  },
+  {
+    "file": "aset/ornamen/Orn-52.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-52.png",
+    "group": "ornamen",
+    "bytes": 18172,
+    "mime": "image/webp",
+    "sha256": "1366fed4fac08284a3df422abfa0473782ed45e753cb85e1dbfb5210796ef2fc",
+    "sections": [
+      "gallery_video"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 240,
+    "height": 240
+  },
+  {
+    "file": "aset/ornamen/Orn-53.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-53.png",
+    "group": "ornamen",
+    "bytes": 20542,
+    "mime": "image/webp",
+    "sha256": "454c85e9412ce8142a6c18543bc70416ecf888618facd25dd94c9e1baf95ed54",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 304,
+    "height": 268
+  },
+  {
+    "file": "aset/ornamen/Orn-54.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-54.png",
+    "group": "ornamen",
+    "bytes": 14188,
+    "mime": "image/webp",
+    "sha256": "76ffb0570a37d8b68cfbc74e283a06e0bb249e65f366049b255857e109822d40",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 280,
+    "height": 208
+  },
+  {
+    "file": "aset/ornamen/Orn-55.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-55.png",
+    "group": "ornamen",
+    "bytes": 69690,
+    "mime": "image/webp",
+    "sha256": "3d78315be810e74817e7820164f0349cd83266d01b5a122621e505b00137e16f",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 246,
+    "height": 1028
+  },
+  {
+    "file": "aset/ornamen/Orn-56.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-56.png",
+    "group": "ornamen",
+    "bytes": 9798,
+    "mime": "image/webp",
+    "sha256": "7d5e592e3506487c2c867c5521973556c672be85b61b0766ea1b9045d0f53ed2",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 120,
+    "height": 338
+  },
+  {
+    "file": "aset/ornamen/Orn-57.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-57.png",
+    "group": "ornamen",
+    "bytes": 32838,
+    "mime": "image/webp",
+    "sha256": "6899abf1e67b9f00350107ccc413abde7ec0fa873bcc0811f9cedd8646b831ca",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 233,
+    "height": 413
+  },
+  {
+    "file": "aset/ornamen/Orn-58.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-58.png",
+    "group": "ornamen",
+    "bytes": 52992,
+    "mime": "image/webp",
+    "sha256": "3d9553d6d249ebbf5d82ed6b6591294219e1e56a1f2dba37c4aac041f2e80bee",
+    "sections": [
+      "love_story"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 391,
+    "height": 656
+  },
+  {
+    "file": "aset/ornamen/Orn-59.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-59.png",
+    "group": "ornamen",
+    "bytes": 99459,
+    "mime": "image/png",
+    "sha256": "41f8f33616a1ef97edc4a50a6d6e82bd6816354898acb3f05b7d737f7a0d5a56",
+    "sections": [
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 1013,
+    "height": 436
+  },
+  {
+    "file": "aset/ornamen/Orn-60.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-60.png",
+    "group": "ornamen",
+    "bytes": 90674,
+    "mime": "image/png",
+    "sha256": "f4f8277fe6f8ea408cb532d055eaef4068cecdde20d769c0b7002a06110fef90",
+    "sections": [
+      "footnote",
+      "opening_cover",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 913,
+    "height": 426
+  },
+  {
+    "file": "aset/ornamen/Orn-61.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-61.png",
+    "group": "ornamen",
+    "bytes": 36870,
+    "mime": "image/webp",
+    "sha256": "d0c5880b51d33f8d0526bf77276b7140c5360ff8c0beedab65d2aa31820af960",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 592,
+    "height": 248
+  },
+  {
+    "file": "aset/ornamen/Orn-62.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-62.png",
+    "group": "ornamen",
+    "bytes": 17544,
+    "mime": "image/webp",
+    "sha256": "9f07b41d64c9e64f3a5a07d969366e1690c5146128b68845f0795d79d8490bca",
+    "sections": [
+      "desktop-pane",
+      "footnote"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 392,
+    "height": 168
+  },
+  {
+    "file": "aset/ornamen/Orn-63.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-63.png",
+    "group": "ornamen",
+    "bytes": 59108,
+    "mime": "image/webp",
+    "sha256": "0b45894bd6e52ec4a07fb58d26e47dffe287bf694f9202fe22b68b32378474a9",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover",
+      "wedding_gift"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 600,
+    "height": 228
+  },
+  {
+    "file": "aset/ornamen/Orn-64.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-64.png",
+    "group": "ornamen",
+    "bytes": 41334,
+    "mime": "image/webp",
+    "sha256": "769a2e3b0abaaa9d12f51d4f4298ae45d28aa3a5e2010e338088e2fbd88a2971",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 432,
+    "height": 328
+  },
+  {
+    "file": "aset/ornamen/Orn-65.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-65.png",
+    "group": "ornamen",
+    "bytes": 29522,
+    "mime": "image/webp",
+    "sha256": "9e97b415cdaaba4c0100c8bc4bb341b55f11ea0fc5847a805b642c0361673293",
+    "sections": [
+      "desktop-pane",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 412,
+    "height": 236
+  },
+  {
+    "file": "aset/ornamen/Orn-66.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-66.png",
+    "group": "ornamen",
+    "bytes": 16448,
+    "mime": "image/webp",
+    "sha256": "c5a0387aef04a8557122ae35001f6c2f5c043b6f76ed0f7415e386689aab02e3",
+    "sections": [
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen"
+    ],
+    "width": 392,
+    "height": 176
+  },
+  {
+    "file": "aset/ornamen/Orn-67.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-67.png",
+    "group": "ornamen",
+    "bytes": 9326,
+    "mime": "image/webp",
+    "sha256": "7883c36a910b4074ccc9fbb66ad332eeafaeed2624c88bbdf90ee806fabc00c6",
+    "sections": [
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 164,
+    "height": 132
+  },
+  {
+    "file": "aset/ornamen/Orn-68.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-68.png",
+    "group": "ornamen",
+    "bytes": 24684,
+    "mime": "image/webp",
+    "sha256": "6557555a790aa325b8d9de331130db455499e9be566220769d5f30d28edebf26",
+    "sections": [
+      "footnote"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 265,
+    "height": 277
+  },
+  {
+    "file": "aset/ornamen/Orn-69.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-69.png",
+    "group": "ornamen",
+    "bytes": 62939,
+    "mime": "image/png",
+    "sha256": "0424a5d649a560fb18cd33158a5f8df8341fe4481ed10dd1905cc242c38944af",
+    "sections": [
+      "desktop-pane"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 832,
+    "height": 158
+  },
+  {
+    "file": "aset/ornamen/Orn-70.png",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-70.png",
+    "group": "ornamen",
+    "bytes": 201115,
+    "mime": "image/png",
+    "sha256": "b57c33ddff020513be4f3485c5cfd226bd1a73a3fd4abf1bca82c28084e6ee5e",
+    "sections": [
+      "desktop-pane",
+      "interface",
+      "site"
+    ],
+    "roles": [
+      "LINK",
+      "ornamen",
+      "ornament",
+      "preload"
+    ],
+    "width": 1200,
+    "height": 757
+  },
+  {
+    "file": "aset/ornamen/Orn-awan.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-awan.png",
+    "group": "ornamen",
+    "bytes": 5864,
+    "mime": "image/webp",
+    "sha256": "e82cd99b1f5851dd92af4828d463305ffb3b3831e447929bca1fd91fdf0222e0",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 151,
+    "height": 85
+  },
+  {
+    "file": "aset/ornamen/Orn-bebek-1.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-bebek-1.png",
+    "group": "ornamen",
+    "bytes": 4858,
+    "mime": "image/webp",
+    "sha256": "f1429d1908c7c6ab6d0cea32fefdd0f83657925a7d9101f29b670231f8fef5eb",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 233,
+    "height": 143
+  },
+  {
+    "file": "aset/ornamen/Orn-bebek-2.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-bebek-2.png",
+    "group": "ornamen",
+    "bytes": 3228,
+    "mime": "image/webp",
+    "sha256": "a6b326afee85e9b1e4fb8dbd91597dff57eb25f59080ebc14ba9b527255abcb4",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 122,
+    "height": 116
+  },
+  {
+    "file": "aset/ornamen/Orn-burung.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-burung.png",
+    "group": "ornamen",
+    "bytes": 9248,
+    "mime": "image/webp",
+    "sha256": "48550dacd467b8a32598dff00e79cd7d2249ebfbbae350dd245cfddd57167f4f",
+    "sections": [
+      "event",
+      "footnote",
+      "opening_cover",
+      "rsvp",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 208,
+    "height": 152
+  },
+  {
+    "file": "aset/ornamen/Orn-herd.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-herd.png",
+    "group": "ornamen",
+    "bytes": 12454,
+    "mime": "image/webp",
+    "sha256": "6bb50536707370a45a2928f9dac83ac86a62050efbf6b52ad1690646c15c5eea",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 752,
+    "height": 436
+  },
+  {
+    "file": "aset/ornamen/Orn-kupu-1.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-kupu-1.png",
+    "group": "ornamen",
+    "bytes": 6694,
+    "mime": "image/webp",
+    "sha256": "13e6ec3d9b8e909d603323174389a79796bcc78a69aec1089c1b33adb519bf93",
+    "sections": [
+      "cover",
+      "desktop-pane",
+      "footnote",
+      "live_streaming",
+      "opening_cover",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 118,
+    "height": 128
+  },
+  {
+    "file": "aset/ornamen/Orn-kupu-2.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-kupu-2.png",
+    "group": "ornamen",
+    "bytes": 10556,
+    "mime": "image/webp",
+    "sha256": "d4a7aee7c78b3b37f870c2b93936d089c54c300905c3ac3e10865b55de7196a4",
+    "sections": [
+      "cover",
+      "filter_instagram",
+      "footnote",
+      "live_streaming",
+      "opening_cover",
+      "save_the_date"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 155,
+    "height": 184
+  },
+  {
+    "file": "aset/ornamen/Orn-ls.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/Orn-ls.png",
+    "group": "ornamen",
+    "bytes": 50622,
+    "mime": "image/webp",
+    "sha256": "54a49e2243e2c5659cdb93294ee5f7c2487c216eea506feff13750fe03cb39b8",
+    "sections": [
+      "live_streaming"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 856,
+    "height": 400
+  },
+  {
+    "file": "aset/ornamen/sprite-burung/01.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/burung/01.png",
+    "group": "ornamen/sprite-burung",
+    "bytes": 4838,
+    "mime": "image/webp",
+    "sha256": "7592b7ee74ccdb40afb092f740a741245d1e6eb3eab4ef190d3f94f7181f8972",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 286,
+    "height": 178
+  },
+  {
+    "file": "aset/ornamen/sprite-burung/02.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/burung/02.png",
+    "group": "ornamen/sprite-burung",
+    "bytes": 4224,
+    "mime": "image/webp",
+    "sha256": "3354b68f27d261fcf686d596121ee99a6a624590e216dd0de8ca2c2c995f81c2",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 185,
+    "height": 151
+  },
+  {
+    "file": "aset/ornamen/sprite-burung/03.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/burung/03.png",
+    "group": "ornamen/sprite-burung",
+    "bytes": 2866,
+    "mime": "image/webp",
+    "sha256": "7285dcf050ecae9a99e04a63de32e7e238c039b82ead0643d735f5339dcda6f3",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 216,
+    "height": 85
+  },
+  {
+    "file": "aset/ornamen/sprite-burung/05.webp",
+    "url": "https://katsudoto.id/media/template/exclusive/aulia/original/burung/05.png",
+    "group": "ornamen/sprite-burung",
+    "bytes": 4196,
+    "mime": "image/webp",
+    "sha256": "7454c692867b441c2fac6b0608ae2ff2a0ee57840ef6b62645e4f38bddf84b34",
+    "sections": [
+      "desktop-pane",
+      "footnote",
+      "opening_cover"
+    ],
+    "roles": [
+      "ornamen",
+      "ornament"
+    ],
+    "width": 180,
+    "height": 136
+  },
+  {
+    "file": "aset/poster-video/bDJQDo7r5lw-maxresdefault.jpg",
+    "url": "https://i3.ytimg.com/vi/bDJQDo7r5lw/maxresdefault.jpg?nocache=1796892215",
+    "group": "poster-video",
+    "bytes": 146400,
+    "mime": "image/jpeg",
+    "sha256": "3a98d384fdeebb102575b72058d45072704a35fa6cec9d5c4241ee9185087544",
+    "sections": [
+      "gallery_video"
+    ],
+    "roles": [
+      "The Pre-Wedding"
+    ],
+    "aliases": [
+      "https://i3.ytimg.com/vi/bDJQDo7r5lw/maxresdefault.jpg?nocache=1796892557"
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "aset/poster-video/jX4jySkP6FQ-maxresdefault.jpg",
+    "url": "https://i3.ytimg.com/vi/jX4jySkP6FQ/maxresdefault.jpg",
+    "group": "poster-video",
+    "bytes": 197854,
+    "mime": "image/jpeg",
+    "sha256": "f9a46f09aa897fba90a2ff696726a2ef7f1b5ed4f50f2a3da45e09b4568295a6",
+    "sections": [
+      "live_streaming"
+    ],
+    "roles": [
+      "img",
+      "preview wide youtube aos-init aos-animate"
+    ],
+    "width": 1280,
+    "height": 720
+  }
+]

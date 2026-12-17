@@ -37,6 +37,21 @@ class AdminOrderFeed
         ]];
     }
 
+    /**
+     * Counts behind the order list's quick filters, so an admin sees where work is before opening a tab.
+     *
+     * @return array{all: int, awaiting_confirmation: int, published: int, draft: int}
+     */
+    public function presetCounts(): array
+    {
+        return [
+            'all' => Order::count(),
+            'awaiting_confirmation' => Order::where('status', 'awaiting_confirmation')->count(),
+            'published' => Order::whereHas('invitation', fn (Builder $invitation) => $invitation->whereNotNull('published_at'))->count(),
+            'draft' => Order::whereHas('invitation', fn (Builder $invitation) => $invitation->whereNull('published_at'))->count(),
+        ];
+    }
+
     public function orders(array $filters): LengthAwarePaginator
     {
         return Order::with('user', 'invitation', 'latestPaymentConfirmation')

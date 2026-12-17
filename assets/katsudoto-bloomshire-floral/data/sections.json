@@ -1,0 +1,3204 @@
+[
+ {
+  "name": "02-cover",
+  "cls": "cover",
+  "order": "cover",
+  "h": 854,
+  "w": 390,
+  "bg": "rgb(196, 206, 154)",
+  "bgImg": "none",
+  "heads": [
+   "Jessica & William | Kapakana 31.992px rgb(157, 143, 91)"
+  ],
+  "anims": [
+   "img :: floralSwaySoft 5s ease-in-out delay 0.4s",
+   "img :: butterflyFlapPink 2.7s ease-in-out delay 0s",
+   "img :: butterflyFlapYellow 2.5s ease-in-out delay 0s",
+   "img :: floralSwayRight 4.6s ease-in-out delay 0.3s",
+   "img :: floralSwayRight 5.5s ease-in-out delay 0.7s",
+   "img :: floralSwayLeft 4.4s ease-in-out delay 0.9s",
+   "img :: butterflyFlapPurple 2.9s ease-in-out delay 0s",
+   "img :: floralSwayLeft 5.2s ease-in-out delay 0.5s",
+   "img :: floralSwayLeft 4.8s ease-in-out delay 0s",
+   "img :: floralSwaySoft 4.6s ease-in-out delay 0.8s",
+   "img :: floralSwayRight 5.2s ease-in-out delay 0.2s",
+   "img :: floralSwayRibbonFlipped 4.8s ease-in-out delay 0.7s",
+   "img :: floralSwaySoft 4.5s ease-in-out delay 0.6s"
+  ],
+  "reveal": [
+   {
+    "el": "div.cover-top-gradient",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "2200"
+   },
+   {
+    "el": "div.orn-cover-top-flower",
+    "kind": "fade-down-left",
+    "ornament": false,
+    "delay": "1350",
+    "dur": "1500"
+   },
+   {
+    "el": "div.fairy-butterfly.orn-cover-butterfly-tl",
+    "kind": "fade-right",
+    "ornament": false,
+    "delay": "1500",
+    "dur": "1400"
+   },
+   {
+    "el": "div.fairy-butterfly.orn-cover-butterfly-tr",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "1650",
+    "dur": "1400"
+   },
+   {
+    "el": "p.top-text",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "1050",
+    "dur": "1400"
+   },
+   {
+    "el": "div.cover-crown-crest",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "1200",
+    "dur": "1400"
+   },
+   {
+    "el": "div.image-wrap.cover-frame-border",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "650",
+    "dur": "1600"
+   },
+   {
+    "el": "div.cover-frame",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "750",
+    "dur": "1600"
+   },
+   {
+    "el": "div.orn-cover-right-peony",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "1550",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cover-right-myrtle",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "1750",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cover-left-bluebell",
+    "kind": "fade-right",
+    "ornament": false,
+    "delay": "1900",
+    "dur": "1500"
+   },
+   {
+    "el": "div.fairy-butterfly.orn-cover-butterfly-midleft",
+    "kind": "fade-right",
+    "ornament": false,
+    "delay": "2050",
+    "dur": "1400"
+   },
+   {
+    "el": "div.orn-cover-left-buds",
+    "kind": "zoom-in-right",
+    "ornament": false,
+    "delay": "2200",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cover-left-peony",
+    "kind": "zoom-in-right",
+    "ornament": false,
+    "delay": "2350",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cover-bow",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "2500",
+    "dur": "1400"
+   },
+   {
+    "el": "div.cover-card-plaque",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "2650",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-plaque-ivy",
+    "kind": "fade-up-left",
+    "ornament": false,
+    "delay": "800",
+    "dur": "1400"
+   },
+   {
+    "el": "div.orn-plaque-ribbon",
+    "kind": "fade-up-right",
+    "ornament": false,
+    "delay": "850",
+    "dur": "1400"
+   },
+   {
+    "el": "div.orn-plaque-flower",
+    "kind": "fade-up-right",
+    "ornament": false,
+    "delay": "900",
+    "dur": "1400"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img.cover-bg-img",
+    "x": -16,
+    "y": -34,
+    "w": 421,
+    "h": 923,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/bg-cover.webp"
+   },
+   {
+    "el": "div.cover-top-gradient",
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 195,
+    "src": "bg:linear-gradient(rgb(251, 252, 238), rgba(251, 252, 238, 0))"
+   },
+   {
+    "el": "img",
+    "x": 294,
+    "y": -3,
+    "w": 186,
+    "h": 251,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-51.png"
+   },
+   {
+    "el": "img",
+    "x": 38,
+    "y": 83,
+    "w": 44,
+    "h": 41,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-40.png"
+   },
+   {
+    "el": "img",
+    "x": 296,
+    "y": 101,
+    "w": 20,
+    "h": 22,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-28.png"
+   },
+   {
+    "el": "img",
+    "x": 71,
+    "y": 116,
+    "w": 125,
+    "h": 89,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+   },
+   {
+    "el": "img.crown-shield",
+    "x": 155,
+    "y": 99,
+    "w": 81,
+    "h": 84,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/shield-crest.svg"
+   },
+   {
+    "el": "img.crown-main",
+    "x": 95,
+    "y": 68,
+    "w": 200,
+    "h": 133,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-39.png"
+   },
+   {
+    "el": "img.logo",
+    "x": 166,
+    "y": 114,
+    "w": 56,
+    "h": 56,
+    "src": "https://img.katsudoto.id/80mydNp3K1HBbNkndipJ3XGz37c9IfSJUHelChXF0tI/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzQzLTgwMC04MDAtMTc5NTc3NTc4OS1lNTBiZWFkOTg3MWZhNGVlNGYyMWQ3NzM"
+   },
+   {
+    "el": "img",
+    "x": 54,
+    "y": 201,
+    "w": 282,
+    "h": 428,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-38.png"
+   },
+   {
+    "el": "div.cover-frame",
+    "x": 64,
+    "y": 224,
+    "w": 262,
+    "h": 383,
+    "src": "mask:url(\"https://katsudoto.id/media/template/exclusive/bloomshire/original/mask-02.png\")"
+   },
+   {
+    "el": "img",
+    "x": 64,
+    "y": 224,
+    "w": 262,
+    "h": 383,
+    "src": "https://img.katsudoto.id/JK1j6odCW1t7-LOs-GUs7eMG0nHru5OODSxIFbIhst8/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzODExLTIwMDAtMjAwMC0xNzk1NzgwNjM5LTM4YWFkODhiYzJjZGQ3ZWI5MjhhNDN"
+   },
+   {
+    "el": "img",
+    "x": 235,
+    "y": 199,
+    "w": 135,
+    "h": 198,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-32.png"
+   },
+   {
+    "el": "img",
+    "x": 260,
+    "y": 289,
+    "w": 132,
+    "h": 197,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-56.png"
+   },
+   {
+    "el": "img",
+    "x": -27,
+    "y": 160,
+    "w": 88,
+    "h": 194,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+   },
+   {
+    "el": "img",
+    "x": 13,
+    "y": 415,
+    "w": 26,
+    "h": 25,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-49.png"
+   },
+   {
+    "el": "img",
+    "x": 21,
+    "y": 447,
+    "w": 103,
+    "h": 143,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-52.png"
+   },
+   {
+    "el": "img",
+    "x": 10,
+    "y": 482,
+    "w": 221,
+    "h": 203,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-33.png"
+   },
+   {
+    "el": "img",
+    "x": 163,
+    "y": 588,
+    "w": 66,
+    "h": 69,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-36.png"
+   },
+   {
+    "el": "img",
+    "x": 204,
+    "y": 644,
+    "w": 162,
+    "h": 162,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-34.png"
+   },
+   {
+    "el": "img",
+    "x": 11,
+    "y": 679,
+    "w": 96,
+    "h": 143,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-13.png"
+   },
+   {
+    "el": "img",
+    "x": 8,
+    "y": 668,
+    "w": 71,
+    "h": 106,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-35.png"
+   }
+  ]
+ },
+ {
+  "name": "03-quote",
+  "cls": "quote-wrap",
+  "order": "quote",
+  "h": 657,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [],
+  "anims": [
+   "img :: floralSwayLeft 5s ease-in-out delay 0s",
+   "img :: floralSwayRight 5.2s ease-in-out delay 0.6s",
+   "img :: butterflyFlapPurple 2.8s ease-in-out delay 0s"
+  ],
+  "reveal": [
+   {
+    "el": "div.p-relative.quote-frame-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "630ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-qt-swans.bloomshire-is-ornament",
+    "kind": "fade-up",
+    "ornament": true,
+    "delay": "0ms",
+    "dur": "1600"
+   },
+   {
+    "el": "div.orn-qt-left-roses.bloomshire-is-ornament",
+    "kind": "fade-up-right",
+    "ornament": true,
+    "delay": "160ms",
+    "dur": "1600"
+   },
+   {
+    "el": "div.orn-qt-right-poppies.bloomshire-is-ornament",
+    "kind": "fade-up-left",
+    "ornament": true,
+    "delay": "320ms",
+    "dur": "1600"
+   },
+   {
+    "el": "div.orn-qt-left-cluster.bloomshire-is-ornament",
+    "kind": "zoom-in-up",
+    "ornament": true,
+    "delay": "480ms",
+    "dur": "1600"
+   },
+   {
+    "el": "div.orn-qt-curtains.bloomshire-is-ornament",
+    "kind": "fade-down",
+    "ornament": true,
+    "delay": "640ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-qt-right-cluster.bloomshire-is-ornament",
+    "kind": "zoom-in-up",
+    "ornament": true,
+    "delay": "800ms",
+    "dur": "1600"
+   },
+   {
+    "el": "div.orn-qt-butterfly.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "800ms",
+    "dur": "1300"
+   },
+   {
+    "el": "p.quote-caption",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "790ms",
+    "dur": "1800"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 136,
+    "y": 532,
+    "w": 117,
+    "h": 78,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-41.png"
+   },
+   {
+    "el": "img",
+    "x": 71,
+    "y": 519,
+    "w": 65,
+    "h": 97,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-42.png"
+   },
+   {
+    "el": "img",
+    "x": 248,
+    "y": 532,
+    "w": 61,
+    "h": 92,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-43.png"
+   },
+   {
+    "el": "img",
+    "x": 96,
+    "y": 542,
+    "w": 99,
+    "h": 84,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-44.png"
+   },
+   {
+    "el": "img",
+    "x": -16,
+    "y": 20,
+    "w": 421,
+    "h": 631,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-45.png"
+   },
+   {
+    "el": "img",
+    "x": 194,
+    "y": 572,
+    "w": 85,
+    "h": 60,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-46.png"
+   },
+   {
+    "el": "img",
+    "x": 242,
+    "y": 89,
+    "w": 28,
+    "h": 31,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-49.png"
+   }
+  ]
+ },
+ {
+  "name": "04-couple",
+  "cls": "couple-wrap",
+  "order": "couple",
+  "h": 1778,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Once Upon a Forever | Kapakana 32px rgb(157, 143, 91)",
+   "William Raphael Dumont | Kapakana 31.992px rgb(125, 76, 78)",
+   "& | \"Della Respira\" 31.992px rgb(157, 143, 91)",
+   "Jessica Isabelle Montclair | Kapakana 31.992px rgb(125, 76, 78)"
+  ],
+  "anims": [
+   "img :: floralSwayRight 4.6s ease-in-out delay 0.8s",
+   "img :: floralSwayLeavesGroom 5.4s ease-in-out delay 0s",
+   "img :: floralSwaySoft 5.6s ease-in-out delay 0s",
+   "img :: floralSwayLeft 4.8s ease-in-out delay 0.4s",
+   "img :: butterflyFlapPink 2.9s ease-in-out delay 0s",
+   "img :: butterflyFlapYellow 2.5s ease-in-out delay 0s",
+   "img :: floralSwayRightFlipped 4.6s ease-in-out delay 0.8s",
+   "img :: floralSwayLeavesBride 5.4s ease-in-out delay 0s",
+   "img :: floralSwaySoftFlipped 5.6s ease-in-out delay 0s",
+   "img :: floralSwayRightFlipped 4.8s ease-in-out delay 0.4s",
+   "img :: butterflyFlapYellow 2.6s ease-in-out delay 0s",
+   "img :: butterflyFlapPurple 2.8s ease-in-out delay 0s"
+  ],
+  "reveal": [
+   {
+    "el": "div.orn-couple-top-arch.bloomshire-is-ornament",
+    "kind": "fade-down",
+    "ornament": true,
+    "delay": "460ms",
+    "dur": "1500"
+   },
+   {
+    "el": "h1.couple-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "p.couple-description",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.orn-cp-side-peony.bloomshire-is-ornament",
+    "kind": "fade-right",
+    "ornament": true,
+    "delay": "700ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.cp-frame-wrap",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.couple-picture.lightgallery",
+    "kind": "zoom-out",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.orn-cp-bottom-leaves.bloomshire-is-ornament",
+    "kind": "fade-up",
+    "ornament": true,
+    "delay": "860ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cp-top-arch.bloomshire-is-ornament",
+    "kind": "fade-down-left",
+    "ornament": true,
+    "delay": "1020ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cp-bottom-peony.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1180ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cp-butterfly-bl.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1340ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.orn-cp-butterfly-tr.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1500ms",
+    "dur": "1300"
+   },
+   {
+    "el": "h2.couple-name",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.couple-name-divider",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.couple-card-outer",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.couple-link-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.separator",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.orn-cp-side-peony.bloomshire-is-ornament",
+    "kind": "fade-left",
+    "ornament": true,
+    "delay": "700ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.cp-frame-wrap",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.couple-picture.lightgallery",
+    "kind": "zoom-out",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.orn-cp-bottom-leaves.bloomshire-is-ornament",
+    "kind": "fade-up",
+    "ornament": true,
+    "delay": "860ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cp-top-arch.bloomshire-is-ornament",
+    "kind": "fade-down-right",
+    "ornament": true,
+    "delay": "1020ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cp-bottom-peony.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1180ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.orn-cp-butterfly-tr.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1340ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.orn-cp-butterfly-bl.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1500ms",
+    "dur": "1300"
+   },
+   {
+    "el": "h2.couple-name",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.couple-name-divider",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.couple-card-outer",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "800"
+   },
+   {
+    "el": "div.couple-link-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "800"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": -1,
+    "y": 16,
+    "w": 391,
+    "h": 261,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-31.png"
+   },
+   {
+    "el": "img",
+    "x": -5,
+    "y": 506,
+    "w": 124,
+    "h": 185,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-35.png"
+   },
+   {
+    "el": "img.img",
+    "x": 94,
+    "y": 412,
+    "w": 202,
+    "h": 281,
+    "src": "https://img.katsudoto.id/G1qEXEOz3xhtoypdiQjm5Hy9gAyTAX9MbSeYrWFst0k/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzI5LTEyMDAtMTIwMC0xNzk1Nzc0NjI5LTY1MDUxNTU2OWUzMmZiMGVlMGU2NWZ"
+   },
+   {
+    "el": "img.img-couple-frame",
+    "x": 35,
+    "y": 379,
+    "w": 320,
+    "h": 375,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/ff-01.png"
+   },
+   {
+    "el": "img",
+    "x": 120,
+    "y": 648,
+    "w": 181,
+    "h": 131,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+   },
+   {
+    "el": "img",
+    "x": 125,
+    "y": 322,
+    "w": 258,
+    "h": 175,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-29.png"
+   },
+   {
+    "el": "img",
+    "x": 51,
+    "y": 632,
+    "w": 110,
+    "h": 110,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-27.png"
+   },
+   {
+    "el": "img",
+    "x": 15,
+    "y": 704,
+    "w": 40,
+    "h": 40,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-40.png"
+   },
+   {
+    "el": "img",
+    "x": 337,
+    "y": 455,
+    "w": 36,
+    "h": 37,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-28.png"
+   },
+   {
+    "el": "img",
+    "x": 95,
+    "y": 828,
+    "w": 200,
+    "h": 16,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/divider.svg"
+   },
+   {
+    "el": "img",
+    "x": 276,
+    "y": 1227,
+    "w": 124,
+    "h": 185,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-35.png"
+   },
+   {
+    "el": "img.img",
+    "x": 94,
+    "y": 1126,
+    "w": 202,
+    "h": 281,
+    "src": "https://img.katsudoto.id/PcqrAV_tblBQm7cedLN0Ed__B2bINFiTD4FYl97AXK8/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzI3LTEyMDAtMTIwMC0xNzk1Nzc0Njg4LTMwYjNjNGQ0Y2ViMzFlNDFlODg5NWI"
+   },
+   {
+    "el": "img.img-couple-frame",
+    "x": 35,
+    "y": 1093,
+    "w": 320,
+    "h": 375,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/ff-01.png"
+   },
+   {
+    "el": "img",
+    "x": 111,
+    "y": 1360,
+    "w": 181,
+    "h": 131,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+   },
+   {
+    "el": "img",
+    "x": 19,
+    "y": 1049,
+    "w": 258,
+    "h": 175,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-29.png"
+   },
+   {
+    "el": "img",
+    "x": 251,
+    "y": 1353,
+    "w": 110,
+    "h": 110,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-27.png"
+   },
+   {
+    "el": "img",
+    "x": 332,
+    "y": 1111,
+    "w": 36,
+    "h": 42,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-50.png"
+   },
+   {
+    "el": "img",
+    "x": 17,
+    "y": 1386,
+    "w": 38,
+    "h": 36,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-49.png"
+   },
+   {
+    "el": "img",
+    "x": 95,
+    "y": 1549,
+    "w": 200,
+    "h": 16,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/divider.svg"
+   }
+  ]
+ },
+ {
+  "name": "05-save_the_date",
+  "cls": "save-date-wrap bloomshire-offscreen",
+  "order": "save_the_date",
+  "h": 678,
+  "w": 390,
+  "bg": "rgb(196, 206, 154)",
+  "bgImg": "none",
+  "heads": [
+   "Save the date | Kapakana 30.9px rgb(125, 76, 78)",
+   "18 | \"Della Respira\" 43.992px rgb(157, 143, 91)",
+   "3 | \"Della Respira\" 43.992px rgb(157, 143, 91)",
+   "46 | \"Della Respira\" 43.992px rgb(157, 143, 91)"
+  ],
+  "anims": [
+   "img :: floralSwayLeft 4.8s ease-in-out delay 0s",
+   "img :: floralSwayRight 4.8s ease-in-out delay 0.5s",
+   "img :: floralSwayLeft 5.2s ease-in-out delay 0.3s",
+   "img :: floralSwayRight 5.2s ease-in-out delay 0.8s",
+   "img :: floralSwayLeft 5.5s ease-in-out delay 0.9s",
+   "img :: floralSwayRight 5.5s ease-in-out delay 0.2s",
+   "img :: floralSwaySoft 4.5s ease-in-out delay 0.6s",
+   "img :: floralSwaySoft 4.5s ease-in-out delay 1.1s"
+  ],
+  "reveal": [
+   {
+    "el": "div.save-date-card",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.save-date-crown",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.save-date-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.calendar-container",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "620ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "780ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "940ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1100ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1260ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1420ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1420ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.image-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1420ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.add-to-calendar-wrap",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 0,
+    "y": 259,
+    "w": 390,
+    "h": 419,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/bg-watermark.png"
+   },
+   {
+    "el": "img.save-date-card-bg",
+    "x": 26,
+    "y": 47,
+    "w": 338,
+    "h": 392,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/bg-savedate-card.svg"
+   },
+   {
+    "el": "div.save-date-card-silhouette",
+    "x": 33,
+    "y": 47,
+    "w": 325,
+    "h": 392,
+    "src": "mask:url(\"https://katsudoto.id/media/template/exclusive/bloomshire/original/mask-03.png\")"
+   },
+   {
+    "el": "img.save-date-card-border",
+    "x": 26,
+    "y": 47,
+    "w": 338,
+    "h": 392,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/ff-06.svg"
+   },
+   {
+    "el": "img.save-date-card-wave",
+    "x": 26,
+    "y": 417,
+    "w": 338,
+    "h": 18,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/shape-wave-dashed.svg"
+   },
+   {
+    "el": "img",
+    "x": 170,
+    "y": 63,
+    "w": 49,
+    "h": 50,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/crown.svg"
+   },
+   {
+    "el": "img",
+    "x": -12,
+    "y": 286,
+    "w": 65,
+    "h": 148,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+   },
+   {
+    "el": "img",
+    "x": 331,
+    "y": 286,
+    "w": 67,
+    "h": 148,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+   },
+   {
+    "el": "img",
+    "x": 23,
+    "y": 374,
+    "w": 74,
+    "h": 74,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-27.png"
+   },
+   {
+    "el": "img",
+    "x": 289,
+    "y": 374,
+    "w": 75,
+    "h": 75,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-27.png"
+   },
+   {
+    "el": "img",
+    "x": -18,
+    "y": 310,
+    "w": 90,
+    "h": 130,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-23.png"
+   },
+   {
+    "el": "img",
+    "x": 322,
+    "y": 310,
+    "w": 90,
+    "h": 130,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-23.png"
+   },
+   {
+    "el": "img",
+    "x": -1,
+    "y": 351,
+    "w": 94,
+    "h": 105,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-24.png"
+   },
+   {
+    "el": "img",
+    "x": 296,
+    "y": 350,
+    "w": 94,
+    "h": 105,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-24.png"
+   }
+  ]
+ },
+ {
+  "name": "06-event",
+  "cls": "agenda-wrap",
+  "order": "event",
+  "h": 2414,
+  "w": 390,
+  "bg": "rgb(245, 240, 224)",
+  "bgImg": "none",
+  "heads": [
+   "A Day to Remember | Kapakana 32px rgb(157, 143, 91)",
+   "The Royal Soirée | Kapakana 28px rgb(125, 76, 78)",
+   "The Afterglow Party | Kapakana 28px rgb(125, 76, 78)",
+   "Dresscode | Kapakana 32px rgb(157, 143, 91)"
+  ],
+  "anims": [
+   "img.canopy-flower-vine.vine-right :: floralSwayHanging 4.8s ease-in-out delay 0.4s",
+   "img.canopy-flower-vine.vine-left :: floralSwayHanging 4.6s ease-in-out delay 0s",
+   "img.canopy-flower-vine.vine-center :: floralSwayHanging 5s ease-in-out delay 0.7s",
+   "img :: butterflyFlapPurple 2.7s ease-in-out delay 0s",
+   "img :: butterflyFlapFlipped 2.8s ease-in-out delay 0s",
+   "img :: butterflyFlapRotated 2.6s ease-in-out delay 0s",
+   "img :: floralSwayHanging 4.8s ease-in-out delay 0s",
+   "img :: floralSwayHanging 4.8s ease-in-out delay 0.7s",
+   "img :: floralSwayLeft 5.4s ease-in-out delay 0s",
+   "img :: floralSwayRight 5.4s ease-in-out delay 0.5s",
+   "img :: floralSwayLeft 5s ease-in-out delay 0.3s",
+   "img :: floralSwayRight 5s ease-in-out delay 0.6s",
+   "img.orn-scroll :: floralSwaySoft 5.4s ease-in-out delay 0s",
+   "img.orn-scroll :: floralSwaySoft 5.4s ease-in-out delay -1.6s",
+   "img.orn-peony :: floralSwayLeft 5s ease-in-out delay -0.5s",
+   "img.orn-peony :: floralSwayLeft 5s ease-in-out delay -2s"
+  ],
+  "reveal": [
+   {
+    "el": "img.canopy-flower-vine.vine-right",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1400"
+   },
+   {
+    "el": "img.canopy-main-branch",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1400"
+   },
+   {
+    "el": "img.canopy-flower-vine.vine-left",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1400"
+   },
+   {
+    "el": "img.canopy-flower-vine.vine-center",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "h2.agenda-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1500"
+   },
+   {
+    "el": "p.agenda-description",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-date-ornament.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "460ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.agenda-date-pill",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.agenda-card-wrapper",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-butterfly.top-right",
+    "kind": "fade-left",
+    "ornament": true,
+    "delay": "620ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.agenda-orn-butterfly.mid-left",
+    "kind": "fade-right",
+    "ornament": true,
+    "delay": "780ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.agenda-orn-butterfly.bottom-right",
+    "kind": "fade-left",
+    "ornament": true,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.agenda-orn-leaves.left",
+    "kind": "fade-down-right",
+    "ornament": true,
+    "delay": "940ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-leaves.right",
+    "kind": "fade-down-left",
+    "ornament": true,
+    "delay": "1100ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-vine.left",
+    "kind": "fade-up-right",
+    "ornament": true,
+    "delay": "0ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.agenda-orn-vine.right",
+    "kind": "fade-up-left",
+    "ornament": true,
+    "delay": "0ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.agenda-arch-overlay-flowers",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.activity-icon",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "h3.activity-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "p.activity-time",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.agenda-divider",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.activity-icon",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "h3.activity-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "p.activity-time",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.venue-details",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "a.agenda-btn-maps",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.agenda-orn-scroll.left",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1400ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-scroll.right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1400ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-peony-tall.left",
+    "kind": "fade-up-right",
+    "ornament": true,
+    "delay": "720ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.agenda-orn-peony-tall.right",
+    "kind": "fade-up-left",
+    "ornament": true,
+    "delay": "880ms",
+    "dur": "1300"
+   },
+   {
+    "el": "div.agenda-orn-peony.left",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1040ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-peony.right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1200ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-rose-stem.right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1360ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-rose.right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1520ms",
+    "dur": "1100"
+   },
+   {
+    "el": "div.agenda-orn-peony-bud.right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1520ms",
+    "dur": "1100"
+   },
+   {
+    "el": "div.agenda-orn-peony-large.left",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1520ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.agenda-orn-rose.left",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1520ms",
+    "dur": "1100"
+   },
+   {
+    "el": "div.dress-header",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.dress-icons-stage",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.dress-orn-bg.left",
+    "kind": "fade-right",
+    "ornament": true,
+    "delay": "460ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.dress-orn-bg.right",
+    "kind": "fade-left",
+    "ornament": true,
+    "delay": "620ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.orn-peony-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "910ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.orn-peony-wrap.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1070ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.dress-card-icon.man",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.dress-card-icon.woman",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.dress-palettes-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.dress-palette-item.man",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.dress-palette-item.woman",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.dress-footer-card",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img.canopy-flower-vine.vine-right",
+    "x": 304,
+    "y": 64,
+    "w": 119,
+    "h": 173,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "img.canopy-main-branch",
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 260,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-21.png"
+   },
+   {
+    "el": "img.canopy-flower-vine.vine-left",
+    "x": 72,
+    "y": 47,
+    "w": 120,
+    "h": 174,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "img.canopy-flower-vine.vine-center",
+    "x": 182,
+    "y": 27,
+    "w": 115,
+    "h": 170,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "g",
+    "x": 139,
+    "y": 455,
+    "w": 46,
+    "h": 22,
+    "src": "mask:url(\"#mask0_6003_5015\")"
+   },
+   {
+    "el": "g",
+    "x": 205,
+    "y": 455,
+    "w": 46,
+    "h": 22,
+    "src": "mask:url(\"#mask1_6003_5015\")"
+   },
+   {
+    "el": "g",
+    "x": 130,
+    "y": 477,
+    "w": 130,
+    "h": 1,
+    "src": "mask:url(\"#mask2_6003_5015\")"
+   },
+   {
+    "el": "img",
+    "x": 310,
+    "y": 636,
+    "w": 34,
+    "h": 33,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-49.png"
+   },
+   {
+    "el": "img",
+    "x": 14,
+    "y": 926,
+    "w": 35,
+    "h": 35,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-40.png"
+   },
+   {
+    "el": "img",
+    "x": 355,
+    "y": 1234,
+    "w": 37,
+    "h": 40,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-28.png"
+   },
+   {
+    "el": "img",
+    "x": -39,
+    "y": 730,
+    "w": 120,
+    "h": 173,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "img",
+    "x": 304,
+    "y": 749,
+    "w": 118,
+    "h": 172,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "img",
+    "x": -52,
+    "y": 1080,
+    "w": 107,
+    "h": 285,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-18.png"
+   },
+   {
+    "el": "img",
+    "x": 273,
+    "y": 1067,
+    "w": 110,
+    "h": 286,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-18.png"
+   },
+   {
+    "el": "img",
+    "x": -44,
+    "y": 521,
+    "w": 463,
+    "h": 308,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-20.png"
+   },
+   {
+    "el": "img.agenda-arch-bg",
+    "x": -23,
+    "y": 581,
+    "w": 437,
+    "h": 274,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-19.png"
+   },
+   {
+    "el": "img.activity-icon-svg",
+    "x": 170,
+    "y": 871,
+    "w": 50,
+    "h": 50,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/ic-agenda-rings.svg"
+   },
+   {
+    "el": "img.activity-icon-svg",
+    "x": 171,
+    "y": 1078,
+    "w": 48,
+    "h": 48,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/ic-agenda-reception.svg"
+   },
+   {
+    "el": "img",
+    "x": 45,
+    "y": 1470,
+    "w": 150,
+    "h": 137,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-16.png"
+   },
+   {
+    "el": "img",
+    "x": 195,
+    "y": 1470,
+    "w": 150,
+    "h": 137,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-16.png"
+   },
+   {
+    "el": "img",
+    "x": -43,
+    "y": 1265,
+    "w": 97,
+    "h": 143,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-17.png"
+   },
+   {
+    "el": "img",
+    "x": 338,
+    "y": 1265,
+    "w": 96,
+    "h": 143,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-35.png"
+   },
+   {
+    "el": "img",
+    "x": -38,
+    "y": 1293,
+    "w": 128,
+    "h": 188,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-01.png"
+   },
+   {
+    "el": "img",
+    "x": 337,
+    "y": 1352,
+    "w": 75,
+    "h": 111,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-32.png"
+   },
+   {
+    "el": "img",
+    "x": 233,
+    "y": 1452,
+    "w": 154,
+    "h": 152,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-21n.png"
+   },
+   {
+    "el": "img",
+    "x": 318,
+    "y": 1479,
+    "w": 70,
+    "h": 70,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-27.png"
+   },
+   {
+    "el": "img",
+    "x": 328,
+    "y": 1410,
+    "w": 75,
+    "h": 111,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-43.png"
+   },
+   {
+    "el": "img",
+    "x": -73,
+    "y": 1274,
+    "w": 258,
+    "h": 307,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-59.png"
+   },
+   {
+    "el": "img",
+    "x": 3,
+    "y": 1479,
+    "w": 70,
+    "h": 70,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-27.png"
+   },
+   {
+    "el": "img.orn-scroll",
+    "x": 47,
+    "y": 1801,
+    "w": 149,
+    "h": 149,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-dress-scroll.png"
+   },
+   {
+    "el": "img.orn-scroll",
+    "x": 192,
+    "y": 1798,
+    "w": 153,
+    "h": 153,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-dress-scroll.png"
+   },
+   {
+    "el": "img.orn-peony",
+    "x": -5,
+    "y": 1790,
+    "w": 155,
+    "h": 169,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-dress-peony.png"
+   },
+   {
+    "el": "img.orn-peony",
+    "x": 241,
+    "y": 1790,
+    "w": 154,
+    "h": 169,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-dress-peony.png"
+   },
+   {
+    "el": "img.dress-icon-img",
+    "x": 92,
+    "y": 1845,
+    "w": 60,
+    "h": 60,
+    "src": "https://jessicawilliam.katsudoto.id/media/icons/ic-dress-man-garden.png"
+   },
+   {
+    "el": "img.dress-icon-img",
+    "x": 239,
+    "y": 1845,
+    "w": 60,
+    "h": 60,
+    "src": "https://jessicawilliam.katsudoto.id/media/icons/ic-dress-woman-garden-party.png"
+   }
+  ]
+ },
+ {
+  "name": "07-rundown",
+  "cls": "rundown-container bloomshire-offscreen",
+  "order": "rundown",
+  "h": 604,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "The Afterglow Party | Kapakana 27px rgb(157, 143, 91)"
+  ],
+  "anims": [
+   "img :: floralSwayLeft 5.4s ease-in-out delay 0s",
+   "img :: floralSwayLeft 5.4s ease-in-out delay -1.2s",
+   "img :: floralSwayLeft 5.4s ease-in-out delay -2.4s",
+   "img :: floralSwayRight 5.6s ease-in-out delay 0s",
+   "img :: floralSwaySoft 5.6s ease-in-out delay 0s",
+   "img :: floralSwayRight 5.6s ease-in-out delay -1.4s",
+   "img :: floralSwayRight 5.6s ease-in-out delay -2.6s",
+   "img :: floralSwaySoft 6s ease-in-out delay 0s",
+   "img :: floralSwaySoft 4.8s ease-in-out delay -0.9s",
+   "img :: swanFloat 6s ease-in-out delay 0s"
+  ],
+  "reveal": [
+   {
+    "el": "div.rundown-event-card-wrapper",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.rundown-frame-top",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rundown-frame-bottom",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-rose-left",
+    "kind": "fade-right",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-peony-left",
+    "kind": "fade-right",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-leaf-left",
+    "kind": "fade-up-right",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-bluebell-right",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-peony-right",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-branch-right",
+    "kind": "fade-up-left",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-rose-right",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-peony-bottom",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.rd-orn.rd-flower-bottom",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.rd-orn.rd-swans",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1400"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 22,
+    "y": 19,
+    "w": 346,
+    "h": 250,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-gift.svg"
+   },
+   {
+    "el": "img",
+    "x": 22,
+    "y": 263,
+    "w": 346,
+    "h": 250,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/bg-rundown-bottom.svg"
+   },
+   {
+    "el": "img",
+    "x": -10,
+    "y": 262,
+    "w": 83,
+    "h": 121,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-42.png"
+   },
+   {
+    "el": "img",
+    "x": -28,
+    "y": 335,
+    "w": 122,
+    "h": 163,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-rundown-peony-02.png"
+   },
+   {
+    "el": "img",
+    "x": -30,
+    "y": 412,
+    "w": 220,
+    "h": 195,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-rundown-leaf.png"
+   },
+   {
+    "el": "img",
+    "x": 314,
+    "y": 257,
+    "w": 89,
+    "h": 194,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+   },
+   {
+    "el": "img",
+    "x": 295,
+    "y": 333,
+    "w": 125,
+    "h": 165,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-rundown-peony-02.png"
+   },
+   {
+    "el": "img",
+    "x": 109,
+    "y": 370,
+    "w": 312,
+    "h": 285,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-rundown-branch.png"
+   },
+   {
+    "el": "img",
+    "x": 318,
+    "y": 391,
+    "w": 80,
+    "h": 119,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-42.png"
+   },
+   {
+    "el": "img",
+    "x": 24,
+    "y": 451,
+    "w": 198,
+    "h": 183,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-rundown-peony-01.png"
+   },
+   {
+    "el": "img",
+    "x": 110,
+    "y": 469,
+    "w": 87,
+    "h": 87,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-rundown-flower.png"
+   },
+   {
+    "el": "img",
+    "x": 112,
+    "y": 479,
+    "w": 171,
+    "h": 115,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-41.png"
+   }
+  ]
+ },
+ {
+  "name": "08-gallery_photo",
+  "cls": "photo-wrap",
+  "order": "gallery_photo",
+  "h": 702,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "The Chapters of Us | Kapakana 27px rgb(125, 76, 78)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h1.photo-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "630ms",
+    "dur": "1200"
+   },
+   {
+    "el": "p.photo-caption",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "790ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.garland-layer.garland-ribbon",
+    "kind": "fade-right",
+    "ornament": true,
+    "delay": "0ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.garland-layer.garland-ribbon",
+    "kind": "fade-left",
+    "ornament": true,
+    "delay": "160ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.garland-layer.garland-top",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "320ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.garland-layer.garland-rose",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "480ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.garland-layer.garland-rose",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "640ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.bloomshire-gallery-slider.swiper",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "950ms",
+    "dur": "1200"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": -15,
+    "y": 178,
+    "w": 165,
+    "h": 247,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-13.png"
+   },
+   {
+    "el": "img",
+    "x": 240,
+    "y": 178,
+    "w": 165,
+    "h": 247,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-13.png"
+   },
+   {
+    "el": "img",
+    "x": -6,
+    "y": 138,
+    "w": 400,
+    "h": 267,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-31.png"
+   },
+   {
+    "el": "img",
+    "x": 64,
+    "y": 138,
+    "w": 143,
+    "h": 85,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-11.png"
+   },
+   {
+    "el": "img",
+    "x": 184,
+    "y": 138,
+    "w": 143,
+    "h": 85,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-11.png"
+   },
+   {
+    "el": "img.gallery-photo-img",
+    "x": -380,
+    "y": 264,
+    "w": 255,
+    "h": 383,
+    "src": "https://img.katsudoto.id/URVuJTlDtXD8Xr2SHgbUv86oSbAP9VIN7kOZUHFo6VU/rs:auto:800:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzg3LTIwMDAtMjAwMC1jN2JmMTk2YTdiNTA1MGJiMDE0NGIxMTItMWE4NmQ2Lmpw"
+   },
+   {
+    "el": "img.gallery-photo-img",
+    "x": -156,
+    "y": 264,
+    "w": 255,
+    "h": 383,
+    "src": "https://img.katsudoto.id/44ozII9JissaWArvLmRl5kMHgZBk4Q4cQHOtmT_uaOk/rs:auto:800:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzg5LTIwMDAtMjAwMC05Yjc5NzEwNzk1Zjg0NDA4M2YyZjJjZTctMmYxN2VmLmpw"
+   },
+   {
+    "el": "img.gallery-photo-img",
+    "x": 45,
+    "y": 204,
+    "w": 300,
+    "h": 450,
+    "src": "https://img.katsudoto.id/TJr6OjrCIUcFEEcTb4xnl07a96e96dXKgsBsqBoMdWM/rs:auto:800:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzczLTIwMDAtMjAwMC04ZGJlMjBiMzQ1MGQxYWIxODVlNDI5MjQtMmZjMGIwLmpw"
+   },
+   {
+    "el": "img.gallery-photo-img",
+    "x": 292,
+    "y": 264,
+    "w": 255,
+    "h": 383,
+    "src": "https://img.katsudoto.id/FWOp0bXziYhBJsd3eYzL990WRhy_H4F4-iWDriLG-Tk/rs:auto:800:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzgxLTIwMDAtMjAwMC0wZGFhOGRjNWM5YmMyOWIzYjZiODg4MTEtZDhhMTEwLmpw"
+   },
+   {
+    "el": "img.gallery-photo-img",
+    "x": 516,
+    "y": 264,
+    "w": 255,
+    "h": 383,
+    "src": "https://img.katsudoto.id/PxpTAszNiUckWZKf5McZiJc5_iFA0lPTcQjYuuroLOI/rs:auto:800:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzgzLTIwMDAtMjAwMC03MDg0NzE1NzU0YzA0MTFjZDJjZTMyNWItOWUyOTUyLmpw"
+   },
+   {
+    "el": "img.gallery-photo-img",
+    "x": 740,
+    "y": 264,
+    "w": 255,
+    "h": 383,
+    "src": "https://img.katsudoto.id/qJfnHsMazB3-jX0fpIi4uDtvynXU-IaZ8V4mvVFBPrI/rs:auto:800:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzg1LTIwMDAtMjAwMC0yMWI1ZTQyMzU1MDQzMDIzNGUzMjQ4Y2ItZTYyNzRhLmpw"
+   }
+  ]
+ },
+ {
+  "name": "09-gallery_video",
+  "cls": "video-gallery autoplay-video-section",
+  "order": "gallery_video",
+  "h": 442,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Scenes of Forever | Kapakana 32px rgb(125, 76, 78)",
+   " | \"Della Respira\" 12px rgb(255, 255, 255)",
+   " | \"Della Respira\" 12px rgb(255, 255, 255)",
+   " | \"Della Respira\" 12px rgb(255, 255, 255)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "div.video-gallery-head",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.video-gallery-title",
+    "kind": "zoom-out-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.preview.autoplay-video-box",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "p.video-name",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.video-divider",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 24,
+    "y": 83,
+    "w": 342,
+    "h": 265,
+    "src": "https://i3.ytimg.com/vi/O4SwpEHPaQ0/maxresdefault.jpg?nocache=1797318735"
+   }
+  ]
+ },
+ {
+  "name": "10-love_story",
+  "cls": "love-story bloomshire-love-story-section",
+  "order": "love_story",
+  "h": 805,
+  "w": 390,
+  "bg": "rgb(245, 240, 224)",
+  "bgImg": "none",
+  "heads": [],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "div.love-story-corner-frame",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.love-story-flower-cluster",
+    "kind": "fade-down-right",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.bloomshire-story-slider.slick-initialized",
+    "kind": "fade-in",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.story-card",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.story-card",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.story-card",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 121,
+    "y": 44,
+    "w": 288,
+    "h": 396,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/ff-02.png"
+   },
+   {
+    "el": "img",
+    "x": -29,
+    "y": -42,
+    "w": 286,
+    "h": 208,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-ls-01.png"
+   },
+   {
+    "el": "img",
+    "x": 0,
+    "y": 15,
+    "w": 184,
+    "h": 123,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-ls-02.png"
+   },
+   {
+    "el": "img",
+    "x": -50,
+    "y": 8,
+    "w": 165,
+    "h": 118,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-ls-03.png"
+   },
+   {
+    "el": "img.story-bg-img",
+    "x": 0,
+    "y": 62,
+    "w": 390,
+    "h": 680,
+    "src": "https://img.katsudoto.id/uvWGqX5m87XRiqL1vn3nNzNRmKMmQhbTkZ_wAA3DutQ/rs:auto:1200:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzY3LTIwMDAtMjAwMC0xNzk1Nzc3ODQyLWE1Mjg2Zjk0ZjNlZTg3MjNjOTFkYWM"
+   },
+   {
+    "el": "div.story-slide-gradient",
+    "x": 0,
+    "y": 476,
+    "w": 390,
+    "h": 267,
+    "src": "bg:linear-gradient(rgba(245, 240, 224, 0) 0px, rgb(245, 240, 224) 100%)"
+   },
+   {
+    "el": "img.story-bg-img",
+    "x": 0,
+    "y": 62,
+    "w": 390,
+    "h": 680,
+    "src": "https://img.katsudoto.id/h8Go662p3linwhWwl5u6L2CaTCIDnAT7rIPeN42_HUg/rs:auto:1200:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzY5LTIwMDAtMjAwMC0xNzk1Nzc3OTUzLWY4MDA3NWIxM2VkYTIzOTYzZmU0Y2E"
+   },
+   {
+    "el": "div.story-slide-gradient",
+    "x": 0,
+    "y": 476,
+    "w": 390,
+    "h": 267,
+    "src": "bg:linear-gradient(rgba(245, 240, 224, 0) 0px, rgb(245, 240, 224) 100%)"
+   },
+   {
+    "el": "img.story-bg-img",
+    "x": 0,
+    "y": 62,
+    "w": 390,
+    "h": 680,
+    "src": "https://img.katsudoto.id/C4tK_dOY5jp5cQF_MsGfDZCwc-F4XvKIP74m10umfJY/rs:auto:1200:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzcxLTIwMDAtMjAwMC0xNzk1Nzc4MTQxLTg1MGY2YTE1ODc4ZWFjNmZkZTY0ZTB"
+   },
+   {
+    "el": "div.story-slide-gradient",
+    "x": 0,
+    "y": 476,
+    "w": 390,
+    "h": 267,
+    "src": "bg:linear-gradient(rgba(245, 240, 224, 0) 0px, rgb(245, 240, 224) 100%)"
+   }
+  ]
+ },
+ {
+  "name": "11-live_streaming",
+  "cls": "live-streaming bloomshire-live-streaming-section",
+  "order": "live_streaming",
+  "h": 491,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Live Streaming | Kapakana 32px rgb(157, 143, 91)"
+  ],
+  "anims": [
+   "img :: floralSwayHanging 5.4s ease-in-out delay 0s",
+   "img :: floralSwayHanging 5.4s ease-in-out delay -1.8s"
+  ],
+  "reveal": [
+   {
+    "el": "div.live-streaming-garland-arch.bloomshire-is-ornament",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "540ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.head",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.streaming-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.preview.wide",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1000"
+   },
+   {
+    "el": "div.link",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 8,
+    "y": 15,
+    "w": 375,
+    "h": 130,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-09.png"
+   },
+   {
+    "el": "img",
+    "x": -26,
+    "y": 101,
+    "w": 127,
+    "h": 184,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "img",
+    "x": 289,
+    "y": 101,
+    "w": 127,
+    "h": 184,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "img",
+    "x": 24,
+    "y": 176,
+    "w": 342,
+    "h": 208,
+    "src": "https://i3.ytimg.com/vi/KqBMJTS5zhw/sddefault.jpg"
+   }
+  ]
+ },
+ {
+  "name": "12-filter_instagram",
+  "cls": "ig-filter-wrap",
+  "order": "filter_instagram",
+  "h": 728,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "A Fairytale Keepsake | Kapakana 32px rgb(157, 143, 91)"
+  ],
+  "anims": [
+   "img.filter-orn-back-left :: floralSwayRightFlipped 4.8s ease-in-out delay 0s",
+   "img.filter-orn-back-right :: floralSwayRight 5.2s ease-in-out delay 0s",
+   "img :: floralSwayLeft 5.4s ease-in-out delay 0s",
+   "img :: floralSwayRight 5.6s ease-in-out delay -0.8s",
+   "img :: floralSwaySoft 5.8s ease-in-out delay 0s",
+   "img :: floralSwaySoft 5.8s ease-in-out delay -1.8s"
+  ],
+  "reveal": [
+   {
+    "el": "h2.ig-filter-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1200"
+   },
+   {
+    "el": "p.ig-filter-caption",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.filter-orn-back-wrap.left",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1700ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.filter-orn-back-wrap.right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1940ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.ig-filter-img-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "2250ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.wfm-item.wfm-orn-07",
+    "kind": "fade-up-right",
+    "ornament": true,
+    "delay": "750ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.wfm-item.wfm-orn-32-right",
+    "kind": "fade-up-left",
+    "ornament": true,
+    "delay": "970ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.wfm-item.wfm-orn-06-left",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1190ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.wfm-item.wfm-orn-06-right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "1410ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.wfm-item.wfm-orn-08-bg",
+    "kind": "fade-up",
+    "ornament": true,
+    "delay": "300ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.ig-filter-link-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "320ms",
+    "dur": "1200"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img.filter-orn-back-left",
+    "x": 12,
+    "y": 317,
+    "w": 68,
+    "h": 186,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+   },
+   {
+    "el": "img.filter-orn-back-right",
+    "x": 300,
+    "y": 357,
+    "w": 94,
+    "h": 188,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-43.png"
+   },
+   {
+    "el": "img.ig-filter-img",
+    "x": 51,
+    "y": 148,
+    "w": 288,
+    "h": 460,
+    "src": "https://img.katsudoto.id/NLmFt0ipcLaecLZho1qNKZoW9vtlfqI8aGVnJ08Zau4/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzYxLTE2MDAtMTYwMC0xNzk1Nzc2MTg2LTk0ODRhZWZjZmExYjBkYWFhOTcyZDl"
+   },
+   {
+    "el": "img",
+    "x": -53,
+    "y": 368,
+    "w": 147,
+    "h": 191,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-07.png"
+   },
+   {
+    "el": "img",
+    "x": 326,
+    "y": 415,
+    "w": 144,
+    "h": 208,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-32.png"
+   },
+   {
+    "el": "img",
+    "x": 15,
+    "y": 497,
+    "w": 162,
+    "h": 187,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-06.png"
+   },
+   {
+    "el": "img",
+    "x": 212,
+    "y": 497,
+    "w": 163,
+    "h": 188,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-06.png"
+   },
+   {
+    "el": "img",
+    "x": 0,
+    "y": 498,
+    "w": 390,
+    "h": 230,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-08.png"
+   }
+  ]
+ },
+ {
+  "name": "13-wedding_wish",
+  "cls": "wedding-wish-wrap bloomshire-offscreen",
+  "order": "wedding_wish",
+  "h": 295,
+  "w": 390,
+  "bg": "rgb(245, 240, 224)",
+  "bgImg": "none",
+  "heads": [
+   "Words from the Heart | Kapakana 32px rgb(157, 143, 91)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h1.wedding-wish-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1200"
+   },
+   {
+    "el": "p.wedding-wish-description",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "160ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.submit-wish-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.form-group.guest-comment-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "480ms",
+    "dur": "1200"
+   }
+  ],
+  "imgs": []
+ },
+ {
+  "name": "14-greet_thanks",
+  "cls": "notes-container",
+  "order": "greet_thanks",
+  "h": 555,
+  "w": 390,
+  "bg": "rgb(245, 240, 224)",
+  "bgImg": "none",
+  "heads": [
+   "With Love & Gratitude | Kapakana 27px rgb(125, 76, 78)"
+  ],
+  "anims": [
+   "img :: floralSwayRight 5.6s ease-in-out delay 0s",
+   "img :: floralSwayHanging 5.4s ease-in-out delay 0s",
+   "img :: floralSwaySoft 5.8s ease-in-out delay 0s",
+   "img :: floralSwayLeft 5.2s ease-in-out delay 0s",
+   "img :: floralSwayLeft 5.6s ease-in-out delay 0s",
+   "img :: floralSwayRight 5.4s ease-in-out delay 0s"
+  ],
+  "reveal": [
+   {
+    "el": "div.notes-ornament.top-right",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "300ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.notes-ornament.bottom-left",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "460ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.note",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1200"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 194,
+    "y": 24,
+    "w": 233,
+    "h": 349,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-13.png"
+   },
+   {
+    "el": "img",
+    "x": 127,
+    "y": 5,
+    "w": 256,
+    "h": 172,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-29.png"
+   },
+   {
+    "el": "img",
+    "x": 277,
+    "y": 181,
+    "w": 139,
+    "h": 205,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-22.png"
+   },
+   {
+    "el": "img",
+    "x": 271,
+    "y": 122,
+    "w": 96,
+    "h": 145,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-43.png"
+   },
+   {
+    "el": "img",
+    "x": 302,
+    "y": 23,
+    "w": 81,
+    "h": 119,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-23.png"
+   },
+   {
+    "el": "img",
+    "x": -39,
+    "y": 182,
+    "w": 233,
+    "h": 349,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-13.png"
+   },
+   {
+    "el": "img",
+    "x": 4,
+    "y": 385,
+    "w": 257,
+    "h": 173,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-29.png"
+   },
+   {
+    "el": "img",
+    "x": 1,
+    "y": 406,
+    "w": 91,
+    "h": 102,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-24.png"
+   },
+   {
+    "el": "img",
+    "x": 92,
+    "y": 459,
+    "w": 122,
+    "h": 74,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-03.png"
+   }
+  ]
+ },
+ {
+  "name": "15-footnote",
+  "cls": "footnote-wrap",
+  "order": "footnote",
+  "h": 844,
+  "w": 390,
+  "bg": "rgb(196, 206, 154)",
+  "bgImg": "none",
+  "heads": [
+   "Jessica & William | Kapakana 32px rgb(157, 143, 91)"
+  ],
+  "anims": [
+   "img.flank-flower.fl-myrtle :: floralSwayLeft 5.2s ease-in-out delay 0s",
+   "img.flank-flower.fl-bluebell :: floralSwayBranchLeftFlipped 4.6s ease-in-out delay 0.5s",
+   "img.flank-flower.fr-myrtle :: floralSwayRightFlipped 5.4s ease-in-out delay 0s",
+   "img.flank-flower.fr-bluebell :: floralSwayRight 4.5s ease-in-out delay 0.6s",
+   "img :: floralSwayLeft 5.4s ease-in-out delay 0s",
+   "img :: floralSwayRightFlipped 5.4s ease-in-out delay 0.6s",
+   "img :: butterflyFlapYellow 2.5s ease-in-out delay 0s",
+   "img.flank-flower.fl-tallstem :: floralSwayBranchLeftFlipped 5.8s ease-in-out delay 0.9s",
+   "img.flank-flower.fl-anemone-tall :: floralSwaySoft 4.2s ease-in-out delay 0.3s",
+   "img.flank-flower.fl-leaves :: floralSwayBranchLeftFlipped 5s ease-in-out delay 0.7s",
+   "img.flank-flower.fl-bfly-spotted :: butterflyFlapYellow 2.7s ease-in-out delay 0s",
+   "img.flank-flower.fl-tulip :: floralSwayLeft 4.6s ease-in-out delay 0.5s",
+   "img.flank-flower.fl-rose-bl :: floralSwayLeft 4.9s ease-in-out delay 1s",
+   "img.flank-flower.fr-tallstem :: floralSwayRight 5.6s ease-in-out delay 1.1s",
+   "img.flank-flower.fr-paintedlady :: floralSwaySoft 4.4s ease-in-out delay 0.4s",
+   "img.flank-flower.fr-leaves :: floralSwayRight 5s ease-in-out delay 0.8s",
+   "img.flank-flower.fr-poppy :: floralSwayRight 4.7s ease-in-out delay 0.5s",
+   "img.flank-flower.fr-peony :: floralSwaySoft 4.8s ease-in-out delay 1.4s",
+   "img :: butterflyFlapYellow 2.6s ease-in-out delay 0s",
+   "img :: butterflyFlapPurple 2.8s ease-in-out delay 0s",
+   "img :: butterflyFlapPink 3s ease-in-out delay 0s"
+  ],
+  "reveal": [
+   {
+    "el": "div.corner-botanical.top-left",
+    "kind": "fade-down-right",
+    "ornament": true,
+    "delay": "1720ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.corner-botanical.top-right",
+    "kind": "fade-down-left",
+    "ornament": true,
+    "delay": "1960ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.corner-botanical.bottom-left",
+    "kind": "fade-up-right",
+    "ornament": true,
+    "delay": "3880ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.corner-botanical.bottom-right",
+    "kind": "fade-up-left",
+    "ornament": true,
+    "delay": "4120ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.flank-bouquet.flank-left",
+    "kind": "fade-up-right",
+    "ornament": true,
+    "delay": "2200ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.flank-bouquet.flank-right",
+    "kind": "fade-up-left",
+    "ornament": true,
+    "delay": "2440ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.footnote-arch-header",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "1000ms",
+    "dur": "1200"
+   },
+   {
+    "el": "p.footnote-top-text",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "1240ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.footnote-crown-crest",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "1480ms",
+    "dur": "1400"
+   },
+   {
+    "el": "div.baroque-frame-wrap",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.fairy-butterfly.fn-butterfly-orange",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "3400ms",
+    "dur": "1200"
+   },
+   {
+    "el": "h2.footnote-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "4600ms",
+    "dur": "1200"
+   },
+   {
+    "el": "p.footnote-bottom-text",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "4840ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.flank-bouquet.flank-left",
+    "kind": "fade-up-right",
+    "ornament": true,
+    "delay": "2920ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.flank-bouquet.flank-right",
+    "kind": "fade-up-left",
+    "ornament": true,
+    "delay": "3160ms",
+    "dur": "1500"
+   },
+   {
+    "el": "div.fairy-butterfly.butterfly-yellow",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "2680ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.fairy-butterfly.butterfly-purple",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "3640ms",
+    "dur": "1200"
+   },
+   {
+    "el": "div.fairy-butterfly.butterfly-pink",
+    "kind": "zoom-in",
+    "ornament": true,
+    "delay": "4360ms",
+    "dur": "1200"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 332,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+   },
+   {
+    "el": "img",
+    "x": 196,
+    "y": 0,
+    "w": 194,
+    "h": 332,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+   },
+   {
+    "el": "img",
+    "x": 0,
+    "y": 512,
+    "w": 194,
+    "h": 332,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+   },
+   {
+    "el": "img",
+    "x": 196,
+    "y": 512,
+    "w": 194,
+    "h": 332,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-corner.svg"
+   },
+   {
+    "el": "img.flank-flower.fl-myrtle",
+    "x": -44,
+    "y": 144,
+    "w": 115,
+    "h": 169,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-56.png"
+   },
+   {
+    "el": "img.flank-flower.fl-bluebell",
+    "x": -45,
+    "y": 192,
+    "w": 85,
+    "h": 193,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+   },
+   {
+    "el": "img.flank-flower.fr-myrtle",
+    "x": 327,
+    "y": 141,
+    "w": 117,
+    "h": 170,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-56.png"
+   },
+   {
+    "el": "img.flank-flower.fr-bluebell",
+    "x": 351,
+    "y": 190,
+    "w": 89,
+    "h": 194,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-57.png"
+   },
+   {
+    "el": "img",
+    "x": 130,
+    "y": 29,
+    "w": 130,
+    "h": 24,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-agenda-crown.svg"
+   },
+   {
+    "el": "img",
+    "x": 102,
+    "y": 149,
+    "w": 95,
+    "h": 69,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+   },
+   {
+    "el": "img",
+    "x": 97,
+    "y": 151,
+    "w": 94,
+    "h": 68,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+   },
+   {
+    "el": "img.crown-shield",
+    "x": 165,
+    "y": 139,
+    "w": 61,
+    "h": 63,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/shield-crest.svg"
+   },
+   {
+    "el": "img.crown-main",
+    "x": 120,
+    "y": 115,
+    "w": 150,
+    "h": 100,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-39.png"
+   },
+   {
+    "el": "img.logo",
+    "x": 173,
+    "y": 150,
+    "w": 43,
+    "h": 42,
+    "src": "https://img.katsudoto.id/80mydNp3K1HBbNkndipJ3XGz37c9IfSJUHelChXF0tI/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzNzQzLTgwMC04MDAtMTc5NTc3NTc4OS1lNTBiZWFkOTg3MWZhNGVlNGYyMWQ3NzM"
+   },
+   {
+    "el": "div.painting-wrap",
+    "x": 29,
+    "y": 222,
+    "w": 331,
+    "h": 434,
+    "src": "mask:url(\"https://katsudoto.id/media/template/exclusive/bloomshire/original/mask-01.png\")"
+   },
+   {
+    "el": "img",
+    "x": 29,
+    "y": 222,
+    "w": 331,
+    "h": 434,
+    "src": "https://img.katsudoto.id/JK1j6odCW1t7-LOs-GUs7eMG0nHru5OODSxIFbIhst8/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzc4ODczL3RodW1ibmFpbC90aHVtYi1sZy0xMTAzODExLTIwMDAtMjAwMC0xNzk1NzgwNjM5LTM4YWFkODhiYzJjZGQ3ZWI5MjhhNDN"
+   },
+   {
+    "el": "img.frame-border-svg",
+    "x": 29,
+    "y": 222,
+    "w": 331,
+    "h": 434,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/mask-04.svg"
+   },
+   {
+    "el": "img",
+    "x": 100,
+    "y": 350,
+    "w": 19,
+    "h": 22,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-28.png"
+   },
+   {
+    "el": "img.flank-flower.fl-tallstem",
+    "x": -31,
+    "y": 259,
+    "w": 120,
+    "h": 277,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-18.png"
+   },
+   {
+    "el": "img.flank-flower.fl-anemone-tall",
+    "x": -35,
+    "y": 690,
+    "w": 126,
+    "h": 167,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-07.png"
+   },
+   {
+    "el": "img.flank-flower.fl-leaves",
+    "x": -24,
+    "y": 763,
+    "w": 183,
+    "h": 133,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+   },
+   {
+    "el": "img.flank-flower.fl-bfly-spotted",
+    "x": 38,
+    "y": 730,
+    "w": 25,
+    "h": 23,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-fn-bfly-left.png"
+   },
+   {
+    "el": "img.flank-flower.fl-tulip",
+    "x": -38,
+    "y": 740,
+    "w": 80,
+    "h": 89,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-fn-tulip.png"
+   },
+   {
+    "el": "img.flank-flower.fl-rose-bl",
+    "x": -14,
+    "y": 779,
+    "w": 126,
+    "h": 126,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-fn-rose-bl.png"
+   },
+   {
+    "el": "img.flank-flower.fr-tallstem",
+    "x": 300,
+    "y": 262,
+    "w": 124,
+    "h": 278,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-18.png"
+   },
+   {
+    "el": "img.flank-flower.fr-paintedlady",
+    "x": 282,
+    "y": 619,
+    "w": 185,
+    "h": 250,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-51.png"
+   },
+   {
+    "el": "img.flank-flower.fr-leaves",
+    "x": 239,
+    "y": 764,
+    "w": 183,
+    "h": 133,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-53.png"
+   },
+   {
+    "el": "img.flank-flower.fr-poppy",
+    "x": 289,
+    "y": 708,
+    "w": 124,
+    "h": 142,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-06.png"
+   },
+   {
+    "el": "img.flank-flower.fr-peony",
+    "x": 326,
+    "y": 785,
+    "w": 92,
+    "h": 92,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-27.png"
+   },
+   {
+    "el": "img",
+    "x": 19,
+    "y": 521,
+    "w": 32,
+    "h": 33,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-50.png"
+   },
+   {
+    "el": "img",
+    "x": 329,
+    "y": 488,
+    "w": 25,
+    "h": 25,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-49.png"
+   },
+   {
+    "el": "img",
+    "x": 295,
+    "y": 750,
+    "w": 40,
+    "h": 40,
+    "src": "https://katsudoto.id/media/template/exclusive/bloomshire/original/Orn-40.png"
+   }
+  ]
+ },
+ {
+  "name": "16-",
+  "cls": " footer",
+  "order": "",
+  "h": 40,
+  "w": 390,
+  "bg": "rgb(245, 240, 224)",
+  "bgImg": "none",
+  "heads": [],
+  "anims": [],
+  "reveal": [],
+  "imgs": []
+ }
+]

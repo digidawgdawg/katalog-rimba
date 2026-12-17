@@ -1,48 +1,4 @@
 {
-  "tae1a0af3712bba39": {
-    "original": "#34231B",
-    "section": "copy"
-  },
-  "t022fb799d503a3ea": {
-    "original": "#35231F",
-    "section": "copy"
-  },
-  "t114f5cecf2ef2579": {
-    "original": "#6A554A",
-    "section": "copy"
-  },
-  "tdbc74a36d8e7439c": {
-    "original": "Indonesia",
-    "section": "copy"
-  },
-  "tba118bf7fc9c1aed": {
-    "original": "English",
-    "section": "copy"
-  },
-  "t82382fed6831dacf": {
-    "original": "Dayak",
-    "section": "copy"
-  },
-  "te31732d1ba6d820b": {
-    "original": "Kayu hangat",
-    "section": "copy"
-  },
-  "t43761d5bcabb3626": {
-    "original": "Warm wood",
-    "section": "copy"
-  },
-  "tf3adb67e9237d2bd": {
-    "original": "Ivory",
-    "section": "copy"
-  },
-  "t17cad364b9a99d86": {
-    "original": "Playfair Display SC",
-    "section": "copy"
-  },
-  "t4691492179d22089": {
-    "original": "Georgia",
-    "section": "copy"
-  },
   "tcf22589a727ac639": {
     "original": "Foto kedua mempelai",
     "section": "cover"
@@ -467,26 +423,6 @@
     "section": "inviting",
     "locale": "id"
   },
-  "t3311e89315c8a868": {
-    "original": "Bagikan undangan",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t1995064c32a7b5cb": {
-    "original": "Tautan undangan disalin.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "tb38e37680554d20a": {
-    "original": "Belum dapat membagikan tautan. Salin alamat undangan dari browser.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t64b898e42fa9f870": {
-    "original": "Tautan tersedia setelah undangan dipublikasikan.",
-    "section": "closing",
-    "locale": "id"
-  },
   "tc5e880cf8003dffa": {
     "original": "Film ilustratif dari foto demo.",
     "section": "video",
@@ -531,6 +467,10 @@
     "original": "Jade",
     "section": "copy",
     "locale": "id"
+  },
+  "tf3adb67e9237d2bd": {
+    "original": "Ivory",
+    "section": "copy"
   },
   "tc174a30673553359": {
     "original": "Bahasa",
@@ -898,26 +838,6 @@
   "tf334eff242a7f6a5": {
     "original": "Together with our families",
     "section": "inviting",
-    "locale": "en"
-  },
-  "t82bdb5c811838b5e": {
-    "original": "Share invitation",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t332973ec330a8787": {
-    "original": "Invitation link copied.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t6653d28ce3ed0c3a": {
-    "original": "Unable to share. Copy the invitation address from your browser.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t5274a35768ec932c": {
-    "original": "A link will be available after publication.",
-    "section": "closing",
     "locale": "en"
   },
   "tbceeefe2b21c189d": {

@@ -1,5 +1,6 @@
 "use client";
-import BotanicalSpray, {BotanicalBand} from "../shared/BotanicalSpray";
+import {BotanicalBand} from "../shared/BotanicalSpray";
+import RoseCrescent from "../shared/RoseCrescent";
 
 import { useInvitationReducedMotion, useDecorativeReducedMotion } from "../../../../../../_shared/lib/useInvitationReducedMotion";
 
@@ -11,7 +12,6 @@ import { useEffect, useState, useRef } from "react";
 import { motion } from "framer-motion";
 import FallingFlowers from "@/components/shared/FallingFlowers";
 import FloralTitle from "@/components/shared/FloralTitle";
-import SceneBackground from "@/components/shared/SceneBackground";
 import TopFrame from "@/components/shared/TopFrame";
 import Meadow from "@/components/shared/Meadow";
 import { asset } from "@/lib/assets";
@@ -138,9 +138,9 @@ export default function CoverSection({
 
   return (
     <section id="cover" className="snap-section reveal-scope" ref={sectionRef} style={{ background: "var(--bg)", justifyContent: "flex-start" }}>
-      {/* Latar lukisan padang bunga + scrim. edgeFade: tepi bawah larut ke kertas
-          → tak ada garis potong lurus ke section berikutnya (jahitan menyambung). */}
-      <SceneBackground file="LatarPavilionGarden.webp" scrim={0.5} edgeFade priority />
+      {/* Tanpa lukisan latar penuh: taman paviliun di belakang konten membuat
+          masuknya cover terasa seperti dua gambar bertumpuk. Kertas polos,
+          bunga hanya dari kanopi dan hamparan di kaki. */}
       {/* Kanopi botani di puncak */}
       <TopFrame maxWidth={640} zIndex={2} />
 
@@ -234,7 +234,7 @@ export default function CoverSection({
               style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center" }}
             />
           </div>
-          <div className="pavilion-hero-portrait-frame" aria-hidden="true"><BotanicalSpray compact className="pavilion-hero-bloom-left"/><BotanicalSpray compact className="pavilion-hero-bloom-right"/></div>
+          <div className="pavilion-hero-portrait-frame" aria-hidden="true"><RoseCrescent className="pavilion-hero-crescent"/></div>
         </motion.div>
 
         {/* Label undangan — di bawah monogram, di bukaan lengkung yang lapang

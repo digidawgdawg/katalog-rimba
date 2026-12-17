@@ -1,0 +1,452 @@
+{
+  "templateId": "joglo-sogan",
+  "version": "1.0.0",
+  "reference": "Visual direction only: vintage Javanese sepia invitation (no reference artwork reused)",
+  "generator": "Original vector artwork, original ImageGen illustrations, and a procedural paper texture, formatted as WebP",
+  "designDirection": {
+    "composition": "Cream sepia arch panels with a double sogan-wood outline, a carved gebyok canopy, joglo in morning mist, gunungan emblems and a rose and jasmine border at the foot of every section.",
+    "palette": "Sepia cream #F1E6D0, sogan brown #4A2C1A, carved wood #5C3A20, antique gold #8C6A33, blush rose and sage",
+    "typography": "Cinzel for names and labels, Pinyon Script for section titles, Cormorant Garamond for body copy",
+    "culturalDirection": "Central Javanese joglo, gebyok, gunungan and kawung batik, rendered as original ornament",
+    "motion": "Reference grammar: headings zoomIn, copy fadeInDown (+300ms), labels fadeInUp (+200ms), bride fadeInLeft and groom fadeInRight (2s), photos fadeInDown slow, corner bouquets and closing ornaments rotateInDownLeft/Right (2s, +400ms); bouquets sway, gunungan wobble, surya turns, lanterns swing, dove and butterflies flap, dust motes drift, portraits drift Ken Burns; the opening fades out in 500ms. Ambient motion pauses offscreen, in dialogs and in hidden tabs; reduced motion removes it."
+  },
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 1500
+      },
+      "transparent": false,
+      "bytes": 242950,
+      "sha256": "c9de4406692e6b9a6886874c7ec18464b880b6cd9467462af5374759ade4ccf0",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Entirely fictional adult Javanese bride and groom, burgundy kebaya, dark beskap, batik and blangkon on teak joglo veranda."
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 194392,
+      "sha256": "a286ca25cde9d1a9feb49ebac6db6e1b8469ae65d68ce07469c16bd4d4d6ed98",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Individual portrait edit of original fictional adult bride, preserving face, burgundy kebaya and jasmine bun, waist up."
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 760,
+        "height": 1140
+      },
+      "transparent": false,
+      "bytes": 135168,
+      "sha256": "c7c0c0666e1891e040c6ea9a75e619071c8bd631b2c31c190c1f3f53786a97c2",
+      "source": "Built-in imagegen",
+      "licenseStatus": "generated",
+      "prompt": "Individual portrait edit of original fictional adult groom, preserving face, dark beskap, batik and blangkon, waist up."
+    },
+    {
+      "path": "public/audio/ivory-waltz.wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "bytes": 429516,
+      "sha256": "58fd941f641f882c4684b4cc0447738100a40fb6dee0371abc10a6f42a4abbb2",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing project Rimba monogram, shared with Maison Monochrome",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/images/sogan/corner-bouquet.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 640,
+        "height": 640
+      },
+      "transparent": true,
+      "bytes": 64958,
+      "sha256": "b9bb0231970d1c2aed45bfd95f7e6b202179c54ce63a903558fe44a642f17677",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Buket sudut mawar gading, melati dan daun sage (rotateIn dari sudut, lalu bergoyang)"
+    },
+    {
+      "path": "public/images/sogan/divider.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 900,
+        "height": 110
+      },
+      "transparent": true,
+      "bytes": 8522,
+      "sha256": "dcc58cba330b8f2123269f71a1de3cd9c19421925a6628442dd7fecfb954ee55",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Pembatas sulur dengan kuncup lotus di tengah"
+    },
+    {
+      "path": "public/images/sogan/gebyok.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 330
+      },
+      "transparent": true,
+      "bytes": 66614,
+      "sha256": "50dac69b622191cc112a0d1ec12d66a7249dedb6333a33cc55f5df470325c0ae",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Kanopi gebyok kayu sogan berukir emas"
+    },
+    {
+      "path": "public/images/sogan/gunungan-gold.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 900
+      },
+      "transparent": true,
+      "bytes": 61890,
+      "sha256": "f4d57cb831fc1d07e980608925c7a5c3fead3d6cd30838f6ee8580d4d3cb4442",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Gunungan emas berukir dengan pohon hayat, burung dan gapura"
+    },
+    {
+      "path": "public/images/sogan/gunungan-lace.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 840
+      },
+      "transparent": true,
+      "bytes": 71150,
+      "sha256": "2bd7667b9ebcc09aa0d66e9030627b70ddc4acd31961713f81042f97d3566d6a",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Gunungan renda garis untuk watermark panel"
+    },
+    {
+      "path": "public/images/sogan/joglo.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 640
+      },
+      "transparent": true,
+      "bytes": 43136,
+      "sha256": "11e9a382c07c28dd4583523217d1180617fac9693ddcc4058ea556dbcb3c8fed",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Joglo tiga tingkat dengan pintu gebyok bercahaya, lampu dan pot tanaman"
+    },
+    {
+      "path": "public/images/sogan/kembar-mayang.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 420,
+        "height": 760
+      },
+      "transparent": true,
+      "bytes": 42474,
+      "sha256": "75168d0994da92bcb0384e3f71864946c65af5d0ba9f8057e366df9e823fcd98",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Kembar mayang janur dalam bokor, nuansa sogan"
+    },
+    {
+      "path": "public/images/sogan/lantern.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 300,
+        "height": 570
+      },
+      "transparent": true,
+      "bytes": 25642,
+      "sha256": "54235837617d8bcb932cb297fd600b45997af18293420f781cd65b3132be36ee",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Lentera kuningan gantung dengan cahaya hangat"
+    },
+    {
+      "path": "public/images/sogan/mountains.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 620
+      },
+      "transparent": false,
+      "bytes": 8806,
+      "sha256": "bb588dd83c09eae4de6ecaebea7e8cdbe1422956f4d13f38a3cbd881ade42aea",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Lanskap gunung berkabut dengan pohon dan kelapa"
+    },
+    {
+      "path": "public/images/sogan/paper-damask.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 800,
+        "height": 800
+      },
+      "transparent": false,
+      "bytes": 12740,
+      "sha256": "4d140e2d60b1dda7c0e15a308c313a4c3f92f0fad35413d8525adfb62fceb78e",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Ubin kertas sepia bermotif sulur damask (seamless)"
+    },
+    {
+      "path": "public/images/sogan/rose-border.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1400,
+        "height": 520
+      },
+      "transparent": true,
+      "bytes": 170366,
+      "sha256": "e97b388c72c853d1a75ed682efdf3733442517206f2d1393e6b808dab0573558",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Hamparan mawar gading dan blush, melati, gipsofila dan daun"
+    },
+    {
+      "path": "public/images/sogan/surya.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 600
+      },
+      "transparent": true,
+      "bytes": 68820,
+      "sha256": "15dec3e629462f6bdbcd2b906a322b8b084e8bb20c3b6c33bad5da1c739475c1",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Mandala surya yang berputar perlahan"
+    },
+    {
+      "path": "public/images/sogan/wood.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "transparent": false,
+      "bytes": 2764,
+      "sha256": "fc35dbc707d93a7168484f043228f27b3fa400483f68b3b3617409b2a0d521f1",
+      "source": "Hand-authored vector artwork with SVG gradients and filters, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Ubin tekstur kayu sogan gelap (seamless)"
+    },
+    {
+      "path": "public/images/sogan/gapura.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 2000
+      },
+      "transparent": true,
+      "bytes": 67776,
+      "sha256": "9b3ca5c440c1f863a69d50adab5cc88b93fa77d6777e2266bec526a527e396f0",
+      "source": "Hand-authored vector artwork generated by build-assets.mjs, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Gapura gebyok kayu sogan berukir sulur emas dengan lengkung bertingkat dan bukaan transparan; dilewati kamera saat undangan dibuka"
+    },
+    {
+      "path": "public/images/sogan/pepohonan.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 640,
+        "height": 1500
+      },
+      "transparent": true,
+      "bytes": 175408,
+      "sha256": "97515a70fc0b3e29eaacfeb56fb5e0c633598db4c06c1f412eac272309e6294b",
+      "source": "Hand-authored vector artwork generated by build-assets.mjs, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Rimbun pepohonan sepia dengan batang dan ribuan daun bertingkat; membingkai sisi kiri dan kanan setiap adegan"
+    },
+    {
+      "path": "public/images/sogan/ceplok.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 192,
+        "height": 192
+      },
+      "transparent": true,
+      "bytes": 5080,
+      "sha256": "6dc86f1a6350a34d15447852a94d2282c71c8ac8b9358dc26563f50e03451199",
+      "source": "Hand-authored vector artwork generated by build-assets.mjs, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Ubin batik ceplok kawung bergaris sepia (seamless, 2×), dipakai sebagai tirai tipis di sampul dan latar"
+    },
+    {
+      "path": "public/images/sogan/painted/pendopo-joglo.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 640
+      },
+      "transparent": true,
+      "bytes": 175098,
+      "sha256": "ff23eca32e832e225213b0d3be9300114f8f8b12e1152d6a639e2e880e37d342",
+      "source": "Built-in imagegen, formatted for the Joglo Sogan renderer",
+      "licenseStatus": "generated",
+      "description": "Pendopo dengan detail genting, ukiran balok jati, dan anak tangga batu.",
+      "prompt": "Original front-facing Central Javanese teak Joglo pendopo, steep brunjung roof with engraved terracotta tiles, carved teak joinery, open shaded veranda, sandstone steps, subtle warm sepia ink and watercolor, isolated on transparent alpha, no people, no text."
+    },
+    {
+      "path": "public/images/sogan/painted/rangkaian-mawar.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1600,
+        "height": 480
+      },
+      "transparent": true,
+      "bytes": 160902,
+      "sha256": "2b62d4c0943bb9f4ed496e73769a09db9e743f62b2e5571352a787f3a534ba94",
+      "source": "Built-in imagegen, formatted for the Joglo Sogan renderer",
+      "licenseStatus": "generated",
+      "description": "Mawar gading dan melati di tepi bawah, dengan ruang terbuka di tengah.",
+      "prompt": "Original wide low botanical watercolor border with ivory and muted blush garden roses, white jasmine buds and small sage leaves, fine sepia ink, taller corner clusters and an open center, isolated on transparent alpha, no text."
+    },
+    {
+      "path": "public/images/sogan/painted/gebyok-atas.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 360
+      },
+      "transparent": true,
+      "bytes": 50636,
+      "sha256": "4e4fcb68b28e252b57fcd941afb587d2c163e4d12cbfaf8a77a578a4726b88cc",
+      "source": "Built-in imagegen, formatted for the Joglo Sogan renderer",
+      "licenseStatus": "generated",
+      "description": "Ambang gebyok atas dengan ukiran sulur dan teratai pada kayu jati.",
+      "prompt": "Original shallow carved Javanese teak gebyok lintel in front elevation, scrolling vines and lotus relief, warm sogan with restrained antique gold, fine etched wood grain, short curved corner brackets, transparent lower contour, no text."
+    },
+    {
+      "path": "public/images/sogan/painted/latar-joglo.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "transparent": false,
+      "bytes": 41918,
+      "sha256": "36ddb99e3ba8b153a79b3a0ef3f23e8b3cef91bab06958698241491bd201def6",
+      "source": "Built-in imagegen, formatted for the Joglo Sogan renderer",
+      "licenseStatus": "generated",
+      "description": "Lembah berkabut dengan langit kosong untuk tulisan dan pendopo terpisah.",
+      "prompt": "Original portrait background for a layered Joglo scene, Central Javanese volcanic hills and rice terraces in soft sepia gouache and fog, quiet ivory sky above, no building, no people, no text."
+    },
+    {
+      "path": "public/images/sogan/painted/gunungan-sudut.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 900
+      },
+      "transparent": true,
+      "bytes": 266380,
+      "sha256": "4537806a2edc29d21141a47df60aaacc4fdf8a0f43a186ce72fc07ace7409a5d",
+      "source": "Built-in imagegen, formatted for the Joglo Sogan renderer",
+      "licenseStatus": "generated",
+      "description": "Gunungan tatah sungging bernuansa sogan dengan lubang dan siluet transparan.",
+      "prompt": "Original front elevation of a Central Javanese leather Gunungan with perforations, a tree of life, a carved gateway at the base and a short stem, antique gold on sogan, strong foliage-shaped silhouette, transparent alpha, no text."
+    },
+    {
+      "path": "public/images/sogan/painted/kertas-sepia.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 237206,
+      "sha256": "92de2b6785e28a7407298285bb82fd8a9a96f36ef7c842a55dd2bce33d5c6fa8",
+      "source": "Project-original seamless paper, recolored and downsampled for Joglo Sogan",
+      "licenseStatus": "original",
+      "description": "Tekstur serat halus dengan warna dasar #F1E6D0, berulang tanpa sambungan."
+    },
+    {
+      "path": "public/images/sogan/pintu-bingkai.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1552,
+        "height": 792
+      },
+      "transparent": true,
+      "bytes": 34734,
+      "sha256": "c9c331661b217856087a695dad63d92b628a2bbcd6a4a8f842eec6f4ce05482b",
+      "source": "Hand-authored vector artwork generated by build-assets.mjs, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Bingkai pintu ukir jati joglo (8× resolusi pintu di lukisan pendopo) dengan panel samping melengkung dan bukaan transparan; tetap tajam saat kamera mendekat"
+    },
+    {
+      "path": "public/images/sogan/pintu-daun.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 424,
+        "height": 728
+      },
+      "transparent": false,
+      "bytes": 18830,
+      "sha256": "32ed23c1682414d6490871540ef62828454b5011f463aab26a1e6be7974a6e88",
+      "source": "Hand-authored vector artwork generated by build-assets.mjs, rasterised to WebP",
+      "licenseStatus": "original",
+      "description": "Daun pintu geser ukir jati joglo; dicerminkan untuk daun kanan dan bergeser ke balik panel samping saat undangan dibuka"
+    },
+    {
+      "path": "public/images/sogan/painted/burung-tunggal.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 300,
+        "height": 232
+      },
+      "transparent": true,
+      "bytes": 21282,
+      "sha256": "97c00a4aba829b384381095511d54c5bd4f7201f4cde9da378e171ba270bbf52",
+      "source": "User-supplied render (assets/vintage-jawa/08-burung-tunggal.png), trimmed and formatted for the Joglo Sogan renderer",
+      "licenseStatus": "provided",
+      "description": "Merpati putih tunggal dengan sayap terbentang, lukisan tinta dan cat air sepia; melintas pelan di langit sampul."
+    },
+    {
+      "path": "public/images/sogan/painted/burung-trio.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 315
+      },
+      "transparent": true,
+      "bytes": 37036,
+      "sha256": "fe833a3f2e6b630e667c599b89c87c5d3594f5ce93ec2a3e77a67ad445890335",
+      "source": "User-supplied render (assets/vintage-jawa/09-burung-trio.png), trimmed and formatted for the Joglo Sogan renderer",
+      "licenseStatus": "provided",
+      "description": "Tiga merpati putih terbang beriringan, lukisan tinta dan cat air sepia; melintasi langit saat gapura memudar."
+    }
+  ]
+}

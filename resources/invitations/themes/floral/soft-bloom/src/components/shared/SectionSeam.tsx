@@ -15,15 +15,21 @@
 import { asset } from "@/lib/assets";
 import { hideBrokenImage } from "@/lib/image-fallback";
 
-// Tiap jahitan bergiliran ganti komposisi supaya batas antar-section tidak seragam.
-const VARIANTS = [
-  { file: "GarlandBunga.webp", flip: false, anim: "swayFrame", dur: 8.5 },
-  { file: "GarlandBunga.webp", flip: true, anim: "sway", dur: 9.5 },
-  { file: "PembatasBunga.webp", flip: false, anim: "swayFrame", dur: 7.5 },
+// Karangan penuh (GarlandBunga) hanya jadi "gerbang" di jahitan pertama dan
+// terakhir. Dulu ia dipakai di dua dari tiga jahitan: 12 gundukan bunga kuning
+// yang sama menumpuk di atas sudut bawah section dan TopFrame section berikut,
+// jadi tiap batas terlihat sesak lalu disusul kertas kosong. Di antaranya cukup
+// ranting tipis (PembatasBunga) yang memberi napas, seperti taman pastel
+// referensi katsudoto yang bunganya tumbuh dari tepi, bukan ditumpuk di tengah.
+const GATE = { file: "GarlandBunga.webp", flip: false, anim: "swayFrame", dur: 8.5, width: "100%", feather: 96 };
+const SPRIGS = [
+  { file: "PembatasBunga.webp", flip: false, anim: "swayFrame", dur: 7.5, width: "74%", feather: 56 },
+  { file: "PembatasBunga.webp", flip: true, anim: "sway", dur: 8.5, width: "62%", feather: 56 },
 ];
 
-export default function SectionSeam({ index = 0, zIndex = 6, to = "greeting" }: { index?: number; zIndex?: number; to?: string }) {
-  const v = VARIANTS[index % VARIANTS.length];
+export default function SectionSeam({ index = 0, total = 0, zIndex = 6, to = "greeting" }: { index?: number; total?: number; zIndex?: number; to?: string }) {
+  const isGate = index === 0 || (total > 2 && index === total - 1);
+  const v = isGate ? GATE : SPRIGS[index % SPRIGS.length];
   return (
     <div
       aria-hidden="true"
@@ -40,7 +46,7 @@ export default function SectionSeam({ index = 0, zIndex = 6, to = "greeting" }: 
           left: 0,
           right: 0,
           top: 0,
-          height: 96,
+          height: v.feather,
           transform: "translateY(-50%)",
           background: `linear-gradient(to bottom,
             var(--paper-clear) 0%,
@@ -59,10 +65,11 @@ export default function SectionSeam({ index = 0, zIndex = 6, to = "greeting" }: 
           right: 0,
           top: 0,
           transform: "translateY(-50%)",
-          width: "100%",
+          width: v.width,
+          margin: "0 auto",
         }}
       >
-        <div data-scene-decor="garland"><div style={{ transform: v.flip ? "scaleX(-1)" : undefined }}><img
+        <div data-scene-decor="garland"><div style={{ transform: v.flip ? "scaleX(-1)" : undefined }}><img loading="lazy" decoding="async"
           src={asset(v.file)}
           alt=""
           onError={hideBrokenImage}
@@ -73,12 +80,10 @@ export default function SectionSeam({ index = 0, zIndex = 6, to = "greeting" }: 
             height: "auto",
             transformOrigin: "50% 50%",
             animation: `${v.anim} ${v.dur}s ease-in-out infinite alternate`,
-            filter: "var(--drop-md)",
+            filter: isGate ? "var(--drop-md) saturate(.8) brightness(1.03)" : "var(--drop-md)",
           }}
         /></div></div>
       </div>
-      <div className="sb-passage-bough sb-passage-left"><div data-scene-parallax="passage"><div data-scene-decor="passage-left"><img src={asset("PassageFleuri.webp")} alt="" loading="lazy" decoding="async" onError={hideBrokenImage} /></div></div></div>
-      <div className="sb-passage-bough sb-passage-right"><div data-scene-parallax="passage"><div data-scene-decor="passage-right"><img src={asset("PassageFleuri.webp")} alt="" loading="lazy" decoding="async" onError={hideBrokenImage} /></div></div></div>
     </div>
   );
 }

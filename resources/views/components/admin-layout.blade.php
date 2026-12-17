@@ -14,9 +14,10 @@
                 </div>
                 <div id="admin-navigation" class="admin-navigation" data-admin-navigation>
                     <nav aria-label="Navigasi admin">
+                        @php($navFollowUps = app(\App\Services\AdminOrderInbox::class)->followUps())
                         <div class="admin-nav-group"><p>Operasional</p>
                             <a href="{{ route('admin.index') }}" @if(request()->routeIs('admin.index')) aria-current="page" @endif><x-admin-icon name="overview"/><span>Ringkasan</span></a>
-                            @foreach(['orders' => 'Pesanan', 'customers' => 'Pelanggan', 'reviews' => 'Ulasan'] as $key => $label)<a href="{{ route('admin.section', $key) }}" @if(request()->route('section') === $key) aria-current="page" @endif><x-admin-icon :name="$key"/><span>{{ $label }}</span></a>@endforeach
+                            @foreach(['orders' => ['Pesanan', 'payments'], 'customers' => ['Pelanggan', null], 'reviews' => ['Ulasan', 'reviews']] as $key => [$label, $queue])<a href="{{ route('admin.section', $key) }}" @if(request()->route('section') === $key) aria-current="page" @endif><x-admin-icon :name="$key"/><span>{{ $label }}</span>@if($queue)<span class="admin-nav-count" data-nav-follow-up="{{ $queue }}" @unless($navFollowUps[$queue]['count']) hidden @endunless><span class="visually-hidden">, </span><span data-nav-follow-up-count>{{ number_format($navFollowUps[$queue]['count'], 0, ',', '.') }}</span><span class="visually-hidden"> menunggu</span></span>@endif</a>@endforeach
                         </div>
                         <div class="admin-nav-group"><p>Katalog</p>
                             @foreach(['themes' => 'Desain undangan', 'plans' => 'Paket & harga', 'music' => 'Musik'] as $key => $label)<a href="{{ $key === 'themes' && $themeReturnUrl ? $themeReturnUrl : route('admin.section', $key) }}" @if(request()->route('section') === $key || ($key === 'themes' && request()->routeIs('admin.themes.*'))) aria-current="page" @endif><x-admin-icon :name="$key"/><span>{{ $label }}</span></a>@endforeach
@@ -33,7 +34,7 @@
             </aside>
             <div class="admin-main" data-admin-feed-section="{{ request()->routeIs('admin.index') ? 'overview' : (request()->route('section') === 'orders' ? 'orders' : '') }}">
                 <div class="admin-topbar">
-                    <span class="admin-topbar-context">Ruang kerja <span aria-hidden="true">/</span> <strong>{{ \Illuminate\Support\Str::before($title, ' ·') }}</strong></span>
+                    <span class="admin-topbar-context"><strong>{{ \Illuminate\Support\Str::before($title, ' ·') }}</strong></span>
                     <form class="admin-global-search" action="{{ route('admin.section', 'orders') }}" method="GET" role="search" aria-label="Pencarian pesanan">
                         <label class="visually-hidden" for="admin-global-query">Cari nama, email, atau nomor pesanan</label><x-admin-icon name="search"/><input id="admin-global-query" name="q" type="search" maxlength="100" placeholder="Cari pesanan atau pelanggan…" value="{{ request()->route('section') === 'orders' ? request('q') : '' }}"><button type="submit" aria-label="Cari pesanan"><x-admin-icon/></button>
                     </form>

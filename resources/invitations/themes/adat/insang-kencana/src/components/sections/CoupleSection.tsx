@@ -12,7 +12,7 @@ function Person({ person, role }: { person: PersonConfig; role: string }) {
     </div>
     <div className="ik-person-copy" data-kencana-reveal="copy">
       <p className="ik-eyebrow">{role}</p><h3>{person.fullName || person.name}</h3><p className="ik-parents">{person.parents}</p>
-      {profile && <a className="ik-instagram" href={profile.href} target="_blank" rel="noopener noreferrer">{profile.label}<span aria-hidden="true"> &nearr;</span></a>}
+      {profile && <a className="ik-instagram" href={profile.href} target="_blank" rel="noopener noreferrer">{profile.label}<span aria-hidden="true"> ↗</span></a>}
     </div>
   </article>;
 }

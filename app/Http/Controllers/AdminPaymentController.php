@@ -10,6 +10,7 @@ use App\Services\PrivateFilePath;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
+use Illuminate\Support\Facades\Log;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 class AdminPaymentController extends Controller
@@ -23,7 +24,13 @@ class AdminPaymentController extends Controller
             'account_holder' => ['required', 'string', 'max:150'],
             'instructions' => ['nullable', 'string', 'max:1000'],
         ], ['account_number.regex' => 'Nomor rekening harus berisi 6–30 digit tanpa spasi.']);
-        SiteSetting::updateOrCreate(['key' => 'payment_account'], ['value' => $data]);
+        $setting = SiteSetting::updateOrCreate(['key' => 'payment_account'], ['value' => $data]);
+        if ($setting->wasRecentlyCreated || $setting->wasChanged('value')) {
+            Log::notice('rimba.payment.account_updated', [
+                'admin_id' => $request->user('admin')->id,
+                'account_number_last_four' => substr($data['account_number'], -4),
+            ]);
+        }
 
         return redirect()->route('admin.section', 'payments')->with('status', 'Rekening pembayaran berhasil disimpan.');
     }

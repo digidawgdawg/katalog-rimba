@@ -17,6 +17,9 @@ export default function PaperBackdrop() {
         backgroundImage: `url(${asset("LatarKertas.webp")})`,
         backgroundRepeat: "repeat",
         backgroundSize: "460px",
+        // Tekstur kertasnya krem; luminosity hanya mengambil seratnya, warnanya
+        // tetap --bg (langit pastel) supaya kertas tidak menguning di atas palet.
+        backgroundBlendMode: "luminosity",
       }}
     />
   );

@@ -22,6 +22,9 @@ class ReactInvitationRenderer
             && app(MasterTemplatePackage::class)->runtimePath($theme, 'renderer.css')) {
             return request()->getSchemeAndHttpHost();
         }
+        if (app()->isProduction() && ! config('rimba.allow_external_renderers')) {
+            return null;
+        }
         $url = config('rimba.react_renderers.'.$theme->template_package['theme_id']);
         if (! is_string($url) || ! filter_var($url, FILTER_VALIDATE_URL)) {
             return null;
@@ -77,13 +80,13 @@ class ReactInvitationRenderer
             'assetVersion' => $assetVersion,
             'mode' => $demo ? 'catalog' : ($private ? 'private' : 'public'),
             'showOpening' => ! $private || ($templateId === 'warm-narrative' && ! ($data['embeddedPreview'] ?? false)),
-            'coverMode' => $data['theme']->category === 'Adat' && in_array($templateId, ['dayak', 'melayu', 'lentera-xi-scroll', 'warm-narrative', 'prada-melati', 'insang-kencana'], true) ? 'adat' : 'existing',
+            'coverMode' => $data['theme']->category === 'Adat' && in_array($templateId, ['dayak', 'melayu', 'lentera-xi-scroll', 'eternal-harmony', 'warm-narrative', 'prada-melati', 'insang-kencana'], true) ? 'adat' : 'existing',
             'config' => $config,
             'style' => ['accent' => array_key_exists('theme_palette', $data['details']) || array_key_exists('theme_colors_enabled', $data['details']) ? null : ($data['details']['accent'] ?? null), 'font' => $data['details']['font_style'] ?? null, 'animation' => $animation, 'decorations' => $decorations && $animation !== false]
                 + $this->appearance->forDetails($data['details']),
             'videoUrl' => $demo ? $config['demoVideo'] : ($data['videoUrl'] ?? null),
             'loadingText' => $data['details']['loading_text'] ?? null,
-            'rsvpEndpoint' => ! $demo && ! $private && $invitation?->isPublic() ? route('rsvp.store', $invitation->slug) : null,
+            'rsvpEndpoint' => ! $demo && ! $private && $invitation?->acceptsRsvp() ? route('rsvp.store', $invitation->slug) : null,
         ];
     }
 }

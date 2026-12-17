@@ -1,4 +1,4 @@
-import { memo, useState } from "react";
+import { memo } from "react";
 import { withSectionPhotos } from "../../../../../_shared/lib/section-photos";
 import type { InvitationConfig, Locale, Mode, ResponseData } from "../lib/config-types";
 import { getCopy } from "../lib/i18n";
@@ -17,10 +17,8 @@ import {CarvedCorners,Hornbill} from "./DayakCraft";
 
 type Props={id:string;config:InvitationConfig;locale:Locale;mode:Mode;guest:string;videoUrl?:string|null;submitResponse:(data:ResponseData)=>Promise<void>;onOpen:()=>void};
 
-function Closing({config,locale,mode}:{config:InvitationConfig;locale:Locale;mode:Mode}){
-  const t=getCopy(locale),[feedback,setFeedback]=useState(""),url=safeUrl(config.shareUrl);
-  async function share(){if(!url||mode==="private")return;try{if(navigator.share)await navigator.share({title:config.coverTitle,url});else{await navigator.clipboard.writeText(url);setFeedback(t.shareCopied);}}catch(error){if(error instanceof DOMException&&error.name==="AbortError")return;setFeedback(t.shareFailed);}}
-  return <section className="dy-section dy-closing"><Art file="dayak-riverside.webp" className="dy-closing-scenery"/><SceneEdges/><SectionHeading>{config.closing.heading}</SectionHeading><p data-dy-reveal="copy">{config.closing.text}</p><p className="dy-closing-names" data-dy-reveal="heading">{config.couple.groom.name}<span>&amp; {config.couple.bride.name}</span></p>{config.closing.source&&<p>{config.closing.source}</p>}<button className="dy-button" type="button" onClick={share} disabled={!url||mode==="private"}>{t.share}</button>{(!url||mode==="private")&&<p className="dy-form-note">{t.sharePreview}</p>}<p className="dy-feedback" role="status">{feedback}</p><Art file="dayak-crown.webp" className="dy-closing-crown"/><BetangLandscape/></section>;
+function Closing({config}:{config:InvitationConfig}){
+  return <section className="dy-section dy-closing"><Art file="dayak-riverside.webp" className="dy-closing-scenery"/><SceneEdges/><SectionHeading>{config.closing.heading}</SectionHeading><p data-dy-reveal="copy">{config.closing.text}</p><p className="dy-closing-names" data-dy-reveal="heading">{config.couple.groom.name}<span>&amp; {config.couple.bride.name}</span></p>{config.closing.source&&<p>{config.closing.source}</p>}<Art file="dayak-crown.webp" className="dy-closing-crown"/><BetangLandscape/></section>;
 }
 
 function RenderSection({id,config,locale,mode,guest,videoUrl,submitResponse,onOpen}:Props){
@@ -40,7 +38,7 @@ function RenderSection({id,config,locale,mode,guest,videoUrl,submitResponse,onOp
   if(id==="gift")return <GiftSection config={section} locale={locale} mode={mode}/>;
   if(id==="rundown")return <RundownSection config={section} locale={locale}/>;
   if(id==="turut")return <section className="dy-section dy-inviting"><SceneEdges/><SectionHeading>{t.inviting}</SectionHeading><div className="dy-family-panel"><CarvedCorners/><ul>{section.turutMengundang.map((family,index)=><li key={index} data-dy-reveal="item"><h3>{family.name}</h3>{family.note&&<p>{family.note}</p>}</li>)}</ul></div><Hornbill className="dy-family-bird"/></section>;
-  if(id==="closing")return <Closing config={section} locale={locale} mode={mode}/>;
+  if(id==="closing")return <Closing config={section}/>;
   return null;
 }
 export default memo(RenderSection);

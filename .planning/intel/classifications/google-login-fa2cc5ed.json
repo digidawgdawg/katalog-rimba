@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/google-login.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Mengaktifkan login Google di Rimba",
+  "summary": "Setup guide for enabling Google sign-in for customers via Laravel OAuth callback and Better Auth sessions, including configuration, user flow tests, and diagnosis.",
+  "scope": ["Google login", "Google Cloud Console OAuth client", "Laravel OAuth callback", "Better Auth", "customer sessions", "/login and /register pages", ".env configuration", "PKCE state"],
+  "cross_refs": ["better-auth.md"],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

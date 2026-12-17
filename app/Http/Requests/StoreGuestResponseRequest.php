@@ -24,11 +24,13 @@ class StoreGuestResponseRequest extends FormRequest
      */
     public function rules(): array
     {
+        $isWish = $this->input('attendance') === 'wish';
+
         return [
             'name' => ['required', 'string', 'max:100'],
-            'attendance' => ['required', 'in:yes,no,maybe'],
-            'guests' => ['required', 'integer', 'between:1,10'],
-            'message' => ['nullable', 'string', 'max:1000'],
+            'attendance' => ['required', 'in:yes,no,maybe,wish'],
+            'guests' => ['required', 'integer', $isWish ? 'in:0' : 'between:1,10'],
+            'message' => [$isWish ? 'required' : 'nullable', 'string', $isWish ? 'max:500' : 'max:1000'],
         ];
     }
 
@@ -36,7 +38,12 @@ class StoreGuestResponseRequest extends FormRequest
     public function after(): array
     {
         return [function (Validator $validator): void {
-            if ($this->route('invitation')->rsvpIsClosed()) {
+            $invitation = $this->route('invitation');
+            if ($this->input('attendance') === 'wish') {
+                if (! $invitation->acceptsWishes()) {
+                    $validator->errors()->add('message', 'Ucapan tamu tidak tersedia.');
+                }
+            } elseif (! $invitation->acceptsRsvp()) {
                 $validator->errors()->add('attendance', 'Konfirmasi kehadiran sudah ditutup.');
             }
         }];

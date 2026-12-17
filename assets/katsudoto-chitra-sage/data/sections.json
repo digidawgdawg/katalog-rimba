@@ -1,0 +1,883 @@
+[
+ {
+  "name": "02-cover",
+  "cls": "cover",
+  "order": "cover",
+  "h": 844,
+  "w": 390,
+  "bg": "rgb(145, 155, 141)",
+  "bgImg": "none",
+  "heads": [
+   "Chitra & Sandi | \"Creattion Demo\" 68px rgb(255, 255, 255)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "div.head",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.top-text",
+    "kind": "fade-down",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.prime-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "100",
+    "dur": "1000"
+   },
+   {
+    "el": "p.date",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "200",
+    "dur": "1000"
+   },
+   {
+    "el": "div.torsvp__btn-wrap.lightgallery",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "300",
+    "dur": "1200"
+   },
+   {
+    "el": "div.body.highlight",
+    "kind": "zoom-out",
+    "ornament": false,
+    "delay": "0",
+    "dur": "2000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 844,
+    "src": "https://img.katsudoto.id/a-ikdS_t99TsnZw_X0NxrY8pqvLWkm2L0cSJ8EulNow/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2NvdmVyL3RodW1iX2xnXzk3MDAyXzE2NjE1MDIzMDhfMjAwMF8yMDAwLmpwZWc.webp"
+   }
+  ]
+ },
+ {
+  "name": "03-couple",
+  "cls": "couple-wrap",
+  "order": "couple",
+  "h": 1394,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "The Wedding of | \"Creattion Demo\" 48px rgb(63, 63, 63)",
+   "Sandi Priagung | \"Instrument Serif\" 44px rgb(63, 63, 63)",
+   "& | \"Creattion Demo\" 87px rgba(63, 63, 63, 0.25)",
+   "Chitra Kinanti | \"Instrument Serif\" 44px rgb(63, 63, 63)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h1.couple-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.couple-description",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.couple-picture.couple-preview",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h2.couple-name",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.couple-parents",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.separator",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1500"
+   },
+   {
+    "el": "div.couple-picture.couple-preview",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h2.couple-name",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.couple-parents",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img.img",
+    "x": 95,
+    "y": 247,
+    "w": 200,
+    "h": 200,
+    "src": "https://img.katsudoto.id/Gibypa_JlXzGn7eemUlwTl93hOVgdO4FgSVSdG5cuwk/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2NvdXBsZS90aHVtYl9sZ185Njk3OF8xNjYxNTAxMzg1XzEyMDBfMTIwMC5qcGVn.webp"
+   },
+   {
+    "el": "img.img",
+    "x": 135,
+    "y": 922,
+    "w": 120,
+    "h": 120,
+    "src": "https://img.katsudoto.id/gralHL2cL_h2poh3i6Ltkwf63QogKwo_eC5xZ5s_oK4/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2NvdXBsZS90aHVtYl9sZ185Njk3OV8xNjYxNTAxNTc3XzEyMDBfMTIwMC5qcGVn.webp"
+   }
+  ]
+ },
+ {
+  "name": "04-quote",
+  "cls": "quote-wrap",
+  "order": "quote",
+  "h": 308,
+  "w": 390,
+  "bg": "rgb(145, 155, 141)",
+  "bgImg": "linear-gradient(153.07deg, rgb(145, 155, 141) 11.92%, rgb(83, 89, 74) 110.81%)",
+  "heads": [],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "p.quote-caption",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   }
+  ],
+  "imgs": []
+ },
+ {
+  "name": "05-love_story",
+  "cls": "love-story-wrap",
+  "order": "love_story",
+  "h": 679,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Our Story | \"Instrument Serif\" 40px rgb(63, 63, 63)",
+   "Our Memories | \"Creattion Demo\" 45px rgb(255, 255, 255)",
+   "Our Journey | \"Creattion Demo\" 45px rgb(255, 255, 255)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h2.story-chitra__title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.story-chitra__caption",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h2.story-chitra__title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.story-chitra__caption",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.story-chitra__slider-nav",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "div.story-chitra__slider-for__item.slick-slide",
+    "x": 20,
+    "y": 142,
+    "w": 350,
+    "h": 467,
+    "src": "bg:url(\"https://img.katsudoto.id/YaL6Ljfoy7Yb3TtnVrc7c67_4mlS4lLPUVheNY8OAKA/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL3N0b3J5L3RodW1iX2xnXzk3MDExXzE2NjE1MDI1ODFfMTYwMF8xNjAwLmpwZw.webp\")"
+   },
+   {
+    "el": "div.story-chitra__slider-for__item.slick-slide",
+    "x": 20,
+    "y": 142,
+    "w": 350,
+    "h": 467,
+    "src": "bg:url(\"https://img.katsudoto.id/GBTGUHec2I2_cABTLbnziXjD3hbdnVVl7M8qg_jAbsI/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL3N0b3J5L3RodW1iX2xnXzk3MDEyXzE2NjE1MDI2MDlfMTYwMF8xNjAwLmpwZw.webp\")"
+   }
+  ]
+ },
+ {
+  "name": "06-gallery_photo",
+  "cls": "gallery-wrap",
+  "order": "gallery_photo",
+  "h": 819,
+  "w": 390,
+  "bg": "rgb(145, 155, 141)",
+  "bgImg": "none",
+  "heads": [
+   "Galery Photo | \"Instrument Serif\" 40px rgb(255, 255, 255)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h1.gallery-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.gallery-description",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.gallery-chitra__slider-for.slick-initialized",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.gallery-chitra__slider-nav.slick-initialized",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.gallery-chitra__slider-nav__item.slick-slide",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.gallery-chitra__slider-nav__item.slick-slide",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "200",
+    "dur": "1000"
+   },
+   {
+    "el": "div.gallery-chitra__slider-nav__item.slick-slide",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "400",
+    "dur": "1000"
+   },
+   {
+    "el": "div.gallery-chitra__slider-nav__item.slick-slide",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "600",
+    "dur": "1000"
+   },
+   {
+    "el": "div.gallery-chitra__slider-nav__item.slick-slide",
+    "kind": "fade-left",
+    "ornament": false,
+    "delay": "800",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img.img",
+    "x": 20,
+    "y": 173,
+    "w": 350,
+    "h": 427,
+    "src": "https://img.katsudoto.id/Ot6Lela5W3uj3f1Nf41NKPd8Ql0IG-oyHclaKT7ekIc/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTBfMTY2MTUwMjE3M18xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img",
+    "x": 20,
+    "y": 173,
+    "w": 350,
+    "h": 427,
+    "src": "https://img.katsudoto.id/7bKgoWSQ_WlXeXG-TJwwH7gOzd5K-66qOdwY2VVVP0c/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTFfMTY2MTUwMjE3NF8xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img",
+    "x": 20,
+    "y": 173,
+    "w": 350,
+    "h": 427,
+    "src": "https://img.katsudoto.id/88nAmFKSURmkEHeeskqSIBXBkY0CeH4bTHRS73KckKs/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTJfMTY2MTUwMjE3NF8xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img",
+    "x": 20,
+    "y": 173,
+    "w": 350,
+    "h": 427,
+    "src": "https://img.katsudoto.id/pcyd_l5uGX6UbZ5T0wOd8-ZRpL8CyrfWp9BHSTG7pY4/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTNfMTY2MTUwMjE3NV8xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img",
+    "x": 20,
+    "y": 173,
+    "w": 350,
+    "h": 427,
+    "src": "https://img.katsudoto.id/vOm4iPToVm5DK3iyqdh4ATUZzKYaN7N-JpY2Jxge_08/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTRfMTY2MTUwMjE3NV8xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img.photo-img",
+    "x": 24,
+    "y": 640,
+    "w": 88,
+    "h": 118,
+    "src": "https://img.katsudoto.id/Ot6Lela5W3uj3f1Nf41NKPd8Ql0IG-oyHclaKT7ekIc/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTBfMTY2MTUwMjE3M18xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img.photo-img",
+    "x": 129,
+    "y": 650,
+    "w": 73,
+    "h": 98,
+    "src": "https://img.katsudoto.id/7bKgoWSQ_WlXeXG-TJwwH7gOzd5K-66qOdwY2VVVP0c/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTFfMTY2MTUwMjE3NF8xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img.photo-img",
+    "x": 214,
+    "y": 650,
+    "w": 73,
+    "h": 98,
+    "src": "https://img.katsudoto.id/88nAmFKSURmkEHeeskqSIBXBkY0CeH4bTHRS73KckKs/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTJfMTY2MTUwMjE3NF8xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img.photo-img",
+    "x": 299,
+    "y": 650,
+    "w": 73,
+    "h": 98,
+    "src": "https://img.katsudoto.id/pcyd_l5uGX6UbZ5T0wOd8-ZRpL8CyrfWp9BHSTG7pY4/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTNfMTY2MTUwMjE3NV8xNjAwXzE2MDAuanBn.webp"
+   },
+   {
+    "el": "img.img.photo-img",
+    "x": 384,
+    "y": 650,
+    "w": 73,
+    "h": 98,
+    "src": "https://img.katsudoto.id/vOm4iPToVm5DK3iyqdh4ATUZzKYaN7N-JpY2Jxge_08/rs:auto:1080:0:1/g:no/ar:1/q:90/aHR0cHM6Ly9tZWRpYS5rYXRzdWRvdG8uaWQvbWVkaWEvcHVibGljLzcwLzEzMDEyL2dhbGxlcnkvdGh1bWJfbGdfOTY5OTRfMTY2MTUwMjE3NV8xNjAwXzE2MDAuanBn.webp"
+   }
+  ]
+ },
+ {
+  "name": "07-gallery_video",
+  "cls": "video-gallery autoplay-video-section",
+  "order": "gallery_video",
+  "h": 437,
+  "w": 390,
+  "bg": "rgb(145, 155, 141)",
+  "bgImg": "none",
+  "heads": [
+   "The Happiest Moments | Roboto 16px rgb(0, 0, 0)",
+   "The Happiest Moments | \"Instrument Serif\" 40px rgb(255, 255, 255)",
+   " | Roboto 12px rgb(255, 255, 255)",
+   " | Roboto 12px rgb(255, 255, 255)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "div.title",
+    "kind": "zoom-out",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.",
+    "kind": "zoom-out-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.preview.autoplay-video-box",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "img",
+    "x": 35,
+    "y": 177,
+    "w": 320,
+    "h": 180,
+    "src": "https://i3.ytimg.com/vi/48OzZ6FoaNs/maxresdefault.jpg?nocache=1797326693"
+   }
+  ]
+ },
+ {
+  "name": "08-save_the_date",
+  "cls": "save-date-wrap",
+  "order": "save_the_date",
+  "h": 469,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Save The Date | \"Creattion Demo\" 48px rgb(63, 63, 63)",
+   "0 | \"Visia Pro Bold\" 35px rgb(63, 63, 63)",
+   "0 | \"Visia Pro Bold\" 35px rgb(63, 63, 63)",
+   "0 | \"Visia Pro Bold\" 35px rgb(63, 63, 63)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "div.save-date",
+    "kind": "zoom-out",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "h1.save-date-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.save-date-event",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "300",
+    "dur": "1000"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "100",
+    "dur": "1200"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "300",
+    "dur": "1200"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "500",
+    "dur": "1200"
+   },
+   {
+    "el": "div.count-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "700",
+    "dur": "1200"
+   },
+   {
+    "el": "div.add-to-calendar-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "1100",
+    "dur": "1000"
+   }
+  ],
+  "imgs": []
+ },
+ {
+  "name": "09-event",
+  "cls": "agenda-wrap",
+  "order": "event",
+  "h": 1034,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "The Wedding Day | \"Instrument Serif\" 36px rgb(63, 63, 63)",
+   "Saturday | \"Creattion Demo\" 48px rgb(255, 255, 255)",
+   "Akad Nikah | \"Instrument Serif\" 28px rgb(63, 63, 63)",
+   "Resepsi | \"Instrument Serif\" 28px rgb(63, 63, 63)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h1.agenda-title",
+    "kind": "zoom-in",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1500"
+   },
+   {
+    "el": "p.agenda-description",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.event-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "h1.event-day",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.event-date",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.activity-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.activity-time",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.activity-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.activity-time",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.activity-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.activity-time",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.event-hall",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.event-address",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "p.event-city",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "div.event-link-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   }
+  ],
+  "imgs": [
+   {
+    "el": "div.event-head",
+    "x": 29,
+    "y": 192,
+    "w": 332,
+    "h": 121,
+    "src": "bg:linear-gradient(98deg, rgb(83, 89, 74) 0px, rgb(145, 155, 141) 54.84%, rgb(238, 243, 241) 99.59%)"
+   }
+  ]
+ },
+ {
+  "name": "10-rundown",
+  "cls": "rundown-container",
+  "order": "rundown",
+  "h": 449,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Rundown | \"Instrument Serif\" 28px rgb(63, 63, 63)",
+   "Resepsi | \"Instrument Serif\" 17.5px rgb(63, 63, 63)"
+  ],
+  "anims": [],
+  "reveal": [],
+  "imgs": []
+ },
+ {
+  "name": "11-filter_instagram",
+  "cls": "ig-filter-wrap",
+  "order": "filter_instagram",
+  "h": 334,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Wedding Filter | \"Instrument Serif\" 28px rgb(63, 63, 63)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h2.ig-filter-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "p.ig-filter-caption",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "200",
+    "dur": "1200"
+   },
+   {
+    "el": "div.ig-filter-link-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "400",
+    "dur": "1200"
+   }
+  ],
+  "imgs": []
+ },
+ {
+  "name": "12-wedding_wish",
+  "cls": "wedding-wish-wrap ",
+  "order": "wedding_wish",
+  "h": 1270,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Wedding Wish | \"Creattion Demo\" 43px rgb(63, 63, 63)",
+   "Katsudoto | \"Visia Pro Heavy\" 20px rgb(63, 63, 63)",
+   "Nora | \"Visia Pro Heavy\" 20px rgb(63, 63, 63)",
+   "Nora | \"Visia Pro Heavy\" 20px rgb(63, 63, 63)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "h1.wedding-wish-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.chitra-comment-box-wrap",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.comment-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.comment-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.comment-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.comment-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.comment-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.comment-item",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   },
+   {
+    "el": "div.more-comment-wrap.show",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1200"
+   }
+  ],
+  "imgs": []
+ },
+ {
+  "name": "13-greet_thanks",
+  "cls": "notes-container",
+  "order": "greet_thanks",
+  "h": 244,
+  "w": 390,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImg": "none",
+  "heads": [
+   "Thank You | \"Instrument Serif\" 28px rgb(63, 63, 63)"
+  ],
+  "anims": [],
+  "reveal": [],
+  "imgs": []
+ },
+ {
+  "name": "14-footnote",
+  "cls": "footnote-wrap",
+  "order": "footnote",
+  "h": 406,
+  "w": 390,
+  "bg": "rgb(83, 89, 74)",
+  "bgImg": "none",
+  "heads": [
+   "Chitra & Sandi | \"Creattion Demo\" 73px rgb(255, 255, 255)"
+  ],
+  "anims": [],
+  "reveal": [
+   {
+    "el": "p.footnote-date",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1000"
+   },
+   {
+    "el": "h1.footnote-title",
+    "kind": "fade-up",
+    "ornament": false,
+    "delay": "0",
+    "dur": "1500"
+   }
+  ],
+  "imgs": []
+ },
+ {
+  "name": "15-footer",
+  "cls": "footer",
+  "order": "",
+  "h": 319,
+  "w": 390,
+  "bg": "rgb(145, 155, 141)",
+  "bgImg": "none",
+  "heads": [],
+  "anims": [],
+  "reveal": [],
+  "imgs": []
+ }
+]

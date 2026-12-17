@@ -6,6 +6,7 @@ use App\Models\Invitation;
 use App\Models\Theme;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\File;
 use Tests\TestCase;
 
 class ChangeInvitationTemplateTest extends TestCase
@@ -47,6 +48,44 @@ class ChangeInvitationTemplateTest extends TestCase
             ->assertUnprocessable()->assertJsonValidationErrors('theme_id');
         $this->putJson('/invitations/'.$invitation->id.'/template', [])->assertUnprocessable()->assertJsonValidationErrors('theme_id');
         $this->assertSame($invitation->theme_id, $invitation->fresh()->theme_id);
+    }
+
+    public function test_dashboard_uses_the_selected_master_in_the_preview_after_saving_details(): void
+    {
+        config(['rimba.payments_enabled' => false]);
+        $this->artisan('rimba:themes-sync', ['--theme' => ['noir-vow', 'minimalis-burgundy']])->assertSuccessful();
+        $noir = Theme::where('slug', 'noir-vow')->firstOrFail();
+        $burgundy = Theme::where('slug', 'minimalis-burgundy')->firstOrFail();
+        $invitation = Invitation::factory()->for($noir)->create();
+
+        $this->actingAs($invitation->user)->put(route('invitations.update', $invitation), [
+            'bride' => 'Nadia Pelanggan',
+            'groom' => 'Arif Pelanggan',
+            'title' => 'Undangan Keluarga Nadia',
+            '_editor_return' => 'dashboard',
+            '_editor_section' => 'cover',
+        ])->assertRedirect(route('dashboard').'#cover')->assertSessionHasNoErrors();
+
+        $this->put(route('invitations.template', $invitation), [
+            'theme_id' => $burgundy->id,
+            '_editor_return' => 'dashboard',
+        ])->assertRedirect(route('dashboard').'#template')->assertSessionHasNoErrors();
+
+        $previewUrl = route('invitations.preview', [$invitation, '_rimba_editor' => 1]);
+        $dashboard = $this->get(route('dashboard'))->assertOk()
+            ->assertSee('data-current-id="'.$burgundy->id.'"', false)
+            ->assertSee('data-dashboard-preview-src="'.$previewUrl.'"', false)
+            ->assertSee('Undangan Keluarga Nadia');
+        $preview = $this->get($previewUrl)->assertOk()
+            ->assertSee('"templateId":"minimalis-burgundy"', false)
+            ->assertSee('Nadia Pelanggan')
+            ->assertSee('Arif Pelanggan');
+
+        if (getenv('RIMBA_VISUAL_FIXTURES') === '1') {
+            File::ensureDirectoryExists(storage_path('screenshots'));
+            File::put(storage_path('screenshots/customer-dashboard-burgundy-fixture.html'), $dashboard->getContent());
+            File::put(storage_path('screenshots/customer-preview-burgundy-fixture.html'), $preview->getContent());
+        }
     }
 
     public function test_another_customer_cannot_change_the_template(): void

@@ -2,34 +2,52 @@
 .admin-inbox{position:static}
 .admin-inbox>summary{list-style:none;position:relative;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border-radius:6px;color:var(--admin-ink);cursor:pointer}
 .admin-inbox>summary::-webkit-details-marker{display:none}
-.admin-inbox>summary:hover,.admin-inbox[open]>summary{background:#eaf0e7}
-.admin-inbox-count{position:absolute;top:0;right:-4px;min-width:20px;padding:1px 4px;border-radius:12px;background:var(--admin-accent);color:#fff;font:500 11px/18px var(--sans);text-align:center;font-variant-numeric:tabular-nums}
-.admin-inbox-panel{position:absolute;right:0;top:calc(100% + 8px);width:min(380px,calc(100vw - 32px));border:1px solid var(--admin-line);border-radius:8px;background:#fff;overflow:hidden}
+.admin-inbox>summary:hover,.admin-inbox[open]>summary{background:var(--admin-hover)}
+.admin-inbox-count{position:absolute;top:0;right:-4px;min-width:20px;padding:1px 4px;border-radius:12px;background:var(--admin-accent);color:var(--admin-on-accent);font:500 11px/18px var(--sans);text-align:center;font-variant-numeric:tabular-nums}
+.admin-inbox-panel{position:absolute;right:0;top:calc(100% + 8px);width:380px;border:1px solid var(--admin-line);border-radius:8px;background:var(--admin-surface);overflow:hidden}
 .admin-inbox-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px 0}
 .admin-shell .admin-inbox-heading h2{margin:0;font:500 20px/1.4 var(--sans);color:var(--admin-ink)}
 .admin-inbox-heading>a{display:flex;align-items:center;min-height:44px;color:var(--admin-accent);font-size:13px;text-decoration:underline;text-underline-offset:4px}
 .admin-inbox-status{margin:0;padding:0 20px 16px;color:var(--admin-muted);font-size:13px;line-height:1.6}
 .admin-inbox-login:not([hidden]){display:flex;align-items:center;min-height:44px;margin:0 20px 12px;color:var(--admin-accent);font-size:14px;text-decoration:underline;text-underline-offset:4px}
-.admin-inbox-list{list-style:none;padding:0;margin:0;max-height:min(480px,60dvh);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--admin-control) #fff;overscroll-behavior:contain}
+.admin-inbox-list{list-style:none;padding:0;margin:0;max-height:min(480px,60dvh);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--admin-control) var(--admin-surface);overscroll-behavior:contain}
 .admin-inbox-item{border-top:1px solid var(--admin-line)}
 .admin-inbox-item form{margin:0}
-.admin-inbox-item button{display:grid;gap:5px;width:100%;padding:16px 20px;border:0;border-radius:0;text-align:left;background:#fff;color:var(--admin-ink);font:400 14px/1.6 var(--sans);cursor:pointer;overflow-wrap:anywhere}
-.admin-inbox-item[data-unread=true] button{background:#f0f5ed}
-.admin-inbox-item button:hover{background:#eaf0e7}
-.admin-inbox-item-heading{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.admin-inbox-item button{display:grid;gap:4px;width:100%;padding:16px 20px;border:0;border-radius:0;text-align:left;background:var(--admin-surface);color:var(--admin-ink);font:400 14px/1.6 var(--sans);cursor:pointer;overflow-wrap:anywhere}
+.admin-inbox-item[data-unread=true] button{background:var(--admin-unread)}
+.admin-inbox-item button:hover{background:var(--admin-hover)}
+.admin-inbox-item-heading{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
 .admin-inbox-item-heading strong{font-weight:500;font-size:15px}
 .admin-inbox-item small{color:var(--admin-muted);font-size:12px;line-height:1.6}
-.admin-inbox-label{font-size:11px;line-height:1.7;border:1px solid var(--admin-control);padding:0 6px;border-radius:3px;color:var(--admin-muted)}
+.admin-inbox-label{font-size:11px;line-height:1.7;border:1px solid var(--admin-control);padding:0 8px;border-radius:3px;color:var(--admin-muted)}
 .admin-inbox-empty{padding:24px 20px;border-top:1px solid var(--admin-line);font-size:14px;line-height:1.7;color:var(--admin-muted)}
-.admin-inbox-history{max-height:none;overflow:visible;background:#fff;border:1px solid var(--admin-line);border-radius:8px;max-width:800px}
+.admin-inbox-history{max-height:none;overflow:visible;background:var(--admin-surface);border:1px solid var(--admin-line);border-radius:8px;max-width:800px}
 .admin-inbox-history>li:first-child{border-top:0}
 .admin-inbox-history .admin-inbox-item button{padding:20px 24px}
-.admin-order-toast{position:fixed;right:24px;bottom:24px;z-index:90;width:min(360px,calc(100vw - 32px));border:1px solid var(--admin-control);border-radius:8px;background:#fff;animation:admin-order-arrive .2s ease-out}
-.admin-order-toast button{display:grid;gap:5px;width:100%;border:0;background:transparent;color:var(--admin-ink);padding:18px 20px;text-align:left;font:400 14px/1.6 var(--sans);cursor:pointer}
+.admin-order-toast{position:fixed;right:24px;bottom:24px;z-index:90;width:min(360px,calc(100% - 32px));border:1px solid var(--admin-control);border-radius:8px;background:var(--admin-surface);animation:admin-order-arrive .2s ease-out}
+.admin-order-toast button{display:grid;gap:4px;width:100%;border:0;background:transparent;color:var(--admin-ink);padding:16px 20px;text-align:left;font:400 14px/1.6 var(--sans);cursor:pointer}
 .admin-order-toast strong{font-size:16px;font-weight:500}
 .admin-order-toast small{color:var(--admin-accent);text-decoration:underline;text-underline-offset:4px}
 .admin-order-toast span{overflow-wrap:anywhere}
-.admin-shell [data-inbox-count][hidden],.admin-shell [data-admin-order-toast][hidden]{display:none}
+.admin-shell [data-inbox-count][hidden],.admin-shell [data-admin-order-toast][hidden],.admin-shell [data-inbox-action-dot][hidden]{display:none}
+.admin-inbox-action-dot{position:absolute;bottom:6px;right:4px;width:10px;height:10px;border:2px solid var(--admin-surface);border-radius:50%;background:var(--admin-signal)}
+.admin-inbox-follow-ups{margin:0 20px 16px;padding:12px;border:1px solid var(--admin-signal-line);border-radius:8px;background:var(--admin-signal-wash)}
+.admin-shell .admin-inbox-follow-ups h3{margin:0 0 8px;font:500 13px/1.5 var(--sans);color:var(--admin-signal-ink)}
+.admin-inbox-follow-ups ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.admin-inbox-follow-ups a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:8px;border-radius:6px;color:var(--admin-ink);text-decoration:none}
+.admin-inbox-follow-ups a:hover{background:var(--admin-signal-hover)}
+.admin-inbox-follow-ups a>span:first-child{display:grid;gap:1px;min-width:0}
+.admin-inbox-follow-ups strong{font-weight:500;font-size:14px}
+.admin-inbox-follow-ups small{font-size:12px;line-height:1.5;color:var(--admin-muted)}
+.admin-inbox-follow-up-count{flex:none;min-width:24px;padding:0 8px;border-radius:12px;background:var(--admin-signal);color:var(--admin-on-accent);font:500 12px/22px var(--sans);text-align:center;font-variant-numeric:tabular-nums}
+.admin-inbox-follow-up-clear{margin:0;font-size:13px;line-height:1.6;color:var(--admin-muted)}
+.admin-inbox-follow-ups:has(.admin-inbox-follow-up-clear){border-color:var(--admin-line);background:var(--admin-surface)}
+.admin-shell .admin-inbox-follow-ups:has(.admin-inbox-follow-up-clear) h3{color:var(--admin-muted)}
+.admin-inbox-action{width:fit-content;padding:1px 8px;border-radius:4px;font-size:12px;font-weight:500;line-height:1.7;background:var(--admin-neutral-soft);color:var(--admin-muted)}
+.admin-inbox-item[data-follow-up=pending] .admin-inbox-action{background:var(--admin-signal-soft);color:var(--admin-signal-ink)}
+.admin-inbox-item[data-follow-up=pending] button{box-shadow:inset 3px 0 0 var(--admin-signal)}
+.admin-order-toast[data-priority=action]{border-color:var(--admin-signal-line);box-shadow:inset 4px 0 0 var(--admin-signal)}
+.admin-order-toast[data-priority=action] small{color:var(--admin-signal-ink);font-weight:500}
 @keyframes admin-order-arrive{from{opacity:.6;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:600px){.admin-shell .admin-topbar{gap:12px}.admin-shell .admin-topbar-actions{gap:10px}.admin-order-toast{right:16px;bottom:16px}.admin-inbox-history .admin-inbox-item button{padding:16px}}
+@media(max-width:600px){.admin-inbox-panel{position:fixed;top:72px;left:16px;right:16px;width:auto}.admin-shell .admin-topbar{gap:12px}.admin-shell .admin-topbar-actions{gap:12px}.admin-order-toast{right:16px;bottom:16px}.admin-inbox-history .admin-inbox-item button{padding:16px}}
 @media(prefers-reduced-motion:reduce){.admin-order-toast{animation:none}}

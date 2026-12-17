@@ -15,7 +15,7 @@ export async function buildCatalogThumbnail({key, output, config}, require) {
     const background = color(colors.bg, '#FAF9F6');
     const position = {
         'ivory-bloom-scroll':'north', 'olive-vow-scroll':'north', 'forma-vow-scroll':'north',
-        'sage-amour-scroll':'north', 'lentera-xi-scroll':'north', 'prada-melati':'south',
+        'sage-amour-scroll':'north', 'lentera-xi-scroll':'north', 'prada-melati':'south', 'timeless-romance':'north', 'flower-garden':'north', 'conte-fleuri-scroll':'north', 'orangerie-scroll':'north', 'paon-bordeaux-scroll':'north', 'salvia-scroll':'north',
     }[key] ?? 'centre';
     const destination = path.join(output, 'catalog-thumbnail.jpg');
     const temporary = destination + '.tmp';

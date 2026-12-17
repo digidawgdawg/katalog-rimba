@@ -1,0 +1,1040 @@
+{
+  "t614285c24a186920": {
+    "original": "M9 9h11v11H9zM5 15H4V4h11v1",
+    "section": "copy"
+  },
+  "t544b879f659d286b": {
+    "original": "Lanjut ke undangan",
+    "section": "cover"
+  },
+  "t8bed745e33d68f3e": {
+    "original": "Continue to the invitation",
+    "section": "cover"
+  },
+  "t0ecd3e9bcc082930": {
+    "original": "Gerbang harmoni",
+    "section": "cover",
+    "locale": "id"
+  },
+  "t8eabed48ed72e8fa": {
+    "original": "Dua hati",
+    "section": "cover",
+    "locale": "id"
+  },
+  "t31ae994c72fb3098": {
+    "original": "Menuju hari bahagia",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t77a5f7b74e898f84": {
+    "original": "Kutipan",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t3f6b9c9c29c60eb1": {
+    "original": "Mempelai",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t41533b6d0d098341": {
+    "original": "Galeri",
+    "section": "gallery",
+    "locale": "id"
+  },
+  "t665f534cefcf35ca": {
+    "original": "Film pernikahan",
+    "section": "video",
+    "locale": "id"
+  },
+  "tee4b1867ac850df6": {
+    "original": "Hari bahagia",
+    "section": "event",
+    "locale": "id"
+  },
+  "t3f0d64ed6b2551ad": {
+    "original": "Busana",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t678f1e81356b8147": {
+    "original": "Rangkaian acara",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t29a6a4cadc284c82": {
+    "original": "Gulungan kisah",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t775bec85b733aae1": {
+    "original": "Hongbao digital",
+    "section": "gift",
+    "locale": "id"
+  },
+  "t4ffef1ba6ee2a5eb": {
+    "original": "Bingkai foto",
+    "section": "copy",
+    "locale": "id"
+  },
+  "tf44d92ef4d4945bc": {
+    "original": "Doa dan harapan",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t2f4316fc29995906": {
+    "original": "Terima kasih",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t939741ea048777e1": {
+    "original": "Penutup",
+    "section": "closing",
+    "locale": "id"
+  },
+  "tcb10c43d23a51488": {
+    "original": "Belum ada bagian untuk ditampilkan.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t3d6735c6b0bb905c": {
+    "original": "Kepada Yth.",
+    "section": "cover",
+    "locale": "id"
+  },
+  "t218ea9d177ed850f": {
+    "original": "Tamu Undangan",
+    "section": "cover",
+    "locale": "id"
+  },
+  "tfc86203cfcd10756": {
+    "original": "Undangan pernikahan",
+    "section": "cover",
+    "locale": "id"
+  },
+  "ta825dea6caab02ba": {
+    "original": "Dua hati, satu perjalanan.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t9af24f508e9ae14f": {
+    "original": "Tanggal akan diumumkan",
+    "section": "cover",
+    "locale": "id"
+  },
+  "t5fc4809c41ecc77b": {
+    "original": "Hari",
+    "section": "event",
+    "locale": "id"
+  },
+  "t69023ec476beb208": {
+    "original": "Jam",
+    "section": "event",
+    "locale": "id"
+  },
+  "taac64545278e3655": {
+    "original": "Menit",
+    "section": "event",
+    "locale": "id"
+  },
+  "t31126b77f7f812a7": {
+    "original": "Detik",
+    "section": "event",
+    "locale": "id"
+  },
+  "tfa7f8f550e7dcb5f": {
+    "original": "Hari bahagia sedang berlangsung. Terima kasih atas doa Anda.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "ta6e82d7eec189315": {
+    "original": "Hari bahagia telah berlalu. Terima kasih atas doa dan restu Anda.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t178fe1829fa806d8": {
+    "original": "Simpan tanggal",
+    "section": "event",
+    "locale": "id"
+  },
+  "tad4bfe6dd576acf6": {
+    "original": "Putra dari",
+    "section": "copy",
+    "locale": "id"
+  },
+  "tda9e8076aad3b829": {
+    "original": "Putri dari",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t15e6dc1b43a298ea": {
+    "original": "Momen yang kami simpan bersama.",
+    "section": "gallery",
+    "locale": "id"
+  },
+  "t494e0843d958b988": {
+    "original": "Foto",
+    "section": "gallery",
+    "locale": "id"
+  },
+  "tdaec4988ee4ecd0a": {
+    "original": "Perbesar foto",
+    "section": "gallery",
+    "locale": "id"
+  },
+  "t90641fbdc9ec184d": {
+    "original": "Kisah kami dalam rangkaian gambar.",
+    "section": "video",
+    "locale": "id"
+  },
+  "tddadef4cd01a57de": {
+    "original": "Putar film",
+    "section": "video",
+    "locale": "id"
+  },
+  "tc5e880cf8003dffa": {
+    "original": "Film ilustratif dari foto demo.",
+    "section": "video",
+    "locale": "id"
+  },
+  "te0ba01b545c05167": {
+    "original": "Film belum dapat dimuat.",
+    "section": "video",
+    "locale": "id"
+  },
+  "t3f9986c055b6367b": {
+    "original": "Buka film di tab baru",
+    "section": "video",
+    "locale": "id"
+  },
+  "t4b52d344b5c635fd": {
+    "original": "Hari penuh kebahagiaan",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t1894deb2ccf6d110": {
+    "original": "Penghormatan dan ungkapan terima kasih kepada keluarga.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t3ba948d4920c535a": {
+    "original": "Lihat lokasi",
+    "section": "event",
+    "locale": "id"
+  },
+  "t9ab1876cb67d68b3": {
+    "original": "Waktu Indonesia Barat",
+    "section": "copy",
+    "locale": "id"
+  },
+  "te91019aef6b35c9b": {
+    "original": "Kami mengundang Anda hadir dengan busana sesuai panduan berikut.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t7ccf26b5668df200": {
+    "original": "Mohon hindari",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t890f9658a59cd26d": {
+    "original": "Rangkaian hari istimewa kami.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t411e1726334e1e6c": {
+    "original": "Turut mengundang",
+    "section": "inviting",
+    "locale": "id"
+  },
+  "t363e192fa6fe377b": {
+    "original": "Bab",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t5a36a1cf87694696": {
+    "original": "Tanda kasih",
+    "section": "gift",
+    "locale": "id"
+  },
+  "t47a3abe6fbd4b46e": {
+    "original": "Doa dan kehadiran Anda adalah hadiah yang berharga. Jika berkenan, tanda kasih dapat disampaikan melalui pilihan berikut.",
+    "section": "gift",
+    "locale": "id"
+  },
+  "t3d7a8de5d0d80187": {
+    "original": "Salin nomor rekening",
+    "section": "gift",
+    "locale": "id"
+  },
+  "tf64dd84bb972aff9": {
+    "original": "Salin alamat",
+    "section": "gift",
+    "locale": "id"
+  },
+  "t121399dbf35fded6": {
+    "original": "Kirim hadiah",
+    "section": "gift",
+    "locale": "id"
+  },
+  "tb5b6a897eb07e497": {
+    "original": "Nomor berhasil disalin.",
+    "section": "gift",
+    "locale": "id"
+  },
+  "t321a0737ce98e6d8": {
+    "original": "Alamat berhasil disalin.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t21bd2a54dc775a82": {
+    "original": "Belum dapat menyalin. Pilih teks lalu salin secara manual.",
+    "section": "gift",
+    "locale": "id"
+  },
+  "t4ee7d4726bcd3b66": {
+    "original": "Data contoh. Jangan melakukan transfer atau mengirim hadiah ke alamat ini.",
+    "section": "gift",
+    "locale": "id"
+  },
+  "t947d1067d52f015d": {
+    "original": "Abadikan momen kebahagiaan Anda.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t8623120b1cdc001d": {
+    "original": "Buat foto kenangan",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t0a9cb816fb483220": {
+    "original": "Pilih foto",
+    "section": "copy",
+    "locale": "id"
+  },
+  "te1cd5c157578bbb9": {
+    "original": "Simpan foto",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t6c2dc1e065ad5ec1": {
+    "original": "Bagikan",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t9aa66db9de9cebef": {
+    "original": "Ganti foto",
+    "section": "copy",
+    "locale": "id"
+  },
+  "te1dc5b9e3f3560bb": {
+    "original": "Pratinjau bingkai foto kenangan",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t5a0a5614c19274a9": {
+    "original": "Menyiapkan bingkai…",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t21500b7d2a999215": {
+    "original": "Foto belum dapat diproses. Coba foto lain.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t6cdfa79b4c5c345e": {
+    "original": "Foto diproses di perangkat Anda dan tidak diunggah ke server.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "taa99529094e51330": {
+    "original": "Foto siap dibagikan.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t436d619a89fdf6d2": {
+    "original": "Foto tersimpan.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "tef7a7b4b02c19554": {
+    "original": "Transportasi",
+    "section": "copy",
+    "locale": "id"
+  },
+  "td7e3ede34f7fdd62": {
+    "original": "Penginapan",
+    "section": "copy",
+    "locale": "id"
+  },
+  "tec302267e4c2df58": {
+    "original": "Catatan untuk tamu",
+    "section": "copy",
+    "locale": "id"
+  },
+  "ta96bd6ac0d41e0a3": {
+    "original": "Tuliskan doa terbaik Anda",
+    "section": "copy",
+    "locale": "id"
+  },
+  "tf69695e0983b9718": {
+    "original": "Nama",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "tcf193eb5e0d9dab1": {
+    "original": "Kehadiran",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t65d277fa7b5ddcc8": {
+    "original": "Hadir",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t6d2ab937f2239fca": {
+    "original": "Berhalangan",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t3001a80f5e82f882": {
+    "original": "Jumlah tamu",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t9fc755305ec7d125": {
+    "original": "Kirim ucapan",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t8bbc8bfa97107358": {
+    "original": "Mengirim…",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t7f6e0a24fa3fe441": {
+    "original": "Terima kasih. Ucapan Anda sudah kami terima.",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t2e46b30dc4880652": {
+    "original": "Ucapan Anda menunggu moderasi pasangan.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t677e2345c9246ea1": {
+    "original": "Ucapan belum terkirim. Coba kembali.",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t150bb5e328b9aa50": {
+    "original": "Lengkapi nama dan tuliskan ucapan (maksimal 500 karakter).",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t54fa6c2c49bbc898": {
+    "original": "Simulasi: ucapan tidak dikirim atau disimpan.",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "tacfde4f1e654403d": {
+    "original": "Simulasi berhasil. Ucapan tidak dikirim ke server.",
+    "section": "rsvp",
+    "locale": "id"
+  },
+  "t5964fb4e9d072903": {
+    "original": "Mohon konfirmasi sebelum",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t227b9de3ab17cf6c": {
+    "original": "Ucapan Anda",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t222b241c899e509d": {
+    "original": "Sampai bertemu di hari bahagia kami.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t934879ed4efc48f9": {
+    "original": "Putar musik",
+    "section": "sound",
+    "locale": "id"
+  },
+  "t4bf026af2c6e63de": {
+    "original": "Jeda musik",
+    "section": "sound",
+    "locale": "id"
+  },
+  "t1c209a872f1885dd": {
+    "original": "Musik belum dapat diputar.",
+    "section": "sound",
+    "locale": "id"
+  },
+  "t3be66b34d64305b8": {
+    "original": "Muat ulang",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t5289c79a8aede783": {
+    "original": "Undangan belum dapat ditampilkan.",
+    "section": "copy",
+    "locale": "id"
+  },
+  "t192462da10b62c62": {
+    "original": "Harmony gate",
+    "section": "cover",
+    "locale": "en"
+  },
+  "t4bb211d675b7d75d": {
+    "original": "Two hearts",
+    "section": "cover",
+    "locale": "en"
+  },
+  "td2650d3cdd8f0c0b": {
+    "original": "Counting down",
+    "section": "event",
+    "locale": "en"
+  },
+  "teb4cdebd82bf1194": {
+    "original": "Quote",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t671292352e7a3c75": {
+    "original": "The couple",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t352cfc749e55222e": {
+    "original": "Gallery",
+    "section": "gallery",
+    "locale": "en"
+  },
+  "t6c83389017a01e3a": {
+    "original": "Wedding film",
+    "section": "video",
+    "locale": "en"
+  },
+  "t742c537211ac15dc": {
+    "original": "The wedding day",
+    "section": "event",
+    "locale": "en"
+  },
+  "taec10bba70e308be": {
+    "original": "Dress code",
+    "section": "copy",
+    "locale": "en"
+  },
+  "td65fe279dcbbc811": {
+    "original": "Itinerary",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t85defe6a601bd17e": {
+    "original": "Our story scroll",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tedf509b4ee84142a": {
+    "original": "Digital hongbao",
+    "section": "gift",
+    "locale": "en"
+  },
+  "t88b73f92cd630d47": {
+    "original": "Photo frame",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t403cc21502ebdc1e": {
+    "original": "Wishes",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "t268bc1833e83306f": {
+    "original": "Thank you",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t438a61d455f73aed": {
+    "original": "Farewell",
+    "section": "closing",
+    "locale": "en"
+  },
+  "t57b008319b6218a5": {
+    "original": "No sections are available yet.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t37ceae1ccfc429ab": {
+    "original": "Dear",
+    "section": "cover",
+    "locale": "en"
+  },
+  "tcf33009dd115c53f": {
+    "original": "Our dear guest",
+    "section": "cover",
+    "locale": "en"
+  },
+  "t008a06a9f20ce5d5": {
+    "original": "Wedding invitation",
+    "section": "cover",
+    "locale": "en"
+  },
+  "te3cf9788d11abc83": {
+    "original": "Two hearts, one journey.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t6607d1e9b967744f": {
+    "original": "Date to be announced",
+    "section": "cover",
+    "locale": "en"
+  },
+  "t4b184a3bcd04444e": {
+    "original": "Counting down to our day",
+    "section": "copy",
+    "locale": "en"
+  },
+  "te08c0aa8f558f39f": {
+    "original": "Days",
+    "section": "event",
+    "locale": "en"
+  },
+  "t21e8492938abc179": {
+    "original": "Hours",
+    "section": "event",
+    "locale": "en"
+  },
+  "t4f846a84e7fc9ef6": {
+    "original": "Minutes",
+    "section": "event",
+    "locale": "en"
+  },
+  "t381a8e9699052f3a": {
+    "original": "Seconds",
+    "section": "event",
+    "locale": "en"
+  },
+  "t606b457a93d827d0": {
+    "original": "Our wedding day is happening now. Thank you for your wishes.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "teb6401404839cc80": {
+    "original": "Our wedding day has passed. Thank you for your love and blessings.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t51243858590ab3fd": {
+    "original": "Save the date",
+    "section": "event",
+    "locale": "en"
+  },
+  "tf9016197baabde71": {
+    "original": "Son of",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t6783b80757bd0e15": {
+    "original": "Daughter of",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t0ddf91ca4a97704c": {
+    "original": "Moments we keep together.",
+    "section": "gallery",
+    "locale": "en"
+  },
+  "td84eebada93efee1": {
+    "original": "Photo",
+    "section": "gallery",
+    "locale": "en"
+  },
+  "tb65021b6395dd0e8": {
+    "original": "Enlarge photo",
+    "section": "gallery",
+    "locale": "en"
+  },
+  "tfd6a842a66e6f869": {
+    "original": "Our story in moving pictures.",
+    "section": "video",
+    "locale": "en"
+  },
+  "t3b383e35ec00cc65": {
+    "original": "Play film",
+    "section": "video",
+    "locale": "en"
+  },
+  "tbceeefe2b21c189d": {
+    "original": "Illustrative film made from demo photos.",
+    "section": "video",
+    "locale": "en"
+  },
+  "t672499949ec8f0d9": {
+    "original": "The film could not be loaded.",
+    "section": "video",
+    "locale": "en"
+  },
+  "t96b900fe96bfdd36": {
+    "original": "Open the film in a new tab",
+    "section": "video",
+    "locale": "en"
+  },
+  "tcb433cf6064d52b8": {
+    "original": "A day full of joy",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tb6a02bbe8b2dad9f": {
+    "original": "Honouring and thanking our families.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t1cab3648fe12c576": {
+    "original": "View location",
+    "section": "event",
+    "locale": "en"
+  },
+  "t4492c2552780df1b": {
+    "original": "Western Indonesia Time",
+    "section": "copy",
+    "locale": "en"
+  },
+  "taa25bc94975936f1": {
+    "original": "We kindly invite you to dress according to the guide below.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "te96f394cab8ff460": {
+    "original": "Please avoid",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tece8b9d6113cf084": {
+    "original": "The flow of our special day.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tf334eff242a7f6a5": {
+    "original": "Together with our families",
+    "section": "inviting",
+    "locale": "en"
+  },
+  "t548c31f731ec2c86": {
+    "original": "Chapter",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t53d58601225a5cbd": {
+    "original": "With love",
+    "section": "gift",
+    "locale": "en"
+  },
+  "t72c186df21faff58": {
+    "original": "Your prayers and presence are a precious gift. Should you wish, a token of love may be sent through the options below.",
+    "section": "gift",
+    "locale": "en"
+  },
+  "t7d50b15dc1d56c4a": {
+    "original": "Copy account number",
+    "section": "gift",
+    "locale": "en"
+  },
+  "t7c4e5224f9d457fe": {
+    "original": "Copy address",
+    "section": "gift",
+    "locale": "en"
+  },
+  "t3d6455373b28b4d3": {
+    "original": "Send a gift",
+    "section": "gift",
+    "locale": "en"
+  },
+  "tac42f48da8e5abe3": {
+    "original": "Number copied.",
+    "section": "gift",
+    "locale": "en"
+  },
+  "te8417ec240d2bc4b": {
+    "original": "Address copied.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t787675fb5dc6b741": {
+    "original": "Unable to copy. Select the text and copy it manually.",
+    "section": "gift",
+    "locale": "en"
+  },
+  "tc57225b894f0f2e2": {
+    "original": "Sample details. Do not transfer money or send gifts to this address.",
+    "section": "gift",
+    "locale": "en"
+  },
+  "t69a653ea9c0d823c": {
+    "original": "Capture your moment of joy.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t58ed3dd172eb6652": {
+    "original": "Create a keepsake photo",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t118fb65601f78178": {
+    "original": "Choose a photo",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t149e02b675fa5de6": {
+    "original": "Save photo",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t29887a5ff9846ccc": {
+    "original": "Share",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tc5fbcb8b00ea0d6e": {
+    "original": "Change photo",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t488a0babdd0f57e1": {
+    "original": "Preparing the frame…",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tcf260c1e712dde9a": {
+    "original": "The photo could not be processed. Try another one.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "te7034320e3b6214b": {
+    "original": "Your photo is processed on your device and never uploaded.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "ta92735590b5deebd": {
+    "original": "Photo ready to share.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t75e8f86f059fff67": {
+    "original": "Photo saved.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "te5ffd6e65424dd64": {
+    "original": "Transportation",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t948b33404d9e81cf": {
+    "original": "Accommodation",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tbccc944706d3cd65": {
+    "original": "A note for our guests",
+    "section": "copy",
+    "locale": "en"
+  },
+  "td22481cf2d9108ae": {
+    "original": "Wishes and prayers",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tb0bb98bd398588df": {
+    "original": "Write your warmest wishes",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tdcd1d5223f73b3a9": {
+    "original": "Name",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "t0c4424ae627ee64a": {
+    "original": "Your wishes",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t4cecc708584fc197": {
+    "original": "Attendance",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "ta8efe09b47c789fd": {
+    "original": "Attending",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "tdef2fd7130c41763": {
+    "original": "Unable to attend",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "ta77e6219db3c3b83": {
+    "original": "Number of guests",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "ta495c12084661c46": {
+    "original": "Send wishes",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "tb8ed5279e897be5d": {
+    "original": "Sending…",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "t43b5ff537cf4dc16": {
+    "original": "Thank you. We have received your wishes.",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "tb6c449a20d0c8ad5": {
+    "original": "Your wishes are awaiting the couple's review.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t3a765c0196880bf3": {
+    "original": "Your wishes were not sent. Please try again.",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "tdfa5b8b0921a5596": {
+    "original": "Enter your name and a message (up to 500 characters).",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "t25a57a2ace3462a2": {
+    "original": "Simulation: wishes are not sent or stored.",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "tfcb468e1d4076cee": {
+    "original": "Simulation complete. Nothing was sent to the server.",
+    "section": "rsvp",
+    "locale": "en"
+  },
+  "t821b34e91f942ce8": {
+    "original": "Kindly reply by",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t4063530bcb0ee819": {
+    "original": "See you on our happy day.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "ta8d3be414362f911": {
+    "original": "Play music",
+    "section": "sound",
+    "locale": "en"
+  },
+  "t28c7e33aa9984efd": {
+    "original": "Pause music",
+    "section": "sound",
+    "locale": "en"
+  },
+  "t3aee8f08137e38c1": {
+    "original": "Unable to play the music.",
+    "section": "sound",
+    "locale": "en"
+  },
+  "taf6af592f6a377bf": {
+    "original": "Preparing your invitation…",
+    "section": "copy",
+    "locale": "en"
+  },
+  "tbdc090ec61e3fcfc": {
+    "original": "Reload",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t821fcdc0fa8c6eb6": {
+    "original": "The invitation cannot be displayed yet.",
+    "section": "copy",
+    "locale": "en"
+  },
+  "t82850d3ba28f51bd": {
+    "original": "Play prewedding video",
+    "section": "video"
+  },
+  "t066a66c29e2d63c5": {
+    "original": "Putar video prewedding",
+    "section": "video"
+  },
+  "t818cd7480430ffb4": {
+    "original": "Watch on YouTube",
+    "section": "video"
+  },
+  "t510bf990d2a6f32d": {
+    "original": "Tonton di YouTube",
+    "section": "video"
+  },
+  "t944969efb294d464": {
+    "original": "underline",
+    "section": "video"
+  },
+  "t3411a76548c311e7": {
+    "original": "Swipe photo gallery",
+    "section": "gallery"
+  },
+  "tc7006483e30444d5": {
+    "original": "Galeri foto yang dapat digeser",
+    "section": "gallery"
+  },
+  "t2f55863e032e37f9": {
+    "original": "Previous photo",
+    "section": "gallery"
+  },
+  "t62df4b395fa07b9a": {
+    "original": "Foto sebelumnya",
+    "section": "gallery"
+  },
+  "t894bb2b7ac07d55d": {
+    "original": "Next photo",
+    "section": "gallery"
+  },
+  "t0cf770cb3b3f9ffa": {
+    "original": "Foto berikutnya",
+    "section": "gallery"
+  },
+  "t267fb1d4af1b1fcb": {
+    "original": "Swipe left or right. Tap a photo to enlarge it.",
+    "section": "gallery"
+  },
+  "t378c20eca1b6e873": {
+    "original": "Geser kiri atau kanan. Ketuk foto untuk memperbesar.",
+    "section": "gallery"
+  },
+  "tce4a45043213f33e": {
+    "original": "Photos will appear here.",
+    "section": "gallery"
+  },
+  "t3aada6a133b8a59a": {
+    "original": "Foto akan ditampilkan di sini.",
+    "section": "gallery"
+  },
+  "t83185eb0307470f6": {
+    "original": "Photo gallery",
+    "section": "gallery"
+  },
+  "t2ca1266116cb33e9": {
+    "original": "Galeri foto",
+    "section": "gallery"
+  },
+  "t69e9e2930ad049fa": {
+    "original": "Close gallery",
+    "section": "gallery"
+  },
+  "tfcb7092c6c9abf2e": {
+    "original": "Tutup galeri",
+    "section": "gallery"
+  }
+}

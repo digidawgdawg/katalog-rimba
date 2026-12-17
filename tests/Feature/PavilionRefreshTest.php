@@ -32,11 +32,11 @@ class PavilionRefreshTest extends TestCase
         $this->get('/u/'.$invitation->slug)->assertOk()->assertSee('Nadia')->assertSee('Arif')->assertSee('pavilion-painted-leaf');
     }
 
-    public function test_six_generated_assets_have_integrity_and_all_flower_stems_have_transparency(): void
+    public function test_seven_generated_assets_have_integrity_and_all_flower_stems_have_transparency(): void
     {
         $root = resource_path('invitations/themes/floral/pavilion-romance/');
         $manifest = json_decode(file_get_contents($root.'assets.manifest.json'), true, flags: JSON_THROW_ON_ERROR);
-        $this->assertCount(6, $manifest['assets']);
+        $this->assertCount(7, $manifest['assets']);
         foreach ($manifest['assets'] as $asset) {
             $this->assertSame($asset['sha256'], hash_file('sha256', $root.$asset['path']));
             $this->assertFileExists(public_path('assets/renderers/pavilion-romance/'.substr($asset['path'], 7)));

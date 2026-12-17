@@ -41,8 +41,7 @@ export default function RenderSection({id,config,locale,mode,guest,videoUrl,subm
   if(id==='rundown')return <RundownSection config={c} locale={locale} animated={animated}/>;
   if(id==='turut')return <div className="vs-sheet vs-inviting"><Heading>{t.turut}</Heading>{c.turutMengundang.map((person,index)=><div data-vs-reveal="type" key={index}><h3>{person.name}</h3>{person.note&&<p>{person.note}</p>}</div>)}<OliveDivider/></div>;
   if(id==='closing'){
-    const share=safeUrl(c.shareUrl),message=[c.shareMessage||`${couple.bride.name} & ${couple.groom.name}`,share].filter(Boolean).join('\n');
-    return <div className="vs-sheet vs-closing"><Botanical/><Heading>{c.closing.heading}</Heading><p className="vs-prose" data-vs-reveal="type">{c.closing.text}</p>{c.gallery[0]&&<div className="vs-closing-photo" data-vs-reveal="photo"><Photo src={c.gallery[0].src} alt={c.gallery[0].alt}/></div>}<p className="vs-closing-names">{couple.bride.name} &amp; {couple.groom.name}</p>{c.closing.source&&<p className="vs-note">{c.closing.source}</p>}{share&&mode==='public'&&<a className="vs-text-button" href={`https://wa.me/?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer">{t.share}</a>}<footer className="vs-brand" aria-label="Rimba Digital"><RimbaLogo/></footer></div>;
+    return <div className="vs-sheet vs-closing"><Botanical/><Heading>{c.closing.heading}</Heading><p className="vs-prose" data-vs-reveal="type">{c.closing.text}</p>{c.gallery[0]&&<div className="vs-closing-photo" data-vs-reveal="photo"><Photo src={c.gallery[0].src} alt={c.gallery[0].alt}/></div>}<p className="vs-closing-names">{couple.bride.name} &amp; {couple.groom.name}</p>{c.closing.source&&<p className="vs-note">{c.closing.source}</p>}<footer className="vs-brand" aria-label="Rimba Digital"><RimbaLogo/></footer></div>;
   }
   return null;
 }

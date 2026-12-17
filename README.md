@@ -1,5 +1,16 @@
 # Rimba — Platform Undangan Digital
 
+## Catatan perubahan terbaru
+
+| Tanggal (WIB) | Jenis | Perubahan | Verifikasi |
+| --- | --- | --- | --- |
+| 5 Desember 2026 | Audit keamanan | Meninjau 21 pemeriksaan pada [SECURITY.md](SECURITY.md), termasuk pemindaian riwayat Git lokal dan audit dependensi. Audit menemukan advisori kritis pada dependensi preview tema. Konfigurasi hosting produksi belum diverifikasi. | 293 tes PHP lulus, 3 gagal pada impor WordPress, dan 2 dilewati. Seluruh 13 tes JavaScript terkait lulus. |
+| 5 Desember 2026 | Pengujian defensif | Memeriksa penanganan halaman 404/500, unggahan terlalu besar, input tidak valid, pembatasan permintaan, dan gangguan layanan login atau pembayaran pada lingkungan lokal. | 51 dari 54 tes lulus. Tiga kegagalan mengonfirmasi masalah impor WordPress. |
+| 5 Desember 2026 | Penghapusan | Menghapus konverter, ZIP contoh, opsi unduhan, panduan, dan tes khusus impor WordPress. Format yang tersedia untuk unggahan desain adalah ZIP Rimba dan ZIP Master. | Tes regresi memverifikasi bahwa format WordPress lama ditolak. |
+| 5 Desember 2026 | Perbaikan | Memperbaiki pratinjau gambar sampul ZIP Rimba saat libxml mengubah tanda kurung siku dalam penanda aset menjadi bentuk URL-encoded. | 68 tes PHP dan 3 tes JavaScript terkait impor serta panel desain lulus. |
+| 5 Desember 2026 | Penambahan sementara | Mencoba Filament 5.12.4 di `/admin/panel` untuk menampilkan ringkasan serta tabel pesanan, pelanggan, desain, dan paket. Uji coba kemudian dihentikan pada hari yang sama. | Pada tahap uji coba, 90 tes PHP lulus. Chromium memverifikasi login, pencarian, filter, dan logout tanpa pelanggaran CSP. |
+| 5 Desember 2026 | Penghapusan | Menghapus panel Filament, rute, tautan menu, dependensi Filament dan Livewire, aset, tes khusus, serta dua pengecualian Impeccable. Admin masuk lewat `/admin/login` dan pelanggan memakai `/dashboard`. | 87 tes regresi lulus dengan 671 assertion. Validasi Composer, persyaratan PHP, dan pemeriksaan rute lulus. |
+
 ## Eksekusi audit lanjutan (28 November 2026)
 
 Ketiga temuan audit lanjutan diterapkan tanpa mengubah tampilan, motion, atau thumbnail katalog:
@@ -127,6 +138,8 @@ Permintaan web sempat menghasilkan `Login sementara belum tersedia` karena subpr
 Regresi mencakup login serta pendaftaran di environment web yang semula gagal, pembuatan akun yang benar-benar tersimpan, email verifikasi, dan login berikutnya. Sebanyak 60 pengujian PHP terkait lulus, termasuk pemeriksaan sesi, batas login, isolasi admin/pelanggan, dan privasi pendaftaran. Pemeriksaan HTTP lokal setelah perbaikan menolak kredensial uji dengan pesan yang sesuai, tanpa error runtime; proses Node keluar normal dengan kode 0. Pendaftaran yang sebelumnya dibatalkan karena runtime gagal dapat dicoba ulang.
 
 ## Login admin tanpa autentikator (25 November 2026)
+
+Catatan rilis terbaru. Login admin lokal tetap memakai email dan kata sandi. Produksi mewajibkan kode dari aplikasi autentikator pada formulir yang sama. Petunjuk pemasangan dan penggantian perangkat ada di [panduan keamanan](SECURITY.md#admin).
 
 Sesuai permintaan pemilik, login admin memakai email dan kata sandi lalu langsung menuju `/admin`. Halaman OTP, kode pemulihan, rute dan perintah provisioning MFA, serta implementasi OTP PHP/Node telah dilepas. Akun admin lama yang pernah menyiapkan autentikator juga dapat memakai alur ini. Pembatasan percobaan login, verifikasi status email admin, pemeriksaan role, pergantian sesi, penolakan sesi usang, serta batas waktu tidak aktif tetap berlaku. Login pelanggan tetap memakai Better Auth yang terpisah.
 
@@ -1225,11 +1238,11 @@ Verifikasi: **182 tes JavaScript** terkait footer/rendering/interaksi dan **29 t
 | Isi undangan | Data pasangan, tanggal/jam/lokasi, peta, galeri, katalog musik, bahasa ID/EN, countdown, kalender, amplop digital, RSVP, dan ucapan. Cerita, unggah musik/video, warna/font, rundown, serta personalisasi dibatasi paket. |
 | Publikasi | Draf privat, preview untuk pemilik, tautan publik `/u/{slug}`, batalkan publikasi, masa aktif sejak pertama terbit, dan penolakan akses saat kedaluwarsa. |
 | Admin | Login/guard sendiri; ringkasan dan halaman Pesanan, Paket, Desain Undangan, Musik, Konten Beranda, Kontak, serta Pelanggan. Daftar memakai pencarian/filter/pagination sesuai kebutuhan. |
-| Desain undangan admin | Daftar dengan thumbnail, pencarian nama/alamat, filter kategori/status, dan halaman tambah/edit terpisah. Mendukung desain bawaan, impor ZIP Rimba/ekspor HTML WordPress, pratinjau desain tersembunyi, unduhan contoh, serta penghapusan permanen desain yang belum digunakan pelanggan. |
+| Desain undangan admin | Daftar dengan thumbnail, pencarian nama/alamat, filter kategori/status, dan halaman tambah/edit terpisah. Mendukung desain bawaan, impor ZIP Rimba, pratinjau desain tersembunyi, unduhan contoh, serta penghapusan permanen desain yang belum digunakan pelanggan. |
 | Konten beranda | Edit satu bagian per halaman, tambah/hapus FAQ dan ulasan, rating 1–5, validasi per kolom, serta penggantian foto hero. Simpan satu bagian mempertahankan bagian lainnya. |
 | Verifikasi demo | Admin dapat memverifikasi email pelanggan yang belum terverifikasi melalui menu Pelanggan, khusus environment `local`/`testing`; tindakan dicatat di log dan tidak mengirim email. |
 
-Template bawaan merupakan implementasi internal dengan varian desain. Template luar dapat disesuaikan ke format ZIP Rimba atau format ekspor HTML WordPress di bawah. Sistem mengolah HTML/CSS dan gambar lokal; URL preview, PHP, plugin, dan database WordPress tidak dijalankan atau disalin otomatis.
+Template bawaan merupakan implementasi internal dengan varian desain. Untuk mengimpor desain dari luar, siapkan HTML, CSS, dan gambar lokal sesuai struktur ZIP Rimba.
 
 ## Alur pelanggan dan aturan paket
 
@@ -1337,7 +1350,7 @@ Pengisian per section **6 November 2026** memakai gaya aplikasi Framed Sheet yan
 
 Validasi terkait: **109 tes PHP / 1.357 assertions dan seluruh 268 tes JavaScript lulus**, termasuk retensi isian/file, perpindahan bagian, batas paket, error resepsi, profil dan preview. Pemeriksaan PHP penuh terakhir pada workspace juga lulus: **520 tes / 6.078 assertions**. Pint dan parsing CSS lulus; aset navigasi lokal merespons HTTP 200. Tes yang sebelumnya mencari error resepsi di panel Acara diperbarui agar memeriksa panel Resepsi yang sekarang memilikinya, dengan pemeriksaan validasi/retensi data tetap tersedia. Screenshot desktop/mobile dari fixture terisolasi belum berhasil karena inspector mengalami `CDP timeout: Page.enable`.
 
-- Setelah pengguna berhenti mengetik sekitar 500 ms, perubahan teks dikirim untuk dirender ulang. Renderer yang sama digunakan oleh template bawaan, ZIP Rimba, dan hasil konversi HTML WordPress.
+- Setelah pengguna berhenti mengetik sekitar 500 ms, perubahan teks dikirim untuk dirender ulang. Renderer yang sama digunakan oleh template bawaan dan ZIP Rimba.
 - **Preview tidak menyimpan atau menerbitkan perubahan.** Pilih **Simpan Perubahan** untuk menerapkannya. Pada undangan yang sudah terbit, perubahan yang disimpan langsung terlihat oleh tamu.
 - Kolom **Nama tamu untuk preview** mencoba sapaan personal melalui parameter `to`. Nama ini tidak disimpan sebagai detail undangan atau respons RSVP. Tautan publik tetap memakai bentuk `/u/{slug}?to=Nama+Tamu`; nama tamu divalidasi maksimal 100 karakter dan ditampilkan sebagai teks yang di-escape.
 - Foto, musik, dan video baru ditampilkan setelah disimpan. Preview langsung tidak mengunggah atau menyimpan berkas dari formulir. Tautan **Buka versi tersimpan** selalu membuka data terakhir yang telah disimpan.
@@ -1418,7 +1431,7 @@ Thumbnail dapat dikelola melalui **Admin → Desain Undangan → Edit → Thumbn
 
 Pengaturan thumbnail memakai kolom `themes.thumbnail_path` dan `themes.thumbnail_removed`, ditambahkan melalui migrasi `2026_11_06_145007_add_thumbnail_fields_to_themes_table`. Backup juga perlu mencakup `storage/app/private/theme-thumbnails/`. Rollback kolom ditolak jika masih ada pengaturan thumbnail, agar referensi dan pilihan penghapusan tidak hilang.
 
-Format sampul HTML dan ekspor WordPress tetap tersedia di panduan **Format lama** pada halaman upload. Penjelasan `template.json`, `cover.html`, dan `style.css` di bawah berlaku untuk format lama tersebut, bukan paket master React.
+Panduan **Format lama: sampul HTML Rimba** pada halaman unggah menjelaskan struktur `template.json`, `cover.html`, dan `style.css`.
 
 Masuk sebagai admin → **Desain Undangan** (`/admin/themes`). Daftar menampilkan sampul, nama, kategori, sumber, dan status penayangan. Gunakan pencarian/filter untuk menemukan desain, **Pratinjau** untuk memeriksa hasil, atau **Edit** untuk mengubah identitas/penayangannya. Form tidak lagi ditumpuk pada setiap baris. Font dan palet Rimba tetap dipertahankan.
 
@@ -1468,59 +1481,12 @@ Isi `template.json`:
 - `cover.html` adalah fragmen sampul, tanpa `html/head/body`, script atau style inline. Wajib memakai `[[bride]]`, `[[groom]]`, `[[guest]]`, serta tautan `href="#invitation-content"`; tambahkan `data-open-invitation` untuk interaksi buka undangan yang sudah tersedia. Penanda opsional: `[[title]]`, `[[date]]`, `[[open_label]]`.
 - Gambar HTML/CSS menggunakan `[[asset:assets/nama-file.webp]]`, misalnya `<img src="[[asset:assets/couple.webp]]" alt="Pasangan">`. Hanya JPG/JPEG, PNG, dan WebP lokal yang diterima. Thumbnail harus menunjuk gambar di dalam ZIP.
 - `style.css` mendukung aturan CSS biasa dan `@media`; selector diberi lingkup `.imported-template`. Tidak mendukung CSS nesting, `@keyframes`, `@import`, font luar, URL eksternal atau URL data. Gunakan `var(--serif)` dan `var(--sans)` untuk font lokal Rimba.
-- Sampul dan gaya undangan dapat diganti; bagian data pasangan, acara, galeri, musik, RSVP, dan fitur paket tetap dirender oleh sistem Rimba. Nilai pelanggan di-escape dan HTML tidak dievaluasi sebagai Blade/PHP. Ini bukan impor bebas seluruh aplikasi/template pihak ketiga; template yang memakai JavaScript/PHP/WordPress perlu dikonversi dahulu.
+- Sampul dan gaya undangan dapat diganti; bagian data pasangan, acara, galeri, musik, RSVP, dan fitur paket tetap dirender oleh sistem Rimba. Nilai pelanggan di-escape dan HTML tidak dievaluasi sebagai Blade/PHP. Sesuaikan desain dari luar ke struktur ZIP Rimba dengan HTML, CSS, dan gambar lokal sebelum mengunggahnya.
 - Batas: ZIP terkompresi 10 MB atau batas PHP yang lebih kecil (ditampilkan pada form), maksimal 64 entri file/folder, total hasil ekstraksi 20 MB, setiap file 2 MB, HTML/CSS masing-masing 64 KB, JSON 16 KB, dan dimensi gambar 6000 × 6000 piksel. Satu folder pembungkus di dalam ZIP diperbolehkan.
 
 Impor menolak path traversal, symbolic link, file terenkripsi, nama ganda, file eksekutabel, HTML berbahaya, dan referensi aset yang tidak tersedia. File disimpan pada direktori UUID privat; jika penyimpanan/pencatatan gagal, paket baru dibersihkan. Endpoint aset hanya menyajikan CSS dan gambar terdaftar; HTML mentah serta manifest tidak disajikan. Gambar/CSS desain dapat diakses publik seperti aset katalog, tanpa data pelanggan.
 
 Metadata paket disimpan pada kolom JSON nullable `themes.template_package`. Migrasi `2026_11_02_084620_add_template_package_to_themes_table` sudah diterapkan di MySQL lokal; data tema lama tetap utuh. Backup perlu mencakup database dan `storage/app/private/templates/`. Rollback kolom ditolak jika masih ada paket ZIP agar referensinya tidak hilang. Penghapusan permanen desain yang tidak digunakan sudah tersedia. Penggantian arsip ZIP pada desain yang sudah ada belum tersedia; unggah sebagai desain baru lalu atur penayangannya.
-
-### Mengimpor tampilan WordPress
-
-Admin → **Desain Undangan → Tambah Desain → Upload ZIP → Contoh WordPress**. Contoh format kompatibilitas tersedia di `resources/template-starter/wordpress-example.zip` dengan nama **Cerita Bersama**; file teks sumbernya bernama `wordpress-template.json`, `wordpress-index.html`, dan `wordpress-style.css`. Isi ZIP memakai nama/jalur berikut:
-
-```text
-template.json
-index.html
-wp-content/
-  themes/rimba/style.css
-  uploads/couple.webp
-```
-
-Metadata `template.json`:
-
-```json
-{
-  "format": "rimba-wordpress-export",
-  "version": 1,
-  "name": "Cerita Bersama",
-  "slug": "cerita-wordpress",
-  "category": "Minimalis",
-  "design": "minimal",
-  "entry": "index.html",
-  "styles": ["wp-content/themes/rimba/style.css"],
-  "thumbnail": "wp-content/uploads/couple.webp"
-}
-```
-
-Pada HTML sampul hasil ekspor, tandai elemen data yang harus mengikuti dashboard:
-
-```html
-<span data-rimba-field="bride">Nama wanita</span>
-<span data-rimba-field="groom">Nama pria</span>
-<strong data-rimba-field="guest">Nama tamu</strong>
-<a data-rimba-open href="#invitation-content">Buka Undangan</a>
-```
-
-Penanda wajib: `bride`, `groom`, `guest`, serta tautan pembuka undangan. Penanda opsional: `title`, `date`, dan `open_label`; penanda teks `[[bride]]` dan sejenisnya juga tetap didukung. Ganti seluruh teks dinamis yang diperlukan dengan penanda yang sesuai. Ini mencegah nama pasangan lama tertinggal pada sampul statis.
-
-Pengimpor mengenali format secara otomatis, mengubah HTML sampul menjadi `cover.html`, menggabungkan maksimal delapan CSS yang didaftarkan, dan memindahkan gambar lokal ke nama hash pada folder aset privat. Jalur relatif CSS serta URL gambar berawalan `wp-content` disesuaikan ke aset dalam ZIP; **tidak ada pengambilan aset melalui jaringan**. `srcset` digantikan penggunaan gambar `src` utama. Atribut `style` pada elemen dipindahkan ke stylesheet dan melewati validasi CSS yang sama. Nama kelas body dipertahankan pada pembungkus `.wordpress-cover`, dengan gaya tetap di dalam lingkup template.
-
-Hasil impor tetap berupa **sampul dan gaya tampilan** yang terhubung ke isi undangan Rimba. Acara, galeri, musik, countdown, RSVP, pengeditan pelanggan, serta ketentuan paket ditangani Laravel. Paket disimpan tersembunyi sampai admin memeriksa pratinjau; daftar admin menandai sumber **WordPress · HTML**. Referensi `source: wordpress` disimpan dalam metadata JSON yang sudah ada, tanpa database WordPress atau migrasi tambahan.
-
-Gunakan HTML statis yang sudah disiapkan mengikuti contoh. Paket tema PHP mentah, ekspor Elementor JSON, backup WordPress/SQL, script/plugin, form/iframe, SVG, dan font/aset eksternal ditolak. CSS tertanam dalam tag `style` perlu dipindahkan ke file CSS. CSS biasa dan `@media` mengikuti batas format Rimba; masing-masing file sumber HTML/CSS maksimal 64 KB dan gabungan CSS hasil konversi juga maksimal 64 KB. Batas ZIP, jumlah entri, gambar, dan ukuran ekstraksi tetap sama. Template nyata perlu ditinjau dan disesuaikan saat file sumber tersedia; contoh ini menguji kontrak impor Laravel.
-
-Struktur tema WordPress asli mengikuti [Theme Structure](https://developer.wordpress.org/themes/core-concepts/theme-structure/) dan [Template Files](https://developer.wordpress.org/themes/classic-themes/basics/template-files/). Integrasi ini mengonversi tampilan statis ke sistem undangan Rimba.
 
 ### Template Minimalis Interaktif dari ZIP pelanggan
 
@@ -2228,6 +2194,7 @@ Preview katalog: `http://127.0.0.1:8000/preview/twilight-castle`. Demo mandiri: 
 - Instal dependensi frontend dan pastikan production build berhasil; uji tampilan serta alur end-to-end pada browser desktop/mobile.
 - Tentukan domain/hosting, HTTPS, document root `public/`, hak tulis `storage`/`bootstrap/cache`, backup terjadwal, dan pemantauan log.
 - Gunakan `APP_ENV=production`, `APP_DEBUG=false`, URL/domain serta cookie sesi yang sesuai; simpan kredensial hanya di environment server.
+- Pasang autentikator untuk setiap admin aktif dan uji login melalui domain staging. Ikuti [checklist keamanan Rimba](SECURITY.md#pemeriksaan-sebelum-rilis) untuk verifikasi hosting, penyimpanan, serta dependensi preview.
 - Gunakan mode pembayaran nyata, nonaktifkan demo/akses langsung, konfigurasi merchant dan endpoint HTTPS `/payments/midtrans`, lalu uji sandbox sampai settlement sebelum live.
 - Siapkan SMTP untuk verifikasi/pemulihan akun. Verifikasi manual oleh admin saat ini khusus dummy lokal dan tidak tersedia di produksi.
 - WhatsApp bantuan memakai tautan biasa. **Blast, reminder RSVP, dan pengiriman WhatsApp otomatis belum diimplementasikan**; label paket yang menyebutnya harus disesuaikan sebelum penjualan nyata.
@@ -2350,6 +2317,8 @@ Permintaan terbaru pengguna pada 5 November 2026 **menggantikan instruksi lama y
 Catatan HTTP database lokal: 13 URL preview master merespons 200 dengan cover dan bundle opening. Modern Editorial merespons 404 pada URL publik, sehingga tidak diklaim bisa dibuka di database aktif. Status/penanda penghapusan admin tidak dipulihkan. Source dan build Modern Editorial tetap mencakup fitur cover, serta pengujian database terisolasi memverifikasi keempat belas master. Pemeriksaan awal HTTP yang memakai variabel PowerShell berulang sempat mencetak status lama setelah 404; URL Modern Editorial diperiksa ulang dengan penanganan exception dan dikonfirmasi 404.
 
 ## Catatan perubahan
+
+Entri 5 Desember 2026 ada di [Catatan perubahan terbaru](#catatan-perubahan-terbaru).
 
 Perbaikan gorden dan cover Warm Narrative **6 November 2026**: gorden segitiga/garis CSS diganti dengan aset kain ivory transparan yang dibuat memakai skill imagegen. Lipatan, tali pengikat dan keliman melengkung berasal dari gambar; kiri/kanan memakai satu aset dengan mirror pada layer terpisah. `public/assets/invitation-curtain-ivory.webp` berukuran 768 × 1152 px / 74.364 byte, memiliki alpha nyata (sekitar 65% piksel sepenuhnya transparan), dan dioptimalkan dari keluaran asli tanpa menghapus file sumber generator. Rasio gambar dipertahankan; area atas dipotong melalui CSS agar kain dimulai dekat ikatan, tanpa garis potong segitiga atau pola garis sintetis. Ukuran responsif dan animasi tarik ke sisi luar tetap berada pada wrapper sehingga gambar tidak berubah skala atau terbalik mendadak saat Reduced Motion.
 

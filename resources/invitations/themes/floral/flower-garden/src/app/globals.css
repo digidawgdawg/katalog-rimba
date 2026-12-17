@@ -1,0 +1,383 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Flower Garden — a spring garden after the reference: mint linen (#EAF1E6) and cream (#F4EDDE) pages,
+ * plum Imperial Script titles (#723D4C), garden-green Halant copy (#3B5D3B). One continuous scroll;
+ * sections meet where their flower beds and landscapes overlap. Every element names its AOS entrance
+ * (see Stationery `aos`), then plants keep swaying (`goyang` ±3°), birds flap, butterflies wander and
+ * swans glide in from the edges.
+ */
+:root{--bg:#EAF1E6;--surface:#F4EDDE;--surface2:#723D4C;--text:#3B5D3B;--textMuted:#5E7560;--textDim:#8A9B87;--accent:#723D4C;--gold:#B89A5E;--goldLight:#DED19D;--goldDim:#8E7A4F;--font-display:Halant,Georgia,serif;--font-body:Halant,Georgia,serif;--font-script:'Imperial Script','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol{margin:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+.fg-master{--ink:#3B5D3B;--plum:var(--accent);--cream:var(--surface);--fg-ease:ease;--fg-play:paused;position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg) url(/assets/renderers/flower-garden/images/fg-linen.webp) 0 0/256px;color:var(--text);font:400 16px/1.6 var(--font-body)}
+.fg-master .rimba-slideshow{height:100%;width:100%}
+.fg-master [data-scroll-reader]{scrollbar-width:none;background:transparent}.fg-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.fg-master [data-continuous-sections] .master-slide{min-height:0}
+.fg-master .master-slide{overflow:clip}
+
+/* ——— Shared type ——— */
+.fg-sec{position:relative;padding:72px 24px;text-align:center;isolation:isolate}
+.fg-script{font:400 clamp(40px,11cqw,48px)/1.15 var(--font-script);color:var(--plum);overflow-wrap:anywhere;text-wrap:balance;padding-inline:.12em}
+.fg-eyebrow{font:400 16px/1.6 var(--font-body);color:var(--text)}
+.fg-lede{max-width:340px;margin:12px auto 30px;font-size:16px;line-height:1.6;color:var(--text)}
+.fg-prose{white-space:pre-line;overflow-wrap:anywhere}
+.fg-note{font-size:13px;line-height:1.7;color:var(--textMuted);margin-bottom:14px}
+.fg-hashtag{font:500 16px/1.6 var(--font-body);color:var(--plum)}
+.fg-art{display:block;pointer-events:none;user-select:none}.fg-art>img{display:block;width:100%;height:auto}
+.fg-ribbon{width:min(58%,230px);margin:0 auto 10px}
+.fg-button,.fg-text-button{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:44px;max-width:100%;padding:10px 26px;border:0;border-radius:999px;background:var(--plum);color:var(--goldLight);font:500 15px/1.4 var(--font-body);text-decoration:none;box-shadow:0 10px 20px -14px #3a1d25;transition:transform .2s,filter .2s}
+.fg-button:active{transform:scale(.97)}.fg-button:hover{filter:brightness(1.1)}
+.fg-text-button{background:transparent;box-shadow:none;color:var(--plum);padding:8px 4px;border-radius:0;text-decoration:underline;text-underline-offset:6px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+.fg-feedback{display:block;min-height:1em;font-size:13px;line-height:1.7;margin-top:10px;overflow-wrap:anywhere}
+.fg-photo-fallback{display:grid;place-items:center;width:100%;height:100%;background:#DCE6D6;font:400 60px var(--font-script);color:var(--plum)}
+.fg-card{position:relative;max-width:400px;margin:0 auto;padding:28px 22px;background:#F4EDDEF0;color:var(--ink);border-radius:18px;box-shadow:0 22px 40px -30px #3B5D3B;text-align:left}
+
+/* ——— Frames: the photograph sits in the hole, the carved frame above ——— */
+.fg-oval{position:relative;aspect-ratio:640/871;isolation:isolate}
+.fg-oval-ivory{aspect-ratio:620/856}
+.fg-oval-window{position:absolute;inset:18.4% 11% 7.4%;overflow:hidden;border-radius:50%;background:#DCE6D6}
+.fg-oval-ivory .fg-oval-window{inset:17.8% 10.6% 6.5%}
+.fg-oval-window img,.fg-filigree-window img{display:block;width:100%;height:100%;object-fit:cover}
+.fg-oval-frame,.fg-filigree-frame{position:absolute;inset:0;z-index:1;filter:drop-shadow(0 10px 14px #3B5D3B40)}
+.fg-filigree{position:relative;aspect-ratio:734/586;isolation:isolate}
+.fg-filigree-window{position:absolute;inset:29.4% 15.6% 22.6% 15.6%;overflow:hidden;border-radius:6px;background:#DCE6D6}
+
+/* ——— Sway, after the reference's `goyang`: ±3° about the stem ——— */
+.fg-sway>img{transform-origin:var(--fg-origin,50% 100%)}
+
+/* ——— Cover (the page under the top cover) ——— */
+.fg-cover{position:relative;min-height:100svh;padding:64px 20px 96px;text-align:center;overflow:hidden;display:flex;flex-direction:column;align-items:center}
+.fg-cover-mist{position:absolute;inset:0;z-index:-2;background:url(/assets/renderers/flower-garden/images/fg-cover-mist.webp) center/cover no-repeat}
+.fg-cover>.fg-art{position:absolute;z-index:-1}
+.fg-cover-faded{width:46%;bottom:30%}.fg-cover-faded-left{left:-12%}.fg-cover-faded-right{right:-12%;scale:-1 1}
+.fg-cover-cypress{width:19%;bottom:18%}.fg-cover-cypress-left{left:-3%}.fg-cover-cypress-right{right:-4%;width:24%}
+.fg-cover-blossom{width:52%;bottom:-3%}.fg-cover-blossom-left{left:-26%}.fg-cover-blossom-right{right:-26%;scale:-1 1}
+.fg-cover-copy{position:relative;z-index:2}
+.fg-cover-head .fg-eyebrow{letter-spacing:.04em}
+.fg-names{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 .22em;font-size:clamp(46px,14cqw,60px);line-height:1.1;margin-top:4px}
+.fg-amp{font-size:.8em}
+.fg-cover-stage{position:relative;z-index:1;width:min(68%,280px);margin:26px auto 10px}
+.fg-cover-crown{position:absolute;left:50%;top:-4%;width:74%;translate:-50% 0;z-index:2}
+.fg-cover-stage .fg-oval{width:100%}
+.fg-cover-stage>.fg-art{position:absolute;z-index:2}
+.fg-cover-stem{bottom:6%;width:30%}.fg-cover-stem-left{left:-28%}.fg-cover-stem-right{right:-26%}
+.fg-cover-bouquet{bottom:-12%;width:60%}.fg-cover-bouquet-left{left:-34%}.fg-cover-bouquet-right{right:-34%}
+.fg-cover-peony{left:50%;bottom:-16%;width:52%;translate:-50% 0;z-index:3!important}
+.fg-cover-butterfly-1{position:absolute;right:-12%;top:22%;width:22%;z-index:3}
+.fg-cover-butterfly-2{position:absolute;left:-14%;top:6%;width:18%;z-index:3}
+.fg-cover-foot{margin-top:34px}
+.fg-date{font:500 17px/1.6 var(--font-body);color:var(--plum)}
+.fg-guest{display:grid;gap:2px;margin:16px auto 0;padding:12px 26px;max-width:280px;border-radius:16px;background:#F4EDDECC;box-shadow:0 12px 24px -20px #3B5D3B}
+.fg-guest small{font-size:13px;color:var(--textMuted)}.fg-guest strong{font-weight:600;font-size:18px;color:var(--plum);overflow-wrap:anywhere}
+.fg-cover-foot .fg-hashtag{margin-top:12px}
+.fg-cover-ribbon{position:absolute;left:50%;bottom:22px;width:min(46%,190px);translate:-50% 0}
+
+/* ——— Greeting: the quote inside a ribbon wreath, a flower bed under it ——— */
+.fg-greeting{padding-top:56px;padding-bottom:0}
+.fg-quote{position:relative;width:min(100%,380px);aspect-ratio:743/703;margin:0 auto}
+.fg-quote-frame{position:absolute;inset:0}
+.fg-quote-copy{position:absolute;inset:25% 21% 11% 25%;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fg-quote-copy .fg-script{font-size:clamp(28px,8cqw,36px);line-height:1}
+.fg-quote-copy .fg-prose{font-size:clamp(12.5px,3.5cqw,15px);line-height:1.55}
+.fg-quote-copy blockquote{font:italic 400 clamp(12px,3.3cqw,14px)/1.5 var(--font-body);color:var(--plum)}
+
+/* Flower bed: two rows of stems growing from the outside in */
+.fg-bed{position:relative;height:clamp(170px,48cqw,220px);margin:12px -24px 0;pointer-events:none}
+.fg-bed>.fg-art{position:absolute;bottom:0}
+.fg-bed-1{width:16%}.fg-bed-2{width:15%}.fg-bed-3{width:11%}.fg-bed-4{width:30%}
+.fg-bed-left.fg-bed-1{left:-2%}.fg-bed-left.fg-bed-2{left:10%}.fg-bed-left.fg-bed-3{left:21%}.fg-bed-left.fg-bed-4{left:4%;z-index:1}
+.fg-bed-right.fg-bed-1{right:-2%}.fg-bed-right.fg-bed-2{right:10%}.fg-bed-right.fg-bed-3{right:21%}.fg-bed-right.fg-bed-4{right:4%;z-index:1}
+.fg-bed-garland{left:50%;width:42%;translate:-50% 0;z-index:2}
+
+/* ——— Couple ——— */
+.fg-couple{background:linear-gradient(transparent,#F4EDDE99 18%,#F4EDDE99 82%,transparent)}
+.fg-person{position:relative;margin-top:40px}
+.fg-person-name{font-size:clamp(36px,10cqw,44px)}
+.fg-person-stage{position:relative;width:min(58%,240px);margin:22px auto 64px}
+.fg-person-stage .fg-oval{width:100%;z-index:1}
+.fg-person-stage>.fg-art,.fg-person-stage>.fg-butterfly{position:absolute}
+.fg-person-faded{width:120%;left:-60%;bottom:8%;z-index:0;opacity:.85}
+.fg-person-blossom{width:110%;right:-62%;bottom:-6%;z-index:0}
+.fg-person-crown{left:50%;top:6%;width:78%;translate:-50% 0;z-index:2}
+.fg-person-stem{bottom:12%;width:34%;z-index:0}.fg-person-stem-left{left:-30%}.fg-person-stem-right{right:-32%}
+.fg-person-bouquet{bottom:-14%;width:62%;z-index:2}.fg-person-bouquet-left{left:-32%}.fg-person-bouquet-right{right:-32%}
+.fg-person-tulips{left:50%;bottom:-12%;width:80%;translate:-50% 0;z-index:2}
+.fg-person-peony{left:50%;bottom:-18%;width:46%;translate:-50% 0;z-index:3}
+.fg-person-butterfly{top:10%;right:-18%;width:24%;z-index:3}
+.fg-person-end .fg-person-butterfly{right:auto;left:-18%}
+.fg-parents{max-width:300px;margin:18px auto 0;font-size:15px;line-height:1.6}
+.fg-ig{display:inline-flex;align-items:center;gap:8px;min-height:40px;margin-top:10px;padding:6px 18px;border-radius:999px;background:var(--plum);color:var(--goldLight);font-size:14px;text-decoration:none}.fg-ig svg{width:16px;height:16px}
+.fg-separator{font-size:72px;line-height:1;margin:36px 0 -10px}
+
+/* ——— Save the date: frosted tiles over the gazebo ——— */
+.fg-savedate{padding-bottom:0;overflow:hidden;background:linear-gradient(#EAF1E600,#DDE9F0 30%,#EAF1E6 100%)}
+.fg-savedate>.fg-art{position:absolute;top:30px;z-index:-1}
+.fg-savedate-tree{width:22%}.fg-savedate-tree-left{left:-6%}.fg-savedate-tree-right{right:-6%;width:26%}
+.fg-savedate-hummingbird{position:absolute;right:10%;top:54px;width:20%;z-index:1}
+.fg-savedate-title{font-size:clamp(44px,12cqw,52px)}
+.fg-countdown{display:grid;grid-template-columns:repeat(2,minmax(0,112px));justify-content:center;gap:12px;margin:26px auto 22px}
+.fg-countdown>div{display:grid;place-content:center;aspect-ratio:1;border-radius:18px;background:#FFFFFF73;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid #FFFFFFA6;box-shadow:0 14px 28px -22px #3B5D3B}
+.fg-countdown dd{font:600 36px/1 var(--font-body);color:var(--plum);font-variant-numeric:tabular-nums}
+.fg-countdown dt{font-size:14px;margin-top:6px;color:var(--text)}
+.fg-savedate-garden{position:relative;width:calc(100% + 48px);margin:34px -24px 0;aspect-ratio:1/1.02}
+.fg-savedate-garden>.fg-art,.fg-savedate-garden>.fg-butterfly{position:absolute}
+.fg-savedate-hedge{left:-5%;right:-5%;width:110%;bottom:4%}
+.fg-savedate-gazebo{left:50%;bottom:8%;width:84%;translate:-50% 0}
+.fg-savedate-flower{bottom:0;z-index:1}
+.fg-savedate-flower-1{left:-6%;width:34%}.fg-savedate-flower-2{left:18%;width:30%;bottom:-3%}.fg-savedate-flower-3{right:16%;width:15%}.fg-savedate-flower-4{right:-2%;width:18%}.fg-savedate-flower-5{left:40%;width:38%;bottom:-2%;z-index:2}
+.fg-savedate-butterfly{right:14%;top:18%;width:14%}
+
+/* ——— Agenda: a tall gilt card holding a small landscape ——— */
+.fg-agenda{padding-top:56px;padding-bottom:40px}
+.fg-agenda-second{padding-top:8px;padding-bottom:72px}
+.fg-agenda-solo{padding-top:56px}
+.fg-agenda-title{font-size:clamp(40px,11cqw,48px)}
+.fg-dateline{margin-top:8px}
+.fg-weekday{font:400 34px/1.2 var(--font-script);color:var(--plum)}
+.fg-datebar{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:4px;font:500 18px/1.4 var(--font-body)}
+.fg-datebar span+span{padding-left:14px;border-left:1px solid var(--text)}
+.fg-event{position:relative;width:min(88%,360px);aspect-ratio:820/1237;margin:30px auto 0;isolation:isolate}
+.fg-event-card{position:absolute;inset:0;z-index:0;filter:drop-shadow(0 18px 24px #3B5D3B33)}
+.fg-event-land{position:absolute;left:11%;right:11%;top:13%;height:27%;overflow:hidden;border-radius:120px 120px 10px 10px;z-index:1;background:linear-gradient(#CFE4F3,#EAF1E6);-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.fg-event-land>.fg-art{position:absolute}
+.fg-event-mountains{left:-20%;width:140%;bottom:30%}
+.fg-event-meadow{left:-10%;width:120%;bottom:-2%}
+.fg-event-tree{bottom:10%;width:20%}.fg-event-tree-left{left:2%}.fg-event-tree-right{right:4%;width:16%}
+.fg-event-hedge{left:-10%;width:120%;bottom:-12%}
+.fg-event-edge{position:absolute;top:30%;bottom:2%;width:28%;z-index:2;pointer-events:none}
+.fg-event-edge>.fg-art{position:absolute;bottom:0}
+.fg-event-edge-left{left:-10%}.fg-event-edge-right{right:-10%}
+.fg-edge-1{width:56%;bottom:24%!important}.fg-edge-2{width:50%;bottom:10%!important}.fg-edge-3{width:100%}
+.fg-event-edge-left .fg-edge-1{left:2%}.fg-event-edge-left .fg-edge-2{left:30%}.fg-event-edge-left .fg-edge-3{left:-20%}
+.fg-event-edge-right .fg-edge-1{right:2%}.fg-event-edge-right .fg-edge-2{right:30%}.fg-event-edge-right .fg-edge-3{right:-20%}
+.fg-event-hummingbird{position:absolute;right:4%;top:8%;width:22%;z-index:3}
+.fg-event-copy{position:absolute;left:15%;right:15%;top:40%;bottom:16%;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.fg-rings{width:44px;height:33px;color:var(--plum)}
+.fg-event-copy h3{font-size:clamp(34px,9.5cqw,42px)}
+.fg-event-time{font:600 16px/1.4 var(--font-body);color:var(--plum)}
+.fg-venue{font:600 16px/1.4 var(--font-body);color:var(--plum);margin-top:6px}
+.fg-address{font-size:14px;line-height:1.5;max-width:230px;overflow-wrap:anywhere}
+.fg-actions{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:10px}
+.fg-actions .fg-button{min-height:40px;padding:8px 22px;font-size:14px}
+.fg-actions .fg-text-button{font-size:13px;min-height:36px}
+
+/* ——— Dress code ——— */
+.fg-dresscode{padding-bottom:0}
+.fg-dress h3{font:600 18px/1.4 var(--font-body);color:var(--plum);margin-top:14px}
+.fg-dress p{max-width:330px;margin:8px auto 0}
+.fg-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 18px;margin:24px auto 0;max-width:340px}
+.fg-swatch-item{display:grid;justify-items:center;gap:6px;width:64px}
+.fg-swatch{width:52px;height:52px;border-radius:50%;background:var(--fg-swatch);box-shadow:inset 0 0 0 3px #F4EDDE,0 0 0 1px var(--gold),0 8px 16px -10px #3B5D3B}
+.fg-swatch-item small{font-size:12px;line-height:1.3;overflow-wrap:anywhere}
+.fg-attire-avoid{margin-top:22px}.fg-attire-avoid h4{font:600 14px/1.4 var(--font-body);color:var(--plum)}.fg-attire-avoid p{font-size:14px}
+
+/* ——— Rundown: a cream card with an arched top and a dotted rail ——— */
+.fg-rundown{padding-bottom:90px}
+.fg-rundown-card{position:relative;max-width:360px;margin:26px auto 0;padding:58px 26px 40px;background:var(--cream);border-radius:180px 180px 22px 22px;box-shadow:0 0 0 1px #B89A5E66,0 0 0 7px var(--cream),0 0 0 8px #B89A5E55,0 22px 40px -30px #3B5D3B;text-align:left}
+.fg-rundown-corner{position:absolute;right:-10%;bottom:-48px;width:52%;height:200px;pointer-events:none}
+.fg-rundown-corner>.fg-art{position:absolute;bottom:0}
+.fg-rundown-stem{right:2%;width:34%;bottom:30px!important}.fg-rundown-bouquet{right:-10%;width:90%}.fg-rundown-peony{right:28%;width:50%;bottom:-10px!important}
+.fg-itinerary+.fg-itinerary{margin-top:28px}
+.fg-itinerary h3{text-align:center;font-size:clamp(32px,9cqw,40px);margin-bottom:14px}
+.fg-itinerary ol{list-style:none;padding:0 0 0 22px;position:relative}
+.fg-itinerary ol::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;border-left:2px dotted var(--plum)}
+.fg-itinerary li{position:relative;display:grid;grid-template-columns:62px 1fr;gap:10px;padding:8px 0;font-size:15px;line-height:1.5}
+.fg-itinerary li::before{content:"";position:absolute;left:-22px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--plum);box-shadow:0 0 0 3px var(--cream)}
+.fg-itinerary time{font-weight:600;color:var(--plum);font-variant-numeric:tabular-nums}
+
+/* ——— Gallery: one wide photograph, then pairs and a tall portrait ——— */
+.fg-gallery{padding-inline:16px}
+.fg-gallery-corner{position:absolute;top:0;width:34%;z-index:-1}.fg-gallery-corner-left{left:-6%;scale:1 -1}.fg-gallery-corner-right{right:-6%;scale:1 -1}
+.fg-collage{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:8px;margin-top:24px}
+.fg-collage>button{padding:0;border:0;background:#DCE6D6;color:inherit;display:block;overflow:hidden;border-radius:6px;box-shadow:0 10px 20px -16px #3B5D3B}
+.fg-collage img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.fg-collage>button:hover img{transform:scale(1.04)}
+.fg-span-wide{grid-column:span 2;aspect-ratio:3/2}.fg-span-half{aspect-ratio:1}.fg-span-tall{grid-row:span 2}
+.fg-master [data-gallery-hint]{margin:14px 0 0!important;font-size:12px!important;color:var(--textMuted)}
+.fg-master [data-gallery-controls]{display:none}
+.fg-master [data-gallery-dialog]{background:#1F2B1FF2!important;color:#fff!important}
+.fg-master [data-gallery-dialog] [data-gallery-controls]{display:flex}
+.fg-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.fg-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Love story: chapters in the gold filigree frame ——— */
+.fg-story{padding-bottom:0;overflow:hidden}
+.fg-story-vine{position:absolute;top:10px;width:30%;z-index:-1}.fg-story-vine-left{left:-8%}.fg-story-vine-right{right:-8%;scale:-1 1}
+.fg-story-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px -24px 0;padding:6px 24px 18px;scrollbar-width:none}.fg-story-track::-webkit-scrollbar{display:none}
+.fg-chapter{flex:0 0 100%;scroll-snap-align:center}
+.fg-chapter .fg-filigree{width:100%;max-width:380px;margin:0 auto}
+.fg-story-year{font:600 14px/1.6 var(--font-body);letter-spacing:.16em;color:var(--goldDim);margin-top:6px}
+.fg-chapter h3{font:400 clamp(30px,8.5cqw,36px)/1.2 var(--font-script);color:var(--plum);margin:2px 0 6px}
+.fg-chapter p{max-width:320px;margin:0 auto;font-size:15px;line-height:1.6}
+.fg-dots{display:flex;justify-content:center;gap:8px}.fg-dots i{width:8px;height:8px;border-radius:50%;background:#723D4C40;transition:background .3s,width .3s}.fg-dots i[data-active=true]{background:var(--plum);width:20px;border-radius:8px}
+.fg-story-bed{margin-top:22px}
+
+/* ——— Footage ——— */
+.fg-footage{position:relative;max-width:400px;margin:4px auto 0;padding-bottom:40px}
+.fg-footage-box{position:relative;z-index:1;padding:8px;background:var(--cream);border-radius:14px;box-shadow:0 0 0 1px #B89A5E66,0 22px 40px -28px #3B5D3B}
+.fg-film{position:relative}.fg-film video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#1F2B1F;border-radius:8px}
+.fg-film [role=alert]{color:var(--ink);padding-top:10px}
+.fg-footage>.fg-art{position:absolute;bottom:0;z-index:2}
+.fg-footage-stem{width:18%;bottom:20px}.fg-footage-stem-left{left:-8%}.fg-footage-stem-right{right:-8%}
+.fg-footage-flower{width:32%}.fg-footage-flower-left{left:-14%}.fg-footage-flower-right{right:-14%;scale:-1 1}
+.fg-footage-caption{margin-top:4px;font:400 30px/1.2 var(--font-script);color:var(--plum)}
+
+/* ——— RSVP: a garden bower round the form ——— */
+.fg-rsvp{overflow:hidden;padding-bottom:150px}
+.fg-rsvp-garden{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.fg-rsvp-garden>.fg-art{position:absolute}
+.fg-rsvp-tree{top:60px;width:24%}.fg-rsvp-tree-left{left:-10%}.fg-rsvp-tree-right{right:-10%;scale:-1 1}
+.fg-rsvp-sprig{top:0;width:34%}.fg-rsvp-sprig-left{left:-6%;scale:1 -1}.fg-rsvp-sprig-right{right:-6%;scale:-1 -1}
+.fg-rsvp-hang{top:-6px;width:40%}.fg-rsvp-hang-left{left:12%;scale:1 -1}.fg-rsvp-hang-right{right:12%;scale:-1 -1}
+.fg-rsvp-bird{top:110px;left:0}
+.fg-rsvp-bed{position:absolute;left:0;right:0;bottom:0;height:150px;pointer-events:none}
+.fg-rsvp-bed>.fg-art{position:absolute;bottom:0}
+.fg-rsvp-flower-left{left:-6%;width:44%}.fg-rsvp-flower-right{right:-6%;width:40%}
+.fg-rsvp form{margin-top:6px}.fg-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.fg-rsvp label{display:block;font-size:14px;color:var(--textMuted);margin-bottom:2px}
+.fg-rsvp input:not([type=radio]),.fg-rsvp textarea{width:100%;min-height:44px;margin:0 0 18px;padding:10px 14px;border:1px solid #3B5D3B33;background:#FFFFFFB3;border-radius:12px;font-size:16px;color:var(--ink)}
+.fg-rsvp textarea{resize:vertical}
+.fg-attendance{margin-bottom:16px!important}.fg-attendance legend{font-size:14px;color:var(--textMuted);margin-bottom:8px}
+.fg-attendance label{display:flex;align-items:center;gap:10px;min-height:40px;font-size:15px;color:var(--ink)}
+.fg-attendance input{width:18px;height:18px;accent-color:var(--plum);flex-shrink:0}
+.fg-rsvp button[type=submit]{display:flex;margin:6px 0 0 auto}
+
+/* ——— Gift: bank cards, then a lakeside view ——— */
+.fg-gift{padding-bottom:0;overflow:hidden}
+.fg-gift-ribbon{width:min(50%,200px)}
+.fg-accounts{display:grid;gap:14px;max-width:360px;margin:0 auto}
+.fg-account{text-align:center;padding:22px 20px}
+.fg-account h3{font:600 16px/1.4 var(--font-body);letter-spacing:.12em;color:var(--plum)}
+.fg-account-number{font:600 22px/1.5 var(--font-body);letter-spacing:.06em;margin:4px 0;font-variant-numeric:tabular-nums}
+.fg-account .fg-button{margin-top:12px}
+.fg-gift-land{position:relative;width:calc(100% + 48px);margin:40px -24px 0;aspect-ratio:1/.72}
+.fg-gift-land>.fg-art{position:absolute}
+.fg-gift-mountains{left:-10%;width:120%;top:4%}
+.fg-gift-lake{left:-10%;width:120%;bottom:8%}
+.fg-gift-tree{bottom:12%;width:18%}.fg-gift-tree-left{left:2%}.fg-gift-tree-right{right:2%}
+.fg-gift-shore{left:-5%;width:110%;bottom:-2%}
+.fg-gift-flower{bottom:0;z-index:1}.fg-gift-flower-left{left:-8%;width:40%}.fg-gift-flower-right{right:-6%;width:36%}
+.fg-gift-stem{left:26%;bottom:0;width:15%;z-index:1}
+
+/* ——— Families ——— */
+.fg-inviting .fg-ribbon{margin-bottom:6px}
+.fg-family{padding:14px 0}.fg-family+.fg-family{border-top:1px solid #3B5D3B1F}.fg-family h3{font:600 18px/1.4 var(--font-body);color:var(--plum)}.fg-family p{font-size:14px;color:var(--textMuted)}
+
+/* ——— Thank you: the note over the gazebo ——— */
+.fg-thanks{padding-top:40px;padding-bottom:40px;overflow:hidden}
+.fg-thanks-gazebo{width:min(92%,380px);margin:0 auto;opacity:.95}
+.fg-thanks-bed{position:relative;height:110px;margin:-120px -24px 0;pointer-events:none}
+.fg-thanks-bed>.fg-art{position:absolute;bottom:0}
+.fg-thanks-flower-1{left:-6%;width:34%}.fg-thanks-flower-2{left:22%;width:14%}.fg-thanks-flower-3{left:34%;width:32%;z-index:1}.fg-thanks-flower-4{right:16%;width:16%}.fg-thanks-flower-5{right:-6%;width:38%;z-index:1}
+.fg-note-card{position:relative;max-width:360px;margin:-6px auto 0;padding:30px 24px;background:#F4EDDEF2;border-radius:20px;box-shadow:0 0 0 1px #B89A5E55,0 22px 40px -30px #3B5D3B}
+.fg-note-card .fg-prose{margin-top:12px;font-size:15px}
+.fg-signoff{display:grid;margin-top:16px;font:600 16px/1.6 var(--font-body);color:var(--plum)}.fg-signoff span{font-weight:400;font-style:italic;color:var(--text)}
+
+/* ——— Footnote: the garden again, birds overhead ——— */
+.fg-footnote{padding:0;overflow:hidden}
+.fg-footnote-sky{position:absolute;inset:0 0 40%;z-index:-2;background:url(/assets/renderers/flower-garden/images/fg-sky.webp) center top/cover;-webkit-mask:linear-gradient(transparent,#000 18%,#000 70%,transparent);mask:linear-gradient(transparent,#000 18%,#000 70%,transparent)}
+.fg-footnote-copy{position:relative;z-index:2;padding:70px 24px 0}
+.fg-footnote-names{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .22em;font-size:clamp(44px,13cqw,56px);margin-top:4px}
+.fg-footnote-copy .fg-hashtag{margin-top:6px}
+.fg-footnote-flock{position:absolute;right:6%;top:30px;width:38%;z-index:1}
+.fg-bird-a{top:40px}.fg-bird-b{top:150px}.fg-bird-c{top:96px}
+.fg-footnote-scene{margin-top:-40px}
+.fg-brand{display:flex;justify-content:center;padding:36px 0 48px;background:var(--plum);color:var(--goldLight)}
+.fg-brand svg,.fg-brand img{height:34px;width:auto}
+
+/* ——— Garden scene (footnote; also the shape the opening cover follows) ——— */
+.fg-scene{position:relative;width:100%;aspect-ratio:1/1.18;isolation:isolate;pointer-events:none}
+.fg-scene>.fg-art,.fg-scene>.fg-swan{position:absolute}
+.fg-scene-sky{display:none}
+.fg-scene-mountains{left:-10%;width:120%;bottom:52%}
+.fg-scene-faded{width:42%;bottom:40%}.fg-scene-faded-left{left:-6%}.fg-scene-faded-right{right:-6%;scale:-1 1}
+.fg-scene-lake{left:-8%;width:116%;bottom:20%}
+.fg-scene-swan{width:20%;z-index:1}.fg-scene-swan-1{left:20%;bottom:24%}.fg-scene-swan-2{right:16%;bottom:21%;width:17%}
+.fg-scene-gate{left:50%;width:72%;bottom:14%;translate:-50% 0;z-index:2}
+.fg-scene-birdbath{left:50%;width:34%;bottom:12%;translate:-50% 0;z-index:2}
+.fg-scene-tree{width:56%;bottom:16%;z-index:1}.fg-scene-tree-left{left:-26%}.fg-scene-tree-right{right:-26%}
+.fg-scene-cypress{width:15%;bottom:18%;z-index:1}.fg-scene-cypress-left{left:4%}.fg-scene-cypress-right{right:4%;width:20%}
+.fg-scene-hedge{left:-6%;width:112%;bottom:8%;z-index:3}
+.fg-scene-bed{position:absolute;left:0;right:0;bottom:0;height:34%;z-index:4}
+.fg-scene-bed>.fg-art{position:absolute;bottom:0}
+.fg-bed-hollyhock-left{left:-8%;width:34%}.fg-bed-foxglove{left:18%;width:15%}.fg-bed-peony-left{left:2%;width:34%;bottom:-4%!important;z-index:1}
+.fg-bed-tulips{left:30%;width:40%;z-index:1}.fg-bed-delphinium{right:24%;width:14%}.fg-bed-lavender{left:30%;width:10%}
+.fg-bed-peony-right{right:-2%;width:36%;bottom:-6%!important;z-index:1}.fg-bed-hollyhock-right{right:-8%;width:32%}
+.fg-scene-bed .fg-bed-garland{left:50%;width:44%;bottom:-2%;translate:-50% 0;z-index:2}
+
+/* ——— Animals ——— */
+.fg-bird{position:absolute;left:0;width:clamp(40px,12cqw,56px);aspect-ratio:1;pointer-events:none;z-index:2;opacity:0}
+.fg-bird-body{position:relative;display:block;width:100%;height:100%}
+.fg-wing{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.fg-wing-1{opacity:1}
+.fg-butterfly{display:block;pointer-events:none}
+.fg-butterfly-path{display:block}
+.fg-butterfly img{display:block;width:100%;height:auto;transform-origin:50% 50%}
+.fg-swan{display:block}.fg-swan>img{display:block;width:100%;height:auto}
+.fg-hummingbird>img{transform-origin:40% 60%}
+
+.fg-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.fg-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px}
+
+/* ——— AOS: every element names its entrance; duration and delay come from --fg-dur / --fg-delay ——— */
+.fg-master[data-animation=on] [data-fg-reveal]{transition-property:opacity,transform;transition-duration:var(--fg-dur,1000ms);transition-timing-function:var(--fg-ease);transition-delay:var(--fg-delay,0ms)}
+.fg-master[data-animation=on] [data-fg-reveal][data-fg-state=pending]{opacity:0}
+.fg-master[data-animation=on] [data-fg-reveal=fade-up][data-fg-state=pending]{transform:translate3d(0,100px,0)}
+.fg-master[data-animation=on] [data-fg-reveal=fade-down][data-fg-state=pending]{transform:translate3d(0,-100px,0)}
+.fg-master[data-animation=on] [data-fg-reveal=fade-left][data-fg-state=pending]{transform:translate3d(100px,0,0)}
+.fg-master[data-animation=on] [data-fg-reveal=fade-right][data-fg-state=pending]{transform:translate3d(-100px,0,0)}
+.fg-master[data-animation=on] [data-fg-reveal=fade-down-left][data-fg-state=pending]{transform:translate3d(100px,-100px,0)}
+.fg-master[data-animation=on] [data-fg-reveal=fade-down-right][data-fg-state=pending]{transform:translate3d(-100px,-100px,0)}
+.fg-master[data-animation=on] [data-fg-reveal=fade-up-left][data-fg-state=pending]{transform:translate3d(100px,100px,0)}
+.fg-master[data-animation=on] [data-fg-reveal=fade-up-right][data-fg-state=pending]{transform:translate3d(-100px,100px,0)}
+.fg-master[data-animation=on] [data-fg-reveal=zoom-in][data-fg-state=pending]{transform:scale(.6)}
+.fg-master[data-animation=on] [data-fg-reveal=zoom-out][data-fg-state=pending]{transform:scale(1.2)}
+.fg-master[data-animation=on] [data-fg-reveal=zoom-in-up][data-fg-state=pending]{transform:translate3d(0,100px,0) scale(.6)}
+.fg-master[data-animation=on] [data-fg-reveal=zoom-in-down][data-fg-state=pending]{transform:translate3d(0,-100px,0) scale(.6)}
+.fg-master[data-animation=on] [data-fg-reveal=zoom-in-left][data-fg-state=pending]{transform:translate3d(100px,0,0) scale(.6)}
+.fg-master[data-animation=on] [data-fg-reveal=zoom-in-right][data-fg-state=pending]{transform:translate3d(-100px,0,0) scale(.6)}
+.fg-master[data-animation=on] [data-fg-reveal=zoom-out-up][data-fg-state=pending]{transform:translate3d(0,100px,0) scale(1.2)}
+/* Swans glide across the water from beyond the edge (the reference's slideLeft / slideRight, ease-out). */
+.fg-master[data-animation=on] [data-fg-reveal^=slide]{transition-timing-function:cubic-bezier(.15,.6,.3,1)}
+.fg-master[data-animation=on] [data-fg-reveal=slide-left][data-fg-state=pending]{transform:translate3d(250%,0,0);opacity:1}
+.fg-master[data-animation=on] [data-fg-reveal=slide-right][data-fg-state=pending]{transform:translate3d(-250%,0,0);opacity:1}
+
+/* ——— Ambient (Warisan): sway, flight, flutter; runs only while its section is on screen ——— */
+@keyframes fg-goyang{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes fg-fly{0%{opacity:0;transform:translate3d(-20cqw,40px,0)}8%{opacity:1}88%{opacity:1}100%{opacity:0;transform:translate3d(120cqw,-70px,0)}}
+@keyframes fg-float-y{from{transform:translateY(-5px) scaleY(.92)}to{transform:translateY(5px) scaleY(1)}}
+@keyframes fg-wing-1{0%{opacity:1}16.66%,100%{opacity:0}}
+@keyframes fg-wing-2{0%{opacity:0}16.66%{opacity:1}33.33%{opacity:0}83.33%,100%{opacity:1}}
+@keyframes fg-wing-3{0%{opacity:0}33.33%{opacity:1}50%{opacity:0}66.66%{opacity:1}83.33%,100%{opacity:0}}
+@keyframes fg-wing-4{0%{opacity:0}50%{opacity:1}66.66%,100%{opacity:0}}
+@keyframes fg-flap{from{transform:scaleX(1)}to{transform:scaleX(.35)}}
+@keyframes fg-wander{0%{transform:translate(0,0) rotate(-6deg)}25%{transform:translate(14px,-12px) rotate(4deg)}50%{transform:translate(4px,-22px) rotate(-2deg)}75%{transform:translate(-12px,-8px) rotate(6deg)}100%{transform:translate(0,0) rotate(-6deg)}}
+@keyframes fg-bob{from{transform:translateY(0)}to{transform:translateY(3px)}}
+@keyframes fg-hover{0%,100%{transform:translate(0,0)}50%{transform:translate(-4px,-6px)}}
+.fg-master[data-ambient=on] .fg-sway>img{animation:fg-goyang var(--fg-sway,5s) ease-in-out infinite alternate;animation-play-state:var(--fg-play)}
+.fg-master[data-ambient=on] .fg-bird{animation:fg-fly var(--fg-fly,14s) linear var(--fg-fly-delay,0s) infinite;animation-play-state:var(--fg-play)}
+.fg-master[data-ambient=on] .fg-bird-body{animation:fg-float-y 1.6s ease-in-out infinite alternate;animation-play-state:var(--fg-play)}
+.fg-master[data-ambient=on] .fg-wing{animation:fg-wing-1 .6s step-end infinite;animation-play-state:var(--fg-play)}
+.fg-master[data-ambient=on] .fg-wing-2{animation-name:fg-wing-2}.fg-master[data-ambient=on] .fg-wing-3{animation-name:fg-wing-3}.fg-master[data-ambient=on] .fg-wing-4{animation-name:fg-wing-4}
+.fg-master[data-ambient=on] .fg-butterfly-path{animation:fg-wander 8s ease-in-out infinite;animation-play-state:var(--fg-play)}
+.fg-master[data-ambient=on] .fg-butterfly img{animation:fg-flap .35s ease-in-out infinite alternate;animation-play-state:var(--fg-play)}
+.fg-master[data-ambient=on] .fg-butterfly-lilac .fg-butterfly-path{animation-duration:10s;animation-direction:reverse}
+.fg-master[data-ambient=on] .fg-swan>img{animation:fg-bob 3s ease-in-out infinite alternate;animation-play-state:var(--fg-play)}
+.fg-master[data-ambient=on] .fg-hummingbird>img{animation:fg-hover 1.8s ease-in-out infinite;animation-play-state:var(--fg-play)}
+.fg-master [data-fg-visible=true]{--fg-play:running}
+.fg-master:has(dialog[open]) [data-fg-visible=true]{--fg-play:paused}
+/* Without ambient motion a bird holds still in the sky instead of waiting off-stage. */
+.fg-master:not([data-ambient=on]) .fg-bird{opacity:1;transform:translate3d(30cqw,0,0)}
+.fg-master:not([data-ambient=on]) .fg-bird-b,.fg-master:not([data-ambient=on]) .fg-bird-c,.fg-master:not([data-ambient=on]) .fg-rsvp-bird{display:none}
+
+@media (prefers-reduced-motion:reduce){
+  .fg-master *,.fg-master *::before,.fg-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .fg-master [data-fg-state]{opacity:1!important;transform:none!important}
+  .fg-master .fg-bird{display:none}
+}
+.fg-master[data-animation=off] [data-fg-state]{opacity:1!important;transform:none!important;transition:none!important}
+@media (min-width:700px){.fg-sec{padding-inline:40px}}

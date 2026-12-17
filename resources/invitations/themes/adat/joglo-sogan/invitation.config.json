@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "templateId": "joglo-sogan",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Dengan doa dan restu",
+    "text": "Assalamu'alaikum warahmatullahi wabarakatuh.\nDengan memohon rahmat Allah SWT, kami mengundang Bapak, Ibu, Saudara, dan sahabat terkasih untuk hadir serta memberikan doa restu pada pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima kasih",
+    "text": "Doa restu dan kehadiran Anda adalah bagian terindah dari hari bahagia kami. Semoga langkah ini senantiasa dilimpahi keberkahan.",
+    "source": "#SekarDanBagas"
+  },
+  "couple": {
+    "bride": {
+      "name": "Sekar",
+      "fullName": "Sekar Ayu Hadiningrat",
+      "parents": "Putri dari Bapak Suryadi & Ibu Ratna",
+      "photo": "/assets/renderers/joglo-sogan/images/demo-bride.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Bagas",
+      "fullName": "Bagas Wiratama",
+      "parents": "Putra dari Bapak Wicaksono & Ibu Puspita",
+      "photo": "/assets/renderers/joglo-sogan/images/demo-groom.webp",
+      "instagram": ""
+    },
+    "quote": "Dua hati berlabuh, dua keluarga bertaut. Bersama, merawat cinta dan doa sepanjang usia.",
+    "hashtag": "#SekarDanBagas"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "16.00 WIB",
+      "venue": "Pendopo Keluarga Hadiningrat",
+      "address": "Surakarta, Jawa Tengah",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surakarta",
+      "startISO": "2028-02-20T16:00:00+07:00",
+      "endISO": "2028-02-20T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi Pernikahan",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "18.00 WIB",
+      "venue": "Pendopo Ndalem Kusuma",
+      "address": "Surakarta, Jawa Tengah",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surakarta",
+      "startISO": "2028-02-20T18:00:00+07:00",
+      "endISO": "2028-02-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-02-20T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/joglo-sogan/images/demo-couple.webp",
+      "alt": "Sekar dan Bagas di pendopo - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/joglo-sogan/images/demo-bride.webp",
+      "alt": "Potret mempelai wanita - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/joglo-sogan/images/demo-groom.webp",
+      "alt": "Potret mempelai pria - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/joglo-sogan/audio/ivory-waltz.wav",
+    "file": "",
+    "title": "Ivory Waltz",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Sebuah pertemuan",
+      "year": "2022",
+      "description": "Dari perkenalan sederhana, kami menemukan percakapan yang selalu ingin dilanjutkan.",
+      "image": "/assets/renderers/joglo-sogan/images/demo-couple.webp"
+    },
+    {
+      "chapter": "Menuju satu tujuan",
+      "year": "2027",
+      "description": "Dengan restu kedua keluarga, kami memilih untuk melangkah bersama, menjaga cinta dan saling menguatkan.",
+      "image": ""
+    }
+  ],
+  "dressCode": {
+    "theme": "Batik & busana nusantara",
+    "description": "Kami menyambut busana adat atau formal yang nyaman dengan sentuhan warna perayaan berikut.",
+    "colors": [
+      {
+        "hex": "#762A32",
+        "name": "Merlot"
+      },
+      {
+        "hex": "#8B946E",
+        "name": "Sage"
+      },
+      {
+        "hex": "#D8BC86",
+        "name": "Champagne"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Suryadi",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Wicaksono",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "gallery",
+      "video",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "extras",
+      "guestinfo",
+      "gift",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F1E6D0",
+      "surface": "#FBF5E9",
+      "surface2": "#E3D2B2",
+      "text": "#3E2617",
+      "textMuted": "#6B4E3A",
+      "textDim": "#7D6450",
+      "accent": "#4A2C1A",
+      "gold": "#8C6A33",
+      "goldLight": "#D6B57C",
+      "goldDim": "#7A5A2B",
+      "paper": "#FBF5E9",
+      "ink": "#4A2C1A",
+      "paperMuted": "#6B4E3A"
+    },
+    "typography": {
+      "displayFont": "Cinzel",
+      "bodyFont": "Cormorant Garamond",
+      "scriptFont": "Pinyon Script"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/joglo-sogan/video/paper-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-02-10",
+  "shareMessage": "Dengan memohon doa restu, Sekar dan Bagas mengundang Anda untuk menjadi bagian dari hari bahagia kami."
+}

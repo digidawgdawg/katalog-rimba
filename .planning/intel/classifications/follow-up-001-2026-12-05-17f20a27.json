@@ -1,0 +1,19 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/anti-slop/follow-up-001-2026-12-05.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Tindak lanjut audit UI Katalog Rimba",
+  "summary": "Follow-up to UI audit findings 1, 3, and 4: catalog page redirects, local WOFF2 invitation fonts, and 44 px footer touch targets, with verification results.",
+  "scope": ["catalog pagination redirects", "CatalogController", "invitation fonts", "local WOFF2 font assets", "Google Fonts requests", "footer language toggle touch targets", "rimba.css footer styles", "Chromium browser verification"],
+  "cross_refs": [
+    "docs/anti-slop/audit-001-2026-12-05.md",
+    "app/Http/Controllers/CatalogController.php",
+    "resources/views/components/invitation-fonts.blade.php",
+    "public/assets/fonts/invitation-fonts.css",
+    "public/assets/rimba.css"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

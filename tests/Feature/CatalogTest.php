@@ -74,7 +74,7 @@ class CatalogTest extends TestCase
         $this->seed(CatalogSeeder::class);
         Plan::where('slug', 'kenangan')->update(['price' => 175000]);
 
-        $this->get('/')->assertOk()->assertSee('175.000')->assertSee('Undangan digital, sepenuh cerita.');
+        $this->get('/')->assertOk()->assertSee('175.000')->assertSeeText('Undangan digital, sepenuh cerita.');
     }
 
     public function test_catalog_filters_categories_and_hides_inactive_themes(): void
@@ -122,13 +122,36 @@ class CatalogTest extends TestCase
             ->assertSee('<title>Preview '.$theme->name.' — Rimba</title>', false)
             ->assertDontSee('Gunakan Desain Ini')->assertDontSee('id="main-nav"', false)
             ->assertDontSee('id="footer"', false)->assertDontSee('data-catalog-page', false)
-            ->assertDontSee('data-customer-preview-nav', false)->assertDontSee('Kembali ke katalog');
+            ->assertDontSee('data-customer-preview-nav', false);
 
         $document = new \DOMDocument;
         $document->loadHTML($response->getContent(), LIBXML_NOERROR | LIBXML_NOWARNING);
         $xpath = new \DOMXPath($document);
         $this->assertSame(0, $xpath->query('//nav')->length);
         $this->assertSame(1, $xpath->query('//*[@data-preview-phone-screen]//iframe')->length);
+    }
+
+    public function test_customer_preview_shows_a_showroom_beside_the_phone_with_the_way_back_and_the_way_to_order(): void
+    {
+        $previous = Theme::factory()->create(['category' => 'Floral', 'name' => 'Floral Pagi']);
+        Theme::factory()->create(['category' => 'Minimalis', 'name' => 'Minimal Sela']);
+        $theme = Theme::factory()->create(['category' => 'Floral', 'name' => 'Floral Senja']);
+        $next = Theme::factory()->create(['category' => 'Floral', 'name' => 'Floral Malam']);
+
+        $response = $this->get('/preview/'.$theme->slug.'?kategori=Floral&page=2&to=Keluarga+Hadi')->assertOk();
+
+        $document = new \DOMDocument;
+        $document->loadHTML($response->getContent(), LIBXML_NOERROR | LIBXML_NOWARNING);
+        $xpath = new \DOMXPath($document);
+        $showroom = $xpath->query('//*[@data-preview-showroom]')->item(0);
+        $this->assertNotNull($showroom);
+        $this->assertSame('Floral Senja', trim($xpath->query('.//h2', $showroom)->item(0)->textContent));
+        $this->assertSame(route('catalog', ['kategori' => 'Floral', 'page' => 2]).'#theme-'.$theme->slug, $xpath->query('.//a[contains(@class, "showroom-back")]', $showroom)->item(0)->getAttribute('href'));
+        $this->assertSame(route('home', ['tema' => $theme->slug]).'#package', $xpath->query('.//*[@data-preview-choose]', $showroom)->item(0)->getAttribute('href'));
+        $this->assertSame('Keluarga Hadi', $xpath->query('.//input[@name="to"]', $showroom)->item(0)->getAttribute('value'));
+        $this->assertSame(route('preview', ['theme' => $previous->slug, 'kategori' => 'Floral', 'to' => 'Keluarga Hadi']), $xpath->query('.//a[@rel="prev"]', $showroom)->item(0)->getAttribute('href'));
+        $this->assertSame(route('preview', ['theme' => $next->slug, 'kategori' => 'Floral', 'to' => 'Keluarga Hadi']), $xpath->query('.//a[@rel="next"]', $showroom)->item(0)->getAttribute('href'));
+        $response->assertDontSee('Minimal Sela');
     }
 
     public function test_preview_rejects_invalid_catalog_return_parameters(): void
@@ -284,6 +307,17 @@ class CatalogTest extends TestCase
         $this->get('/katalog?kategori=Populer')->assertOk()->assertViewHas('themes', fn ($themes) => $themes->count() === 8 && $themes->total() === 9)->assertSee('kategori=Populer')->assertDontSee('Bukan populer');
     }
 
+    public function test_phones_and_tablets_page_through_six_designs_while_desktops_page_through_eight(): void
+    {
+        Theme::factory()->count(14)->create();
+
+        $this->get('/katalog')->assertOk()->assertViewHas('themes', fn ($themes) => $themes->count() === 8 && $themes->lastPage() === 2);
+        $this->withUnencryptedCookie('rimba_catalog_density', 'regular')->get('/katalog')->assertOk()->assertViewHas('themes', fn ($themes) => $themes->count() === 8);
+        $this->withUnencryptedCookie('rimba_catalog_density', 'compact')->get('/katalog?page=3')->assertOk()
+            ->assertViewHas('themes', fn ($themes) => $themes->count() === 2 && $themes->lastPage() === 3)
+            ->assertSee('data-per-page="6"', false);
+    }
+
     public function test_catalog_numbered_pagination_keeps_the_category_and_disables_only_the_boundaries(): void
     {
         Theme::factory()->count(25)->create(['category' => 'Floral']);
@@ -344,12 +378,38 @@ class CatalogTest extends TestCase
         }
     }
 
+    public function test_catalog_redirects_stale_page_to_last_page_with_category_and_language(): void
+    {
+        $themes = Theme::factory()->count(9)->create(['category' => 'Floral']);
+        Theme::factory()->count(12)->create(['category' => 'Adat']);
+
+        $lastPage = route('catalog', ['kategori' => 'Floral', 'lang' => 'en', 'page' => 2]);
+
+        $this->get('/katalog?kategori=Floral&page=999&lang=en')->assertRedirect($lastPage);
+        $this->get($lastPage)->assertOk()
+            ->assertViewHas('themes', fn ($themes): bool => $themes->currentPage() === 2 && $themes->total() === 9)
+            ->assertSee($themes->last()->name);
+    }
+
+    public function test_catalog_redirects_stale_page_in_empty_category_to_first_page(): void
+    {
+        Theme::factory()->create(['category' => 'Floral']);
+
+        $firstPage = route('catalog', ['kategori' => 'Adat', 'page' => 1]);
+
+        $this->get('/katalog?kategori=Adat&page=999')->assertRedirect($firstPage);
+        $this->get($firstPage)->assertOk()
+            ->assertSee('Tema sedang disiapkan.')
+            ->assertDontSee('class="catalog-pagination"', false);
+    }
+
     public function test_preview_is_an_invitation_and_escapes_the_guest_name(): void
     {
         $theme = Theme::factory()->create();
 
         $this->invitationDocument('/preview/'.$theme->slug.'?to='.urlencode('<script>alert(1)</script>'))
-            ->assertOk()->assertSee('Buka Undangan')->assertDontSee('<script>alert(1)</script>', false);
+            ->assertOk()->assertSee('Buka Undangan')->assertSee('Hawa <span>&amp;</span> Adam', false)
+            ->assertDontSee('<script>alert(1)</script>', false);
     }
 
     public function test_inactive_preview_is_not_public(): void
@@ -379,7 +439,8 @@ class CatalogTest extends TestCase
             ->assertSeeInOrder(['id="benefit"', 'id="process"', 'id="catalog"', 'id="package"', 'id="faq"'], false)
             ->assertDontSee('id="start"', false);
         $this->actingAs(User::factory()->create(), 'web')->get('/checkout?paket=kenangan&tema=senandung')
-            ->assertOk()->assertViewHas('selectedTheme', fn ($theme) => $theme->slug === 'senandung');
+            ->assertOk()->assertSee('placeholder="Pernikahan Adam &amp; Hawa"', false)->assertSee('placeholder="adam-hawa"', false)
+            ->assertViewHas('selectedTheme', fn ($theme) => $theme->slug === 'senandung');
     }
 
     public function test_inactive_theme_cannot_be_selected_from_home(): void
@@ -393,28 +454,28 @@ class CatalogTest extends TestCase
     {
         $this->seed(CatalogSeeder::class);
 
-        $this->get('/en')->assertOk()->assertSee('Digital invitations, made personal.')
+        $this->get('/en')->assertOk()->assertSeeText('Digital invitations, made personal.')
             ->assertSee('Choose Kenangan')->assertSessionHas('site_locale', 'en');
         $this->get('/login')->assertOk()->assertSee('Sign in');
-        $this->get('/?lang=id')->assertOk()->assertSee('Undangan digital, sepenuh cerita.')->assertSessionHas('site_locale', 'id');
-        $this->get('/?lang=invalid')->assertOk()->assertSee('Undangan digital, sepenuh cerita.');
+        $this->get('/?lang=id')->assertOk()->assertSeeText('Undangan digital, sepenuh cerita.')->assertSessionHas('site_locale', 'id');
+        $this->get('/?lang=invalid')->assertOk()->assertSeeText('Undangan digital, sepenuh cerita.');
     }
 
     public function test_first_visit_uses_indonesian_without_overriding_an_explicit_saved_choice(): void
     {
         $this->withHeader('Accept-Language', 'en-US,en;q=0.9')->get('/')->assertOk()
-            ->assertSee('Undangan digital, sepenuh cerita.');
-        $this->get('/?lang=en')->assertOk()->assertSee('Digital invitations, made personal.');
-        $this->get('/')->assertOk()->assertSee('Digital invitations, made personal.');
+            ->assertSeeText('Undangan digital, sepenuh cerita.');
+        $this->get('/?lang=en')->assertOk()->assertSeeText('Digital invitations, made personal.');
+        $this->get('/')->assertOk()->assertSeeText('Digital invitations, made personal.');
     }
 
-    public function test_home_introduces_the_catalog_without_displaying_design_cards(): void
+    public function test_home_showcases_active_designs_and_links_to_the_full_catalog(): void
     {
         Theme::factory()->create(['name' => 'Bunga Kenanga', 'category' => 'Floral']);
         Theme::factory()->create(['name' => 'Tema tersembunyi', 'is_active' => false]);
 
         $this->get('/')->assertOk()->assertSee('Jelajahi Katalog')->assertSee(route('catalog'))
-            ->assertDontSee('Bunga Kenanga')->assertDontSee('Tema tersembunyi')
+            ->assertSee('Bunga Kenanga')->assertDontSee('Tema tersembunyi')
             ->assertDontSee('data-home-grid', false)->assertDontSee('data-home-filter', false);
         $this->get('/katalog')->assertOk()->assertSee('Bunga Kenanga')->assertDontSee('Tema tersembunyi');
     }
@@ -426,6 +487,7 @@ class CatalogTest extends TestCase
         $this->actingAs(User::factory()->create(), 'web')->withSession(['site_locale' => 'en'])
             ->get('/checkout?paket=kisah&tema=puspa')->assertOk()
             ->assertSee('Event details')->assertSee('Chosen design')->assertSee('Invitation summary')
+            ->assertSee('placeholder="Adam &amp; Hawa&#039;s wedding"', false)->assertSee('placeholder="adam-hawa"', false)
             ->assertViewHas('selectedTheme', fn ($theme) => $theme->slug === 'puspa')
             ->assertViewHas('selectedPlan', fn ($plan) => $plan->slug === 'kisah');
     }

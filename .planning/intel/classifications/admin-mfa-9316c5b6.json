@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/admin-mfa.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": true,
+  "title": "Status autentikator admin Rimba",
+  "summary": "Records that admin authenticator/OTP login was removed on 25 November 2026; admins now sign in with email and password.",
+  "scope": ["admin authenticator", "OTP", "admin login", "recovery codes", "legacy MFA columns", "login throttling", "admin sessions", "customer login"],
+  "cross_refs": ["better-auth.md", "../README.md"],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

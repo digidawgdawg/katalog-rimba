@@ -179,7 +179,7 @@ class InvitationOpeningTest extends TestCase
         }
     }
 
-    public function test_the_shared_adat_cover_keeps_local_ornaments_and_motion_control_for_its_six_designs(): void
+    public function test_the_shared_adat_cover_keeps_local_ornaments_and_only_the_open_button_for_its_six_designs(): void
     {
         $catalog = app(WorkspaceThemeCatalog::class);
         $slugs = ['dayak', 'melayu', 'lentera-xi-scroll', 'warm-narrative', 'prada-melati', 'insang-kencana'];
@@ -197,7 +197,7 @@ class InvitationOpeningTest extends TestCase
             $this->assertSame($slug, $cover->getAttribute('data-adat-cover'));
             $this->assertSame(1, $finder->query('.//h1', $cover)->length, $slug);
             $this->assertSame(1, $finder->query('.//button[@data-opening-button and @disabled]', $cover)->length, $slug);
-            $this->assertSame(1, $finder->query('.//button[@data-opening-effects and @aria-pressed]', $cover)->length, $slug);
+            $this->assertSame(1, $finder->query('.//button', $cover)->length, $slug);
             $this->assertSame(1, $finder->query('//iframe[@data-react-frame and @inert]')->length, $slug);
             $this->assertSame(1, $finder->query('//link[contains(@href,"/assets/adat-opening.css?v=")]')->length, $slug);
             $this->assertStringContainsString('Keluarga &lt;Tercinta&gt;', $html);
@@ -265,6 +265,7 @@ class InvitationOpeningTest extends TestCase
         $this->assertSame(0, $finder->query('//link[contains(@href,"/assets/adat-opening.css")]')->length, $slug);
         $this->assertSame(1, $finder->query('.//h1', $opening)->length, $slug);
         $this->assertSame(1, $finder->query('.//button[@data-opening-button and @disabled]', $opening)->length, $slug);
+        $this->assertSame(1, $finder->query('.//button', $opening)->length, $slug);
         $frame = $finder->query('//iframe[@data-react-frame]')->item(0);
         $this->assertNotNull($frame, $slug);
         $this->assertTrue($frame->hasAttribute('inert'), $slug);
@@ -279,7 +280,7 @@ class InvitationOpeningTest extends TestCase
             'elan-noir', 'clair-obscur-scroll', 'linen-letter', 'linen-vow-scroll', 'noir-vow', 'minimalis-burgundy', 'modern-editorial-slideshow', 'ivory-bloom-scroll' => 'minimalist',
             'jardin-reverie-scroll', 'pinto-seulanga-scroll', 'bleuet-jardin-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'jardin-soleil', 'fleur-de-givre', 'violette-lettre', 'celeste-amour', 'swan-reverie-scroll', 'amour-lace-scroll', 'sienna-tapestry', 'sage-amour-scroll', 'olive-vow-scroll', 'twilight-castle' => 'elegant',
             'soft-bloom', 'pavilion-romance', 'roseraie-scroll', 'warm-narrative', 'emerald-bloom-scroll' => 'garden',
-            'cherie-rouge-scroll', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'serambi-kencana' => 'photo',
+            'cherie-rouge-scroll', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'serambi-kencana' => 'photo',
         };
         $this->assertSame($style, $opening->getAttribute('data-opening-style'), $slug);
         if ($slug === 'vellum-vow-scroll') {
@@ -295,12 +296,14 @@ class InvitationOpeningTest extends TestCase
             foreach (['swan-lake-v2', 'swan-left-v2', 'swan-right-v2', 'olive-crown-v2', 'lilies-v2'] as $layer) {
                 $this->assertSame(1, $finder->query('.//img[contains(@src,"/swan-reverie-scroll/images/refresh/'.$layer.'.webp")]', $opening)->length);
             }
-        } elseif (in_array($slug, ['bleuet-jardin-scroll', 'celeste-amour', 'cherie-rouge-scroll', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'serambi-kencana'], true)) {
+        } elseif (in_array($slug, ['bleuet-jardin-scroll', 'celeste-amour', 'cherie-rouge-scroll', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'serambi-kencana'], true)) {
             $artwork = match ($slug) {
                 'bleuet-jardin-scroll' => 'refresh/bleuet-garland-v2.webp',
                 'celeste-amour' => 'celeste-florals.webp',
                 'cherie-rouge-scroll' => 'rouge-envelope-v1.webp',
                 'laras-pradipta' => 'refresh-v2/garden.webp',
+                'joglo-sogan' => 'sogan/joglo.webp',
+                'arum-velours' => 'arum/floral-cluster.webp',
                 'sagara-pasundan' => 'pasundan-lake.webp',
                 'nusa-pranaya' => 'tenun-border.svg',
                 'serambi-kencana' => 'refresh/serambi-riau-v2.webp',

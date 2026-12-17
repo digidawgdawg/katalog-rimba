@@ -34,6 +34,6 @@ export default function RenderSection({id,config,locale,mode,guest,videoUrl,subm
   if(id==="rsvp")return <RSVPSection locale={locale} mode={mode} guest={guest} submitResponse={submitResponse}/>;
   if(id==="video")return <VideoSection src={videoUrl} poster={content.gallery[0]?.src} locale={locale} mode={mode}/>;
   if(id==="extras")return <div className="mb-slide-content mb-extras"><Heading>{t.extras}</Heading>{(["akad","resepsi"] as const).map(group=>content.rundown[group].length>0&&<section className="mb-rundown-group" data-mb-reveal="type" key={group}><h3>{t[group]}</h3><ol className="mb-itinerary">{content.rundown[group].map((item,index)=><li key={index}>{item.time&&<time>{item.time}</time>}<span>{item.title}</span></li>)}</ol></section>)}{content.turutMengundang.length>0&&<div className="mb-inviting" data-mb-reveal="type"><h3>{t.inviting}</h3>{content.turutMengundang.map((person,index)=><p key={index}>{person.name}{person.note&&<small>{person.note}</small>}</p>)}</div>}</div>;
-  if(id==="closing")return <ClosingSection config={content} locale={locale} mode={mode}/>;
+  if(id==="closing")return <ClosingSection config={content}/>;
   return null;
 }

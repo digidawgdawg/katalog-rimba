@@ -55,7 +55,7 @@ export default function GiftSection({ bankAccounts }: { bankAccounts: Invitation
 
   return (
     <section id="gift" className="snap-section flow-section reveal-scope" style={{ paddingTop: "clamp(120px, 18vh, 160px)" }}>
-      <SceneBackground file="LatarSenja.webp" scrim={0.5} edgeFade />
+      <SceneBackground file="DuniaIstana.webp" scrim={0.5} edgeFade />
       <Stardust count={18} />
       <SectionCastleDecor torches />
 

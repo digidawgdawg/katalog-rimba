@@ -10,8 +10,8 @@
         "height": 1200
       },
       "transparent": false,
-      "bytes": 246198,
-      "sha256": "63f867fc873c2c43fd11fc27c468af38c03cd0ceae14e9635c68360a6fff50c5",
+      "bytes": 204408,
+      "sha256": "b0a2e18c83e76cdac38179487e3462995e7cd0bc4fbe49d969ed7f8ef5b22079",
       "source": "Original built-in imagegen asset for Sage Amour",
       "licenseStatus": "generated"
     },
@@ -23,8 +23,8 @@
         "height": 1200
       },
       "transparent": false,
-      "bytes": 256446,
-      "sha256": "fd603fc3e3c044c3b483128efcc4b00bfb6230d4ba5a8187d97ee789275969a5",
+      "bytes": 213358,
+      "sha256": "0a7a67bbae9e3ed1a029260d3cdeee34c0278b69d4e6467961413672d9255b18",
       "source": "Original built-in imagegen asset for Sage Amour",
       "licenseStatus": "generated"
     },

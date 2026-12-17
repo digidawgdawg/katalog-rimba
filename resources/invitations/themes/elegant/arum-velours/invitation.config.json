@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "templateId": "arum-velours",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "The Wedding of",
+  "greeting": {
+    "heading": "Bersama dalam doa",
+    "text": "Assalamu'alaikum warahmatullahi wabarakatuh.\nDengan memohon rahmat dan ridha Allah SWT, kami bermaksud mengundang Bapak, Ibu, Saudara, dan sahabat terkasih untuk hadir di hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima kasih",
+    "text": "Kehadiran dan doa restu Anda adalah hadiah terindah bagi kami. Sampai jumpa di hari bahagia kami.",
+    "source": "#KiranaUntukArya"
+  },
+  "couple": {
+    "bride": {
+      "name": "Kirana",
+      "fullName": "Kirana Ayu Prameswari",
+      "parents": "Putri dari Bapak Hendra Wijaya & Ibu Ratih Kusuma",
+      "photo": "/assets/renderers/arum-velours/images/demo-bride.webp",
+      "instagram": ""
+    },
+    "groom": {
+      "name": "Arya",
+      "fullName": "Arya Mahendra Putra",
+      "parents": "Putra dari Bapak Bambang Santoso & Ibu Dewi Lestari",
+      "photo": "/assets/renderers/arum-velours/images/demo-groom.webp",
+      "instagram": ""
+    },
+    "quote": "\"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, supaya kamu merasa tenteram kepadanya.\" — QS. Ar-Rum: 21",
+    "hashtag": "#KiranaUntukArya"
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "16.00 WIB",
+      "venue": "Kapel Taman Arum",
+      "address": "Lembang, Bandung Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lembang",
+      "startISO": "2028-02-20T16:00:00+07:00",
+      "endISO": "2028-02-20T17:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Februari 2028",
+      "time": "18.00 WIB",
+      "venue": "Paviliun Kabut Velours",
+      "address": "Lembang, Bandung Barat",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lembang",
+      "startISO": "2028-02-20T18:00:00+07:00",
+      "endISO": "2028-02-20T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2028-02-20T16:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/arum-velours/images/demo-couple.webp",
+      "alt": "Kirana dan Arya di perbukitan berkabut - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/arum-velours/images/demo-walk.webp",
+      "alt": "Berjalan bersama di padang rumput - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/arum-velours/images/demo-rings-bouquet.webp",
+      "alt": "Cincin dan buket bunga putih - foto ilustratif"
+    },
+    {
+      "src": "/assets/renderers/arum-velours/images/demo-garden-celebration.webp",
+      "alt": "Perayaan di taman - foto ilustratif"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/arum-velours/audio/ivory-waltz.wav",
+    "file": "",
+    "title": "Ivory Waltz",
+    "artist": "Komposisi ilustratif Rimba"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan pertama",
+      "year": "2021",
+      "description": "Sebuah perjalanan ke dataran tinggi mempertemukan kami di antara kabut pagi dan secangkir teh hangat.",
+      "image": "/assets/renderers/arum-velours/images/demo-walk.webp"
+    },
+    {
+      "chapter": "Lamaran",
+      "year": "2027",
+      "description": "Dengan restu kedua keluarga, kami berjanji untuk melangkah bersama dan saling menjaga.",
+      "image": "/assets/renderers/arum-velours/images/demo-rings-bouquet.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Formal · nuansa alam",
+    "description": "Kami menyambut busana formal dengan palet lembut berikut agar suasana senada dengan taman mawar gading.",
+    "colors": [
+      {
+        "hex": "#9DAA8E",
+        "name": "Hijau sage"
+      },
+      {
+        "hex": "#D9C3A0",
+        "name": "Sampanye"
+      },
+      {
+        "hex": "#8C6E5A",
+        "name": "Moka"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO - Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "16:00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "17:00",
+        "title": "Foto keluarga"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18:00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18:30",
+        "title": "Jamuan pernikahan"
+      },
+      {
+        "time": "19:30",
+        "title": "Doa dan ucapan keluarga"
+      },
+      {
+        "time": "21:00",
+        "title": "Penutup perayaan"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Suryadi",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Wicaksono",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "lovestory",
+      "gallery",
+      "video",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "extras",
+      "guestinfo",
+      "gift",
+      "rsvp",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "akad": true,
+      "resepsi": true,
+      "extras": true,
+      "lovestory": true,
+      "gallery": true,
+      "dresscode": true,
+      "gift": true,
+      "video": true,
+      "rsvp": true,
+      "closing": true,
+      "guestinfo": true,
+      "couple": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FAF7F2",
+      "surface": "#FFFDF8",
+      "surface2": "#F1E9DD",
+      "text": "#49382D",
+      "textMuted": "#5C4738",
+      "textDim": "#6D5849",
+      "accent": "#5C4738",
+      "gold": "#C5A059",
+      "goldLight": "#E3CC97",
+      "goldDim": "#8E6B33",
+      "paper": "#FFFDF8",
+      "ink": "#49382D",
+      "paperMuted": "#5C4738"
+    },
+    "typography": {
+      "displayFont": "Instrument Serif",
+      "bodyFont": "Cormorant Garamond",
+      "scriptFont": "Great Vibes"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima DEMO",
+    "address": "Jl. Contoh No. 00, Kota Contoh",
+    "notes": "Alamat ilustratif. Jangan kirim hadiah ke alamat ini."
+  },
+  "demoVideo": "/assets/renderers/arum-velours/video/paper-memories.webm",
+  "guestInfo": {
+    "transport": "Silakan mengikuti petunjuk lokasi pada masing-masing acara. Informasi akses dan area parkir akan dibagikan oleh keluarga.",
+    "accommodation": "Hubungi keluarga untuk informasi penginapan di sekitar lokasi.",
+    "note": "Jika memiliki kebutuhan khusus, mohon sampaikan melalui kolom ucapan saat konfirmasi."
+  },
+  "rsvpDeadline": "2028-02-10",
+  "shareMessage": "Dengan memohon doa restu, Kirana dan Arya mengundang Anda untuk menjadi bagian dari hari bahagia kami."
+}

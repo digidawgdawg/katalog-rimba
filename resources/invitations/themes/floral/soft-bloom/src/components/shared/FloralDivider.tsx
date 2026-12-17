@@ -24,7 +24,7 @@ export default function FloralDivider({
       aria-hidden="true"
       style={{ width, maxWidth, aspectRatio: "1536 / 227", overflow: "hidden", ...style }}
     >
-      <img
+      <img loading="lazy" decoding="async"
         src={asset("PembatasBunga.webp")}
         alt=""
         onError={hideBrokenImage}

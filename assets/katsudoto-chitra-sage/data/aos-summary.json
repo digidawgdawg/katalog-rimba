@@ -1,0 +1,22 @@
+{
+ "bodyAos": [
+  "ease",
+  "400",
+  "0"
+ ],
+ "aosCombos": {
+  "zoom-out|1200|-|-|-|-": 3,
+  "fade-up|1000|-|-|-|-": 36,
+  "zoom-out|1000|-|-|-|-": 3,
+  "zoom-in|1000|-|-|-|-": 4,
+  "fade-down|1000|-|-|-|-": 1,
+  "fade-up|1200|-|-|-|-": 27,
+  "zoom-out|2000|-|-|-|-": 1,
+  "zoom-in|1000|-|false|-|-": 2,
+  "zoom-in|1500|-|-|-|-": 4,
+  "fade-left|1000|-|-|-|-": 5,
+  "zoom-out-up|1000|-|-|-|-": 1,
+  "fade-up|1500|-|-|-|-": 1
+ },
+ "bodyCls": "  chitra sage  preset-sage"
+}

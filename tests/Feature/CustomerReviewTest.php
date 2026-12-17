@@ -217,7 +217,7 @@ class CustomerReviewTest extends TestCase
         $this->assertSame(2, $review->rating);
         $this->assertSame('Pengalaman asli dari pelanggan Rimba.', $review->text);
         $this->get('/')->assertOk()->assertSee('Pengalaman asli dari pelanggan Rimba.')->assertSee('2 dari 5 bintang')
-            ->assertSee('data-review-carousel', false)->assertDontSee('Ulasan pelanggan akan tampil di sini setelah disetujui.');
+            ->assertSee('data-review-card', false)->assertDontSee('Ulasan pelanggan akan tampil di sini setelah disetujui.');
         $this->patch(route('admin.reviews.moderate', $review), ['action' => 'hide', 'revision' => 1])->assertRedirect();
         $this->assertSame('hidden', $review->fresh()->status);
         $this->get('/')->assertOk()->assertDontSee('Pengalaman asli dari pelanggan Rimba.');

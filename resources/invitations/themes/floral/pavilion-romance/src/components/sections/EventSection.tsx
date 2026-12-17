@@ -11,7 +11,6 @@ import {BotanicalBand} from "../shared/BotanicalSpray";
 import { motion } from "framer-motion";
 import { MapPin, ExternalLink, Calendar } from "lucide-react";
 import FloralTitle from "@/components/shared/FloralTitle";
-import SceneBackground from "@/components/shared/SceneBackground";
 import CardVines from "@/components/shared/CardVines";
 import TallBlooms from "@/components/shared/TallBlooms";
 import { asset } from "@/lib/assets";
@@ -49,7 +48,6 @@ export default function EventSection({ couple, event, index, sectionId }: EventS
 
   return (
     <section id={sectionId} className={`snap-section reveal-scope ${isAkad ? "" : "mood-blush"}`} style={{ overflow: "hidden" }}>
-      {isAkad ? <SceneBackground file="LatarParchmentVines.webp" scrim={0.54} edgeFade /> : <SceneBackground file="LatarBotanicalBokeh.webp" scrim={0.62} edgeFade />}
 
       {/* Gapura memenuhi section. Dilebarkan 150% (left -25%) supaya kolom
           gemuk di kanvas (pita x ±5–30%) terdorong menempel tepi layar dan

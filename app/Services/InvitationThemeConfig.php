@@ -13,7 +13,7 @@ class InvitationThemeConfig
     /** @return array<string, mixed> */
     public function forInvitation(Invitation $invitation): array
     {
-        $data = $this->presentation->data($invitation);
+        $data = $this->presentation->data($invitation, public: true);
 
         return $this->fromData($invitation->theme, $data, $invitation);
     }
@@ -92,7 +92,7 @@ class InvitationThemeConfig
         if (($theme->template_package['source'] ?? null) === 'master') {
             $metadata['theme'] = $this->catalog->presentation($theme)['theme'];
         }
-        if (in_array($themeId, ['elan-noir', 'jardin-soleil', 'fleur-de-givre', 'violette-lettre', 'celeste-amour', 'sienna-tapestry', 'bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-letter', 'linen-vow-scroll', 'dayak', 'modern-editorial-slideshow', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (in_array($themeId, ['elan-noir', 'jardin-soleil', 'fleur-de-givre', 'violette-lettre', 'celeste-amour', 'sienna-tapestry', 'bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-letter', 'linen-vow-scroll', 'dayak', 'modern-editorial-slideshow', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             $metadata += ['schemaVersion' => 1, 'templateVersion' => '1.0.0', 'locale' => $details['language'] ?? 'id'];
             $enabled['gallery'] = true;
             $enabled['wishes'] = true;
@@ -100,7 +100,7 @@ class InvitationThemeConfig
             unset($enabled['rundown'], $enabled['turut']);
             $order = ['cover', 'greeting', 'couple', 'akad', 'lovestory', 'resepsi', 'dresscode', 'gallery', 'rsvp', 'wishes', 'gift', 'extras', 'closing'];
         }
-        if (in_array($themeId, ['elan-noir', 'jardin-soleil', 'fleur-de-givre', 'violette-lettre', 'celeste-amour', 'sienna-tapestry', 'bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-letter', 'linen-vow-scroll', 'dayak', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (in_array($themeId, ['elan-noir', 'jardin-soleil', 'fleur-de-givre', 'violette-lettre', 'celeste-amour', 'sienna-tapestry', 'bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-letter', 'linen-vow-scroll', 'dayak', 'minimalis-burgundy', 'ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             $subject = $invitation ?? $data['invitation'] ?? null;
             $limits = $subject?->order?->plan_snapshot['limits'] ?? [];
             $metadata += [
@@ -123,13 +123,13 @@ class InvitationThemeConfig
             unset($enabled['wishes']);
             $order = ['cover', 'hero', 'greeting', 'couple', 'countdown', 'akad', 'resepsi', 'gallery', 'lovestory', 'dresscode', 'gift', 'rsvp', 'video', 'extras', 'closing'];
         }
-        if (in_array($themeId, ['ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (in_array($themeId, ['ivory-bloom-scroll', 'olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             unset($enabled['hero'], $enabled['couple'], $enabled['countdown']);
             $enabled['location'] = filled($details['venue'] ?? null) || filled($details['map_url'] ?? null);
             $order = ['cover', 'greeting', 'akad', 'resepsi', 'extras', 'location', 'lovestory', 'gallery', 'dresscode', 'gift', 'video', 'rsvp', 'closing'];
         }
 
-        if (in_array($themeId, ['olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (in_array($themeId, ['olive-vow-scroll', 'sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             $metadata['guestInfo'] = [
                 'transport' => $details['guest_transport'] ?? '',
                 'accommodation' => $details['guest_accommodation'] ?? '',
@@ -139,19 +139,19 @@ class InvitationThemeConfig
             $order = ['cover', 'greeting', 'akad', 'resepsi', 'extras', 'dresscode', 'gift', 'location', 'lovestory', 'gallery', 'video', 'rsvp', 'guestinfo', 'closing'];
         }
 
-        if (in_array($themeId, ['sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (in_array($themeId, ['sage-amour-scroll', 'roseraie-scroll', 'lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             $metadata['guestInfo']['note'] = $details['guest_notes'] ?? '';
             $enabled['guestinfo'] = $enabled['guestinfo'] || filled($details['guest_notes'] ?? null);
             unset($enabled['location']);
             $order = ['cover', 'greeting', 'akad', 'resepsi', 'extras', 'lovestory', 'gallery', 'dresscode', 'gift', 'video', 'rsvp', 'guestinfo', 'closing'];
         }
 
-        if (in_array($themeId, ['lentera-xi-scroll', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll', 'roseraie-scroll'], true)) {
+        if (in_array($themeId, ['lentera-xi-scroll', 'eternal-harmony', 'emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll', 'roseraie-scroll'], true)) {
             $metadata['shareMessage'] = $details['share_message'] ?? '';
             $order = $copyDefaults['sections']['order'];
         }
 
-        if (in_array($themeId, ['emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
+        if (in_array($themeId, ['emerald-bloom-scroll', 'bleu-vow-scroll', 'serambi-kencana', 'laras-pradipta', 'joglo-sogan', 'arum-velours', 'sagara-pasundan', 'nusa-pranaya', 'aurea-vow-scroll', 'vellum-vow-scroll', 'forma-vow-scroll', 'cherie-rouge-scroll'], true)) {
             $enabled['couple'] = true;
         }
 
@@ -196,18 +196,18 @@ class InvitationThemeConfig
             ];
         }
 
-        if (in_array($themeId, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'dayak'], true)) {
+        if (in_array($themeId, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll', 'dayak'], true)) {
             unset($enabled['hero'], $enabled['countdown'], $enabled['extras']);
             $enabled['rundown'] = $rundown['akad'] !== [] || $rundown['resepsi'] !== [];
             $enabled['turut'] = $inviting !== [];
             $order = $copyDefaults['sections']['order'];
         }
 
-        if (in_array($themeId, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll'], true)) {
+        if (in_array($themeId, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll', 'linen-vow-scroll'], true)) {
             $metadata['shareMessage'] = $details['share_message'] ?? '';
         }
 
-        if (in_array($themeId, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true)) {
+        if (in_array($themeId, ['bleuet-jardin-scroll', 'pinto-seulanga-scroll', 'jardin-reverie-scroll', 'clair-obscur-scroll', 'perle-azure-scroll', 'maison-monochrome-scroll', 'villa-serene-scroll', 'timeless-romance', 'flower-garden', 'conte-fleuri-scroll', 'orangerie-scroll', 'paon-bordeaux-scroll', 'salvia-scroll', 'swan-reverie-scroll', 'amour-lace-scroll'], true)) {
             $metadata['rsvpDeadline'] = $metadata['entitlements']['customStyle'] ? ($details['rsvp_deadline'] ?? '') : '';
         }
 

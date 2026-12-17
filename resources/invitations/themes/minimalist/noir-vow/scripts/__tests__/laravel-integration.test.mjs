@@ -70,5 +70,5 @@ test('a permitted customer video is presented without replacing the original loc
     assert.match(html, /https:\/\/example.test\/wedding.mp4/);
     assert.ok(fs.existsSync(path.join(root, '../public/images/AmbientLoop.mp4')), 'The original ambient asset is retained.');
     assert.ok(fs.existsSync(path.join(root, '../public/images/couple-film.mp4')), 'The supplied couple film is available locally.');
-    assert.equal((html.match(/src="https:\/\/example.test\/wedding.mp4"/g) ?? []).length, 3, 'Customer footage is used by both backdrops and the playable video section.');
+    assert.equal((html.match(/src="https:\/\/example.test\/wedding.mp4"/g) ?? []).length, 4, 'Customer footage is used by the framed cover, both backdrops and the playable video section.');
 });

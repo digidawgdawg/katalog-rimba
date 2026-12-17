@@ -1225,7 +1225,7 @@ html,body { height:100%; overflow:hidden; }
 .ik-frame-corner-start::after { top:6px; left:6px; }
 .ik-frame-corner-end { bottom:-4px; right:-4px; border-left:0; border-top:0; }
 .ik-frame-corner-end::after { bottom:6px; right:6px; }
-.ik-portrait-caption { position:absolute; bottom:18px; right:-16px; margin:0; padding:9px 15px; background:var(--text); color:var(--bg); font:22px var(--font-display); box-shadow:var(--shadow-card); }
+.ik-portrait-caption { position:absolute; z-index:2; bottom:22px; left:-14px; margin:0; padding:9px 15px; background:var(--text); color:var(--bg); font:22px var(--font-display); box-shadow:var(--shadow-card); }
 .ik-person-copy { width:100%; text-align:center; }
 .ik-person-copy h3 { margin:var(--space-xs) auto var(--space-sm); max-width:300px; font:clamp(25px,7cqw,34px)/1.3 var(--font-display); color:var(--text); overflow-wrap:anywhere; }
 .ik-parents { margin:0; font-size:16px; line-height:1.8; color:var(--text-muted); }

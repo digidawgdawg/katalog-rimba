@@ -51,7 +51,7 @@ export default function Butterflies({ count = 2, zIndex = 2 }: { count?: number;
             animation: `${x.name} ${x.dur.toFixed(1)}s linear ${x.delay}s infinite`,
           }}
         >
-          <img
+          <img loading="lazy" decoding="async"
             src={asset("Kupu.webp")}
             alt=""
             onError={hideBrokenImage}

@@ -1,0 +1,13 @@
+{
+  "source_path": "/home/bakadut/Documents/katalog-rimba/docs/admin-dashboard-design.md",
+  "type": "DOC",
+  "confidence": "medium",
+  "manifest_override": true,
+  "title": "Antarmuka admin Rimba",
+  "summary": "Design rationale for the Rimba admin dashboard shell: layout, navigation groups, summary cards, search, mobile menu, and test-data constraints.",
+  "scope": ["admin dashboard", "admin shell", "sidebar navigation", "header search", "summary cards", "activity list", "mobile menu", "orders", "invitations", "admin login page", "SQLite test data"],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null,
+  "notes": "Classified as DOC per manifest declaration (MANIFEST_TYPE provided). Content is prose-based design rationale with no ADR status field, no user stories or acceptance criteria, and no endpoint or schema tables. References the Rimba/components/watermelon/library-dashboard component, which is not a doc path and is not listed in cross_refs."
+}

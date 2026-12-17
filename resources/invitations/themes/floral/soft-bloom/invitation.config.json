@@ -115,9 +115,9 @@
   },
   "theme": {
     "colors": {
-      "bg":         "#FDFCFA",
-      "surface":    "#F7F5F1",
-      "surface2":   "#EFEBE4",
+      "bg":         "#EEF4F7",
+      "surface":    "#F8FAFB",
+      "surface2":   "#E4ECF0",
       "accent":     "#7E6996",
       "accentSoft": "#C9B8DA",
       "leaf":       "#7E956E",

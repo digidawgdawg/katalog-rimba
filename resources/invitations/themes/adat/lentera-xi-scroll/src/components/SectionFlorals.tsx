@@ -1,4 +1,3 @@
-import type { Locale } from "../lib/config-types";
 import { asset } from "../lib/presentation.mjs";
 
 export default function SectionFlorals({ sectionId }: { sectionId: string }) {
@@ -12,15 +11,4 @@ export default function SectionFlorals({ sectionId }: { sectionId: string }) {
       </svg>
     </span>)}
   </div>;
-}
-
-export function FloralMotionToggle({ paused, locale, onToggle }: { paused: boolean; locale: Locale; onToggle: () => void }) {
-  const label = locale === "id" ? paused ? "Lanjutkan animasi dekorasi" : "Jeda animasi dekorasi" : paused ? "Resume decorative motion" : "Pause decorative motion";
-  return <button type="button" className="lx-floral-toggle" aria-label={label} aria-pressed={paused} title={label} onClick={onToggle}>
-    <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" strokeWidth="1.1" aria-hidden="true">
-      <path d="M12 8C5-5 0 8 8 11-6 15 6 24 10 16c3 14 15 5 7-1 14-3 4-15-3-7C18-3 6-2 12 8Z" /><circle cx="12" cy="12" r="2.3" />
-    </svg>
-    {paused && <span className="lx-floral-paused" aria-hidden="true" />}
-    <span className="lx-floral-toggle-label">{locale === "id" ? "Animasi dekorasi" : "Decorative motion"}</span>
-  </button>;
 }

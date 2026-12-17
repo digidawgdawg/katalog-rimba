@@ -1,0 +1,117 @@
+{
+  "templateId": "arum-velours",
+  "name": "Arum Velours",
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "series": "rimba-master-templates",
+  "renderer": "continuous-scroll",
+  "navigation": {
+    "kind": "scroll",
+    "axis": "vertical"
+  },
+  "preview": {
+    "width": 390,
+    "height": 844,
+    "package": "warisan"
+  },
+  "locales": [
+    "id",
+    "en"
+  ],
+  "sections": [
+    {
+      "id": "cover",
+      "title": "Pembuka"
+    },
+    {
+      "id": "greeting",
+      "title": "Salam Hangat"
+    },
+    {
+      "id": "couple",
+      "title": "Kedua Mempelai"
+    },
+    {
+      "id": "lovestory",
+      "title": "Kisah kami"
+    },
+    {
+      "id": "gallery",
+      "title": "Kenangan"
+    },
+    {
+      "id": "video",
+      "title": "Film kami"
+    },
+    {
+      "id": "akad",
+      "title": "Hari bahagia"
+    },
+    {
+      "id": "resepsi",
+      "title": "Resepsi"
+    },
+    {
+      "id": "dresscode",
+      "title": "Busana"
+    },
+    {
+      "id": "extras",
+      "title": "Susunan acara"
+    },
+    {
+      "id": "guestinfo",
+      "title": "Informasi tamu"
+    },
+    {
+      "id": "gift",
+      "title": "Tanda kasih"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP & ucapan"
+    },
+    {
+      "id": "closing",
+      "title": "Penutup"
+    }
+  ],
+  "assetsManifest": "./assets.manifest.json",
+  "capabilities": [
+    "continuous-scroll",
+    "rsvp",
+    "wedding-wish",
+    "countdown",
+    "calendar",
+    "maps",
+    "photo-lightbox",
+    "music-player",
+    "video",
+    "love-story",
+    "dresscode",
+    "digital-envelope",
+    "gift-shipping",
+    "itinerary",
+    "inviting-families",
+    "guest-information",
+    "locale-id-en",
+    "custom-palette-font",
+    "reduced-motion",
+    "editable-ceremony-label",
+    "share-whatsapp-link"
+  ],
+  "entitlementSource": "Laravel order.plan_snapshot.limits",
+  "category": "Elegan",
+  "design": "minimal",
+  "motion": {
+    "durationMs": 1600,
+    "headingDurationMs": 1600,
+    "photoDurationMs": 2000,
+    "ornamentDurationMs": 2000,
+    "staggerMs": 180,
+    "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+    "reducedMotion": true,
+    "grammar": "aos: fade-up, fade-down, fade-left, fade-right, fade-up-left, fade-up-right, zoom-in, zoom-in-up, zoom-out"
+  },
+  "reference": "https://annajeremiah.katsudoto.id/107754"
+}

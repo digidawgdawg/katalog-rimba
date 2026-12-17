@@ -10,11 +10,11 @@
 .pavilion-stem-art{display:block!important;width:100%!important;height:100%!important;object-fit:contain;transform-origin:50% 97%;animation:none}
 .pavilion-motion-root[data-pavilion-motion=on] .reveal-scope[data-pavilion-visible=true] .pavilion-stem-art{animation:pavilion-stem-sway var(--stem-duration,14s) ease-in-out var(--stem-phase,0s) infinite alternate}
 @keyframes pavilion-stem-sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
-.pavilion-canopy{position:absolute;inset:0 0 auto;width:100%;height:145px;margin:auto;pointer-events:none}.pavilion-canopy>.pavilion-botanical-spray{position:absolute;width:180px;top:-90px}.pavilion-canopy-left{left:-30px;transform:rotate(172deg)}.pavilion-canopy-right{right:-30px;transform:rotate(188deg) scaleX(-1)}
+.pavilion-canopy{position:absolute;inset:0 0 auto;width:100%;margin:auto;pointer-events:none}
 .pavilion-corner{position:absolute;pointer-events:none}.pavilion-corner-bl{bottom:-34px;left:-44px}.pavilion-corner-br{bottom:-34px;right:-44px;transform:scaleX(-1)}.pavilion-corner-tl{top:-50px;left:-32px;transform:rotate(180deg)}.pavilion-corner-tr{top:-50px;right:-32px;transform:rotate(180deg) scaleX(-1)}
 .pavilion-side-spray{position:absolute;top:10%;width:120px;pointer-events:none;display:flex;align-items:center}.pavilion-side-left{left:-55px}.pavilion-side-right{right:-55px;transform:scaleX(-1)}.pavilion-meadow{position:absolute;left:0;right:0;bottom:0;height:0;pointer-events:none}
 .pavilion-wish-frame{position:absolute;border:1px solid var(--border);border-radius:100px 100px 8px 8px;pointer-events:none}.pavilion-wish-top,.pavilion-wish-bottom{position:absolute;width:90px}.pavilion-wish-top{left:-32px;top:-46px;transform:rotate(180deg)}.pavilion-wish-bottom{right:-32px;bottom:-40px;transform:scaleX(-1)}
-.pavilion-floral-divider{position:relative;display:flex;height:58px;pointer-events:none;margin-inline:auto}.pavilion-floral-divider>.pavilion-botanical-spray{position:absolute;left:10%;top:-50px;width:76px;transform:rotate(65deg)}.pavilion-floral-divider>.pavilion-botanical-spray:last-child{left:auto;right:10%;transform:rotate(-65deg) scaleX(-1)}.pavilion-section-seam{position:relative;height:0;pointer-events:none}
+.pavilion-floral-divider{position:relative;display:block;aspect-ratio:5/1;overflow:hidden;pointer-events:none;margin-inline:auto}.pavilion-section-seam{position:relative;height:0;pointer-events:none}
 .pavilion-photo-blooms>.pavilion-botanical-spray{position:absolute!important;aspect-ratio:1/1.2}.pavilion-photo-blooms>.pavilion-bloom-bottom{width:90px;bottom:-24px;left:-24px}.pavilion-photo-blooms>.pavilion-bloom-top{width:66px;top:-26px;right:-18px;transform:rotate(180deg)}
 .pavilion-motion-root [data-pavilion-state=pending]{opacity:0}.pavilion-motion-root [data-pavilion-state=shown]{animation:pavilion-copy-enter 1800ms var(--pavilion-ease) both;animation-delay:var(--pavilion-delay,0ms)}.pavilion-motion-root [data-pavilion-reveal=heading][data-pavilion-state=shown]{animation-duration:2100ms}.pavilion-motion-root [data-pavilion-reveal=photo][data-pavilion-state=shown]{animation-name:pavilion-photo-enter;animation-duration:2600ms}
 .pavilion-motion-root [data-pavilion-state]:focus-within{opacity:1!important;transform:none!important;animation:none!important}
@@ -702,11 +702,7 @@ textarea.input-bloom { resize: none; line-height: 1.7; }
 .pavilion-bloom-bottom { width: 82px; bottom: -7px; left: -7px; }
 .pavilion-bloom-top { width: 56px; top: -6px; right: -6px; transform: rotate(180deg); }
 .pavilion-gallery-photo:active { transform: scale(0.98); }
-.pavilion-gallery-photo:focus-visible, .pavilion-gallery-viewport:focus-visible, .pavilion-motion-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
-.pavilion-gallery-footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 18px; row-gap: 4px; padding: 16px 24px 0; color: var(--text); }
-.pavilion-gallery-footer > p { font-size: 14px; line-height: 1.6; }
-.pavilion-motion-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 8px 10px; border: 0; background: transparent; color: var(--accent); font: inherit; font-size: 14px; cursor: pointer; transition: transform 180ms ease-out; }
-.pavilion-motion-toggle:active { transform: scale(0.96); }
+.pavilion-gallery-photo:focus-visible, .pavilion-gallery-viewport:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .pavilion-story-chapters { position: relative; z-index: 2; width: min(100%, 440px); padding: 0 28px; }
 .pavilion-story-chapter { position: relative; display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 16px; padding-bottom: 42px; }
 .pavilion-story-chapter:last-child { padding-bottom: 0; }
@@ -736,10 +732,34 @@ textarea.input-bloom { resize: none; line-height: 1.7; }
 .pavilion-video-error button:focus-visible, .pavilion-video-error a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 @media (hover: hover) and (pointer: fine) {
   .pavilion-gallery-photo:hover .pavilion-photo-window > img { transform: scale(1.055); }
-  .pavilion-motion-toggle:hover { transform: translateY(-2px); }
 }
 @media (prefers-reduced-motion: reduce) {
   :root:not([data-rimba-animation="on"]) .pavilion-gallery-photo,
-  :root:not([data-rimba-animation="on"]) .pavilion-photo-window > img,
-  :root:not([data-rimba-animation="on"]) .pavilion-motion-toggle { transition: none; transform: none; }
+  :root:not([data-rimba-animation="on"]) .pavilion-photo-window > img { transition: none; transform: none; }
 }
+
+/* Painted rose-garden set. Whole watercolour pieces frame each section: a
+   canopy hanging from the top, a garden bed rooted in the bottom edge, and
+   vines along the sides. Edges dissolve into the parchment with masks so no
+   painting ends on a straight line. */
+.pavilion-painted{position:relative;display:block;width:100%;pointer-events:none}
+.pavilion-painted-art{display:block;width:100%;height:auto;user-select:none;transform-origin:50% 0}
+.pavilion-motion-root[data-pavilion-motion=on] .reveal-scope[data-pavilion-visible=true] .pavilion-painted-art{animation:pavilion-stem-sway var(--stem-duration,14s) ease-in-out var(--stem-phase,0s) infinite alternate}
+.pavilion-canopy-art .pavilion-painted-art{-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 96%);mask-image:linear-gradient(to bottom,#000 62%,transparent 96%)}
+.pavilion-garden-bed{position:absolute;left:0;right:0;bottom:0;margin-inline:auto;max-width:620px;pointer-events:none;transform:translateY(24%)}
+.pavilion-garden-bed .pavilion-painted-art{transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to bottom,transparent 18%,#000 44%,#000 78%,transparent 97%);mask-image:linear-gradient(to bottom,transparent 18%,#000 44%,#000 78%,transparent 97%)}
+.pavilion-corner .pavilion-painted-art,.pavilion-tall-bloom .pavilion-painted-art,.pavilion-meadow-sprig .pavilion-painted-art{transform-origin:50% 100%}
+.pavilion-side-spray>.pavilion-painted{width:100%;height:100%}.pavilion-side-spray .pavilion-painted-art{height:100%;object-fit:contain;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent)}
+.pavilion-edge-garden{position:absolute;bottom:10%;pointer-events:none}
+.pavilion-tall-bloom{position:absolute;bottom:0;pointer-events:none}
+.pavilion-meadow-sprig{position:absolute;bottom:-14px}.pavilion-meadow-sprig .pavilion-painted-art{height:100%;object-fit:contain}
+.pavilion-floral-divider>.pavilion-painted{position:absolute;top:50%;left:0;transform:translateY(-50%)}
+html[data-invitation-motion="reduced"] .pavilion-painted-art{animation:none!important}
+@media (prefers-reduced-motion: reduce){html:not([data-invitation-motion="full"]) .pavilion-painted-art{animation:none!important}}
+.pavilion-botanical-band>.pavilion-band-art{position:absolute;left:0;right:0;bottom:0}
+.pavilion-band-art .pavilion-painted-art{transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to bottom,transparent 14%,#000 40%);mask-image:linear-gradient(to bottom,transparent 14%,#000 40%)}
+.pavilion-dress-botanical .pavilion-painted-art{transform-origin:50% 100%}
+.pavilion-card-vine .pavilion-painted-art{-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+.pavilion-rose-crescent{display:block;height:auto;pointer-events:none;user-select:none}
+.pavilion-hero-portrait-frame>.pavilion-hero-crescent{position:absolute;left:50%;bottom:-21%;width:190%;max-width:none;transform:translateX(-50%)}
+.pavilion-closing-crescent{width:min(118%,440px);max-width:none;margin:-38px 0 clamp(10px,3vh,18px)}

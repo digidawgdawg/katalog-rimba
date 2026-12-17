@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import FloralTitle from "@/components/shared/FloralTitle";
 import PhotoFrameBlooms from "@/components/shared/PhotoFrameBlooms";
-import TopFrame from "@/components/shared/TopFrame";
 import { safeUrl } from "../../../../../../_shared/lib/invitation-presentation.mjs";
 import { useInvitationReducedMotion } from "../../../../../../_shared/lib/useInvitationReducedMotion";
 import { invitationPhoto } from "@/lib/invitation-media";
@@ -32,7 +31,6 @@ export default function VideoSection({ src, poster, names }: { src: string; post
 
   if (!url) return null;
   return <section id="video" className="snap-section flow-section reveal-scope pavilion-video-section" aria-labelledby="pavilion-video-heading">
-    <TopFrame maxWidth={408} opacity={0.7} zIndex={1} />
     <header className="pavilion-section-heading">
       <FloralTitle serif><span id="pavilion-video-heading">Cerita dalam gerak</span></FloralTitle>
       <p>Ada cerita yang indah untuk diputar kembali.</p>

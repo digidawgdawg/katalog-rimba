@@ -1,6 +1,7 @@
 @php($assetVersions = app(\App\Services\InvitationAssetVersion::class))
 <x-layout :title="$demo && !($embeddedPreview ?? false) ? __('Preview :name', ['name' => $theme->name]) : $reactRenderer['config']['couple']['bride']['name'].' & '.$reactRenderer['config']['couple']['groom']['name']" :bare="true" :text-morph="false" :language="$details['language'] ?? 'id'">
     @push('metadata')
+        <x-invitation-fonts :theme="$reactRenderer['config']['templateId'] ?? null" />
         @if(($reactRenderer['config']['templateId'] ?? '') === 'pavilion-romance')
             <link rel="stylesheet" href="{{ asset('assets/renderers/pavilion-romance/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/pavilion-romance/opening.css')) }}">
         @endif
@@ -13,15 +14,18 @@
         @if(($reactRenderer['config']['templateId'] ?? '') === 'laras-pradipta')
             <link rel="stylesheet" href="{{ asset('assets/renderers/laras-pradipta/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/laras-pradipta/opening.css')) }}">
         @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'joglo-sogan')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/joglo-sogan/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/joglo-sogan/opening.css')) }}">
+        @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'arum-velours')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/arum-velours/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/arum-velours/opening.css')) }}">
+        @endif
         @if(($reactRenderer['config']['templateId'] ?? '') === 'serambi-kencana')
             <link rel="stylesheet" href="{{ asset('assets/serambi-kencana.css') }}?v={{ $assetVersions->file(public_path('assets/serambi-kencana.css')) }}">
         @endif
         <meta name="csrf-token" content="{{ csrf_token() }}">
         @if(($reactRenderer['config']['templateId'] ?? '') === 'emerald-bloom-scroll')
             <link rel="stylesheet" href="{{ asset('assets/renderers/emerald-bloom-scroll/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/emerald-bloom-scroll/opening.css')) }}">
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500;600&display=swap">
-        @elseif(in_array($reactRenderer['config']['templateId'] ?? '', ['bleu-vow-scroll', 'aurea-vow-scroll', 'vellum-vow-scroll'], true))
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&family=Jost:wght@300;400;500&display=swap">
         @endif
         <link rel="stylesheet" href="{{ asset('assets/react-invitation.css') }}?v={{ $assetVersions->file(public_path('assets/react-invitation.css')) }}">
         @if(($reactRenderer['config']['templateId'] ?? '') === 'cherie-rouge-scroll')
@@ -54,15 +58,32 @@
         @if(($reactRenderer['config']['templateId'] ?? '') === 'villa-serene-scroll')
             <link rel="stylesheet" href="{{ asset('assets/renderers/villa-serene-scroll/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/villa-serene-scroll/opening.css')) }}">
         @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'timeless-romance')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/timeless-romance/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/timeless-romance/opening.css')) }}">
+        @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'flower-garden')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/flower-garden/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/flower-garden/opening.css')) }}">
+        @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'conte-fleuri-scroll')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/conte-fleuri-scroll/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/conte-fleuri-scroll/opening.css')) }}">
+        @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'orangerie-scroll')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/orangerie-scroll/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/orangerie-scroll/opening.css')) }}">
+        @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'salvia-scroll')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/salvia-scroll/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/salvia-scroll/opening.css')) }}">
+        @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'paon-bordeaux-scroll')
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap">
+            <link rel="stylesheet" href="{{ asset('assets/renderers/paon-bordeaux-scroll/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/paon-bordeaux-scroll/opening.css')) }}">
+        @endif
         @if(($reactRenderer['config']['templateId'] ?? '') === 'elan-noir')
             <link rel="stylesheet" href="{{ asset('assets/renderers/elan-noir/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/elan-noir/opening.css')) }}">
         @endif
         @if(($reactRenderer['config']['templateId'] ?? '') === 'jardin-soleil')
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" media="print" onload="this.media='all'">
             <link rel="stylesheet" href="{{ asset('assets/renderers/jardin-soleil/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/jardin-soleil/opening.css')) }}">
         @endif
         @if(($reactRenderer['config']['templateId'] ?? '') === 'fleur-de-givre')
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" media="print" onload="this.media='all'">
             <link rel="stylesheet" href="{{ asset('assets/renderers/fleur-de-givre/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/fleur-de-givre/opening.css')) }}">
         @endif
         @if(($reactRenderer['config']['templateId'] ?? '') === 'violette-lettre')
@@ -97,6 +118,9 @@
         @if(($reactRenderer['config']['templateId'] ?? '') === 'lentera-xi-scroll')
             <link rel="stylesheet" href="{{ asset('assets/renderers/lentera-xi-scroll/opening-refresh.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/lentera-xi-scroll/opening-refresh.css')) }}">
         @endif
+        @if(($reactRenderer['config']['templateId'] ?? '') === 'eternal-harmony')
+            <link rel="stylesheet" href="{{ asset('assets/renderers/eternal-harmony/opening.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/eternal-harmony/opening.css')) }}">
+        @endif
         @if(($reactRenderer['config']['templateId'] ?? '') === 'warm-narrative')
             <link rel="stylesheet" href="{{ asset('assets/renderers/warm-narrative/warm-refresh.css') }}?v={{ $assetVersions->file(public_path('assets/renderers/warm-narrative/warm-refresh.css')) }}">
         @endif
@@ -127,7 +151,7 @@
         @endif
         @php($showOpening = ($reactRenderer['showOpening'] ?? $reactRenderer['mode'] !== 'private') && ($reactRenderer['config']['sections']['enabled']['cover'] ?? true))
         <div @class(['react-invitation-stage', 'invitation-phone-stage' => $demo && !($embeddedPreview ?? false)])>
-            <x-invitation-preview-phone :enabled="$demo && !($embeddedPreview ?? false)" :palette="($reactRenderer['style']['palette'] ?? null) ?: ($reactRenderer['config']['theme']['colors'] ?? [])">
+            <x-invitation-preview-phone :enabled="$demo && !($embeddedPreview ?? false)" :showroom="($adminPreview ?? false) ? null : ($showroom ?? null)" :theme="$theme" :guest="$guest ?? ''" :palette="($reactRenderer['style']['palette'] ?? null) ?: ($reactRenderer['config']['theme']['colors'] ?? [])">
             <x-invitation-desktop-layout :settings="$reactRenderer" :guest="$guest ?? ''" :opened="!$showOpening">
                 <iframe data-react-frame @if($showOpening) inert aria-hidden="true" @endif src="{{ $reactRenderer['url'] }}" title="Undangan {{ $theme->name }}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </x-invitation-desktop-layout>

@@ -21,7 +21,7 @@ export function installOpeningBridge(templateId:string):()=>void {
     if(data.type==="RIMBA_RENDERER_CONFIG"&&data.config?.templateId===templateId&&["catalog","private","public"].includes(data.mode)){
       const wasDecorated=decorations;
       if(restoreAmbient&&wasDecorated)ambientRequested=root.dataset.rimbaAmbient!=="off";
-      mode=data.mode;root.dataset.rimbaOpeningMotion=data.style?.animation===false?"off":"on";
+      mode=data.mode;root.dataset.rimbaOpeningMotion=["noir-vow","minimalis-burgundy"].includes(templateId)||data.style?.animation===false?"off":"on";
       bypass=data.hasOpening===false||(mode==="private"&&data.hasOpening!==true);
       if(!hasOpened)root.dataset.rimbaOpening=bypass?"bypass":"closed";
       decorations=data.style?.animation!==false&&(data.style?.decorations===true||(data.style?.decorations===undefined&&mode==="catalog"));

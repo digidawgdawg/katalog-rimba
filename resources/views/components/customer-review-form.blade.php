@@ -7,7 +7,7 @@
 @endphp
 <section id="review" class="customer-review-section" aria-labelledby="customer-review-title">
     <div class="customer-review-heading"><h2 id="customer-review-title">Ulasan Anda</h2>
-        @if($review)<p class="customer-status">{{ \App\Models\CustomerReview::STATUSES[$review->status] }}</p>@endif
+        @if($review)<p class="customer-status" data-review-status="{{ $review->status }}">{{ \App\Models\CustomerReview::STATUSES[$review->status] }}</p>@endif
     </div>
     <p id="review-form-help">Bagikan pengalaman Anda menggunakan Rimba. Nama tampil, penilaian, dan ulasan akan muncul di beranda setelah disetujui admin.</p>
     @if($review)<blockquote class="customer-review-copy">{{ $review->text }}</blockquote>@endif

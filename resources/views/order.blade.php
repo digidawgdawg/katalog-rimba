@@ -65,8 +65,8 @@
                     <form method="POST" action="{{ route('orders.sync', $order->reference) }}" class="card-actions" data-submit-once data-pending-label="Memeriksa pembayaran…">@csrf<button class="button button-outline" type="submit"><span data-submit-label>Periksa Status Pembayaran</span></button></form>
                 @endif
                 @if(filled($contacts['whatsapp'] ?? null))
-                    <div class="card-actions"><a class="text-link" href="https://wa.me/{{ preg_replace('/\D/', '', $contacts['whatsapp']) }}?text={{ rawurlencode('Halo Rimba, saya membutuhkan bantuan untuk pesanan '.$order->reference) }}">Butuh bantuan? Hubungi WhatsApp</a></div>
-                    <dialog data-payment-help><h2>Perlu bantuan pembayaran?</h2><p>Pembayaran Anda belum selesai. Simpan nomor pesanan: {{ $order->reference }}</p><a class="button" href="https://wa.me/{{ preg_replace('/\D/', '', $contacts['whatsapp']) }}?text={{ rawurlencode('Bantuan pesanan '.$order->reference) }}">Hubungi WhatsApp</a><form method="dialog"><button class="button button-outline">Kembali</button></form></dialog>
+                    <div class="card-actions"><a class="text-link" href="{{ $whatsappUrl }}?text={{ rawurlencode('Halo Rimba, saya membutuhkan bantuan untuk pesanan '.$order->reference) }}">Butuh bantuan? Hubungi WhatsApp</a></div>
+                    <dialog data-payment-help><h2>Perlu bantuan pembayaran?</h2><p>Pembayaran Anda belum selesai. Simpan nomor pesanan: {{ $order->reference }}</p><a class="button" href="{{ $whatsappUrl }}?text={{ rawurlencode('Bantuan pesanan '.$order->reference) }}">Hubungi WhatsApp</a><form method="dialog"><button class="button button-outline">Kembali</button></form></dialog>
                 @endif
             @else
                 <h2>{{ ['expired' => 'Pembayaran kedaluwarsa', 'failed' => 'Pembayaran tidak berhasil', 'refunded' => 'Pembayaran dikembalikan'][$order->status] ?? 'Status sedang diperiksa' }}</h2>

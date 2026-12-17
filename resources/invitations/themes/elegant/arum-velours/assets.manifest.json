@@ -1,0 +1,452 @@
+{
+  "templateId": "arum-velours",
+  "version": "1.0.0",
+  "reference": "Visual direction only: an ivory, gold and sage digital invitation (annajeremiah.katsudoto.id/107754). No reference photos, logo or artwork reused; the Eloise artwork set was rendered for this template (vectors by render-assets.py, florals and seal by AI image generation).",
+  "generator": "Eloise set: Cairo/librsvg vectors and AI-rendered cutouts from assets/katsudoto-eloise, packaged to WebP by build-assets.mjs",
+  "designDirection": {
+    "composition": "Laid ivory paper with rose-and-eucalyptus corners on a fixed stage; a gold arch frames the couple on the cover, greeting and closing; gold oval portraits for the bride and groom; story, venue, film and lead gallery photographs in the gold landscape frame; gold-ruled cards sliced from one Eloise frame for events, attire, gifts, RSVP and thanks, with tall rose stems tucked at their corners; a wildflower save-the-date band around the countdown; Eloise line icons for time, venue, calendar, guest information and RSVP; a flower wax seal on the opening envelope and a plain seal pressed with the couple's initials on the thank-you card.",
+    "palette": "Ivory #FAF7F2, warm linen #F5EEE4, card #FFFDF8, ink #49382D, brown #5C4738, quiet #6D5849, gold #C5A059 (text gold #8E6B33), sage #6F7F68; dresscode swatches sage, champagne, mocha",
+    "typography": "Great Vibes for names and titles, Instrument Serif for labels and dates, Cormorant Garamond for body copy",
+    "culturalDirection": "Contemporary western-elegant, neutral for any faith or region",
+    "motion": "Like the reference's pinned backgrounds, the paper and rose corners live on a fixed stage: rooms never slide in; the paper tone crossfades (1.2s) and the roses re-bloom on the opposite diagonal (1.6s, interruptible transitions) as each room arrives, and the love-story cards pin and stack. Contents follow AOS: 2.4s copy, 3s photographs, 100px travel, long cascading delays. Corners and clusters sway, blush petals and eucalyptus leaves fall, the music disc spins. The opening lifts the flower wax seal and opens the ivory envelope flap within 750ms, then fades into the arch cover. Ambient motion pauses in dialogs, hidden tabs and on request; reduced motion keeps only short opacity crossfades."
+  },
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 113848,
+      "sha256": "1252cab9f97f336e2dbd985142fd6154c069dc226dab8e894a5c1c9266021fad",
+      "source": "Original built-in imagegen asset for Olive Vow",
+      "licenseStatus": "generated",
+      "prompt": "Fictional couple, olive suit and ivory gown, misty highland meadow.",
+      "reusedFrom": "olive-vow-scroll"
+    },
+    {
+      "path": "public/images/demo-walk.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 123376,
+      "sha256": "8e38ce081096dbf707e364aa762f252349fe9d67060c05f567481b6c04762fa3",
+      "source": "Original built-in imagegen asset for Olive Vow",
+      "licenseStatus": "generated",
+      "prompt": "Fictional couple, olive suit and ivory gown, misty highland meadow.",
+      "reusedFrom": "olive-vow-scroll"
+    },
+    {
+      "path": "public/images/demo-rings-bouquet.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 900
+      },
+      "transparent": false,
+      "bytes": 125296,
+      "sha256": "5627ac7569434680bc8d9202dc4064cf37481f088fee3206a0f540358fa8d9e6",
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "prompt": "Fictional couple, olive suit and ivory gown, misty highland meadow.",
+      "reusedFrom": "olive-vow-scroll"
+    },
+    {
+      "path": "public/images/demo-garden-celebration.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 325162,
+      "sha256": "367ccbf7f1cb9df4549479651b9879c4c80c9f0a348c97f23933f5b9d6e8cb22",
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "prompt": "Fictional couple, olive suit and ivory gown, misty highland meadow.",
+      "reusedFrom": "olive-vow-scroll"
+    },
+    {
+      "path": "public/images/demo-bride.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 720,
+        "height": 900
+      },
+      "transparent": false,
+      "bytes": 25370,
+      "sha256": "9f872cfb07a5eb19da995df23f85589024ba69d1a139d19ae450d02181a7ae91",
+      "source": "Cropped from public/images/demo-couple.webp (olive-vow-scroll demo set)",
+      "licenseStatus": "generated",
+      "prompt": "Portrait crop of the fictional bride from the demo couple photograph."
+    },
+    {
+      "path": "public/images/demo-groom.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 720,
+        "height": 900
+      },
+      "transparent": false,
+      "bytes": 21466,
+      "sha256": "386e3c40414574fa85c5fee60f1fb209fca22bcfbd6287d27189634462fcfd5e",
+      "source": "Cropped from public/images/demo-couple.webp (olive-vow-scroll demo set)",
+      "licenseStatus": "generated",
+      "prompt": "Portrait crop of the fictional groom from the demo couple photograph."
+    },
+    {
+      "path": "public/audio/ivory-waltz.wav",
+      "bytes": 512044,
+      "sha256": "cbf345fa84f64c7018563d514d897a256c0dac13a8bc438f2e7d82ea799e0b58",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/video/paper-memories.webm",
+      "bytes": 429516,
+      "sha256": "58fd941f641f882c4684b4cc0447738100a40fb6dee0371abc10a6f42a4abbb2",
+      "source": "Existing original Rimba demo media",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/icon.png",
+      "format": "png",
+      "dimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "bytes": 153187,
+      "sha256": "21a58ec7baf48860461dd4989f401740f33680c93e82aef0f53c839859a4884a",
+      "source": "Existing project Rimba monogram, shared with Maison Monochrome",
+      "licenseStatus": "project-original"
+    },
+    {
+      "path": "public/images/arum/paper.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "transparent": false,
+      "bytes": 2310,
+      "sha256": "cc6b1cc4fd644f638dfcec6aa7a383057fffed250beb090d32716be5cbb1de79",
+      "source": "Procedural paper fibres generated by render-assets.py; packaged from assets/katsudoto-eloise/bg-paper-texture.webp",
+      "licenseStatus": "original",
+      "description": "Warm ivory laid paper texture, tiled behind every room"
+    },
+    {
+      "path": "public/images/arum/frame-arch.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 720,
+        "height": 1280
+      },
+      "transparent": true,
+      "bytes": 70698,
+      "sha256": "d28d22955a4c8d532cdbc8ff84757d798df38881baed81cef4c33912881b5382",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/frame-cover.png",
+      "licenseStatus": "original",
+      "description": "Gold double-line arch frame with acanthus crown and foot; photo window inset 9.4% 9.4% 7.2%, top 11.5%"
+    },
+    {
+      "path": "public/images/arum/frame-oval.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 620,
+        "height": 799
+      },
+      "transparent": true,
+      "bytes": 59924,
+      "sha256": "ef9f7e483d14a93426b0e3d08c514d672cd09cc5404ca1044cc1f81078a0e33c",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/frame-couple.png",
+      "licenseStatus": "original",
+      "description": "Gold oval portrait frame with an ivory rose and olive spray at the lower left"
+    },
+    {
+      "path": "public/images/arum/frame-event.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1320
+      },
+      "transparent": true,
+      "bytes": 25776,
+      "sha256": "9f817e1582f66cedf46a563c5a51f194ea997936f907f95c208bbbbe238b6af2",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/frame-event.png",
+      "licenseStatus": "original",
+      "description": "Gold double-rule card frame with leafy corners, sliced as a border image"
+    },
+    {
+      "path": "public/images/arum/frame-band.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 350
+      },
+      "transparent": true,
+      "bytes": 44650,
+      "sha256": "348cff4ffeb33936441e633cfbece4d121240fb3e660765cf775964242918971",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/frame-sd.png",
+      "licenseStatus": "original",
+      "description": "Rounded gold save-the-date band with wildflower sprays at either end"
+    },
+    {
+      "path": "public/images/arum/corner.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 640,
+        "height": 644
+      },
+      "transparent": true,
+      "bytes": 88222,
+      "sha256": "81cd3885999c05f96e15dc5717c980cb36c20bff4d82d6794c6cfa8fbc05ad29",
+      "source": "AI-rendered illustration cut out to alpha by assets/katsudoto-eloise/render-assets.py; packaged from assets/katsudoto-eloise/orn-corner-tl.png",
+      "licenseStatus": "generated",
+      "description": "Ivory garden roses, eucalyptus and baby's breath trailing from a top-left corner; rotated in CSS for the other corners"
+    },
+    {
+      "path": "public/images/arum/floral-cluster.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1000,
+        "height": 375
+      },
+      "transparent": true,
+      "bytes": 101226,
+      "sha256": "04944a6a9a2f9bf6d375fbbe9696bc2ced7561387a875a32f304ede3bd67d795",
+      "source": "AI-rendered illustration cut out to alpha by assets/katsudoto-eloise/render-assets.py; packaged from assets/katsudoto-eloise/orn-floral-cluster-1.png",
+      "licenseStatus": "generated",
+      "description": "Horizontal cluster of ivory roses, wax flowers, eucalyptus and gilded leaves"
+    },
+    {
+      "path": "public/images/arum/gold-swirl.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 740,
+        "height": 48
+      },
+      "transparent": true,
+      "bytes": 9552,
+      "sha256": "92ea148ce45e2bb51935a0136b73954936742dc2b11d1d3c28e1d7933c7e28dc",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/orn-gold-swirl.png",
+      "licenseStatus": "original",
+      "description": "Gold scroll divider with hairline tails"
+    },
+    {
+      "path": "public/images/arum/seal.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 360,
+        "height": 367
+      },
+      "transparent": true,
+      "bytes": 29512,
+      "sha256": "86b964e25c8d30470369567cab975a6854608806dde7d96c30c9ef38addcb3ac",
+      "source": "AI-rendered illustration cut out to alpha by assets/katsudoto-eloise/render-assets.py; packaged from assets/katsudoto-eloise/orn-click-badge.png",
+      "licenseStatus": "generated",
+      "description": "Gold wax seal pressed with a single flower"
+    },
+    {
+      "path": "public/images/arum/ic-suit.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 19556,
+      "sha256": "2cf0abdfacce5e052e99099d95cba2a3f4dc6b0e7a1859d8afe91ecc3e58eed4",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-dress-man.png",
+      "licenseStatus": "original",
+      "description": "Brown line suit icon with a gold tie"
+    },
+    {
+      "path": "public/images/arum/ic-dress.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 16128,
+      "sha256": "71d28a99c4f7a2db58a4652635703e2e8503d2c75dd286a32b591098b9ce51a7",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-dress-woman.png",
+      "licenseStatus": "original",
+      "description": "Brown line gown icon with gold trim"
+    },
+    {
+      "path": "public/images/arum/ic-gift.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 12938,
+      "sha256": "8b55a5e782253cfcc5f8358cf39373edbe7cfca4f410b112b6c4567fa89fdef9",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-gift-box.png",
+      "licenseStatus": "original",
+      "description": "Brown line gift box icon with a gold ribbon"
+    },
+    {
+      "path": "public/images/arum/frame-landscape.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 640
+      },
+      "transparent": true,
+      "bytes": 32294,
+      "sha256": "69b6c06c2adc66bb844987739e327476ad34e3243b910c13aa322cab49fb64a3",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/frame-landscape.png",
+      "licenseStatus": "original",
+      "description": "Gold double-rule landscape frame (3:2) with filigree corners and anthemion crowns; photo window inset 10.6% 7% 10.2%"
+    },
+    {
+      "path": "public/images/arum/floral-spray.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 520,
+        "height": 879
+      },
+      "transparent": true,
+      "bytes": 94152,
+      "sha256": "52c0aaf75fa1ce56b27832530d0ac6b0a6b3ab7561e353417d18897899d0b5c9",
+      "source": "AI-rendered illustration cut out to alpha by assets/katsudoto-eloise/render-assets.py; packaged from assets/katsudoto-eloise/orn-floral-spray.png",
+      "licenseStatus": "generated",
+      "description": "Tall stem of an ivory garden rose with eucalyptus, rosebud and baby's breath"
+    },
+    {
+      "path": "public/images/arum/seal-plain.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 360,
+        "height": 361
+      },
+      "transparent": true,
+      "bytes": 22722,
+      "sha256": "0c178e883cc2e73697c7870e68031e898407cbbf3c62c43c2782ebc6307484b4",
+      "source": "AI-rendered illustration cut out to alpha by assets/katsudoto-eloise/render-assets.py; packaged from assets/katsudoto-eloise/orn-plain-seal.png",
+      "licenseStatus": "generated",
+      "description": "Plain gold wax seal; the couple's initials are pressed into it as live text"
+    },
+    {
+      "path": "public/images/arum/ic-map.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 12218,
+      "sha256": "6d073498f057ea3d72f2cf4b60d64e986ba0f26a0bda3399d0e97689d4cf60f7",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-map.png",
+      "licenseStatus": "original",
+      "description": "Brown line folded map with a gold pin"
+    },
+    {
+      "path": "public/images/arum/ic-calendar.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 6792,
+      "sha256": "da67aa5919549c573af5dbee00fc4d408d4596b50df320d8d55eab78b4fca98d",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-calendar.png",
+      "licenseStatus": "original",
+      "description": "Brown line calendar with a gold-ringed day"
+    },
+    {
+      "path": "public/images/arum/ic-clock.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 12372,
+      "sha256": "2e8a3a3322053df3a9396ec8b76154f7bac84cda5e6a58eb648c007222ed857f",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-clock.png",
+      "licenseStatus": "original",
+      "description": "Brown line clock with gold hands"
+    },
+    {
+      "path": "public/images/arum/ic-car.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 8526,
+      "sha256": "be62dbbb5001d14458821236866957336881fca058ecad7bb240826206e64dac",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-car.png",
+      "licenseStatus": "original",
+      "description": "Brown line car with gold windscreen and lamps"
+    },
+    {
+      "path": "public/images/arum/ic-hotel.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 6378,
+      "sha256": "6a4dca50e9e21fe4a2589761ef65615c7088301e4b6707b6e3aed5018f5e99c5",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-hotel.png",
+      "licenseStatus": "original",
+      "description": "Brown line hotel with a gold H sign"
+    },
+    {
+      "path": "public/images/arum/ic-note.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 4992,
+      "sha256": "bc8a419794c6e454ec325060f1fe523a04dfd1e45140d0dee16b1cebb394a807",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-note.png",
+      "licenseStatus": "original",
+      "description": "Brown line note with gold check marks"
+    },
+    {
+      "path": "public/images/arum/ic-camera.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 9556,
+      "sha256": "570e497290430e014d4ae266f5787cc933b4f8a2a210c86ec00094a9cbea26c2",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-camera.png",
+      "licenseStatus": "original",
+      "description": "Brown line camera with a gold lens ring"
+    },
+    {
+      "path": "public/images/arum/ic-envelope.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      },
+      "transparent": true,
+      "bytes": 7952,
+      "sha256": "a5a63628811b8de7630f9b87a20b2e48fb807ca9e1dc722de4c386b2cdfd88d6",
+      "source": "Hand-authored vector drawn with Cairo and librsvg (assets/katsudoto-eloise/render-assets.py); packaged from assets/katsudoto-eloise/ic-envelope.png",
+      "licenseStatus": "original",
+      "description": "Brown line envelope with a gold flap"
+    }
+  ],
+  "paintedSlots": []
+}

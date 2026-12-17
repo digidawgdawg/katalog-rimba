@@ -7,7 +7,6 @@ import SideVines from "@/components/shared/SideVines";
 import FloralDivider from "@/components/shared/FloralDivider";
 import FloralTitle from "@/components/shared/FloralTitle";
 import TopFrame from "@/components/shared/TopFrame";
-import SceneBackground from "@/components/shared/SceneBackground";
 import { hideBrokenImage } from "@/lib/image-fallback";
 import { invitationPhoto } from "@/lib/invitation-media";
 import type { InvitationConfig, PersonConfig } from "@/lib/config-types";
@@ -89,7 +88,6 @@ export default function CoupleSection({ couple }: { couple: InvitationConfig["co
       className="snap-section flow-section reveal-scope"
       style={{ justifyContent: "flex-start", paddingTop: "clamp(140px, 22vh, 190px)", paddingBottom: "clamp(40px, 9vh, 72px)" }}
     >
-      <SceneBackground file="LatarParchmentVines.webp" scrim={0.5} edgeFade />
       <TopFrame maxWidth={520} opacity={0.92} zIndex={1} />
       {/* Garland lebat membingkai kartu mempelai dari kedua tepi; dibatasi
           52vh (menggantung dari atas) supaya sudut bawah tetap milik

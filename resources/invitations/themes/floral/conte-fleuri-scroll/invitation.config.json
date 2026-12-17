@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "templateId": "conte-fleuri-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Pada Suatu Masa",
+    "text": "Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Terima kasih telah menjadi bagian dari kisah kami.",
+    "source": "#DongengArunaBima"
+  },
+  "couple": {
+    "bride": {
+      "name": "Aruna",
+      "fullName": "Aruna Kinanti",
+      "parents": "Putri dari Bapak Hadi Santoso dan Ibu Laras Wening",
+      "photo": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-bride.webp",
+      "instagram": "@aruna.contoh"
+    },
+    "groom": {
+      "name": "Bima",
+      "fullName": "Bima Adiwangsa",
+      "parents": "Putra dari Bapak Rangga Adiwangsa dan Ibu Sekar Ayu",
+      "photo": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-groom.webp",
+      "instagram": "@bima.contoh"
+    },
+    "hashtag": "#DongengArunaBima",
+    "quote": "Di antara halaman-halaman waktu, dua hati menemukan jalannya menuju selamanya."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "09:00 WIB",
+      "venue": "Taman Puri Kencana",
+      "address": "Jl. Contoh Taman No. 8, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T09:00:00+07:00",
+      "endISO": "2027-04-10T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "11:00 – 14:00 WIB",
+      "venue": "Taman Puri Kencana",
+      "address": "Jl. Contoh Taman No. 8, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T11:00:00+07:00",
+      "endISO": "2027-04-10T14:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-04-10T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-1.webp",
+      "alt": "Foto ilustratif: berjalan di taman"
+    },
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-2.webp",
+      "alt": "Foto ilustratif: potret di bangku batu"
+    },
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-3.webp",
+      "alt": "Foto ilustratif: di depan rumah kaca"
+    },
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-4.webp",
+      "alt": "Foto ilustratif: detail genggaman tangan"
+    },
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-5.webp",
+      "alt": "Foto ilustratif: tertawa dengan buket"
+    },
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-6.webp",
+      "alt": "Foto ilustratif: di tepi pagar batu"
+    },
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-7.webp",
+      "alt": "Foto ilustratif: menari di bawah wisteria"
+    },
+    {
+      "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-8.webp",
+      "alt": "Foto ilustratif: bersandar di bahu"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/conte-fleuri-scroll/audio/cf-valse-fleurie.wav",
+    "file": "",
+    "title": "Valse Fleurie",
+    "artist": "Rimba · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan Pertama",
+      "year": "2021",
+      "description": "Sebuah toko buku tua di sudut kota mempertemukan kami pada dongeng yang sama.",
+      "image": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-story-1.webp"
+    },
+    {
+      "chapter": "Musim Berganti",
+      "year": "2023",
+      "description": "Kami belajar menulis bab demi bab bersama, melewati hujan dan musim bunga.",
+      "image": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-story-2.webp"
+    },
+    {
+      "chapter": "Janji di Taman",
+      "year": "2026",
+      "description": "Di bawah lengkung bunga, sebuah pertanyaan sederhana dijawab dengan sepenuh hati.",
+      "image": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-7.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Taman Dongeng",
+    "description": "Kami akan berbahagia bila Anda hadir dalam nuansa lembut berikut.",
+    "colors": [
+      {
+        "hex": "#C4CE9A",
+        "name": "Sage"
+      },
+      {
+        "hex": "#D9A7A8",
+        "name": "Dusty rose"
+      },
+      {
+        "hex": "#F5F0E0",
+        "name": "Krem"
+      },
+      {
+        "hex": "#A29166",
+        "name": "Zaitun"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "11.30",
+        "title": "Potong kue dan sambutan"
+      },
+      {
+        "time": "12.00",
+        "title": "Sesi foto"
+      },
+      {
+        "time": "13.00",
+        "title": "Dansa pertama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Hadi Santoso",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Rangga Adiwangsa",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "lovestory",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F5F0E0",
+      "surface": "#FBEEDB",
+      "surface2": "#C4CE9A",
+      "text": "#6B5A4B",
+      "textMuted": "#806C5C",
+      "textDim": "#A69180",
+      "accent": "#A0585D",
+      "gold": "#9D8F5B",
+      "goldLight": "#D9CB98",
+      "goldDim": "#7E7146"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Cormorant Garamond",
+      "scriptFont": "Great Vibes"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/conte-fleuri-scroll/video/cf-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Aruna dan Bima.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan di taman"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-poster.webp",
+        "alt": "Poster video pre-wedding ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/conte-fleuri-scroll/images/cf-demo-gallery-7.webp",
+        "alt": "Foto ilustratif menari di bawah wisteria"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-04-03"
+}

@@ -38,7 +38,7 @@ function Person({ person, side }: { person: PersonConfig; side: "groom" | "bride
 
 export default function CoupleSection({ couple }: { couple: InvitationConfig["couple"] }) {
   return <section id="couple" className="snap-section flow-section reveal-scope twilight-royal-scene twilight-royal-couple">
-    <SceneBackground file="LatarSenja.webp" scrim={0.58} edgeFade />
+    <SceneBackground file="DuniaIstana.webp" scrim={0.58} edgeFade />
     <Stardust count={20} />
     <SectionCastleDecor />
     <div className="twilight-royal-content">

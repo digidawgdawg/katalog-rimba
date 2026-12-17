@@ -6,7 +6,6 @@ import { Copy, Check, Gift } from "lucide-react";
 import SectionDecor from "@/components/shared/SectionDecor";
 import FloralTitle from "@/components/shared/FloralTitle";
 import TopFrame from "@/components/shared/TopFrame";
-import SceneBackground from "@/components/shared/SceneBackground";
 import { asset } from "@/lib/assets";
 import { hideBrokenImage } from "@/lib/image-fallback";
 import type { InvitationConfig } from "@/lib/config-types";
@@ -48,7 +47,6 @@ export default function GiftSection({ bankAccounts }: { bankAccounts: Invitation
 
   return (
     <section id="gift" className="snap-section flow-section reveal-scope" style={{ paddingTop: "clamp(130px, 20vh, 170px)" }}>
-      <SceneBackground file="LatarParchmentVines.webp" scrim={0.55} edgeFade />
       <TopFrame maxWidth={500} opacity={0.85} zIndex={1} />
       {/* Pojok bawah dibuat asimetris: pedestal bunga melayang di kiri, kluster
           mawar SectionDecor di kanan — tidak mirror identik. Kanvas planter

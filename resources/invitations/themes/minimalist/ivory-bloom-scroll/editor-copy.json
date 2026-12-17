@@ -1,42 +1,10 @@
 {
-  "tdbc74a36d8e7439c": {
-    "original": "Indonesia",
+  "tb9188579d02dda46": {
+    "original": "Ilustrasi taman perayaan",
     "section": "copy"
   },
-  "tba118bf7fc9c1aed": {
-    "original": "English",
-    "section": "copy"
-  },
-  "t6ffa6b8b1c9fa11c": {
-    "original": "Stone",
-    "section": "copy"
-  },
-  "t17cad364b9a99d86": {
-    "original": "Playfair Display SC",
-    "section": "copy"
-  },
-  "t4691492179d22089": {
-    "original": "Georgia",
-    "section": "copy"
-  },
-  "t2848377ecf3d7e29": {
-    "original": "Palatino",
-    "section": "copy"
-  },
-  "t92c716022d95ef35": {
-    "original": "#34402F",
-    "section": "copy"
-  },
-  "t02d0246fc1b8bd87": {
-    "original": "#5D6756",
-    "section": "copy"
-  },
-  "t8a04db57e85ce9a5": {
-    "original": "#3E3B37",
-    "section": "copy"
-  },
-  "t6723b1a6e75c4d38": {
-    "original": "#66615B",
+  "tf5ca00077faf9c52": {
+    "original": "Celebration garden illustration",
     "section": "copy"
   },
   "t058004de08527ccb": {
@@ -54,14 +22,6 @@
   "t7ccf26b5668df200": {
     "original": "Mohon hindari",
     "section": "dresscode"
-  },
-  "tb9188579d02dda46": {
-    "original": "Ilustrasi taman perayaan",
-    "section": "copy"
-  },
-  "tf5ca00077faf9c52": {
-    "original": "Celebration garden illustration",
-    "section": "copy"
   },
   "t4bd5b60455b29f2f": {
     "original": "Navigasi undangan",
@@ -409,26 +369,6 @@
   "t411e1726334e1e6c": {
     "original": "Turut mengundang",
     "section": "inviting",
-    "locale": "id"
-  },
-  "t3311e89315c8a868": {
-    "original": "Bagikan undangan",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t1995064c32a7b5cb": {
-    "original": "Tautan undangan disalin.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "tb38e37680554d20a": {
-    "original": "Belum dapat membagikan tautan. Salin alamat undangan dari browser.",
-    "section": "closing",
-    "locale": "id"
-  },
-  "t64b898e42fa9f870": {
-    "original": "Tautan tersedia setelah undangan dipublikasikan.",
-    "section": "closing",
     "locale": "id"
   },
   "tc5e880cf8003dffa": {
@@ -850,26 +790,6 @@
   "tf334eff242a7f6a5": {
     "original": "Together with our families",
     "section": "inviting",
-    "locale": "en"
-  },
-  "t82bdb5c811838b5e": {
-    "original": "Share invitation",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t332973ec330a8787": {
-    "original": "Invitation link copied.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t6653d28ce3ed0c3a": {
-    "original": "Unable to share. Copy the invitation address from your browser.",
-    "section": "closing",
-    "locale": "en"
-  },
-  "t5274a35768ec932c": {
-    "original": "A link will be available after publication.",
-    "section": "closing",
     "locale": "en"
   },
   "tbceeefe2b21c189d": {

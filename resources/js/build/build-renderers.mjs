@@ -14,33 +14,42 @@ const definitions = {
     'cherie-rouge-scroll': { path: 'elegant/cherie-rouge-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'jardin-reverie-scroll': { path: 'floral/jardin-reverie-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'forma-vow-scroll': { path: 'minimalist/forma-vow-scroll', fonts: ['Bodoni Moda:ital,wght@0,400;0,500;1,400', 'Mrs Saint Delafield', 'Jost:wght@400;500'], bodyClass: 'h-full overflow-hidden' },
-    'vellum-vow-scroll': { path: 'minimalist/vellum-vow-scroll', fonts: ['Cormorant Garamond:ital,wght@0,400;0,500;1,400', 'Mrs Saint Delafield', 'Jost:wght@400;500'], bodyClass: 'h-full overflow-hidden' },
+    'vellum-vow-scroll': { path: 'minimalist/vellum-vow-scroll', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
     'bleuet-jardin-scroll': { path: 'floral/bleuet-jardin-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'pinto-seulanga-scroll': { path: 'adat/pinto-seulanga-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'clair-obscur-scroll': { path: 'minimalist/clair-obscur-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'perle-azure-scroll': { path: 'elegant/perle-azure-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'maison-monochrome-scroll': { path: 'elegant/maison-monochrome-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'elan-noir': { path: 'minimalist/elan-noir', fonts: [], bodyClass: 'h-full overflow-hidden' },
-    'jardin-soleil': { path: 'floral/jardin-soleil', fonts: ['Great Vibes'], bodyClass: 'h-full overflow-hidden' },
-    'fleur-de-givre': { path: 'floral/fleur-de-givre', fonts: ['Great Vibes'], bodyClass: 'h-full overflow-hidden' },
+    'jardin-soleil': { path: 'floral/jardin-soleil', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
+    'fleur-de-givre': { path: 'floral/fleur-de-givre', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
     'violette-lettre': { path: 'floral/violette-lettre', fonts: ['Great Vibes'], bodyClass: 'h-full overflow-hidden' },
     'villa-serene-scroll': { path: 'elegant/villa-serene-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
+    'timeless-romance': { path: 'elegant/timeless-romance', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
+    'flower-garden': { path: 'floral/flower-garden', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
+    'conte-fleuri-scroll': { path: 'floral/conte-fleuri-scroll', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
+    'orangerie-scroll': { path: 'floral/orangerie-scroll', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
+    'paon-bordeaux-scroll': { path: 'floral/paon-bordeaux-scroll', fonts: ['Marcellus', 'Playfair Display:ital,wght@0,400;0,600;1,400'], bodyClass: 'h-full overflow-hidden' },
+    'salvia-scroll': { path: 'floral/salvia-scroll', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
     'nusa-pranaya': { path: 'adat/nusa-pranaya', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'sagara-pasundan': { path: 'adat/sagara-pasundan', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'laras-pradipta': { path: 'adat/laras-pradipta', fonts: [], bodyClass: 'h-full overflow-hidden' },
+    'joglo-sogan': { path: 'adat/joglo-sogan', fonts: ['Cinzel:wght@400;500;600', 'Pinyon Script', 'Cormorant Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500', 'Jost:wght@300;400;500'], bodyClass: 'h-full overflow-hidden' },
+    'arum-velours': { path: 'elegant/arum-velours', fonts: ['Great Vibes', 'Instrument Serif:ital@0;1', 'Cormorant Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500'], bodyClass: 'h-full overflow-hidden' },
     'serambi-kencana': { path: 'adat/serambi-kencana', fonts: [], bodyClass: 'h-full overflow-hidden' },
-    'aurea-vow-scroll': { path: 'minimalist/aurea-vow-scroll', fonts: ['Cormorant Garamond:ital,wght@0,400;0,500;1,400', 'Mrs Saint Delafield', 'Jost:wght@400;500'], bodyClass: 'h-full overflow-hidden' },
+    'aurea-vow-scroll': { path: 'minimalist/aurea-vow-scroll', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
     'celeste-amour': { path: 'floral/celeste-amour', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'swan-reverie-scroll': { path: 'elegant/swan-reverie-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
-    'bleu-vow-scroll': { path: 'elegant/bleu-vow-scroll', fonts: ['Mrs Saint Delafield', 'Jost:wght@300;400;500'], bodyClass: 'h-full overflow-hidden' },
+    'bleu-vow-scroll': { path: 'elegant/bleu-vow-scroll', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
     'amour-lace-scroll': { path: 'elegant/amour-lace-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'sienna-tapestry': { path: 'elegant/sienna-tapestry', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'linen-letter': { path: 'minimalist/linen-letter', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'linen-vow-scroll': { path: 'minimalist/linen-vow-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
-    'emerald-bloom-scroll': { path: 'floral/emerald-bloom-scroll', fonts: ['Cormorant Garamond:ital,wght@0,300;0,400;0,500;1,400', 'Jost:wght@300;400;500'], bodyClass: 'h-full overflow-hidden' },
+    'emerald-bloom-scroll': { path: 'floral/emerald-bloom-scroll', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
     'dayak': { path: 'adat/dayak', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'melayu': { path: 'adat/melayu', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'roseraie-scroll': { path: 'floral/roseraie-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
+    'eternal-harmony': { path: 'adat/eternal-harmony', fonts: [], localFonts: true, bodyClass: 'h-full overflow-hidden' },
     'lentera-xi-scroll': { path: 'adat/lentera-xi-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'sage-amour-scroll': { path: 'elegant/sage-amour-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
     'olive-vow-scroll': { path: 'elegant/olive-vow-scroll', fonts: [], bodyClass: 'h-full overflow-hidden' },
@@ -130,7 +139,10 @@ export async function buildRenderers(keys = Object.keys(definitions), {artwork =
         const masterMotion = shouldApplyMasterMotion(key) ? fs.readFileSync(path.join(root, 'resources/invitations/_shared/styles/master-motion.css'), 'utf8') : '';
         fs.writeFileSync(path.join(output, 'renderer.css'), dressCodeStyles(css.css).replaceAll('/fonts/', '/assets/fonts/') + '\n' + variables + '\n' + fontVariables + '\n' + customFonts + '\n' + interactions + '\n' + openingMotion + '\n' + masterMotion);
         if (fs.existsSync(path.join(source, 'public'))) fs.cpSync(path.join(source, 'public'), output, { recursive: true });
-        if (!sourceDemo && artwork) buildCatalogCover({ key, source, output, config, cdn: entry.cdn, localAssets: entry.localAssets, fonts: googleFonts }, require);
+        if (!sourceDemo && artwork) {
+            const fonts = entry.localFonts ? '/assets/fonts/invitation-fonts.css' : googleFonts;
+            buildCatalogCover({ key, source, output, config, cdn: entry.cdn, localAssets: entry.localAssets, fonts }, require);
+        }
         if (!sourceDemo && artwork) await buildCatalogThumbnail({ key, output, config }, require);
         fs.writeFileSync(path.join(output, 'renderer.json'), JSON.stringify({ templateId: key, kind: sourceDemo ? 'source-demo' : 'integrated', version: '1.0.0', bodyClass: entry.bodyClass ?? '', builtAt: new Date().toISOString() }));
         console.log(key + (sourceDemo ? ' source demo' : '') + ': Laravel renderer built');

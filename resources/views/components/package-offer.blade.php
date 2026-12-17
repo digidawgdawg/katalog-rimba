@@ -1,11 +1,12 @@
-@props(['plan', 'benefits', 'hasSharedFeatures' => false, 'selectedTheme' => null, 'summary' => [], 'groups' => []])
+@props(['plan', 'benefits', 'hasSharedFeatures' => false, 'selectedTheme' => null, 'summary' => [], 'groups' => [], 'tier' => null])
+@php($hasDiscount = $plan->original_price !== null && $plan->original_price > $plan->price)
 
-<article class="package-card" id="package-plan-{{ $plan->id }}" data-package-name="{{ $plan->name }}">
+<article class="package-card" id="package-plan-{{ $plan->id }}" data-package-name="{{ $plan->name }}" @if($tier) data-package-tier="{{ $tier }}" @endif>
     <div class="package-offer-heading">
         <h3>{{ $plan->name }}</h3>
         <div class="package-offer-price">
-            @if($plan->original_price !== null && $plan->original_price > $plan->price)
-                <p class="package-original-price"><span class="sr-only">{{ __('Harga sebelum diskon') }} </span><del>Rp{{ number_format($plan->original_price, 0, ',', '.') }}</del></p>
+            @if($hasDiscount)
+                <p class="package-original-price"><span class="sr-only">{{ __('Harga sebelum diskon') }} </span><del>Rp{{ number_format($plan->original_price, 0, ',', '.') }}</del><span class="package-saving">{{ __('Hemat :percent%', ['percent' => (int) round(($plan->original_price - $plan->price) / $plan->original_price * 100)]) }}</span></p>
             @endif
             <p class="price"><span>Rp</span>{{ number_format($plan->price, 0, ',', '.') }}</p>
         </div>
@@ -23,7 +24,7 @@
                 @foreach($groups as $label => $items)
                     <section class="package-benefit-group">
                         <h4>{{ __($label) }}</h4>
-                        <p>@foreach($items as $item){{ __($item) }}@unless($loop->last)<span aria-hidden="true"> · </span><span class="sr-only">; </span>@endunless @endforeach</p>
+                        <ul>@foreach($items as $item)<li>{{ __($item) }}</li>@endforeach</ul>
                     </section>
                 @endforeach
             </div>
@@ -40,7 +41,7 @@
     </div>
     <div class="package-offer-actions">
         <a class="button" href="{{ route('checkout', ['paket' => $plan->slug, 'tema' => $selectedTheme?->slug]) }}">
-            {{ __('Pilih') }} {{ $plan->name }} <span aria-hidden="true">&#8594;</span>
+            {{ __('Pilih') }} {{ $plan->name }}
         </a>
     </div>
 </article>

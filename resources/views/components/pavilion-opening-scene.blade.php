@@ -9,11 +9,13 @@
         </div>
     @endforeach
 </div>
-@foreach(['left', 'right'] as $side)
-<div class="pavilion-opening-stems pavilion-opening-stems-{{ $side }}" aria-hidden="true">
-    @foreach(['eucalyptus', 'delphinium', 'rose-ivory', 'sweet-pea', 'rose-blush'] as $flower)
-        <img src="/assets/renderers/pavilion-romance/images/refresh-v2/{{ $flower }}.webp" width="440" height="660" alt="" decoding="async" data-flower="{{ $flower }}">
+<div class="rimba-opening-ornaments" aria-hidden="true">
+    @foreach(['left', 'right'] as $side)
+        <div class="pavilion-opening-stems pavilion-opening-stems-{{ $side }}">
+            @foreach(['eucalyptus', 'delphinium', 'rose-ivory', 'sweet-pea', 'rose-blush'] as $flower)
+                <img src="/assets/renderers/pavilion-romance/images/refresh-v2/{{ $flower }}.webp" width="440" height="660" alt="" decoding="async" data-flower="{{ $flower }}">
+            @endforeach
+        </div>
     @endforeach
 </div>
-@endforeach
 @endif

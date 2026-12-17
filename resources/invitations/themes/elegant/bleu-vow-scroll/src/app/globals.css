@@ -150,7 +150,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .bv-closing-names{font:400 clamp(56px,15cqw,78px)/.9 var(--font-script),cursive!important;color:var(--accent)!important}
 .bv-closing-names em{display:block;font-size:30px;margin:10px 0}
 .bv-closing-canopy{width:130px;margin:0 0 12px auto}
-.bv-closing-source{font-size:13px}.bv-share-actions{display:flex;flex-direction:column;gap:12px;width:100%;max-width:280px}
+.bv-closing-source{font-size:13px}
 .bv-closing .elegant-brand-footer{--accent:var(--bg);--on-accent:var(--text);padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
 .bv-floating-controls{position:absolute;right:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30}
 .bv-music{position:relative;width:44px;height:44px}

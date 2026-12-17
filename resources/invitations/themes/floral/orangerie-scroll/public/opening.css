@@ -1,0 +1,52 @@
+/* Orangerie opening: the glasshouse painting settles from 1.5× over 15s while flowers grow in from the
+   bottom up — the bed at 200ms, the two pillars of stems 200ms apart from 400ms, butterflies at 1000
+   and 1400ms — and only then the names open (1500ms) and the olive button rises (1900ms). Layers move
+   2s on a plain ease, like the reference. Opening lifts the page like a curtain (1.8s, −120%). */
+.rimba-opening[data-cover=orangerie-scroll]{--ogo-olive:#677013;--ogo-wine:#991432;--ogo-cream:#FCF7F1;--ogo-text:#2F2A1E;--ogo-lift:cubic-bezier(.23,.56,.38,.78);background:#FAF2CE!important;color:var(--ogo-text);overflow:hidden;opacity:1;transition:transform 1.8s var(--ogo-lift),visibility 0s linear 1.8s}
+.rimba-opening[data-cover=orangerie-scroll]::before,.rimba-opening[data-cover=orangerie-scroll]::after{display:none!important}
+.rimba-opening[data-cover=orangerie-scroll][data-state=leaving]{transform:translate3d(0,-120%,0);opacity:1!important;pointer-events:none}
+.ogo-scene{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:100dvh;max-width:520px;margin:0 auto;box-sizing:border-box;text-align:center;overflow:hidden}
+.ogo-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:.9;animation:ogo-settle 15s ease-in-out both}
+.ogo-scene::after{content:"";position:absolute;inset:0;background:radial-gradient(52% 34% at 50% 46%,#FCF7F1F2,#FCF7F199 55%,#FCF7F100);pointer-events:none}
+.ogo-copy{position:relative;z-index:3;display:grid;justify-items:center;gap:clamp(6px,1.4dvh,12px);width:min(64%,300px);margin-top:-6dvh}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-label{display:grid;justify-items:center;margin:0;font:500 .95rem/1.4 Halant,Georgia,serif;color:var(--ogo-olive)}
+.ogo-label span{font-size:1.5rem;line-height:1}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-copy h1{display:grid;margin:0;max-width:none;font:400 clamp(2.9rem,14vw,3.7rem)/1.05 'Imperial Script',cursive!important;letter-spacing:0!important;text-transform:none!important;color:var(--ogo-olive)!important}
+.ogo-amp{font-size:.8em}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-guest{margin:0;font:600 1.15rem/1.35 Halant,Georgia,serif;color:var(--ogo-wine);overflow-wrap:anywhere}
+.ogo-date{font:500 .95rem/1.4 Halant,Georgia,serif;color:var(--ogo-text)}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-button{min-height:46px;margin-top:4px;padding:12px 30px;border:0;border-radius:8px;background:var(--ogo-olive);color:#FFF8E6;font:500 1.05rem/1 Halant,Georgia,serif;box-shadow:0 12px 22px -14px #2F3008;cursor:pointer}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-button:disabled{opacity:.6;cursor:progress}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-button:focus-visible{outline:2px solid var(--ogo-wine);outline-offset:4px}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-demo{margin:0;font:400 .8rem/1.4 Halant,Georgia,serif;color:#5C5440}
+.ogo-art{position:absolute;display:block;pointer-events:none}.ogo-art img{display:block;width:100%;height:auto}
+.ogo-pillar{position:absolute;bottom:0;width:50%;height:92%;z-index:1;pointer-events:none}
+.ogo-pillar-left{left:0}.ogo-pillar-right{right:0}.ogo-pillar-right img{scale:-1 1}
+.ogo-stem{bottom:var(--b);width:var(--w)}.ogo-pillar-left .ogo-stem{left:var(--x);transform-origin:0 100%}.ogo-pillar-right .ogo-stem{right:var(--x);transform-origin:100% 100%}
+.ogo-stem-1{--x:-14%;--b:6%;--w:62%}.ogo-stem-2{--x:22%;--b:16%;--w:40%}.ogo-stem-3{--x:-8%;--b:24%;--w:56%}.ogo-stem-4{--x:14%;--b:34%;--w:50%}
+.ogo-stem-5{--x:-22%;--b:42%;--w:78%}.ogo-stem-6{--x:-2%;--b:52%;--w:56%}.ogo-stem-7{--x:-16%;--b:60%;--w:66%}
+.ogo-bed{position:absolute;left:0;right:0;bottom:0;height:0;z-index:2}
+.ogo-bed .ogo-art{bottom:-8px}.ogo-bed-left{left:-10%;width:52%}.ogo-bed-right{right:-10%;width:52%}.ogo-bed-center{left:0;right:0;margin-inline:auto;width:62%}
+.ogo-butterfly{z-index:4;width:clamp(40px,12vw,56px)}.ogo-butterfly-1{left:28%;bottom:16%}.ogo-butterfly-2{right:22%;top:14%}
+
+@keyframes ogo-settle{from{scale:1.5}to{scale:1}}
+@keyframes ogo-zoom{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+@keyframes ogo-rise{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@keyframes ogo-bed-left{from{opacity:0;translate:-32px 24px;scale:.9}to{opacity:1;translate:0 0;scale:1}}
+@keyframes ogo-bed-right{from{opacity:0;translate:32px 24px;scale:.9}to{opacity:1;translate:0 0;scale:1}}
+@keyframes ogo-sway{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes ogo-flap{0%,100%{scale:1 1}50%{scale:.8 1}}
+.ogo-bed-left{animation:ogo-bed-left 2s ease 200ms both}.ogo-bed-right{animation:ogo-bed-right 2s ease 200ms both}.ogo-bed-center{animation:ogo-rise 2s ease 350ms both}
+.ogo-stem{animation:ogo-zoom 2s ease var(--d) both,ogo-sway var(--s) ease-in-out calc(var(--d) + 2s) infinite alternate}
+.ogo-stem-1{--d:400ms;--s:5s}.ogo-stem-2{--d:600ms;--s:6s}.ogo-stem-3{--d:800ms;--s:7s}.ogo-stem-4{--d:1000ms;--s:4s}.ogo-stem-5{--d:1200ms;--s:5s}.ogo-stem-6{--d:1400ms;--s:6s}.ogo-stem-7{--d:1600ms;--s:7s}
+.ogo-butterfly{animation:ogo-zoom 2s ease var(--d) both}.ogo-butterfly-1{--d:1000ms}.ogo-butterfly-2{--d:1400ms}
+.ogo-butterfly img{animation:ogo-flap 1s ease-in-out infinite}
+.ogo-copy>*{animation:ogo-zoom 1.8s ease 1500ms both}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-label{animation-name:ogo-rise;animation-delay:1300ms}
+.rimba-opening[data-cover=orangerie-scroll] .ogo-button,.rimba-opening[data-cover=orangerie-scroll] .ogo-demo{animation:ogo-rise 2s ease 1900ms both}
+
+@media (max-height:640px){.ogo-copy{margin-top:-10dvh}.ogo-pillar{height:84%}}
+@media (prefers-reduced-motion:reduce){
+  .ogo-scene *,.ogo-backdrop{animation:none!important}
+  .rimba-opening[data-cover=orangerie-scroll]{transition:none}
+}

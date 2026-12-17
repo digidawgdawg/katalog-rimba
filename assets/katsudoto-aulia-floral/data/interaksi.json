@@ -1,0 +1,21 @@
+{
+  "interactionsMeasured": [
+    [
+      "gallery-lightbox",
+      {
+        "className": "lg-outer lg-start-zoom lg-use-css3 lg-css3 lg-slide lg-grab lg-show-after-load lg-visible",
+        "transition": "opacity 0.15s",
+        "visibility": "visible"
+      }
+    ],
+    [
+      "gift-confirmation",
+      {
+        "className": "wedding-gift-picture wedding-gift-slide show",
+        "transition": "0.4s ease-in-out",
+        "visibility": "visible"
+      }
+    ]
+  ],
+  "issues": []
+}

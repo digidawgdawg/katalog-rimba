@@ -1,0 +1,9 @@
+{
+  "name": "rimba-orangerie-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs orangerie-scroll",
+    "typecheck": "node typecheck.mjs"
+  }
+}

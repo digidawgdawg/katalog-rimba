@@ -1,0 +1,347 @@
+{
+  "templateId": "paon-bordeaux-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/pb-demo-bride.webp",
+      "format": "webp",
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Potret mempelai wanita",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-couple.webp",
+      "format": "webp",
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Foto sampul dan kartu Save the Date",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-1.webp",
+      "format": "webp",
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-2.webp",
+      "format": "webp",
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-3.webp",
+      "format": "webp",
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-4.webp",
+      "format": "webp",
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-5.webp",
+      "format": "webp",
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-6.webp",
+      "format": "webp",
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-7.webp",
+      "format": "webp",
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-gallery-8.webp",
+      "format": "webp",
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Galeri demo",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-groom.webp",
+      "format": "webp",
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Potret mempelai pria",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-poster.webp",
+      "format": "webp",
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Poster video",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-story-1.webp",
+      "format": "webp",
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Kisah bab 1",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/images/pb-demo-story-2.webp",
+      "format": "webp",
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb",
+      "source": "Copied from orangerie-scroll demo set (original generated illustration, fictional people)",
+      "licenseStatus": "generated",
+      "purpose": "Kisah bab 2",
+      "replace": "Optional: swap for Paon Bordeaux demo photography. Never merged into customer data."
+    },
+    {
+      "path": "public/audio/pb-demo-waltz.wav",
+      "format": "wav",
+      "bytes": 6467412,
+      "sha256": "b9b8cbeb57a38c49e3bcbef0e2b50d845d825438adef56877d60fc9233619332",
+      "source": "Copied from orangerie-scroll demo set (original Rimba composition / generated footage)",
+      "licenseStatus": "generated",
+      "purpose": "Musik demo katalog"
+    },
+    {
+      "path": "public/video/pb-demo-film.webm",
+      "format": "webm",
+      "bytes": 6108450,
+      "sha256": "2cf8e4fc72b602003171464edf0c6694bb8923e06f97ebf15fa218b3bb27dce9",
+      "source": "Copied from orangerie-scroll demo set (original Rimba composition / generated footage)",
+      "licenseStatus": "generated",
+      "purpose": "Video demo katalog"
+    }
+  ],
+  "artworkSlots": [
+    {
+      "path": "public/images/pb-forest.webp",
+      "width": 1080,
+      "height": 1620,
+      "transparent": false,
+      "usedIn": "Kutipan + panel desktop",
+      "brief": "Hutan berkabut lembut bernuansa krem-mauve; area tengah tenang untuk teks; tepi atas dan bawah memudar (dimask CSS).",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-frame.webp",
+      "width": 900,
+      "height": 1200,
+      "transparent": true,
+      "usedIn": "Cover: bingkai foto",
+      "brief": "Bingkai ornamen dengan panel songket marun. Lubang tengah transparan berbentuk kapsul tegak pada inset 12% atas/bawah dan 13% kiri/kanan; foto diletakkan di bawah bingkai.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-cover-branch.webp",
+      "width": 700,
+      "height": 900,
+      "transparent": true,
+      "usedIn": "Opening: sudut atas",
+      "brief": "Ranting/baby breath kering merah bata, menjuntai dari sudut kiri atas; dicerminkan otomatis untuk kanan.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-cover-lineart.webp",
+      "width": 1080,
+      "height": 900,
+      "transparent": true,
+      "usedIn": "Opening: dasar",
+      "brief": "Line-art bunga cokelat (gaya sketsa) di sepertiga bawah, bagian atas kosong.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-cover-wild.webp",
+      "width": 520,
+      "height": 700,
+      "transparent": true,
+      "usedIn": "Opening: kiri bawah",
+      "brief": "Buket wildflower oranye/merah bata, pangkal tangkai di tepi bawah.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-cover-honeysuckle.webp",
+      "width": 520,
+      "height": 700,
+      "transparent": true,
+      "usedIn": "Opening: kanan bawah",
+      "brief": "Honeysuckle + daun abu-hijau, pangkal tangkai di tepi bawah.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-bloom-protea.webp",
+      "width": 520,
+      "height": 560,
+      "transparent": true,
+      "usedIn": "Bingkai cover, sambungan, bouquet",
+      "brief": "Satu kuntum protea/artichoke mauve cat air dengan sedikit daun.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-bloom-dahlia.webp",
+      "width": 560,
+      "height": 520,
+      "transparent": true,
+      "usedIn": "Bingkai cover, sambungan, bouquet",
+      "brief": "Dahlia salem/blush cat air.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-bloom-ivory.webp",
+      "width": 560,
+      "height": 480,
+      "transparent": true,
+      "usedIn": "Bingkai cover, sambungan, bouquet",
+      "brief": "Dahlia/peony putih gading.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-bloom-sunflower.webp",
+      "width": 520,
+      "height": 520,
+      "transparent": true,
+      "usedIn": "Sambungan, bouquet, pengintip galeri",
+      "brief": "Bunga matahari kuning pucat cat air.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-stem-tulip.webp",
+      "width": 300,
+      "height": 620,
+      "transparent": true,
+      "usedIn": "Bingkai cover (kanan)",
+      "brief": "Tangkai tulip merah + bunga ungu kecil; pangkal di tepi bawah.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-stem-rust.webp",
+      "width": 360,
+      "height": 620,
+      "transparent": true,
+      "usedIn": "Sambungan, bouquet",
+      "brief": "Tangkai wildflower merah bata; dipakai menggantung, poros di tepi atas.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-leaf-olive.webp",
+      "width": 520,
+      "height": 700,
+      "transparent": true,
+      "usedIn": "Bingkai cover, sambungan, bouquet",
+      "brief": "Ranting daun zaitun/eucalyptus hijau keabu dengan bunga kecil pink.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-sprig.webp",
+      "width": 420,
+      "height": 620,
+      "transparent": true,
+      "usedIn": "Bingkai cover, arch mempelai",
+      "brief": "Sprig daun + bunga pink kecil yang menempel di bahu arch.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-meadow-1.webp",
+      "width": 320,
+      "height": 560,
+      "transparent": true,
+      "usedIn": "Pita padang bunga",
+      "brief": "Tangkai padang bunga 1 (pangkal di tepi bawah, tinggi bervariasi).",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-meadow-2.webp",
+      "width": 320,
+      "height": 560,
+      "transparent": true,
+      "usedIn": "Pita padang bunga",
+      "brief": "Tangkai padang bunga 2.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-meadow-3.webp",
+      "width": 320,
+      "height": 560,
+      "transparent": true,
+      "usedIn": "Pita padang bunga",
+      "brief": "Tangkai padang bunga 3.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-meadow-4.webp",
+      "width": 320,
+      "height": 560,
+      "transparent": true,
+      "usedIn": "Pita padang bunga",
+      "brief": "Tangkai padang bunga 4.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-meadow-5.webp",
+      "width": 320,
+      "height": 560,
+      "transparent": true,
+      "usedIn": "Pita padang bunga",
+      "brief": "Tangkai padang bunga 5.",
+      "status": "pending"
+    },
+    {
+      "path": "public/images/pb-peacock.webp",
+      "width": 600,
+      "height": 900,
+      "transparent": true,
+      "usedIn": "Tanda kasih, penutup",
+      "brief": "Merak cat air menghadap kiri; dicerminkan otomatis untuk sisi lain.",
+      "status": "pending"
+    }
+  ],
+  "slotRules": "WebP, transparent background unless noted, trimmed tight. Stems keep their root on the bottom edge. Missing slots hide themselves; the layout stays usable without them."
+}

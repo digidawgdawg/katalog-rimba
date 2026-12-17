@@ -122,7 +122,7 @@ export default function InvitationExperience({
               <Fragment key={id}>
                 {renderSection(id)}
                 {/* Jahitan bunga menyambung ke section berikutnya */}
-                {i < sectionIds.length - 1 && <SectionSeam index={i} to={sectionIds[i + 1]} />}
+                {i < sectionIds.length - 1 && <SectionSeam index={i} total={sectionIds.length - 1} to={sectionIds[i + 1]} />}
               </Fragment>
             ))}
           </div>
